@@ -1,0 +1,9 @@
+[project]
+name = "programa-meteorologia-catastrofes"
+version = "0.1.0"
+description = "Programa integral de aprendizaje en meteorología, clima y riesgo de desastres: validadores y ejercicios con datos sintéticos"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false

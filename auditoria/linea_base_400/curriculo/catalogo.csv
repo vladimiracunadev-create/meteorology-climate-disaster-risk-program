@@ -1,0 +1,401 @@
+id,bloque,clase,titulo,nivel,ruta
+MET-01-01,1,1,Qué estudia la meteorología,Fundamentos,curriculo/bloque-01/clase-01.md
+MET-01-02,1,2,Tiempo versus clima,Fundamentos,curriculo/bloque-01/clase-02.md
+MET-01-03,1,3,La Tierra como sistema,Fundamentos,curriculo/bloque-01/clase-03.md
+MET-01-04,1,4,Geografía física de Chile,Fundamentos,curriculo/bloque-01/clase-04.md
+MET-01-05,1,5,Escalas espacial y temporal,Fundamentos,curriculo/bloque-01/clase-05.md
+MET-01-06,1,6,"Atmósfera, hidrosfera y criosfera",Fundamentos,curriculo/bloque-01/clase-06.md
+MET-01-07,1,7,Método científico y reproducibilidad,Fundamentos,curriculo/bloque-01/clase-07.md
+MET-01-08,1,8,Unidades del Sistema Internacional,Fundamentos,curriculo/bloque-01/clase-08.md
+MET-01-09,1,9,Lectura de mapas físicos,Fundamentos,curriculo/bloque-01/clase-09.md
+MET-01-10,1,10,Coordenadas y elevación,Fundamentos,curriculo/bloque-01/clase-10.md
+MET-01-11,1,11,Estaciones y ciclos anuales,Fundamentos,curriculo/bloque-01/clase-11.md
+MET-01-12,1,12,Fuentes confiables de información,Fundamentos,curriculo/bloque-01/clase-12.md
+MET-01-13,1,13,Diferencia entre peligro y riesgo,Fundamentos,curriculo/bloque-01/clase-13.md
+MET-01-14,1,14,Exposición y vulnerabilidad,Fundamentos,curriculo/bloque-01/clase-14.md
+MET-01-15,1,15,Fenómenos naturales y desastres,Fundamentos,curriculo/bloque-01/clase-15.md
+MET-01-16,1,16,Introducción a alertas oficiales,Fundamentos,curriculo/bloque-01/clase-16.md
+MET-01-17,1,17,Interpretación de incertidumbre,Fundamentos,curriculo/bloque-01/clase-17.md
+MET-01-18,1,18,Observación del cielo,Fundamentos,curriculo/bloque-01/clase-18.md
+MET-01-19,1,19,Diario meteorológico inicial,Fundamentos,curriculo/bloque-01/clase-19.md
+MET-01-20,1,20,Proyecto: mapa local de amenazas,Fundamentos,curriculo/bloque-01/clase-20.md
+MET-02-01,2,1,Álgebra y proporciones,Fundamentos,curriculo/bloque-02/clase-01.md
+MET-02-02,2,2,"Potencias, notación científica y órdenes de magnitud",Fundamentos,curriculo/bloque-02/clase-02.md
+MET-02-03,2,3,Trigonometría para dirección del viento,Fundamentos,curriculo/bloque-02/clase-03.md
+MET-02-04,2,4,Funciones y gráficos,Fundamentos,curriculo/bloque-02/clase-04.md
+MET-02-05,2,5,Derivadas y tasas de cambio,Fundamentos,curriculo/bloque-02/clase-05.md
+MET-02-06,2,6,Integrales y acumulados,Fundamentos,curriculo/bloque-02/clase-06.md
+MET-02-07,2,7,Vectores y componentes,Fundamentos,curriculo/bloque-02/clase-07.md
+MET-02-08,2,8,Matrices y sistemas lineales,Fundamentos,curriculo/bloque-02/clase-08.md
+MET-02-09,2,9,Gradiente y divergencia,Fundamentos,curriculo/bloque-02/clase-09.md
+MET-02-10,2,10,Rotacional y circulación,Fundamentos,curriculo/bloque-02/clase-10.md
+MET-02-11,2,11,Ecuaciones diferenciales ordinarias,Fundamentos,curriculo/bloque-02/clase-11.md
+MET-02-12,2,12,Ecuaciones en derivadas parciales,Fundamentos,curriculo/bloque-02/clase-12.md
+MET-02-13,2,13,Aproximación numérica,Fundamentos,curriculo/bloque-02/clase-13.md
+MET-02-14,2,14,Diferencias finitas,Fundamentos,curriculo/bloque-02/clase-14.md
+MET-02-15,2,15,Interpolación y extrapolación,Fundamentos,curriculo/bloque-02/clase-15.md
+MET-02-16,2,16,Escalas logarítmicas,Fundamentos,curriculo/bloque-02/clase-16.md
+MET-02-17,2,17,Errores numéricos,Fundamentos,curriculo/bloque-02/clase-17.md
+MET-02-18,2,18,Incertidumbre de mediciones,Fundamentos,curriculo/bloque-02/clase-18.md
+MET-02-19,2,19,Optimización de parámetros,Fundamentos,curriculo/bloque-02/clase-19.md
+MET-02-20,2,20,Proyecto: modelo matemático simple,Fundamentos,curriculo/bloque-02/clase-20.md
+MET-03-01,3,1,Magnitudes físicas fundamentales,Fundamentos,curriculo/bloque-03/clase-01.md
+MET-03-02,3,2,Leyes de Newton,Fundamentos,curriculo/bloque-03/clase-02.md
+MET-03-03,3,3,"Trabajo, potencia y energía",Fundamentos,curriculo/bloque-03/clase-03.md
+MET-03-04,3,4,Primera ley de la termodinámica,Fundamentos,curriculo/bloque-03/clase-04.md
+MET-03-05,3,5,Segunda ley y entropía,Fundamentos,curriculo/bloque-03/clase-05.md
+MET-03-06,3,6,Gases ideales,Fundamentos,curriculo/bloque-03/clase-06.md
+MET-03-07,3,7,Presión y densidad del aire,Fundamentos,curriculo/bloque-03/clase-07.md
+MET-03-08,3,8,Calor sensible y latente,Fundamentos,curriculo/bloque-03/clase-08.md
+MET-03-09,3,9,Capacidad calorífica,Fundamentos,curriculo/bloque-03/clase-09.md
+MET-03-10,3,10,"Conducción, convección y radiación",Fundamentos,curriculo/bloque-03/clase-10.md
+MET-03-11,3,11,Radiación solar y terrestre,Fundamentos,curriculo/bloque-03/clase-11.md
+MET-03-12,3,12,Balance de energía planetario,Fundamentos,curriculo/bloque-03/clase-12.md
+MET-03-13,3,13,Efecto invernadero físico,Fundamentos,curriculo/bloque-03/clase-13.md
+MET-03-14,3,14,Cambios de fase del agua,Fundamentos,curriculo/bloque-03/clase-14.md
+MET-03-15,3,15,Procesos adiabáticos,Fundamentos,curriculo/bloque-03/clase-15.md
+MET-03-16,3,16,Gradiente térmico vertical,Fundamentos,curriculo/bloque-03/clase-16.md
+MET-03-17,3,17,Estabilidad estática,Fundamentos,curriculo/bloque-03/clase-17.md
+MET-03-18,3,18,Flotabilidad y convección,Fundamentos,curriculo/bloque-03/clase-18.md
+MET-03-19,3,19,Conservación de momento,Fundamentos,curriculo/bloque-03/clase-19.md
+MET-03-20,3,20,Proyecto: perfiles termodinámicos,Fundamentos,curriculo/bloque-03/clase-20.md
+MET-04-01,4,1,Origen y evolución de la atmósfera,Fundamentos,curriculo/bloque-04/clase-01.md
+MET-04-02,4,2,Gases principales y trazas,Fundamentos,curriculo/bloque-04/clase-02.md
+MET-04-03,4,3,Troposfera,Fundamentos,curriculo/bloque-04/clase-03.md
+MET-04-04,4,4,Estratosfera,Fundamentos,curriculo/bloque-04/clase-04.md
+MET-04-05,4,5,Mesosfera y termosfera,Fundamentos,curriculo/bloque-04/clase-05.md
+MET-04-06,4,6,Tropopausa y estratificación,Fundamentos,curriculo/bloque-04/clase-06.md
+MET-04-07,4,7,Presión con la altitud,Fundamentos,curriculo/bloque-04/clase-07.md
+MET-04-08,4,8,Temperatura potencial,Fundamentos,curriculo/bloque-04/clase-08.md
+MET-04-09,4,9,Ozono atmosférico,Fundamentos,curriculo/bloque-04/clase-09.md
+MET-04-10,4,10,Aerosoles,Fundamentos,curriculo/bloque-04/clase-10.md
+MET-04-11,4,11,Vapor de agua,Fundamentos,curriculo/bloque-04/clase-11.md
+MET-04-12,4,12,Partículas y calidad del aire,Fundamentos,curriculo/bloque-04/clase-12.md
+MET-04-13,4,13,Perfiles verticales,Fundamentos,curriculo/bloque-04/clase-13.md
+MET-04-14,4,14,Capas límite planetarias,Fundamentos,curriculo/bloque-04/clase-14.md
+MET-04-15,4,15,Inversiones térmicas,Fundamentos,curriculo/bloque-04/clase-15.md
+MET-04-16,4,16,Mezcla turbulenta,Fundamentos,curriculo/bloque-04/clase-16.md
+MET-04-17,4,17,Humedad absoluta y relativa,Fundamentos,curriculo/bloque-04/clase-17.md
+MET-04-18,4,18,Variación diurna,Fundamentos,curriculo/bloque-04/clase-18.md
+MET-04-19,4,19,Atmósfera en zonas altas,Fundamentos,curriculo/bloque-04/clase-19.md
+MET-04-20,4,20,Proyecto: sondeo atmosférico,Fundamentos,curriculo/bloque-04/clase-20.md
+MET-05-01,5,1,Evaporación y condensación,Fundamentos,curriculo/bloque-05/clase-01.md
+MET-05-02,5,2,Presión de vapor,Fundamentos,curriculo/bloque-05/clase-02.md
+MET-05-03,5,3,Punto de rocío,Fundamentos,curriculo/bloque-05/clase-03.md
+MET-05-04,5,4,Humedad relativa,Fundamentos,curriculo/bloque-05/clase-04.md
+MET-05-05,5,5,Saturación y nucleación,Fundamentos,curriculo/bloque-05/clase-05.md
+MET-05-06,5,6,Formación de gotas,Fundamentos,curriculo/bloque-05/clase-06.md
+MET-05-07,5,7,Microfísica de hielo,Fundamentos,curriculo/bloque-05/clase-07.md
+MET-05-08,5,8,Clasificación de nubes,Fundamentos,curriculo/bloque-05/clase-08.md
+MET-05-09,5,9,Nubes estratiformes,Fundamentos,curriculo/bloque-05/clase-09.md
+MET-05-10,5,10,Nubes convectivas,Fundamentos,curriculo/bloque-05/clase-10.md
+MET-05-11,5,11,Niebla y neblina,Fundamentos,curriculo/bloque-05/clase-11.md
+MET-05-12,5,12,Lluvia,Fundamentos,curriculo/bloque-05/clase-12.md
+MET-05-13,5,13,Llovizna y chubascos,Fundamentos,curriculo/bloque-05/clase-13.md
+MET-05-14,5,14,Nieve y aguanieve,Fundamentos,curriculo/bloque-05/clase-14.md
+MET-05-15,5,15,Granizo,Fundamentos,curriculo/bloque-05/clase-15.md
+MET-05-16,5,16,Intensidad versus acumulación,Fundamentos,curriculo/bloque-05/clase-16.md
+MET-05-17,5,17,Procesos orográficos,Fundamentos,curriculo/bloque-05/clase-17.md
+MET-05-18,5,18,Bandas de precipitación,Fundamentos,curriculo/bloque-05/clase-18.md
+MET-05-19,5,19,Identificación de precipitación extrema,Fundamentos,curriculo/bloque-05/clase-19.md
+MET-05-20,5,20,Proyecto: catálogo de nubes y lluvias,Fundamentos,curriculo/bloque-05/clase-20.md
+MET-06-01,6,1,Fuerzas atmosféricas,Observación y análisis,curriculo/bloque-06/clase-01.md
+MET-06-02,6,2,Gradiente horizontal de presión,Observación y análisis,curriculo/bloque-06/clase-02.md
+MET-06-03,6,3,Fuerza de Coriolis,Observación y análisis,curriculo/bloque-06/clase-03.md
+MET-06-04,6,4,Viento geostrófico,Observación y análisis,curriculo/bloque-06/clase-04.md
+MET-06-05,6,5,Viento de gradiente,Observación y análisis,curriculo/bloque-06/clase-05.md
+MET-06-06,6,6,Fricción superficial,Observación y análisis,curriculo/bloque-06/clase-06.md
+MET-06-07,6,7,Rachas y ráfagas,Observación y análisis,curriculo/bloque-06/clase-07.md
+MET-06-08,6,8,Convergencia y divergencia,Observación y análisis,curriculo/bloque-06/clase-08.md
+MET-06-09,6,9,Vorticidad,Observación y análisis,curriculo/bloque-06/clase-09.md
+MET-06-10,6,10,Circulación general,Observación y análisis,curriculo/bloque-06/clase-10.md
+MET-06-11,6,11,Celdas de Hadley y Ferrel,Observación y análisis,curriculo/bloque-06/clase-11.md
+MET-06-12,6,12,Corrientes en chorro,Observación y análisis,curriculo/bloque-06/clase-12.md
+MET-06-13,6,13,Brisas marinas y terrestres,Observación y análisis,curriculo/bloque-06/clase-13.md
+MET-06-14,6,14,Vientos valle-montaña,Observación y análisis,curriculo/bloque-06/clase-14.md
+MET-06-15,6,15,Circulación local costera,Observación y análisis,curriculo/bloque-06/clase-15.md
+MET-06-16,6,16,Ondas atmosféricas,Observación y análisis,curriculo/bloque-06/clase-16.md
+MET-06-17,6,17,Turbulencia y cizalladura,Observación y análisis,curriculo/bloque-06/clase-17.md
+MET-06-18,6,18,Transporte de humedad,Observación y análisis,curriculo/bloque-06/clase-18.md
+MET-06-19,6,19,Dinámica de sistemas intensos,Observación y análisis,curriculo/bloque-06/clase-19.md
+MET-06-20,6,20,Proyecto: rosas de viento,Observación y análisis,curriculo/bloque-06/clase-20.md
+MET-07-01,7,1,Diseño de una estación,Observación y análisis,curriculo/bloque-07/clase-01.md
+MET-07-02,7,2,Termómetros y abrigo meteorológico,Observación y análisis,curriculo/bloque-07/clase-02.md
+MET-07-03,7,3,Barómetros,Observación y análisis,curriculo/bloque-07/clase-03.md
+MET-07-04,7,4,Higrómetros,Observación y análisis,curriculo/bloque-07/clase-04.md
+MET-07-05,7,5,Anemómetros y veletas,Observación y análisis,curriculo/bloque-07/clase-05.md
+MET-07-06,7,6,Pluviómetros,Observación y análisis,curriculo/bloque-07/clase-06.md
+MET-07-07,7,7,Radiómetros,Observación y análisis,curriculo/bloque-07/clase-07.md
+MET-07-08,7,8,Sensores de suelo,Observación y análisis,curriculo/bloque-07/clase-08.md
+MET-07-09,7,9,Radiosondas,Observación y análisis,curriculo/bloque-07/clase-09.md
+MET-07-10,7,10,Boyas oceanográficas,Observación y análisis,curriculo/bloque-07/clase-10.md
+MET-07-11,7,11,Metadatos de estación,Observación y análisis,curriculo/bloque-07/clase-11.md
+MET-07-12,7,12,Calibración y trazabilidad,Observación y análisis,curriculo/bloque-07/clase-12.md
+MET-07-13,7,13,Errores y sesgos instrumentales,Observación y análisis,curriculo/bloque-07/clase-13.md
+MET-07-14,7,14,Frecuencia y resolución de muestreo,Observación y análisis,curriculo/bloque-07/clase-14.md
+MET-07-15,7,15,Control de calidad automático,Observación y análisis,curriculo/bloque-07/clase-15.md
+MET-07-16,7,16,Registros SYNOP y METAR,Observación y análisis,curriculo/bloque-07/clase-16.md
+MET-07-17,7,17,Estaciones automáticas,Observación y análisis,curriculo/bloque-07/clase-17.md
+MET-07-18,7,18,Telemetría y alimentación eléctrica,Observación y análisis,curriculo/bloque-07/clase-18.md
+MET-07-19,7,19,Mantenimiento y continuidad,Observación y análisis,curriculo/bloque-07/clase-19.md
+MET-07-20,7,20,Proyecto: red de sensores didáctica,Observación y análisis,curriculo/bloque-07/clase-20.md
+MET-08-01,8,1,Órbitas geoestacionarias,Observación y análisis,curriculo/bloque-08/clase-01.md
+MET-08-02,8,2,Órbitas polares,Observación y análisis,curriculo/bloque-08/clase-02.md
+MET-08-03,8,3,Radiación visible,Observación y análisis,curriculo/bloque-08/clase-03.md
+MET-08-04,8,4,Infrarrojo térmico,Observación y análisis,curriculo/bloque-08/clase-04.md
+MET-08-05,8,5,Canales de vapor de agua,Observación y análisis,curriculo/bloque-08/clase-05.md
+MET-08-06,8,6,Interpretación de nubosidad,Observación y análisis,curriculo/bloque-08/clase-06.md
+MET-08-07,8,7,Satélites GOES,Observación y análisis,curriculo/bloque-08/clase-07.md
+MET-08-08,8,8,Productos de precipitación satelital,Observación y análisis,curriculo/bloque-08/clase-08.md
+MET-08-09,8,9,Radar meteorológico,Observación y análisis,curriculo/bloque-08/clase-09.md
+MET-08-10,8,10,Reflectividad radar,Observación y análisis,curriculo/bloque-08/clase-10.md
+MET-08-11,8,11,Velocidad Doppler,Observación y análisis,curriculo/bloque-08/clase-11.md
+MET-08-12,8,12,Eco no meteorológico,Observación y análisis,curriculo/bloque-08/clase-12.md
+MET-08-13,8,13,Sesgos de radar,Observación y análisis,curriculo/bloque-08/clase-13.md
+MET-08-14,8,14,Composición multifuente,Observación y análisis,curriculo/bloque-08/clase-14.md
+MET-08-15,8,15,Detección de convección,Observación y análisis,curriculo/bloque-08/clase-15.md
+MET-08-16,8,16,Estimación de precipitación,Observación y análisis,curriculo/bloque-08/clase-16.md
+MET-08-17,8,17,Detección de humo y aerosoles,Observación y análisis,curriculo/bloque-08/clase-17.md
+MET-08-18,8,18,Interpretación de imágenes multitemporales,Observación y análisis,curriculo/bloque-08/clase-18.md
+MET-08-19,8,19,Limitaciones y falsos positivos,Observación y análisis,curriculo/bloque-08/clase-19.md
+MET-08-20,8,20,Proyecto: análisis de un evento histórico,Observación y análisis,curriculo/bloque-08/clase-20.md
+MET-09-01,9,1,Mapas de superficie,Observación y análisis,curriculo/bloque-09/clase-01.md
+MET-09-02,9,2,Isobaras y presión reducida,Observación y análisis,curriculo/bloque-09/clase-02.md
+MET-09-03,9,3,Centros de alta y baja presión,Observación y análisis,curriculo/bloque-09/clase-03.md
+MET-09-04,9,4,Masas de aire,Observación y análisis,curriculo/bloque-09/clase-04.md
+MET-09-05,9,5,Frentes fríos,Observación y análisis,curriculo/bloque-09/clase-05.md
+MET-09-06,9,6,Frentes cálidos,Observación y análisis,curriculo/bloque-09/clase-06.md
+MET-09-07,9,7,Frentes ocluidos,Observación y análisis,curriculo/bloque-09/clase-07.md
+MET-09-08,9,8,Ciclogénesis,Observación y análisis,curriculo/bloque-09/clase-08.md
+MET-09-09,9,9,Anticiclones y bloqueos,Observación y análisis,curriculo/bloque-09/clase-09.md
+MET-09-10,9,10,Sistemas frontales chilenos,Observación y análisis,curriculo/bloque-09/clase-10.md
+MET-09-11,9,11,Ríos atmosféricos,Observación y análisis,curriculo/bloque-09/clase-11.md
+MET-09-12,9,12,Vaguadas costeras,Observación y análisis,curriculo/bloque-09/clase-12.md
+MET-09-13,9,13,Ondas y perturbaciones,Observación y análisis,curriculo/bloque-09/clase-13.md
+MET-09-14,9,14,Análisis de espesor,Observación y análisis,curriculo/bloque-09/clase-14.md
+MET-09-15,9,15,Cartas de altura,Observación y análisis,curriculo/bloque-09/clase-15.md
+MET-09-16,9,16,Sondeos y diagramas termodinámicos,Observación y análisis,curriculo/bloque-09/clase-16.md
+MET-09-17,9,17,Pronóstico por analogía,Observación y análisis,curriculo/bloque-09/clase-17.md
+MET-09-18,9,18,Pronóstico de corto plazo,Observación y análisis,curriculo/bloque-09/clase-18.md
+MET-09-19,9,19,Interpretación de alertas meteorológicas,Observación y análisis,curriculo/bloque-09/clase-19.md
+MET-09-20,9,20,Proyecto: informe sinóptico diario,Observación y análisis,curriculo/bloque-09/clase-20.md
+MET-10-01,10,1,Circulación oceánica,Observación y análisis,curriculo/bloque-10/clase-01.md
+MET-10-02,10,2,Corriente de Humboldt,Observación y análisis,curriculo/bloque-10/clase-02.md
+MET-10-03,10,3,Temperatura superficial del mar,Observación y análisis,curriculo/bloque-10/clase-03.md
+MET-10-04,10,4,Intercambio océano-atmósfera,Observación y análisis,curriculo/bloque-10/clase-04.md
+MET-10-05,10,5,El Niño y La Niña,Observación y análisis,curriculo/bloque-10/clase-05.md
+MET-10-06,10,6,Oscilación del Sur,Observación y análisis,curriculo/bloque-10/clase-06.md
+MET-10-07,10,7,Oscilación antártica,Observación y análisis,curriculo/bloque-10/clase-07.md
+MET-10-08,10,8,Clima mediterráneo de Chile central,Observación y análisis,curriculo/bloque-10/clase-08.md
+MET-10-09,10,9,Clima desértico y altiplánico,Observación y análisis,curriculo/bloque-10/clase-09.md
+MET-10-10,10,10,Clima austral y polar,Observación y análisis,curriculo/bloque-10/clase-10.md
+MET-10-11,10,11,"Criosfera, nieve y glaciares",Observación y análisis,curriculo/bloque-10/clase-11.md
+MET-10-12,10,12,Variabilidad interanual,Observación y análisis,curriculo/bloque-10/clase-12.md
+MET-10-13,10,13,Normal climatológica,Observación y análisis,curriculo/bloque-10/clase-13.md
+MET-10-14,10,14,Anomalías climáticas,Observación y análisis,curriculo/bloque-10/clase-14.md
+MET-10-15,10,15,Homogeneización de series,Observación y análisis,curriculo/bloque-10/clase-15.md
+MET-10-16,10,16,Tendencias climáticas,Observación y análisis,curriculo/bloque-10/clase-16.md
+MET-10-17,10,17,Atribución versus asociación,Observación y análisis,curriculo/bloque-10/clase-17.md
+MET-10-18,10,18,Cambio climático y extremos,Observación y análisis,curriculo/bloque-10/clase-18.md
+MET-10-19,10,19,Escenarios climáticos,Observación y análisis,curriculo/bloque-10/clase-19.md
+MET-10-20,10,20,Proyecto: atlas climático regional,Observación y análisis,curriculo/bloque-10/clase-20.md
+MET-11-01,11,1,Python y uv para meteorología,Modelado y predicción,curriculo/bloque-11/clase-01.md
+MET-11-02,11,2,Tipos y formatos de datos,Modelado y predicción,curriculo/bloque-11/clase-02.md
+MET-11-03,11,3,"CSV, JSON y NetCDF",Modelado y predicción,curriculo/bloque-11/clase-03.md
+MET-11-04,11,4,Limpieza y valores faltantes,Modelado y predicción,curriculo/bloque-11/clase-04.md
+MET-11-05,11,5,Unidades y fechas,Modelado y predicción,curriculo/bloque-11/clase-05.md
+MET-11-06,11,6,Series temporales,Modelado y predicción,curriculo/bloque-11/clase-06.md
+MET-11-07,11,7,Estadística descriptiva,Modelado y predicción,curriculo/bloque-11/clase-07.md
+MET-11-08,11,8,Cuantiles y extremos,Modelado y predicción,curriculo/bloque-11/clase-08.md
+MET-11-09,11,9,Distribuciones de probabilidad,Modelado y predicción,curriculo/bloque-11/clase-09.md
+MET-11-10,11,10,Regresión lineal,Modelado y predicción,curriculo/bloque-11/clase-10.md
+MET-11-11,11,11,Correlación y causalidad,Modelado y predicción,curriculo/bloque-11/clase-11.md
+MET-11-12,11,12,Muestreo y sesgos,Modelado y predicción,curriculo/bloque-11/clase-12.md
+MET-11-13,11,13,Intervalos de confianza,Modelado y predicción,curriculo/bloque-11/clase-13.md
+MET-11-14,11,14,Validación temporal,Modelado y predicción,curriculo/bloque-11/clase-14.md
+MET-11-15,11,15,Error absoluto y cuadrático,Modelado y predicción,curriculo/bloque-11/clase-15.md
+MET-11-16,11,16,Matriz de contingencia,Modelado y predicción,curriculo/bloque-11/clase-16.md
+MET-11-17,11,17,Brier score y probabilidades,Modelado y predicción,curriculo/bloque-11/clase-17.md
+MET-11-18,11,18,Visualización responsable,Modelado y predicción,curriculo/bloque-11/clase-18.md
+MET-11-19,11,19,Procedencia y licencias de datos,Modelado y predicción,curriculo/bloque-11/clase-19.md
+MET-11-20,11,20,Proyecto: tablero reproducible,Modelado y predicción,curriculo/bloque-11/clase-20.md
+MET-12-01,12,1,Ecuaciones primitivas,Modelado y predicción,curriculo/bloque-12/clase-01.md
+MET-12-02,12,2,Discretización de la atmósfera,Modelado y predicción,curriculo/bloque-12/clase-02.md
+MET-12-03,12,3,Mallas globales y regionales,Modelado y predicción,curriculo/bloque-12/clase-03.md
+MET-12-04,12,4,Condiciones iniciales,Modelado y predicción,curriculo/bloque-12/clase-04.md
+MET-12-05,12,5,Asimilación de datos,Modelado y predicción,curriculo/bloque-12/clase-05.md
+MET-12-06,12,6,Condiciones de contorno,Modelado y predicción,curriculo/bloque-12/clase-06.md
+MET-12-07,12,7,Parametrización de nubes,Modelado y predicción,curriculo/bloque-12/clase-07.md
+MET-12-08,12,8,Parametrización de superficie,Modelado y predicción,curriculo/bloque-12/clase-08.md
+MET-12-09,12,9,Representación del relieve,Modelado y predicción,curriculo/bloque-12/clase-09.md
+MET-12-10,12,10,Resolución espacial,Modelado y predicción,curriculo/bloque-12/clase-10.md
+MET-12-11,12,11,Horizonte de predictibilidad,Modelado y predicción,curriculo/bloque-12/clase-11.md
+MET-12-12,12,12,Caos atmosférico,Modelado y predicción,curriculo/bloque-12/clase-12.md
+MET-12-13,12,13,Modelos globales,Modelado y predicción,curriculo/bloque-12/clase-13.md
+MET-12-14,12,14,Modelos regionales,Modelado y predicción,curriculo/bloque-12/clase-14.md
+MET-12-15,12,15,Ensembles meteorológicos,Modelado y predicción,curriculo/bloque-12/clase-15.md
+MET-12-16,12,16,Postprocesamiento estadístico,Modelado y predicción,curriculo/bloque-12/clase-16.md
+MET-12-17,12,17,Downscaling y sesgos,Modelado y predicción,curriculo/bloque-12/clase-17.md
+MET-12-18,12,18,Verificación de pronósticos,Modelado y predicción,curriculo/bloque-12/clase-18.md
+MET-12-19,12,19,Modelos de impacto hidrológico,Modelado y predicción,curriculo/bloque-12/clase-19.md
+MET-12-20,12,20,Proyecto: comparación modelo-observación,Modelado y predicción,curriculo/bloque-12/clase-20.md
+MET-13-01,13,1,Fundamentos de aprendizaje automático,Modelado y predicción,curriculo/bloque-13/clase-01.md
+MET-13-02,13,2,Datos de entrenamiento y etiquetas,Modelado y predicción,curriculo/bloque-13/clase-02.md
+MET-13-03,13,3,Separación cronológica de datos,Modelado y predicción,curriculo/bloque-13/clase-03.md
+MET-13-04,13,4,Ingeniería de características,Modelado y predicción,curriculo/bloque-13/clase-04.md
+MET-13-05,13,5,Modelos de regresión,Modelado y predicción,curriculo/bloque-13/clase-05.md
+MET-13-06,13,6,Clasificación de eventos,Modelado y predicción,curriculo/bloque-13/clase-06.md
+MET-13-07,13,7,Árboles y ensamblados,Modelado y predicción,curriculo/bloque-13/clase-07.md
+MET-13-08,13,8,Redes neuronales básicas,Modelado y predicción,curriculo/bloque-13/clase-08.md
+MET-13-09,13,9,Modelos de series temporales,Modelado y predicción,curriculo/bloque-13/clase-09.md
+MET-13-10,13,10,Aprendizaje profundo espacial,Modelado y predicción,curriculo/bloque-13/clase-10.md
+MET-13-11,13,11,Predicción probabilística,Modelado y predicción,curriculo/bloque-13/clase-11.md
+MET-13-12,13,12,Calibración,Modelado y predicción,curriculo/bloque-13/clase-12.md
+MET-13-13,13,13,Métricas de eventos raros,Modelado y predicción,curriculo/bloque-13/clase-13.md
+MET-13-14,13,14,Desbalance de clases,Modelado y predicción,curriculo/bloque-13/clase-14.md
+MET-13-15,13,15,Explicabilidad y sensibilidad,Modelado y predicción,curriculo/bloque-13/clase-15.md
+MET-13-16,13,16,Cambio de distribución,Modelado y predicción,curriculo/bloque-13/clase-16.md
+MET-13-17,13,17,Integración de modelos físicos e IA,Modelado y predicción,curriculo/bloque-13/clase-17.md
+MET-13-18,13,18,"Gobernanza, sesgos y auditoría",Modelado y predicción,curriculo/bloque-13/clase-18.md
+MET-13-19,13,19,IA asistente con aprobación humana,Modelado y predicción,curriculo/bloque-13/clase-19.md
+MET-13-20,13,20,Proyecto: pronóstico experimental reproducible,Modelado y predicción,curriculo/bloque-13/clase-20.md
+MET-14-01,14,1,Conceptos de severidad y rareza,Extremos y protección,curriculo/bloque-14/clase-01.md
+MET-14-02,14,2,Riesgo compuesto,Extremos y protección,curriculo/bloque-14/clase-02.md
+MET-14-03,14,3,Precipitación intensa,Extremos y protección,curriculo/bloque-14/clase-03.md
+MET-14-04,14,4,Tormentas convectivas,Extremos y protección,curriculo/bloque-14/clase-04.md
+MET-14-05,14,5,Rayos y truenos,Extremos y protección,curriculo/bloque-14/clase-05.md
+MET-14-06,14,6,Granizo severo,Extremos y protección,curriculo/bloque-14/clase-06.md
+MET-14-07,14,7,Vientos destructivos,Extremos y protección,curriculo/bloque-14/clase-07.md
+MET-14-08,14,8,Tornados,Extremos y protección,curriculo/bloque-14/clase-08.md
+MET-14-09,14,9,Trombas marinas,Extremos y protección,curriculo/bloque-14/clase-09.md
+MET-14-10,14,10,Nieve intensa,Extremos y protección,curriculo/bloque-14/clase-10.md
+MET-14-11,14,11,Ventiscas y congelamiento,Extremos y protección,curriculo/bloque-14/clase-11.md
+MET-14-12,14,12,Heladas extremas,Extremos y protección,curriculo/bloque-14/clase-12.md
+MET-14-13,14,13,Olas de calor,Extremos y protección,curriculo/bloque-14/clase-13.md
+MET-14-14,14,14,Olas de frío,Extremos y protección,curriculo/bloque-14/clase-14.md
+MET-14-15,14,15,Tormentas de polvo,Extremos y protección,curriculo/bloque-14/clase-15.md
+MET-14-16,14,16,Marejadas y oleaje,Extremos y protección,curriculo/bloque-14/clase-16.md
+MET-14-17,14,17,Ríos atmosféricos extremos,Extremos y protección,curriculo/bloque-14/clase-17.md
+MET-14-18,14,18,Ciclones extratropicales,Extremos y protección,curriculo/bloque-14/clase-18.md
+MET-14-19,14,19,Atribución de eventos extremos,Extremos y protección,curriculo/bloque-14/clase-19.md
+MET-14-20,14,20,Proyecto: fichas de amenazas,Extremos y protección,curriculo/bloque-14/clase-20.md
+MET-15-01,15,1,Ciclo hidrológico en cuencas,Extremos y protección,curriculo/bloque-15/clase-01.md
+MET-15-02,15,2,Balance hídrico,Extremos y protección,curriculo/bloque-15/clase-02.md
+MET-15-03,15,3,"Cuenca, subcuenca y quebrada",Extremos y protección,curriculo/bloque-15/clase-03.md
+MET-15-04,15,4,Infiltración y escorrentía,Extremos y protección,curriculo/bloque-15/clase-04.md
+MET-15-05,15,5,Intensidad-duración-frecuencia,Extremos y protección,curriculo/bloque-15/clase-05.md
+MET-15-06,15,6,Humedad antecedente del suelo,Extremos y protección,curriculo/bloque-15/clase-06.md
+MET-15-07,15,7,Respuesta hidrológica,Extremos y protección,curriculo/bloque-15/clase-07.md
+MET-15-08,15,8,Aforos y caudales,Extremos y protección,curriculo/bloque-15/clase-08.md
+MET-15-09,15,9,Estaciones DGA,Extremos y protección,curriculo/bloque-15/clase-09.md
+MET-15-10,15,10,Crecidas repentinas,Extremos y protección,curriculo/bloque-15/clase-10.md
+MET-15-11,15,11,Inundación pluvial,Extremos y protección,curriculo/bloque-15/clase-11.md
+MET-15-12,15,12,Inundación fluvial,Extremos y protección,curriculo/bloque-15/clase-12.md
+MET-15-13,15,13,Desbordes urbanos,Extremos y protección,curriculo/bloque-15/clase-13.md
+MET-15-14,15,14,Aluviones y flujos de detritos,Extremos y protección,curriculo/bloque-15/clase-14.md
+MET-15-15,15,15,Remoción en masa y pendientes,Extremos y protección,curriculo/bloque-15/clase-15.md
+MET-15-16,15,16,Mapas de inundabilidad,Extremos y protección,curriculo/bloque-15/clase-16.md
+MET-15-17,15,17,Modelación de cuencas,Extremos y protección,curriculo/bloque-15/clase-17.md
+MET-15-18,15,18,Umbrales y limitaciones,Extremos y protección,curriculo/bloque-15/clase-18.md
+MET-15-19,15,19,Evacuación según autoridad,Extremos y protección,curriculo/bloque-15/clase-19.md
+MET-15-20,15,20,Proyecto: simulacro inundación-aluvión,Extremos y protección,curriculo/bloque-15/clase-20.md
+MET-16-01,16,1,Tiempo meteorológico y comportamiento del fuego,Extremos y protección,curriculo/bloque-16/clase-01.md
+MET-16-02,16,2,Combustibles vegetales,Extremos y protección,curriculo/bloque-16/clase-02.md
+MET-16-03,16,3,Humedad de combustibles,Extremos y protección,curriculo/bloque-16/clase-03.md
+MET-16-04,16,4,Viento y propagación,Extremos y protección,curriculo/bloque-16/clase-04.md
+MET-16-05,16,5,Topografía y fuego,Extremos y protección,curriculo/bloque-16/clase-05.md
+MET-16-06,16,6,Índices de peligro de incendio,Extremos y protección,curriculo/bloque-16/clase-06.md
+MET-16-07,16,7,Ignición humana y natural,Extremos y protección,curriculo/bloque-16/clase-07.md
+MET-16-08,16,8,Sequía meteorológica,Extremos y protección,curriculo/bloque-16/clase-08.md
+MET-16-09,16,9,Sequía agrícola e hidrológica,Extremos y protección,curriculo/bloque-16/clase-09.md
+MET-16-10,16,10,Evapotranspiración,Extremos y protección,curriculo/bloque-16/clase-10.md
+MET-16-11,16,11,Estrés hídrico,Extremos y protección,curriculo/bloque-16/clase-11.md
+MET-16-12,16,12,Olas de calor y salud,Extremos y protección,curriculo/bloque-16/clase-12.md
+MET-16-13,16,13,Humedad y sensación térmica,Extremos y protección,curriculo/bloque-16/clase-13.md
+MET-16-14,16,14,Efectos del humo,Extremos y protección,curriculo/bloque-16/clase-14.md
+MET-16-15,16,15,Calidad del aire y partículas,Extremos y protección,curriculo/bloque-16/clase-15.md
+MET-16-16,16,16,Exposición de comunidades,Extremos y protección,curriculo/bloque-16/clase-16.md
+MET-16-17,16,17,Interfaz urbano-rural,Extremos y protección,curriculo/bloque-16/clase-17.md
+MET-16-18,16,18,Planes de evacuación,Extremos y protección,curriculo/bloque-16/clase-18.md
+MET-16-19,16,19,Comunicación de riesgo de incendio,Extremos y protección,curriculo/bloque-16/clase-19.md
+MET-16-20,16,20,Proyecto: plan preventivo territorial,Extremos y protección,curriculo/bloque-16/clase-20.md
+MET-17-01,17,1,Amenazas naturales versus desastres,Extremos y protección,curriculo/bloque-17/clase-01.md
+MET-17-02,17,2,Amenazas simultáneas,Extremos y protección,curriculo/bloque-17/clase-02.md
+MET-17-03,17,3,Lluvia y deslizamiento,Extremos y protección,curriculo/bloque-17/clase-03.md
+MET-17-04,17,4,Lluvia y cortes de energía,Extremos y protección,curriculo/bloque-17/clase-04.md
+MET-17-05,17,5,Tormenta y falla de telecomunicaciones,Extremos y protección,curriculo/bloque-17/clase-05.md
+MET-17-06,17,6,Vientos y daños en techumbres,Extremos y protección,curriculo/bloque-17/clase-06.md
+MET-17-07,17,7,Sequía y fuego,Extremos y protección,curriculo/bloque-17/clase-07.md
+MET-17-08,17,8,Calor y vulnerabilidad sanitaria,Extremos y protección,curriculo/bloque-17/clase-08.md
+MET-17-09,17,9,Incendio y contaminación atmosférica,Extremos y protección,curriculo/bloque-17/clase-09.md
+MET-17-10,17,10,Nieve y aislamiento territorial,Extremos y protección,curriculo/bloque-17/clase-10.md
+MET-17-11,17,11,"Costas, marejadas e inundación",Extremos y protección,curriculo/bloque-17/clase-11.md
+MET-17-12,17,12,Sismo y tsunami como amenaza geofísica,Extremos y protección,curriculo/bloque-17/clase-12.md
+MET-17-13,17,13,Volcán y dispersión de ceniza,Extremos y protección,curriculo/bloque-17/clase-13.md
+MET-17-14,17,14,Infraestructura crítica,Extremos y protección,curriculo/bloque-17/clase-14.md
+MET-17-15,17,15,Hospitales y servicios esenciales,Extremos y protección,curriculo/bloque-17/clase-15.md
+MET-17-16,17,16,"Transporte, puertos y aeropuertos",Extremos y protección,curriculo/bloque-17/clase-16.md
+MET-17-17,17,17,Seguridad alimentaria y agua,Extremos y protección,curriculo/bloque-17/clase-17.md
+MET-17-18,17,18,Vulnerabilidad social,Extremos y protección,curriculo/bloque-17/clase-18.md
+MET-17-19,17,19,Análisis de escenarios,Extremos y protección,curriculo/bloque-17/clase-19.md
+MET-17-20,17,20,Proyecto: matriz de riesgos encadenados,Extremos y protección,curriculo/bloque-17/clase-20.md
+MET-18-01,18,1,Marco SENAPRED y SINAPRED,Operación y proyectos,curriculo/bloque-18/clase-01.md
+MET-18-02,18,2,Rol de MeteoChile,Operación y proyectos,curriculo/bloque-18/clase-02.md
+MET-18-03,18,3,Rol de DGA,Operación y proyectos,curriculo/bloque-18/clase-03.md
+MET-18-04,18,4,Rol de SHOA y DIRECTEMAR,Operación y proyectos,curriculo/bloque-18/clase-04.md
+MET-18-05,18,5,Rol de SERNAGEOMIN,Operación y proyectos,curriculo/bloque-18/clase-05.md
+MET-18-06,18,6,Observación y monitoreo multiamenaza,Operación y proyectos,curriculo/bloque-18/clase-06.md
+MET-18-07,18,7,Avisos y alertamientos oficiales,Operación y proyectos,curriculo/bloque-18/clase-07.md
+MET-18-08,18,8,Diferenciar pronóstico y orden de evacuación,Operación y proyectos,curriculo/bloque-18/clase-08.md
+MET-18-09,18,9,Sistema de Alerta de Emergencia SAE,Operación y proyectos,curriculo/bloque-18/clase-09.md
+MET-18-10,18,10,"Fuentes, sellos de tiempo y actualización",Operación y proyectos,curriculo/bloque-18/clase-10.md
+MET-18-11,18,11,Comunicación accesible,Operación y proyectos,curriculo/bloque-18/clase-11.md
+MET-18-12,18,12,Mensajes claros y accionables,Operación y proyectos,curriculo/bloque-18/clase-12.md
+MET-18-13,18,13,Prevención antes del evento,Operación y proyectos,curriculo/bloque-18/clase-13.md
+MET-18-14,18,14,Conducta durante el evento,Operación y proyectos,curriculo/bloque-18/clase-14.md
+MET-18-15,18,15,Recuperación después del evento,Operación y proyectos,curriculo/bloque-18/clase-15.md
+MET-18-16,18,16,Kit de emergencia familiar,Operación y proyectos,curriculo/bloque-18/clase-16.md
+MET-18-17,18,17,Plan Familia Preparada,Operación y proyectos,curriculo/bloque-18/clase-17.md
+MET-18-18,18,18,Simulacros y aprendizaje,Operación y proyectos,curriculo/bloque-18/clase-18.md
+MET-18-19,18,19,Ética del aviso y control de rumores,Operación y proyectos,curriculo/bloque-18/clase-19.md
+MET-18-20,18,20,Proyecto: tablero educativo de información oficial,Operación y proyectos,curriculo/bloque-18/clase-20.md
+MET-19-01,19,1,Enfoque territorial del riesgo,Operación y proyectos,curriculo/bloque-19/clase-01.md
+MET-19-02,19,2,Cartografía y GIS,Operación y proyectos,curriculo/bloque-19/clase-02.md
+MET-19-03,19,3,Uso de suelo y exposición,Operación y proyectos,curriculo/bloque-19/clase-03.md
+MET-19-04,19,4,Infraestructura verde y drenaje,Operación y proyectos,curriculo/bloque-19/clase-04.md
+MET-19-05,19,5,Planes municipales,Operación y proyectos,curriculo/bloque-19/clase-05.md
+MET-19-06,19,6,Continuidad operacional,Operación y proyectos,curriculo/bloque-19/clase-06.md
+MET-19-07,19,7,Planes para establecimientos educativos,Operación y proyectos,curriculo/bloque-19/clase-07.md
+MET-19-08,19,8,Planes de hospitales y salud,Operación y proyectos,curriculo/bloque-19/clase-08.md
+MET-19-09,19,9,Planes para microempresas,Operación y proyectos,curriculo/bloque-19/clase-09.md
+MET-19-10,19,10,Planes para comunidades rurales,Operación y proyectos,curriculo/bloque-19/clase-10.md
+MET-19-11,19,11,Accesibilidad e inclusión,Operación y proyectos,curriculo/bloque-19/clase-11.md
+MET-19-12,19,12,Protección de animales,Operación y proyectos,curriculo/bloque-19/clase-12.md
+MET-19-13,19,13,Salud mental y apoyo comunitario,Operación y proyectos,curriculo/bloque-19/clase-13.md
+MET-19-14,19,14,Agua potable y saneamiento,Operación y proyectos,curriculo/bloque-19/clase-14.md
+MET-19-15,19,15,Restablecimiento de energía,Operación y proyectos,curriculo/bloque-19/clase-15.md
+MET-19-16,19,16,Evaluación de daños y necesidades,Operación y proyectos,curriculo/bloque-19/clase-16.md
+MET-19-17,19,17,Documentación de incidencias,Operación y proyectos,curriculo/bloque-19/clase-17.md
+MET-19-18,19,18,Comunicación posdesastre,Operación y proyectos,curriculo/bloque-19/clase-18.md
+MET-19-19,19,19,Indicadores de resiliencia,Operación y proyectos,curriculo/bloque-19/clase-19.md
+MET-19-20,19,20,Proyecto: plan comunal educativo,Operación y proyectos,curriculo/bloque-19/clase-20.md
+MET-20-01,20,1,Formulación de una pregunta científica,Operación y proyectos,curriculo/bloque-20/clase-01.md
+MET-20-02,20,2,Revisión sistemática de fuentes,Operación y proyectos,curriculo/bloque-20/clase-02.md
+MET-20-03,20,3,Hipótesis falsables,Operación y proyectos,curriculo/bloque-20/clase-03.md
+MET-20-04,20,4,Diseño reproducible,Operación y proyectos,curriculo/bloque-20/clase-04.md
+MET-20-05,20,5,Ética de datos y privacidad,Operación y proyectos,curriculo/bloque-20/clase-05.md
+MET-20-06,20,6,Selección territorial de un caso,Operación y proyectos,curriculo/bloque-20/clase-06.md
+MET-20-07,20,7,Descarga y curaduría de datos,Operación y proyectos,curriculo/bloque-20/clase-07.md
+MET-20-08,20,8,Línea base de pronóstico,Operación y proyectos,curriculo/bloque-20/clase-08.md
+MET-20-09,20,9,Modelo estadístico,Operación y proyectos,curriculo/bloque-20/clase-09.md
+MET-20-10,20,10,Modelo IA opcional,Operación y proyectos,curriculo/bloque-20/clase-10.md
+MET-20-11,20,11,Evaluación fuera de muestra,Operación y proyectos,curriculo/bloque-20/clase-11.md
+MET-20-12,20,12,Evaluación de eventos raros,Operación y proyectos,curriculo/bloque-20/clase-12.md
+MET-20-13,20,13,Calibración de probabilidades,Operación y proyectos,curriculo/bloque-20/clase-13.md
+MET-20-14,20,14,Estimación de incertidumbre,Operación y proyectos,curriculo/bloque-20/clase-14.md
+MET-20-15,20,15,Interpretabilidad,Operación y proyectos,curriculo/bloque-20/clase-15.md
+MET-20-16,20,16,Mapa de riesgos y vulnerabilidad,Operación y proyectos,curriculo/bloque-20/clase-16.md
+MET-20-17,20,17,Guía de respuesta oficial por amenaza,Operación y proyectos,curriculo/bloque-20/clase-17.md
+MET-20-18,20,18,Prototipo informativo con trazabilidad,Operación y proyectos,curriculo/bloque-20/clase-18.md
+MET-20-19,20,19,Informe y defensa técnica,Operación y proyectos,curriculo/bloque-20/clase-19.md
+MET-20-20,20,20,Proyecto final: observatorio didáctico,Operación y proyectos,curriculo/bloque-20/clase-20.md

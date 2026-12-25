@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo así."
+title: "Meteorología, Clima y Riesgo de Desastres: programa integral de aprendizaje"
+abstract: "Currículo autodidacta en español de 950 clases en 20 bloques sobre meteorología, climatología y gestión del riesgo de desastres, con enfoque chileno y marco internacional de la OMM."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.1.0"
+date-released: "2026-12-25"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/vladimiracunadev-create/meteorology-climate-disaster-risk-program"
+keywords:
+  - meteorología
+  - climatología
+  - gestión del riesgo de desastres
+  - alerta temprana
+  - Chile
+  - currículo
+  - educación abierta

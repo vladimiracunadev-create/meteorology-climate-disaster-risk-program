@@ -1,0 +1,29 @@
+name: Validación
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Currículo e integridad de las 400 originales
+        run: python herramientas/validar_curriculo.py
+      - name: Pruebas de los ejercicios
+        run: python -m unittest discover -s herramientas/tests -v
+      - name: Figuras al día con el catálogo
+        run: python herramientas/generar_svg.py --check
+      - name: Enlaces y SVG
+        run: python herramientas/validar_documentacion.py

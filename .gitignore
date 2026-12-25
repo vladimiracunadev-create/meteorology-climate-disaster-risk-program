@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+uv.lock
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

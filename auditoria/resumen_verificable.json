@@ -1,0 +1,33 @@
+{
+  "bloques": 20,
+  "clases_total": 950,
+  "clases_originales": 400,
+  "clases_nuevas": 550,
+  "clases_por_bloque": {
+    "01": 30,
+    "02": 38,
+    "03": 38,
+    "04": 35,
+    "05": 42,
+    "06": 45,
+    "07": 45,
+    "08": 44,
+    "09": 47,
+    "10": 45,
+    "11": 50,
+    "12": 55,
+    "13": 53,
+    "14": 52,
+    "15": 54,
+    "16": 46,
+    "17": 52,
+    "18": 60,
+    "19": 55,
+    "20": 64
+  },
+  "titulos_normalizados_unicos": 950,
+  "laboratorios_originales": 5,
+  "laboratorios_nuevos": 20,
+  "escenarios_ficticios": 15,
+  "estado": "guías estructuradas; no cursos científicos exhaustivos ni acreditación profesional"
+}

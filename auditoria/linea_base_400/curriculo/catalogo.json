@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "MET-01-01",
+    "bloque": 1,
+    "clase": 1,
+    "titulo": "Qué estudia la meteorología",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-01.md"
+  },
+  {
+    "id": "MET-01-02",
+    "bloque": 1,
+    "clase": 2,
+    "titulo": "Tiempo versus clima",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-02.md"
+  },
+  {
+    "id": "MET-01-03",
+    "bloque": 1,
+    "clase": 3,
+    "titulo": "La Tierra como sistema",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-03.md"
+  },
+  {
+    "id": "MET-01-04",
+    "bloque": 1,
+    "clase": 4,
+    "titulo": "Geografía física de Chile",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-04.md"
+  },
+  {
+    "id": "MET-01-05",
+    "bloque": 1,
+    "clase": 5,
+    "titulo": "Escalas espacial y temporal",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-05.md"
+  },
+  {
+    "id": "MET-01-06",
+    "bloque": 1,
+    "clase": 6,
+    "titulo": "Atmósfera, hidrosfera y criosfera",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-06.md"
+  },
+  {
+    "id": "MET-01-07",
+    "bloque": 1,
+    "clase": 7,
+    "titulo": "Método científico y reproducibilidad",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-07.md"
+  },
+  {
+    "id": "MET-01-08",
+    "bloque": 1,
+    "clase": 8,
+    "titulo": "Unidades del Sistema Internacional",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-08.md"
+  },
+  {
+    "id": "MET-01-09",
+    "bloque": 1,
+    "clase": 9,
+    "titulo": "Lectura de mapas físicos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-09.md"
+  },
+  {
+    "id": "MET-01-10",
+    "bloque": 1,
+    "clase": 10,
+    "titulo": "Coordenadas y elevación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-10.md"
+  },
+  {
+    "id": "MET-01-11",
+    "bloque": 1,
+    "clase": 11,
+    "titulo": "Estaciones y ciclos anuales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-11.md"
+  },
+  {
+    "id": "MET-01-12",
+    "bloque": 1,
+    "clase": 12,
+    "titulo": "Fuentes confiables de información",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-12.md"
+  },
+  {
+    "id": "MET-01-13",
+    "bloque": 1,
+    "clase": 13,
+    "titulo": "Diferencia entre peligro y riesgo",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-13.md"
+  },
+  {
+    "id": "MET-01-14",
+    "bloque": 1,
+    "clase": 14,
+    "titulo": "Exposición y vulnerabilidad",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-14.md"
+  },
+  {
+    "id": "MET-01-15",
+    "bloque": 1,
+    "clase": 15,
+    "titulo": "Fenómenos naturales y desastres",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-15.md"
+  },
+  {
+    "id": "MET-01-16",
+    "bloque": 1,
+    "clase": 16,
+    "titulo": "Introducción a alertas oficiales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-16.md"
+  },
+  {
+    "id": "MET-01-17",
+    "bloque": 1,
+    "clase": 17,
+    "titulo": "Interpretación de incertidumbre",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-17.md"
+  },
+  {
+    "id": "MET-01-18",
+    "bloque": 1,
+    "clase": 18,
+    "titulo": "Observación del cielo",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-18.md"
+  },
+  {
+    "id": "MET-01-19",
+    "bloque": 1,
+    "clase": 19,
+    "titulo": "Diario meteorológico inicial",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-19.md"
+  },
+  {
+    "id": "MET-01-20",
+    "bloque": 1,
+    "clase": 20,
+    "titulo": "Proyecto: mapa local de amenazas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-01/clase-20.md"
+  },
+  {
+    "id": "MET-02-01",
+    "bloque": 2,
+    "clase": 1,
+    "titulo": "Álgebra y proporciones",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-01.md"
+  },
+  {
+    "id": "MET-02-02",
+    "bloque": 2,
+    "clase": 2,
+    "titulo": "Potencias, notación científica y órdenes de magnitud",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-02.md"
+  },
+  {
+    "id": "MET-02-03",
+    "bloque": 2,
+    "clase": 3,
+    "titulo": "Trigonometría para dirección del viento",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-03.md"
+  },
+  {
+    "id": "MET-02-04",
+    "bloque": 2,
+    "clase": 4,
+    "titulo": "Funciones y gráficos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-04.md"
+  },
+  {
+    "id": "MET-02-05",
+    "bloque": 2,
+    "clase": 5,
+    "titulo": "Derivadas y tasas de cambio",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-05.md"
+  },
+  {
+    "id": "MET-02-06",
+    "bloque": 2,
+    "clase": 6,
+    "titulo": "Integrales y acumulados",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-06.md"
+  },
+  {
+    "id": "MET-02-07",
+    "bloque": 2,
+    "clase": 7,
+    "titulo": "Vectores y componentes",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-07.md"
+  },
+  {
+    "id": "MET-02-08",
+    "bloque": 2,
+    "clase": 8,
+    "titulo": "Matrices y sistemas lineales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-08.md"
+  },
+  {
+    "id": "MET-02-09",
+    "bloque": 2,
+    "clase": 9,
+    "titulo": "Gradiente y divergencia",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-09.md"
+  },
+  {
+    "id": "MET-02-10",
+    "bloque": 2,
+    "clase": 10,
+    "titulo": "Rotacional y circulación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-10.md"
+  },
+  {
+    "id": "MET-02-11",
+    "bloque": 2,
+    "clase": 11,
+    "titulo": "Ecuaciones diferenciales ordinarias",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-11.md"
+  },
+  {
+    "id": "MET-02-12",
+    "bloque": 2,
+    "clase": 12,
+    "titulo": "Ecuaciones en derivadas parciales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-12.md"
+  },
+  {
+    "id": "MET-02-13",
+    "bloque": 2,
+    "clase": 13,
+    "titulo": "Aproximación numérica",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-13.md"
+  },
+  {
+    "id": "MET-02-14",
+    "bloque": 2,
+    "clase": 14,
+    "titulo": "Diferencias finitas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-14.md"
+  },
+  {
+    "id": "MET-02-15",
+    "bloque": 2,
+    "clase": 15,
+    "titulo": "Interpolación y extrapolación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-15.md"
+  },
+  {
+    "id": "MET-02-16",
+    "bloque": 2,
+    "clase": 16,
+    "titulo": "Escalas logarítmicas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-16.md"
+  },
+  {
+    "id": "MET-02-17",
+    "bloque": 2,
+    "clase": 17,
+    "titulo": "Errores numéricos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-17.md"
+  },
+  {
+    "id": "MET-02-18",
+    "bloque": 2,
+    "clase": 18,
+    "titulo": "Incertidumbre de mediciones",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-18.md"
+  },
+  {
+    "id": "MET-02-19",
+    "bloque": 2,
+    "clase": 19,
+    "titulo": "Optimización de parámetros",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-19.md"
+  },
+  {
+    "id": "MET-02-20",
+    "bloque": 2,
+    "clase": 20,
+    "titulo": "Proyecto: modelo matemático simple",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-02/clase-20.md"
+  },
+  {
+    "id": "MET-03-01",
+    "bloque": 3,
+    "clase": 1,
+    "titulo": "Magnitudes físicas fundamentales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-01.md"
+  },
+  {
+    "id": "MET-03-02",
+    "bloque": 3,
+    "clase": 2,
+    "titulo": "Leyes de Newton",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-02.md"
+  },
+  {
+    "id": "MET-03-03",
+    "bloque": 3,
+    "clase": 3,
+    "titulo": "Trabajo, potencia y energía",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-03.md"
+  },
+  {
+    "id": "MET-03-04",
+    "bloque": 3,
+    "clase": 4,
+    "titulo": "Primera ley de la termodinámica",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-04.md"
+  },
+  {
+    "id": "MET-03-05",
+    "bloque": 3,
+    "clase": 5,
+    "titulo": "Segunda ley y entropía",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-05.md"
+  },
+  {
+    "id": "MET-03-06",
+    "bloque": 3,
+    "clase": 6,
+    "titulo": "Gases ideales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-06.md"
+  },
+  {
+    "id": "MET-03-07",
+    "bloque": 3,
+    "clase": 7,
+    "titulo": "Presión y densidad del aire",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-07.md"
+  },
+  {
+    "id": "MET-03-08",
+    "bloque": 3,
+    "clase": 8,
+    "titulo": "Calor sensible y latente",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-08.md"
+  },
+  {
+    "id": "MET-03-09",
+    "bloque": 3,
+    "clase": 9,
+    "titulo": "Capacidad calorífica",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-09.md"
+  },
+  {
+    "id": "MET-03-10",
+    "bloque": 3,
+    "clase": 10,
+    "titulo": "Conducción, convección y radiación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-10.md"
+  },
+  {
+    "id": "MET-03-11",
+    "bloque": 3,
+    "clase": 11,
+    "titulo": "Radiación solar y terrestre",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-11.md"
+  },
+  {
+    "id": "MET-03-12",
+    "bloque": 3,
+    "clase": 12,
+    "titulo": "Balance de energía planetario",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-12.md"
+  },
+  {
+    "id": "MET-03-13",
+    "bloque": 3,
+    "clase": 13,
+    "titulo": "Efecto invernadero físico",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-13.md"
+  },
+  {
+    "id": "MET-03-14",
+    "bloque": 3,
+    "clase": 14,
+    "titulo": "Cambios de fase del agua",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-14.md"
+  },
+  {
+    "id": "MET-03-15",
+    "bloque": 3,
+    "clase": 15,
+    "titulo": "Procesos adiabáticos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-15.md"
+  },
+  {
+    "id": "MET-03-16",
+    "bloque": 3,
+    "clase": 16,
+    "titulo": "Gradiente térmico vertical",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-16.md"
+  },
+  {
+    "id": "MET-03-17",
+    "bloque": 3,
+    "clase": 17,
+    "titulo": "Estabilidad estática",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-17.md"
+  },
+  {
+    "id": "MET-03-18",
+    "bloque": 3,
+    "clase": 18,
+    "titulo": "Flotabilidad y convección",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-18.md"
+  },
+  {
+    "id": "MET-03-19",
+    "bloque": 3,
+    "clase": 19,
+    "titulo": "Conservación de momento",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-19.md"
+  },
+  {
+    "id": "MET-03-20",
+    "bloque": 3,
+    "clase": 20,
+    "titulo": "Proyecto: perfiles termodinámicos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-03/clase-20.md"
+  },
+  {
+    "id": "MET-04-01",
+    "bloque": 4,
+    "clase": 1,
+    "titulo": "Origen y evolución de la atmósfera",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-01.md"
+  },
+  {
+    "id": "MET-04-02",
+    "bloque": 4,
+    "clase": 2,
+    "titulo": "Gases principales y trazas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-02.md"
+  },
+  {
+    "id": "MET-04-03",
+    "bloque": 4,
+    "clase": 3,
+    "titulo": "Troposfera",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-03.md"
+  },
+  {
+    "id": "MET-04-04",
+    "bloque": 4,
+    "clase": 4,
+    "titulo": "Estratosfera",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-04.md"
+  },
+  {
+    "id": "MET-04-05",
+    "bloque": 4,
+    "clase": 5,
+    "titulo": "Mesosfera y termosfera",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-05.md"
+  },
+  {
+    "id": "MET-04-06",
+    "bloque": 4,
+    "clase": 6,
+    "titulo": "Tropopausa y estratificación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-06.md"
+  },
+  {
+    "id": "MET-04-07",
+    "bloque": 4,
+    "clase": 7,
+    "titulo": "Presión con la altitud",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-07.md"
+  },
+  {
+    "id": "MET-04-08",
+    "bloque": 4,
+    "clase": 8,
+    "titulo": "Temperatura potencial",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-08.md"
+  },
+  {
+    "id": "MET-04-09",
+    "bloque": 4,
+    "clase": 9,
+    "titulo": "Ozono atmosférico",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-09.md"
+  },
+  {
+    "id": "MET-04-10",
+    "bloque": 4,
+    "clase": 10,
+    "titulo": "Aerosoles",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-10.md"
+  },
+  {
+    "id": "MET-04-11",
+    "bloque": 4,
+    "clase": 11,
+    "titulo": "Vapor de agua",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-11.md"
+  },
+  {
+    "id": "MET-04-12",
+    "bloque": 4,
+    "clase": 12,
+    "titulo": "Partículas y calidad del aire",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-12.md"
+  },
+  {
+    "id": "MET-04-13",
+    "bloque": 4,
+    "clase": 13,
+    "titulo": "Perfiles verticales",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-13.md"
+  },
+  {
+    "id": "MET-04-14",
+    "bloque": 4,
+    "clase": 14,
+    "titulo": "Capas límite planetarias",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-14.md"
+  },
+  {
+    "id": "MET-04-15",
+    "bloque": 4,
+    "clase": 15,
+    "titulo": "Inversiones térmicas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-15.md"
+  },
+  {
+    "id": "MET-04-16",
+    "bloque": 4,
+    "clase": 16,
+    "titulo": "Mezcla turbulenta",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-16.md"
+  },
+  {
+    "id": "MET-04-17",
+    "bloque": 4,
+    "clase": 17,
+    "titulo": "Humedad absoluta y relativa",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-17.md"
+  },
+  {
+    "id": "MET-04-18",
+    "bloque": 4,
+    "clase": 18,
+    "titulo": "Variación diurna",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-18.md"
+  },
+  {
+    "id": "MET-04-19",
+    "bloque": 4,
+    "clase": 19,
+    "titulo": "Atmósfera en zonas altas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-19.md"
+  },
+  {
+    "id": "MET-04-20",
+    "bloque": 4,
+    "clase": 20,
+    "titulo": "Proyecto: sondeo atmosférico",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-04/clase-20.md"
+  },
+  {
+    "id": "MET-05-01",
+    "bloque": 5,
+    "clase": 1,
+    "titulo": "Evaporación y condensación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-01.md"
+  },
+  {
+    "id": "MET-05-02",
+    "bloque": 5,
+    "clase": 2,
+    "titulo": "Presión de vapor",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-02.md"
+  },
+  {
+    "id": "MET-05-03",
+    "bloque": 5,
+    "clase": 3,
+    "titulo": "Punto de rocío",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-03.md"
+  },
+  {
+    "id": "MET-05-04",
+    "bloque": 5,
+    "clase": 4,
+    "titulo": "Humedad relativa",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-04.md"
+  },
+  {
+    "id": "MET-05-05",
+    "bloque": 5,
+    "clase": 5,
+    "titulo": "Saturación y nucleación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-05.md"
+  },
+  {
+    "id": "MET-05-06",
+    "bloque": 5,
+    "clase": 6,
+    "titulo": "Formación de gotas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-06.md"
+  },
+  {
+    "id": "MET-05-07",
+    "bloque": 5,
+    "clase": 7,
+    "titulo": "Microfísica de hielo",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-07.md"
+  },
+  {
+    "id": "MET-05-08",
+    "bloque": 5,
+    "clase": 8,
+    "titulo": "Clasificación de nubes",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-08.md"
+  },
+  {
+    "id": "MET-05-09",
+    "bloque": 5,
+    "clase": 9,
+    "titulo": "Nubes estratiformes",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-09.md"
+  },
+  {
+    "id": "MET-05-10",
+    "bloque": 5,
+    "clase": 10,
+    "titulo": "Nubes convectivas",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-10.md"
+  },
+  {
+    "id": "MET-05-11",
+    "bloque": 5,
+    "clase": 11,
+    "titulo": "Niebla y neblina",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-11.md"
+  },
+  {
+    "id": "MET-05-12",
+    "bloque": 5,
+    "clase": 12,
+    "titulo": "Lluvia",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-12.md"
+  },
+  {
+    "id": "MET-05-13",
+    "bloque": 5,
+    "clase": 13,
+    "titulo": "Llovizna y chubascos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-13.md"
+  },
+  {
+    "id": "MET-05-14",
+    "bloque": 5,
+    "clase": 14,
+    "titulo": "Nieve y aguanieve",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-14.md"
+  },
+  {
+    "id": "MET-05-15",
+    "bloque": 5,
+    "clase": 15,
+    "titulo": "Granizo",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-15.md"
+  },
+  {
+    "id": "MET-05-16",
+    "bloque": 5,
+    "clase": 16,
+    "titulo": "Intensidad versus acumulación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-16.md"
+  },
+  {
+    "id": "MET-05-17",
+    "bloque": 5,
+    "clase": 17,
+    "titulo": "Procesos orográficos",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-17.md"
+  },
+  {
+    "id": "MET-05-18",
+    "bloque": 5,
+    "clase": 18,
+    "titulo": "Bandas de precipitación",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-18.md"
+  },
+  {
+    "id": "MET-05-19",
+    "bloque": 5,
+    "clase": 19,
+    "titulo": "Identificación de precipitación extrema",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-19.md"
+  },
+  {
+    "id": "MET-05-20",
+    "bloque": 5,
+    "clase": 20,
+    "titulo": "Proyecto: catálogo de nubes y lluvias",
+    "nivel": "Fundamentos",
+    "ruta": "curriculo/bloque-05/clase-20.md"
+  },
+  {
+    "id": "MET-06-01",
+    "bloque": 6,
+    "clase": 1,
+    "titulo": "Fuerzas atmosféricas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-01.md"
+  },
+  {
+    "id": "MET-06-02",
+    "bloque": 6,
+    "clase": 2,
+    "titulo": "Gradiente horizontal de presión",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-02.md"
+  },
+  {
+    "id": "MET-06-03",
+    "bloque": 6,
+    "clase": 3,
+    "titulo": "Fuerza de Coriolis",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-03.md"
+  },
+  {
+    "id": "MET-06-04",
+    "bloque": 6,
+    "clase": 4,
+    "titulo": "Viento geostrófico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-04.md"
+  },
+  {
+    "id": "MET-06-05",
+    "bloque": 6,
+    "clase": 5,
+    "titulo": "Viento de gradiente",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-05.md"
+  },
+  {
+    "id": "MET-06-06",
+    "bloque": 6,
+    "clase": 6,
+    "titulo": "Fricción superficial",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-06.md"
+  },
+  {
+    "id": "MET-06-07",
+    "bloque": 6,
+    "clase": 7,
+    "titulo": "Rachas y ráfagas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-07.md"
+  },
+  {
+    "id": "MET-06-08",
+    "bloque": 6,
+    "clase": 8,
+    "titulo": "Convergencia y divergencia",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-08.md"
+  },
+  {
+    "id": "MET-06-09",
+    "bloque": 6,
+    "clase": 9,
+    "titulo": "Vorticidad",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-09.md"
+  },
+  {
+    "id": "MET-06-10",
+    "bloque": 6,
+    "clase": 10,
+    "titulo": "Circulación general",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-10.md"
+  },
+  {
+    "id": "MET-06-11",
+    "bloque": 6,
+    "clase": 11,
+    "titulo": "Celdas de Hadley y Ferrel",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-11.md"
+  },
+  {
+    "id": "MET-06-12",
+    "bloque": 6,
+    "clase": 12,
+    "titulo": "Corrientes en chorro",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-12.md"
+  },
+  {
+    "id": "MET-06-13",
+    "bloque": 6,
+    "clase": 13,
+    "titulo": "Brisas marinas y terrestres",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-13.md"
+  },
+  {
+    "id": "MET-06-14",
+    "bloque": 6,
+    "clase": 14,
+    "titulo": "Vientos valle-montaña",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-14.md"
+  },
+  {
+    "id": "MET-06-15",
+    "bloque": 6,
+    "clase": 15,
+    "titulo": "Circulación local costera",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-15.md"
+  },
+  {
+    "id": "MET-06-16",
+    "bloque": 6,
+    "clase": 16,
+    "titulo": "Ondas atmosféricas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-16.md"
+  },
+  {
+    "id": "MET-06-17",
+    "bloque": 6,
+    "clase": 17,
+    "titulo": "Turbulencia y cizalladura",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-17.md"
+  },
+  {
+    "id": "MET-06-18",
+    "bloque": 6,
+    "clase": 18,
+    "titulo": "Transporte de humedad",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-18.md"
+  },
+  {
+    "id": "MET-06-19",
+    "bloque": 6,
+    "clase": 19,
+    "titulo": "Dinámica de sistemas intensos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-19.md"
+  },
+  {
+    "id": "MET-06-20",
+    "bloque": 6,
+    "clase": 20,
+    "titulo": "Proyecto: rosas de viento",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-06/clase-20.md"
+  },
+  {
+    "id": "MET-07-01",
+    "bloque": 7,
+    "clase": 1,
+    "titulo": "Diseño de una estación",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-01.md"
+  },
+  {
+    "id": "MET-07-02",
+    "bloque": 7,
+    "clase": 2,
+    "titulo": "Termómetros y abrigo meteorológico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-02.md"
+  },
+  {
+    "id": "MET-07-03",
+    "bloque": 7,
+    "clase": 3,
+    "titulo": "Barómetros",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-03.md"
+  },
+  {
+    "id": "MET-07-04",
+    "bloque": 7,
+    "clase": 4,
+    "titulo": "Higrómetros",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-04.md"
+  },
+  {
+    "id": "MET-07-05",
+    "bloque": 7,
+    "clase": 5,
+    "titulo": "Anemómetros y veletas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-05.md"
+  },
+  {
+    "id": "MET-07-06",
+    "bloque": 7,
+    "clase": 6,
+    "titulo": "Pluviómetros",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-06.md"
+  },
+  {
+    "id": "MET-07-07",
+    "bloque": 7,
+    "clase": 7,
+    "titulo": "Radiómetros",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-07.md"
+  },
+  {
+    "id": "MET-07-08",
+    "bloque": 7,
+    "clase": 8,
+    "titulo": "Sensores de suelo",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-08.md"
+  },
+  {
+    "id": "MET-07-09",
+    "bloque": 7,
+    "clase": 9,
+    "titulo": "Radiosondas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-09.md"
+  },
+  {
+    "id": "MET-07-10",
+    "bloque": 7,
+    "clase": 10,
+    "titulo": "Boyas oceanográficas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-10.md"
+  },
+  {
+    "id": "MET-07-11",
+    "bloque": 7,
+    "clase": 11,
+    "titulo": "Metadatos de estación",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-11.md"
+  },
+  {
+    "id": "MET-07-12",
+    "bloque": 7,
+    "clase": 12,
+    "titulo": "Calibración y trazabilidad",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-12.md"
+  },
+  {
+    "id": "MET-07-13",
+    "bloque": 7,
+    "clase": 13,
+    "titulo": "Errores y sesgos instrumentales",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-13.md"
+  },
+  {
+    "id": "MET-07-14",
+    "bloque": 7,
+    "clase": 14,
+    "titulo": "Frecuencia y resolución de muestreo",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-14.md"
+  },
+  {
+    "id": "MET-07-15",
+    "bloque": 7,
+    "clase": 15,
+    "titulo": "Control de calidad automático",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-15.md"
+  },
+  {
+    "id": "MET-07-16",
+    "bloque": 7,
+    "clase": 16,
+    "titulo": "Registros SYNOP y METAR",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-16.md"
+  },
+  {
+    "id": "MET-07-17",
+    "bloque": 7,
+    "clase": 17,
+    "titulo": "Estaciones automáticas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-17.md"
+  },
+  {
+    "id": "MET-07-18",
+    "bloque": 7,
+    "clase": 18,
+    "titulo": "Telemetría y alimentación eléctrica",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-18.md"
+  },
+  {
+    "id": "MET-07-19",
+    "bloque": 7,
+    "clase": 19,
+    "titulo": "Mantenimiento y continuidad",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-19.md"
+  },
+  {
+    "id": "MET-07-20",
+    "bloque": 7,
+    "clase": 20,
+    "titulo": "Proyecto: red de sensores didáctica",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-07/clase-20.md"
+  },
+  {
+    "id": "MET-08-01",
+    "bloque": 8,
+    "clase": 1,
+    "titulo": "Órbitas geoestacionarias",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-01.md"
+  },
+  {
+    "id": "MET-08-02",
+    "bloque": 8,
+    "clase": 2,
+    "titulo": "Órbitas polares",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-02.md"
+  },
+  {
+    "id": "MET-08-03",
+    "bloque": 8,
+    "clase": 3,
+    "titulo": "Radiación visible",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-03.md"
+  },
+  {
+    "id": "MET-08-04",
+    "bloque": 8,
+    "clase": 4,
+    "titulo": "Infrarrojo térmico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-04.md"
+  },
+  {
+    "id": "MET-08-05",
+    "bloque": 8,
+    "clase": 5,
+    "titulo": "Canales de vapor de agua",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-05.md"
+  },
+  {
+    "id": "MET-08-06",
+    "bloque": 8,
+    "clase": 6,
+    "titulo": "Interpretación de nubosidad",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-06.md"
+  },
+  {
+    "id": "MET-08-07",
+    "bloque": 8,
+    "clase": 7,
+    "titulo": "Satélites GOES",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-07.md"
+  },
+  {
+    "id": "MET-08-08",
+    "bloque": 8,
+    "clase": 8,
+    "titulo": "Productos de precipitación satelital",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-08.md"
+  },
+  {
+    "id": "MET-08-09",
+    "bloque": 8,
+    "clase": 9,
+    "titulo": "Radar meteorológico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-09.md"
+  },
+  {
+    "id": "MET-08-10",
+    "bloque": 8,
+    "clase": 10,
+    "titulo": "Reflectividad radar",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-10.md"
+  },
+  {
+    "id": "MET-08-11",
+    "bloque": 8,
+    "clase": 11,
+    "titulo": "Velocidad Doppler",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-11.md"
+  },
+  {
+    "id": "MET-08-12",
+    "bloque": 8,
+    "clase": 12,
+    "titulo": "Eco no meteorológico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-12.md"
+  },
+  {
+    "id": "MET-08-13",
+    "bloque": 8,
+    "clase": 13,
+    "titulo": "Sesgos de radar",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-13.md"
+  },
+  {
+    "id": "MET-08-14",
+    "bloque": 8,
+    "clase": 14,
+    "titulo": "Composición multifuente",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-14.md"
+  },
+  {
+    "id": "MET-08-15",
+    "bloque": 8,
+    "clase": 15,
+    "titulo": "Detección de convección",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-15.md"
+  },
+  {
+    "id": "MET-08-16",
+    "bloque": 8,
+    "clase": 16,
+    "titulo": "Estimación de precipitación",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-16.md"
+  },
+  {
+    "id": "MET-08-17",
+    "bloque": 8,
+    "clase": 17,
+    "titulo": "Detección de humo y aerosoles",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-17.md"
+  },
+  {
+    "id": "MET-08-18",
+    "bloque": 8,
+    "clase": 18,
+    "titulo": "Interpretación de imágenes multitemporales",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-18.md"
+  },
+  {
+    "id": "MET-08-19",
+    "bloque": 8,
+    "clase": 19,
+    "titulo": "Limitaciones y falsos positivos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-19.md"
+  },
+  {
+    "id": "MET-08-20",
+    "bloque": 8,
+    "clase": 20,
+    "titulo": "Proyecto: análisis de un evento histórico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-08/clase-20.md"
+  },
+  {
+    "id": "MET-09-01",
+    "bloque": 9,
+    "clase": 1,
+    "titulo": "Mapas de superficie",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-01.md"
+  },
+  {
+    "id": "MET-09-02",
+    "bloque": 9,
+    "clase": 2,
+    "titulo": "Isobaras y presión reducida",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-02.md"
+  },
+  {
+    "id": "MET-09-03",
+    "bloque": 9,
+    "clase": 3,
+    "titulo": "Centros de alta y baja presión",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-03.md"
+  },
+  {
+    "id": "MET-09-04",
+    "bloque": 9,
+    "clase": 4,
+    "titulo": "Masas de aire",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-04.md"
+  },
+  {
+    "id": "MET-09-05",
+    "bloque": 9,
+    "clase": 5,
+    "titulo": "Frentes fríos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-05.md"
+  },
+  {
+    "id": "MET-09-06",
+    "bloque": 9,
+    "clase": 6,
+    "titulo": "Frentes cálidos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-06.md"
+  },
+  {
+    "id": "MET-09-07",
+    "bloque": 9,
+    "clase": 7,
+    "titulo": "Frentes ocluidos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-07.md"
+  },
+  {
+    "id": "MET-09-08",
+    "bloque": 9,
+    "clase": 8,
+    "titulo": "Ciclogénesis",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-08.md"
+  },
+  {
+    "id": "MET-09-09",
+    "bloque": 9,
+    "clase": 9,
+    "titulo": "Anticiclones y bloqueos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-09.md"
+  },
+  {
+    "id": "MET-09-10",
+    "bloque": 9,
+    "clase": 10,
+    "titulo": "Sistemas frontales chilenos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-10.md"
+  },
+  {
+    "id": "MET-09-11",
+    "bloque": 9,
+    "clase": 11,
+    "titulo": "Ríos atmosféricos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-11.md"
+  },
+  {
+    "id": "MET-09-12",
+    "bloque": 9,
+    "clase": 12,
+    "titulo": "Vaguadas costeras",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-12.md"
+  },
+  {
+    "id": "MET-09-13",
+    "bloque": 9,
+    "clase": 13,
+    "titulo": "Ondas y perturbaciones",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-13.md"
+  },
+  {
+    "id": "MET-09-14",
+    "bloque": 9,
+    "clase": 14,
+    "titulo": "Análisis de espesor",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-14.md"
+  },
+  {
+    "id": "MET-09-15",
+    "bloque": 9,
+    "clase": 15,
+    "titulo": "Cartas de altura",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-15.md"
+  },
+  {
+    "id": "MET-09-16",
+    "bloque": 9,
+    "clase": 16,
+    "titulo": "Sondeos y diagramas termodinámicos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-16.md"
+  },
+  {
+    "id": "MET-09-17",
+    "bloque": 9,
+    "clase": 17,
+    "titulo": "Pronóstico por analogía",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-17.md"
+  },
+  {
+    "id": "MET-09-18",
+    "bloque": 9,
+    "clase": 18,
+    "titulo": "Pronóstico de corto plazo",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-18.md"
+  },
+  {
+    "id": "MET-09-19",
+    "bloque": 9,
+    "clase": 19,
+    "titulo": "Interpretación de alertas meteorológicas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-19.md"
+  },
+  {
+    "id": "MET-09-20",
+    "bloque": 9,
+    "clase": 20,
+    "titulo": "Proyecto: informe sinóptico diario",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-09/clase-20.md"
+  },
+  {
+    "id": "MET-10-01",
+    "bloque": 10,
+    "clase": 1,
+    "titulo": "Circulación oceánica",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-01.md"
+  },
+  {
+    "id": "MET-10-02",
+    "bloque": 10,
+    "clase": 2,
+    "titulo": "Corriente de Humboldt",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-02.md"
+  },
+  {
+    "id": "MET-10-03",
+    "bloque": 10,
+    "clase": 3,
+    "titulo": "Temperatura superficial del mar",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-03.md"
+  },
+  {
+    "id": "MET-10-04",
+    "bloque": 10,
+    "clase": 4,
+    "titulo": "Intercambio océano-atmósfera",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-04.md"
+  },
+  {
+    "id": "MET-10-05",
+    "bloque": 10,
+    "clase": 5,
+    "titulo": "El Niño y La Niña",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-05.md"
+  },
+  {
+    "id": "MET-10-06",
+    "bloque": 10,
+    "clase": 6,
+    "titulo": "Oscilación del Sur",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-06.md"
+  },
+  {
+    "id": "MET-10-07",
+    "bloque": 10,
+    "clase": 7,
+    "titulo": "Oscilación antártica",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-07.md"
+  },
+  {
+    "id": "MET-10-08",
+    "bloque": 10,
+    "clase": 8,
+    "titulo": "Clima mediterráneo de Chile central",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-08.md"
+  },
+  {
+    "id": "MET-10-09",
+    "bloque": 10,
+    "clase": 9,
+    "titulo": "Clima desértico y altiplánico",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-09.md"
+  },
+  {
+    "id": "MET-10-10",
+    "bloque": 10,
+    "clase": 10,
+    "titulo": "Clima austral y polar",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-10.md"
+  },
+  {
+    "id": "MET-10-11",
+    "bloque": 10,
+    "clase": 11,
+    "titulo": "Criosfera, nieve y glaciares",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-11.md"
+  },
+  {
+    "id": "MET-10-12",
+    "bloque": 10,
+    "clase": 12,
+    "titulo": "Variabilidad interanual",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-12.md"
+  },
+  {
+    "id": "MET-10-13",
+    "bloque": 10,
+    "clase": 13,
+    "titulo": "Normal climatológica",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-13.md"
+  },
+  {
+    "id": "MET-10-14",
+    "bloque": 10,
+    "clase": 14,
+    "titulo": "Anomalías climáticas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-14.md"
+  },
+  {
+    "id": "MET-10-15",
+    "bloque": 10,
+    "clase": 15,
+    "titulo": "Homogeneización de series",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-15.md"
+  },
+  {
+    "id": "MET-10-16",
+    "bloque": 10,
+    "clase": 16,
+    "titulo": "Tendencias climáticas",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-16.md"
+  },
+  {
+    "id": "MET-10-17",
+    "bloque": 10,
+    "clase": 17,
+    "titulo": "Atribución versus asociación",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-17.md"
+  },
+  {
+    "id": "MET-10-18",
+    "bloque": 10,
+    "clase": 18,
+    "titulo": "Cambio climático y extremos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-18.md"
+  },
+  {
+    "id": "MET-10-19",
+    "bloque": 10,
+    "clase": 19,
+    "titulo": "Escenarios climáticos",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-19.md"
+  },
+  {
+    "id": "MET-10-20",
+    "bloque": 10,
+    "clase": 20,
+    "titulo": "Proyecto: atlas climático regional",
+    "nivel": "Observación y análisis",
+    "ruta": "curriculo/bloque-10/clase-20.md"
+  },
+  {
+    "id": "MET-11-01",
+    "bloque": 11,
+    "clase": 1,
+    "titulo": "Python y uv para meteorología",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-01.md"
+  },
+  {
+    "id": "MET-11-02",
+    "bloque": 11,
+    "clase": 2,
+    "titulo": "Tipos y formatos de datos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-02.md"
+  },
+  {
+    "id": "MET-11-03",
+    "bloque": 11,
+    "clase": 3,
+    "titulo": "CSV, JSON y NetCDF",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-03.md"
+  },
+  {
+    "id": "MET-11-04",
+    "bloque": 11,
+    "clase": 4,
+    "titulo": "Limpieza y valores faltantes",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-04.md"
+  },
+  {
+    "id": "MET-11-05",
+    "bloque": 11,
+    "clase": 5,
+    "titulo": "Unidades y fechas",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-05.md"
+  },
+  {
+    "id": "MET-11-06",
+    "bloque": 11,
+    "clase": 6,
+    "titulo": "Series temporales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-06.md"
+  },
+  {
+    "id": "MET-11-07",
+    "bloque": 11,
+    "clase": 7,
+    "titulo": "Estadística descriptiva",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-07.md"
+  },
+  {
+    "id": "MET-11-08",
+    "bloque": 11,
+    "clase": 8,
+    "titulo": "Cuantiles y extremos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-08.md"
+  },
+  {
+    "id": "MET-11-09",
+    "bloque": 11,
+    "clase": 9,
+    "titulo": "Distribuciones de probabilidad",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-09.md"
+  },
+  {
+    "id": "MET-11-10",
+    "bloque": 11,
+    "clase": 10,
+    "titulo": "Regresión lineal",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-10.md"
+  },
+  {
+    "id": "MET-11-11",
+    "bloque": 11,
+    "clase": 11,
+    "titulo": "Correlación y causalidad",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-11.md"
+  },
+  {
+    "id": "MET-11-12",
+    "bloque": 11,
+    "clase": 12,
+    "titulo": "Muestreo y sesgos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-12.md"
+  },
+  {
+    "id": "MET-11-13",
+    "bloque": 11,
+    "clase": 13,
+    "titulo": "Intervalos de confianza",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-13.md"
+  },
+  {
+    "id": "MET-11-14",
+    "bloque": 11,
+    "clase": 14,
+    "titulo": "Validación temporal",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-14.md"
+  },
+  {
+    "id": "MET-11-15",
+    "bloque": 11,
+    "clase": 15,
+    "titulo": "Error absoluto y cuadrático",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-15.md"
+  },
+  {
+    "id": "MET-11-16",
+    "bloque": 11,
+    "clase": 16,
+    "titulo": "Matriz de contingencia",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-16.md"
+  },
+  {
+    "id": "MET-11-17",
+    "bloque": 11,
+    "clase": 17,
+    "titulo": "Brier score y probabilidades",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-17.md"
+  },
+  {
+    "id": "MET-11-18",
+    "bloque": 11,
+    "clase": 18,
+    "titulo": "Visualización responsable",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-18.md"
+  },
+  {
+    "id": "MET-11-19",
+    "bloque": 11,
+    "clase": 19,
+    "titulo": "Procedencia y licencias de datos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-19.md"
+  },
+  {
+    "id": "MET-11-20",
+    "bloque": 11,
+    "clase": 20,
+    "titulo": "Proyecto: tablero reproducible",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-11/clase-20.md"
+  },
+  {
+    "id": "MET-12-01",
+    "bloque": 12,
+    "clase": 1,
+    "titulo": "Ecuaciones primitivas",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-01.md"
+  },
+  {
+    "id": "MET-12-02",
+    "bloque": 12,
+    "clase": 2,
+    "titulo": "Discretización de la atmósfera",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-02.md"
+  },
+  {
+    "id": "MET-12-03",
+    "bloque": 12,
+    "clase": 3,
+    "titulo": "Mallas globales y regionales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-03.md"
+  },
+  {
+    "id": "MET-12-04",
+    "bloque": 12,
+    "clase": 4,
+    "titulo": "Condiciones iniciales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-04.md"
+  },
+  {
+    "id": "MET-12-05",
+    "bloque": 12,
+    "clase": 5,
+    "titulo": "Asimilación de datos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-05.md"
+  },
+  {
+    "id": "MET-12-06",
+    "bloque": 12,
+    "clase": 6,
+    "titulo": "Condiciones de contorno",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-06.md"
+  },
+  {
+    "id": "MET-12-07",
+    "bloque": 12,
+    "clase": 7,
+    "titulo": "Parametrización de nubes",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-07.md"
+  },
+  {
+    "id": "MET-12-08",
+    "bloque": 12,
+    "clase": 8,
+    "titulo": "Parametrización de superficie",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-08.md"
+  },
+  {
+    "id": "MET-12-09",
+    "bloque": 12,
+    "clase": 9,
+    "titulo": "Representación del relieve",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-09.md"
+  },
+  {
+    "id": "MET-12-10",
+    "bloque": 12,
+    "clase": 10,
+    "titulo": "Resolución espacial",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-10.md"
+  },
+  {
+    "id": "MET-12-11",
+    "bloque": 12,
+    "clase": 11,
+    "titulo": "Horizonte de predictibilidad",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-11.md"
+  },
+  {
+    "id": "MET-12-12",
+    "bloque": 12,
+    "clase": 12,
+    "titulo": "Caos atmosférico",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-12.md"
+  },
+  {
+    "id": "MET-12-13",
+    "bloque": 12,
+    "clase": 13,
+    "titulo": "Modelos globales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-13.md"
+  },
+  {
+    "id": "MET-12-14",
+    "bloque": 12,
+    "clase": 14,
+    "titulo": "Modelos regionales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-14.md"
+  },
+  {
+    "id": "MET-12-15",
+    "bloque": 12,
+    "clase": 15,
+    "titulo": "Ensembles meteorológicos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-15.md"
+  },
+  {
+    "id": "MET-12-16",
+    "bloque": 12,
+    "clase": 16,
+    "titulo": "Postprocesamiento estadístico",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-16.md"
+  },
+  {
+    "id": "MET-12-17",
+    "bloque": 12,
+    "clase": 17,
+    "titulo": "Downscaling y sesgos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-17.md"
+  },
+  {
+    "id": "MET-12-18",
+    "bloque": 12,
+    "clase": 18,
+    "titulo": "Verificación de pronósticos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-18.md"
+  },
+  {
+    "id": "MET-12-19",
+    "bloque": 12,
+    "clase": 19,
+    "titulo": "Modelos de impacto hidrológico",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-19.md"
+  },
+  {
+    "id": "MET-12-20",
+    "bloque": 12,
+    "clase": 20,
+    "titulo": "Proyecto: comparación modelo-observación",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-12/clase-20.md"
+  },
+  {
+    "id": "MET-13-01",
+    "bloque": 13,
+    "clase": 1,
+    "titulo": "Fundamentos de aprendizaje automático",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-01.md"
+  },
+  {
+    "id": "MET-13-02",
+    "bloque": 13,
+    "clase": 2,
+    "titulo": "Datos de entrenamiento y etiquetas",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-02.md"
+  },
+  {
+    "id": "MET-13-03",
+    "bloque": 13,
+    "clase": 3,
+    "titulo": "Separación cronológica de datos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-03.md"
+  },
+  {
+    "id": "MET-13-04",
+    "bloque": 13,
+    "clase": 4,
+    "titulo": "Ingeniería de características",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-04.md"
+  },
+  {
+    "id": "MET-13-05",
+    "bloque": 13,
+    "clase": 5,
+    "titulo": "Modelos de regresión",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-05.md"
+  },
+  {
+    "id": "MET-13-06",
+    "bloque": 13,
+    "clase": 6,
+    "titulo": "Clasificación de eventos",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-06.md"
+  },
+  {
+    "id": "MET-13-07",
+    "bloque": 13,
+    "clase": 7,
+    "titulo": "Árboles y ensamblados",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-07.md"
+  },
+  {
+    "id": "MET-13-08",
+    "bloque": 13,
+    "clase": 8,
+    "titulo": "Redes neuronales básicas",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-08.md"
+  },
+  {
+    "id": "MET-13-09",
+    "bloque": 13,
+    "clase": 9,
+    "titulo": "Modelos de series temporales",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-09.md"
+  },
+  {
+    "id": "MET-13-10",
+    "bloque": 13,
+    "clase": 10,
+    "titulo": "Aprendizaje profundo espacial",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-10.md"
+  },
+  {
+    "id": "MET-13-11",
+    "bloque": 13,
+    "clase": 11,
+    "titulo": "Predicción probabilística",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-11.md"
+  },
+  {
+    "id": "MET-13-12",
+    "bloque": 13,
+    "clase": 12,
+    "titulo": "Calibración",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-12.md"
+  },
+  {
+    "id": "MET-13-13",
+    "bloque": 13,
+    "clase": 13,
+    "titulo": "Métricas de eventos raros",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-13.md"
+  },
+  {
+    "id": "MET-13-14",
+    "bloque": 13,
+    "clase": 14,
+    "titulo": "Desbalance de clases",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-14.md"
+  },
+  {
+    "id": "MET-13-15",
+    "bloque": 13,
+    "clase": 15,
+    "titulo": "Explicabilidad y sensibilidad",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-15.md"
+  },
+  {
+    "id": "MET-13-16",
+    "bloque": 13,
+    "clase": 16,
+    "titulo": "Cambio de distribución",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-16.md"
+  },
+  {
+    "id": "MET-13-17",
+    "bloque": 13,
+    "clase": 17,
+    "titulo": "Integración de modelos físicos e IA",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-17.md"
+  },
+  {
+    "id": "MET-13-18",
+    "bloque": 13,
+    "clase": 18,
+    "titulo": "Gobernanza, sesgos y auditoría",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-18.md"
+  },
+  {
+    "id": "MET-13-19",
+    "bloque": 13,
+    "clase": 19,
+    "titulo": "IA asistente con aprobación humana",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-19.md"
+  },
+  {
+    "id": "MET-13-20",
+    "bloque": 13,
+    "clase": 20,
+    "titulo": "Proyecto: pronóstico experimental reproducible",
+    "nivel": "Modelado y predicción",
+    "ruta": "curriculo/bloque-13/clase-20.md"
+  },
+  {
+    "id": "MET-14-01",
+    "bloque": 14,
+    "clase": 1,
+    "titulo": "Conceptos de severidad y rareza",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-01.md"
+  },
+  {
+    "id": "MET-14-02",
+    "bloque": 14,
+    "clase": 2,
+    "titulo": "Riesgo compuesto",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-02.md"
+  },
+  {
+    "id": "MET-14-03",
+    "bloque": 14,
+    "clase": 3,
+    "titulo": "Precipitación intensa",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-03.md"
+  },
+  {
+    "id": "MET-14-04",
+    "bloque": 14,
+    "clase": 4,
+    "titulo": "Tormentas convectivas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-04.md"
+  },
+  {
+    "id": "MET-14-05",
+    "bloque": 14,
+    "clase": 5,
+    "titulo": "Rayos y truenos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-05.md"
+  },
+  {
+    "id": "MET-14-06",
+    "bloque": 14,
+    "clase": 6,
+    "titulo": "Granizo severo",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-06.md"
+  },
+  {
+    "id": "MET-14-07",
+    "bloque": 14,
+    "clase": 7,
+    "titulo": "Vientos destructivos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-07.md"
+  },
+  {
+    "id": "MET-14-08",
+    "bloque": 14,
+    "clase": 8,
+    "titulo": "Tornados",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-08.md"
+  },
+  {
+    "id": "MET-14-09",
+    "bloque": 14,
+    "clase": 9,
+    "titulo": "Trombas marinas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-09.md"
+  },
+  {
+    "id": "MET-14-10",
+    "bloque": 14,
+    "clase": 10,
+    "titulo": "Nieve intensa",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-10.md"
+  },
+  {
+    "id": "MET-14-11",
+    "bloque": 14,
+    "clase": 11,
+    "titulo": "Ventiscas y congelamiento",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-11.md"
+  },
+  {
+    "id": "MET-14-12",
+    "bloque": 14,
+    "clase": 12,
+    "titulo": "Heladas extremas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-12.md"
+  },
+  {
+    "id": "MET-14-13",
+    "bloque": 14,
+    "clase": 13,
+    "titulo": "Olas de calor",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-13.md"
+  },
+  {
+    "id": "MET-14-14",
+    "bloque": 14,
+    "clase": 14,
+    "titulo": "Olas de frío",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-14.md"
+  },
+  {
+    "id": "MET-14-15",
+    "bloque": 14,
+    "clase": 15,
+    "titulo": "Tormentas de polvo",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-15.md"
+  },
+  {
+    "id": "MET-14-16",
+    "bloque": 14,
+    "clase": 16,
+    "titulo": "Marejadas y oleaje",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-16.md"
+  },
+  {
+    "id": "MET-14-17",
+    "bloque": 14,
+    "clase": 17,
+    "titulo": "Ríos atmosféricos extremos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-17.md"
+  },
+  {
+    "id": "MET-14-18",
+    "bloque": 14,
+    "clase": 18,
+    "titulo": "Ciclones extratropicales",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-18.md"
+  },
+  {
+    "id": "MET-14-19",
+    "bloque": 14,
+    "clase": 19,
+    "titulo": "Atribución de eventos extremos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-19.md"
+  },
+  {
+    "id": "MET-14-20",
+    "bloque": 14,
+    "clase": 20,
+    "titulo": "Proyecto: fichas de amenazas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-14/clase-20.md"
+  },
+  {
+    "id": "MET-15-01",
+    "bloque": 15,
+    "clase": 1,
+    "titulo": "Ciclo hidrológico en cuencas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-01.md"
+  },
+  {
+    "id": "MET-15-02",
+    "bloque": 15,
+    "clase": 2,
+    "titulo": "Balance hídrico",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-02.md"
+  },
+  {
+    "id": "MET-15-03",
+    "bloque": 15,
+    "clase": 3,
+    "titulo": "Cuenca, subcuenca y quebrada",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-03.md"
+  },
+  {
+    "id": "MET-15-04",
+    "bloque": 15,
+    "clase": 4,
+    "titulo": "Infiltración y escorrentía",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-04.md"
+  },
+  {
+    "id": "MET-15-05",
+    "bloque": 15,
+    "clase": 5,
+    "titulo": "Intensidad-duración-frecuencia",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-05.md"
+  },
+  {
+    "id": "MET-15-06",
+    "bloque": 15,
+    "clase": 6,
+    "titulo": "Humedad antecedente del suelo",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-06.md"
+  },
+  {
+    "id": "MET-15-07",
+    "bloque": 15,
+    "clase": 7,
+    "titulo": "Respuesta hidrológica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-07.md"
+  },
+  {
+    "id": "MET-15-08",
+    "bloque": 15,
+    "clase": 8,
+    "titulo": "Aforos y caudales",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-08.md"
+  },
+  {
+    "id": "MET-15-09",
+    "bloque": 15,
+    "clase": 9,
+    "titulo": "Estaciones DGA",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-09.md"
+  },
+  {
+    "id": "MET-15-10",
+    "bloque": 15,
+    "clase": 10,
+    "titulo": "Crecidas repentinas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-10.md"
+  },
+  {
+    "id": "MET-15-11",
+    "bloque": 15,
+    "clase": 11,
+    "titulo": "Inundación pluvial",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-11.md"
+  },
+  {
+    "id": "MET-15-12",
+    "bloque": 15,
+    "clase": 12,
+    "titulo": "Inundación fluvial",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-12.md"
+  },
+  {
+    "id": "MET-15-13",
+    "bloque": 15,
+    "clase": 13,
+    "titulo": "Desbordes urbanos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-13.md"
+  },
+  {
+    "id": "MET-15-14",
+    "bloque": 15,
+    "clase": 14,
+    "titulo": "Aluviones y flujos de detritos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-14.md"
+  },
+  {
+    "id": "MET-15-15",
+    "bloque": 15,
+    "clase": 15,
+    "titulo": "Remoción en masa y pendientes",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-15.md"
+  },
+  {
+    "id": "MET-15-16",
+    "bloque": 15,
+    "clase": 16,
+    "titulo": "Mapas de inundabilidad",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-16.md"
+  },
+  {
+    "id": "MET-15-17",
+    "bloque": 15,
+    "clase": 17,
+    "titulo": "Modelación de cuencas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-17.md"
+  },
+  {
+    "id": "MET-15-18",
+    "bloque": 15,
+    "clase": 18,
+    "titulo": "Umbrales y limitaciones",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-18.md"
+  },
+  {
+    "id": "MET-15-19",
+    "bloque": 15,
+    "clase": 19,
+    "titulo": "Evacuación según autoridad",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-19.md"
+  },
+  {
+    "id": "MET-15-20",
+    "bloque": 15,
+    "clase": 20,
+    "titulo": "Proyecto: simulacro inundación-aluvión",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-15/clase-20.md"
+  },
+  {
+    "id": "MET-16-01",
+    "bloque": 16,
+    "clase": 1,
+    "titulo": "Tiempo meteorológico y comportamiento del fuego",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-01.md"
+  },
+  {
+    "id": "MET-16-02",
+    "bloque": 16,
+    "clase": 2,
+    "titulo": "Combustibles vegetales",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-02.md"
+  },
+  {
+    "id": "MET-16-03",
+    "bloque": 16,
+    "clase": 3,
+    "titulo": "Humedad de combustibles",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-03.md"
+  },
+  {
+    "id": "MET-16-04",
+    "bloque": 16,
+    "clase": 4,
+    "titulo": "Viento y propagación",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-04.md"
+  },
+  {
+    "id": "MET-16-05",
+    "bloque": 16,
+    "clase": 5,
+    "titulo": "Topografía y fuego",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-05.md"
+  },
+  {
+    "id": "MET-16-06",
+    "bloque": 16,
+    "clase": 6,
+    "titulo": "Índices de peligro de incendio",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-06.md"
+  },
+  {
+    "id": "MET-16-07",
+    "bloque": 16,
+    "clase": 7,
+    "titulo": "Ignición humana y natural",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-07.md"
+  },
+  {
+    "id": "MET-16-08",
+    "bloque": 16,
+    "clase": 8,
+    "titulo": "Sequía meteorológica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-08.md"
+  },
+  {
+    "id": "MET-16-09",
+    "bloque": 16,
+    "clase": 9,
+    "titulo": "Sequía agrícola e hidrológica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-09.md"
+  },
+  {
+    "id": "MET-16-10",
+    "bloque": 16,
+    "clase": 10,
+    "titulo": "Evapotranspiración",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-10.md"
+  },
+  {
+    "id": "MET-16-11",
+    "bloque": 16,
+    "clase": 11,
+    "titulo": "Estrés hídrico",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-11.md"
+  },
+  {
+    "id": "MET-16-12",
+    "bloque": 16,
+    "clase": 12,
+    "titulo": "Olas de calor y salud",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-12.md"
+  },
+  {
+    "id": "MET-16-13",
+    "bloque": 16,
+    "clase": 13,
+    "titulo": "Humedad y sensación térmica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-13.md"
+  },
+  {
+    "id": "MET-16-14",
+    "bloque": 16,
+    "clase": 14,
+    "titulo": "Efectos del humo",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-14.md"
+  },
+  {
+    "id": "MET-16-15",
+    "bloque": 16,
+    "clase": 15,
+    "titulo": "Calidad del aire y partículas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-15.md"
+  },
+  {
+    "id": "MET-16-16",
+    "bloque": 16,
+    "clase": 16,
+    "titulo": "Exposición de comunidades",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-16.md"
+  },
+  {
+    "id": "MET-16-17",
+    "bloque": 16,
+    "clase": 17,
+    "titulo": "Interfaz urbano-rural",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-17.md"
+  },
+  {
+    "id": "MET-16-18",
+    "bloque": 16,
+    "clase": 18,
+    "titulo": "Planes de evacuación",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-18.md"
+  },
+  {
+    "id": "MET-16-19",
+    "bloque": 16,
+    "clase": 19,
+    "titulo": "Comunicación de riesgo de incendio",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-19.md"
+  },
+  {
+    "id": "MET-16-20",
+    "bloque": 16,
+    "clase": 20,
+    "titulo": "Proyecto: plan preventivo territorial",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-16/clase-20.md"
+  },
+  {
+    "id": "MET-17-01",
+    "bloque": 17,
+    "clase": 1,
+    "titulo": "Amenazas naturales versus desastres",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-01.md"
+  },
+  {
+    "id": "MET-17-02",
+    "bloque": 17,
+    "clase": 2,
+    "titulo": "Amenazas simultáneas",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-02.md"
+  },
+  {
+    "id": "MET-17-03",
+    "bloque": 17,
+    "clase": 3,
+    "titulo": "Lluvia y deslizamiento",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-03.md"
+  },
+  {
+    "id": "MET-17-04",
+    "bloque": 17,
+    "clase": 4,
+    "titulo": "Lluvia y cortes de energía",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-04.md"
+  },
+  {
+    "id": "MET-17-05",
+    "bloque": 17,
+    "clase": 5,
+    "titulo": "Tormenta y falla de telecomunicaciones",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-05.md"
+  },
+  {
+    "id": "MET-17-06",
+    "bloque": 17,
+    "clase": 6,
+    "titulo": "Vientos y daños en techumbres",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-06.md"
+  },
+  {
+    "id": "MET-17-07",
+    "bloque": 17,
+    "clase": 7,
+    "titulo": "Sequía y fuego",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-07.md"
+  },
+  {
+    "id": "MET-17-08",
+    "bloque": 17,
+    "clase": 8,
+    "titulo": "Calor y vulnerabilidad sanitaria",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-08.md"
+  },
+  {
+    "id": "MET-17-09",
+    "bloque": 17,
+    "clase": 9,
+    "titulo": "Incendio y contaminación atmosférica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-09.md"
+  },
+  {
+    "id": "MET-17-10",
+    "bloque": 17,
+    "clase": 10,
+    "titulo": "Nieve y aislamiento territorial",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-10.md"
+  },
+  {
+    "id": "MET-17-11",
+    "bloque": 17,
+    "clase": 11,
+    "titulo": "Costas, marejadas e inundación",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-11.md"
+  },
+  {
+    "id": "MET-17-12",
+    "bloque": 17,
+    "clase": 12,
+    "titulo": "Sismo y tsunami como amenaza geofísica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-12.md"
+  },
+  {
+    "id": "MET-17-13",
+    "bloque": 17,
+    "clase": 13,
+    "titulo": "Volcán y dispersión de ceniza",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-13.md"
+  },
+  {
+    "id": "MET-17-14",
+    "bloque": 17,
+    "clase": 14,
+    "titulo": "Infraestructura crítica",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-14.md"
+  },
+  {
+    "id": "MET-17-15",
+    "bloque": 17,
+    "clase": 15,
+    "titulo": "Hospitales y servicios esenciales",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-15.md"
+  },
+  {
+    "id": "MET-17-16",
+    "bloque": 17,
+    "clase": 16,
+    "titulo": "Transporte, puertos y aeropuertos",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-16.md"
+  },
+  {
+    "id": "MET-17-17",
+    "bloque": 17,
+    "clase": 17,
+    "titulo": "Seguridad alimentaria y agua",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-17.md"
+  },
+  {
+    "id": "MET-17-18",
+    "bloque": 17,
+    "clase": 18,
+    "titulo": "Vulnerabilidad social",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-18.md"
+  },
+  {
+    "id": "MET-17-19",
+    "bloque": 17,
+    "clase": 19,
+    "titulo": "Análisis de escenarios",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-19.md"
+  },
+  {
+    "id": "MET-17-20",
+    "bloque": 17,
+    "clase": 20,
+    "titulo": "Proyecto: matriz de riesgos encadenados",
+    "nivel": "Extremos y protección",
+    "ruta": "curriculo/bloque-17/clase-20.md"
+  },
+  {
+    "id": "MET-18-01",
+    "bloque": 18,
+    "clase": 1,
+    "titulo": "Marco SENAPRED y SINAPRED",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-01.md"
+  },
+  {
+    "id": "MET-18-02",
+    "bloque": 18,
+    "clase": 2,
+    "titulo": "Rol de MeteoChile",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-02.md"
+  },
+  {
+    "id": "MET-18-03",
+    "bloque": 18,
+    "clase": 3,
+    "titulo": "Rol de DGA",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-03.md"
+  },
+  {
+    "id": "MET-18-04",
+    "bloque": 18,
+    "clase": 4,
+    "titulo": "Rol de SHOA y DIRECTEMAR",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-04.md"
+  },
+  {
+    "id": "MET-18-05",
+    "bloque": 18,
+    "clase": 5,
+    "titulo": "Rol de SERNAGEOMIN",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-05.md"
+  },
+  {
+    "id": "MET-18-06",
+    "bloque": 18,
+    "clase": 6,
+    "titulo": "Observación y monitoreo multiamenaza",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-06.md"
+  },
+  {
+    "id": "MET-18-07",
+    "bloque": 18,
+    "clase": 7,
+    "titulo": "Avisos y alertamientos oficiales",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-07.md"
+  },
+  {
+    "id": "MET-18-08",
+    "bloque": 18,
+    "clase": 8,
+    "titulo": "Diferenciar pronóstico y orden de evacuación",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-08.md"
+  },
+  {
+    "id": "MET-18-09",
+    "bloque": 18,
+    "clase": 9,
+    "titulo": "Sistema de Alerta de Emergencia SAE",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-09.md"
+  },
+  {
+    "id": "MET-18-10",
+    "bloque": 18,
+    "clase": 10,
+    "titulo": "Fuentes, sellos de tiempo y actualización",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-10.md"
+  },
+  {
+    "id": "MET-18-11",
+    "bloque": 18,
+    "clase": 11,
+    "titulo": "Comunicación accesible",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-11.md"
+  },
+  {
+    "id": "MET-18-12",
+    "bloque": 18,
+    "clase": 12,
+    "titulo": "Mensajes claros y accionables",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-12.md"
+  },
+  {
+    "id": "MET-18-13",
+    "bloque": 18,
+    "clase": 13,
+    "titulo": "Prevención antes del evento",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-13.md"
+  },
+  {
+    "id": "MET-18-14",
+    "bloque": 18,
+    "clase": 14,
+    "titulo": "Conducta durante el evento",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-14.md"
+  },
+  {
+    "id": "MET-18-15",
+    "bloque": 18,
+    "clase": 15,
+    "titulo": "Recuperación después del evento",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-15.md"
+  },
+  {
+    "id": "MET-18-16",
+    "bloque": 18,
+    "clase": 16,
+    "titulo": "Kit de emergencia familiar",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-16.md"
+  },
+  {
+    "id": "MET-18-17",
+    "bloque": 18,
+    "clase": 17,
+    "titulo": "Plan Familia Preparada",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-17.md"
+  },
+  {
+    "id": "MET-18-18",
+    "bloque": 18,
+    "clase": 18,
+    "titulo": "Simulacros y aprendizaje",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-18.md"
+  },
+  {
+    "id": "MET-18-19",
+    "bloque": 18,
+    "clase": 19,
+    "titulo": "Ética del aviso y control de rumores",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-19.md"
+  },
+  {
+    "id": "MET-18-20",
+    "bloque": 18,
+    "clase": 20,
+    "titulo": "Proyecto: tablero educativo de información oficial",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-18/clase-20.md"
+  },
+  {
+    "id": "MET-19-01",
+    "bloque": 19,
+    "clase": 1,
+    "titulo": "Enfoque territorial del riesgo",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-01.md"
+  },
+  {
+    "id": "MET-19-02",
+    "bloque": 19,
+    "clase": 2,
+    "titulo": "Cartografía y GIS",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-02.md"
+  },
+  {
+    "id": "MET-19-03",
+    "bloque": 19,
+    "clase": 3,
+    "titulo": "Uso de suelo y exposición",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-03.md"
+  },
+  {
+    "id": "MET-19-04",
+    "bloque": 19,
+    "clase": 4,
+    "titulo": "Infraestructura verde y drenaje",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-04.md"
+  },
+  {
+    "id": "MET-19-05",
+    "bloque": 19,
+    "clase": 5,
+    "titulo": "Planes municipales",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-05.md"
+  },
+  {
+    "id": "MET-19-06",
+    "bloque": 19,
+    "clase": 6,
+    "titulo": "Continuidad operacional",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-06.md"
+  },
+  {
+    "id": "MET-19-07",
+    "bloque": 19,
+    "clase": 7,
+    "titulo": "Planes para establecimientos educativos",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-07.md"
+  },
+  {
+    "id": "MET-19-08",
+    "bloque": 19,
+    "clase": 8,
+    "titulo": "Planes de hospitales y salud",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-08.md"
+  },
+  {
+    "id": "MET-19-09",
+    "bloque": 19,
+    "clase": 9,
+    "titulo": "Planes para microempresas",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-09.md"
+  },
+  {
+    "id": "MET-19-10",
+    "bloque": 19,
+    "clase": 10,
+    "titulo": "Planes para comunidades rurales",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-10.md"
+  },
+  {
+    "id": "MET-19-11",
+    "bloque": 19,
+    "clase": 11,
+    "titulo": "Accesibilidad e inclusión",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-11.md"
+  },
+  {
+    "id": "MET-19-12",
+    "bloque": 19,
+    "clase": 12,
+    "titulo": "Protección de animales",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-12.md"
+  },
+  {
+    "id": "MET-19-13",
+    "bloque": 19,
+    "clase": 13,
+    "titulo": "Salud mental y apoyo comunitario",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-13.md"
+  },
+  {
+    "id": "MET-19-14",
+    "bloque": 19,
+    "clase": 14,
+    "titulo": "Agua potable y saneamiento",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-14.md"
+  },
+  {
+    "id": "MET-19-15",
+    "bloque": 19,
+    "clase": 15,
+    "titulo": "Restablecimiento de energía",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-15.md"
+  },
+  {
+    "id": "MET-19-16",
+    "bloque": 19,
+    "clase": 16,
+    "titulo": "Evaluación de daños y necesidades",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-16.md"
+  },
+  {
+    "id": "MET-19-17",
+    "bloque": 19,
+    "clase": 17,
+    "titulo": "Documentación de incidencias",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-17.md"
+  },
+  {
+    "id": "MET-19-18",
+    "bloque": 19,
+    "clase": 18,
+    "titulo": "Comunicación posdesastre",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-18.md"
+  },
+  {
+    "id": "MET-19-19",
+    "bloque": 19,
+    "clase": 19,
+    "titulo": "Indicadores de resiliencia",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-19.md"
+  },
+  {
+    "id": "MET-19-20",
+    "bloque": 19,
+    "clase": 20,
+    "titulo": "Proyecto: plan comunal educativo",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-19/clase-20.md"
+  },
+  {
+    "id": "MET-20-01",
+    "bloque": 20,
+    "clase": 1,
+    "titulo": "Formulación de una pregunta científica",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-01.md"
+  },
+  {
+    "id": "MET-20-02",
+    "bloque": 20,
+    "clase": 2,
+    "titulo": "Revisión sistemática de fuentes",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-02.md"
+  },
+  {
+    "id": "MET-20-03",
+    "bloque": 20,
+    "clase": 3,
+    "titulo": "Hipótesis falsables",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-03.md"
+  },
+  {
+    "id": "MET-20-04",
+    "bloque": 20,
+    "clase": 4,
+    "titulo": "Diseño reproducible",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-04.md"
+  },
+  {
+    "id": "MET-20-05",
+    "bloque": 20,
+    "clase": 5,
+    "titulo": "Ética de datos y privacidad",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-05.md"
+  },
+  {
+    "id": "MET-20-06",
+    "bloque": 20,
+    "clase": 6,
+    "titulo": "Selección territorial de un caso",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-06.md"
+  },
+  {
+    "id": "MET-20-07",
+    "bloque": 20,
+    "clase": 7,
+    "titulo": "Descarga y curaduría de datos",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-07.md"
+  },
+  {
+    "id": "MET-20-08",
+    "bloque": 20,
+    "clase": 8,
+    "titulo": "Línea base de pronóstico",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-08.md"
+  },
+  {
+    "id": "MET-20-09",
+    "bloque": 20,
+    "clase": 9,
+    "titulo": "Modelo estadístico",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-09.md"
+  },
+  {
+    "id": "MET-20-10",
+    "bloque": 20,
+    "clase": 10,
+    "titulo": "Modelo IA opcional",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-10.md"
+  },
+  {
+    "id": "MET-20-11",
+    "bloque": 20,
+    "clase": 11,
+    "titulo": "Evaluación fuera de muestra",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-11.md"
+  },
+  {
+    "id": "MET-20-12",
+    "bloque": 20,
+    "clase": 12,
+    "titulo": "Evaluación de eventos raros",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-12.md"
+  },
+  {
+    "id": "MET-20-13",
+    "bloque": 20,
+    "clase": 13,
+    "titulo": "Calibración de probabilidades",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-13.md"
+  },
+  {
+    "id": "MET-20-14",
+    "bloque": 20,
+    "clase": 14,
+    "titulo": "Estimación de incertidumbre",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-14.md"
+  },
+  {
+    "id": "MET-20-15",
+    "bloque": 20,
+    "clase": 15,
+    "titulo": "Interpretabilidad",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-15.md"
+  },
+  {
+    "id": "MET-20-16",
+    "bloque": 20,
+    "clase": 16,
+    "titulo": "Mapa de riesgos y vulnerabilidad",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-16.md"
+  },
+  {
+    "id": "MET-20-17",
+    "bloque": 20,
+    "clase": 17,
+    "titulo": "Guía de respuesta oficial por amenaza",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-17.md"
+  },
+  {
+    "id": "MET-20-18",
+    "bloque": 20,
+    "clase": 18,
+    "titulo": "Prototipo informativo con trazabilidad",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-18.md"
+  },
+  {
+    "id": "MET-20-19",
+    "bloque": 20,
+    "clase": 19,
+    "titulo": "Informe y defensa técnica",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-19.md"
+  },
+  {
+    "id": "MET-20-20",
+    "bloque": 20,
+    "clase": 20,
+    "titulo": "Proyecto final: observatorio didáctico",
+    "nivel": "Operación y proyectos",
+    "ruta": "curriculo/bloque-20/clase-20.md"
+  }
+]

@@ -1,0 +1,1041 @@
+# Currículo completo: 950 clases
+
+**20 bloques · 400 clases originales intactas + 550 clases nuevas.** Cada bloque tiene diferente extensión según complejidad.
+
+El programa es autodidacta, sin semestres ni horas obligatorias; el inventario es una planificación con guías, no equivale a 950 textos científicos completos.
+
+| Bloque | Nombre | Originales | Nuevas | Total |
+|---|---|---:|---:|---:|
+| [01](curriculo/bloque-01/AMPLIACION_950.md) | Introducción a la meteorología y ciencias de la Tierra | 20 | 10 | 30 |
+| [02](curriculo/bloque-02/AMPLIACION_950.md) | Matemáticas aplicadas a la atmósfera | 20 | 18 | 38 |
+| [03](curriculo/bloque-03/AMPLIACION_950.md) | Física, energía y termodinámica | 20 | 18 | 38 |
+| [04](curriculo/bloque-04/AMPLIACION_950.md) | Composición y estructura atmosférica | 20 | 15 | 35 |
+| [05](curriculo/bloque-05/AMPLIACION_950.md) | Humedad, nubes y precipitaciones | 20 | 22 | 42 |
+| [06](curriculo/bloque-06/AMPLIACION_950.md) | Vientos y dinámica atmosférica | 20 | 25 | 45 |
+| [07](curriculo/bloque-07/AMPLIACION_950.md) | Instrumentos y observación meteorológica | 20 | 25 | 45 |
+| [08](curriculo/bloque-08/AMPLIACION_950.md) | Satélites, radares y teledetección | 20 | 24 | 44 |
+| [09](curriculo/bloque-09/AMPLIACION_950.md) | Meteorología sinóptica y sistemas frontales | 20 | 27 | 47 |
+| [10](curriculo/bloque-10/AMPLIACION_950.md) | Oceanografía y climatología | 20 | 25 | 45 |
+| [11](curriculo/bloque-11/AMPLIACION_950.md) | Estadística, datos y programación científica | 20 | 30 | 50 |
+| [12](curriculo/bloque-12/AMPLIACION_950.md) | Modelos numéricos de predicción | 20 | 35 | 55 |
+| [13](curriculo/bloque-13/AMPLIACION_950.md) | Inteligencia artificial aplicada a meteorología | 20 | 33 | 53 |
+| [14](curriculo/bloque-14/AMPLIACION_950.md) | Fenómenos meteorológicos extremos | 20 | 32 | 52 |
+| [15](curriculo/bloque-15/AMPLIACION_950.md) | Hidrometeorología, inundaciones y aluviones | 20 | 34 | 54 |
+| [16](curriculo/bloque-16/AMPLIACION_950.md) | Incendios forestales, sequías y calor extremo | 20 | 26 | 46 |
+| [17](curriculo/bloque-17/AMPLIACION_950.md) | Catástrofes multiamenaza y efectos en cadena | 20 | 32 | 52 |
+| [18](curriculo/bloque-18/AMPLIACION_950.md) | Sistemas de alerta temprana y respuesta | 20 | 40 | 60 |
+| [19](curriculo/bloque-19/AMPLIACION_950.md) | Gestión territorial, resiliencia y recuperación | 20 | 35 | 55 |
+| [20](curriculo/bloque-20/AMPLIACION_950.md) | Investigación y proyecto integrador profesional | 20 | 44 | 64 |
+| **Total** | | **400** | **550** | **950** |
+
+## Índice clase por clase
+
+### Bloque 01 · Introducción a la meteorología y ciencias de la Tierra
+
+- [MET-01-01 — Qué estudia la meteorología](curriculo/bloque-01/clase-01.md) *(original)*
+- [MET-01-02 — Tiempo versus clima](curriculo/bloque-01/clase-02.md) *(original)*
+- [MET-01-03 — La Tierra como sistema](curriculo/bloque-01/clase-03.md) *(original)*
+- [MET-01-04 — Geografía física de Chile](curriculo/bloque-01/clase-04.md) *(original)*
+- [MET-01-05 — Escalas espacial y temporal](curriculo/bloque-01/clase-05.md) *(original)*
+- [MET-01-06 — Atmósfera, hidrosfera y criosfera](curriculo/bloque-01/clase-06.md) *(original)*
+- [MET-01-07 — Método científico y reproducibilidad](curriculo/bloque-01/clase-07.md) *(original)*
+- [MET-01-08 — Unidades del Sistema Internacional](curriculo/bloque-01/clase-08.md) *(original)*
+- [MET-01-09 — Lectura de mapas físicos](curriculo/bloque-01/clase-09.md) *(original)*
+- [MET-01-10 — Coordenadas y elevación](curriculo/bloque-01/clase-10.md) *(original)*
+- [MET-01-11 — Estaciones y ciclos anuales](curriculo/bloque-01/clase-11.md) *(original)*
+- [MET-01-12 — Fuentes confiables de información](curriculo/bloque-01/clase-12.md) *(original)*
+- [MET-01-13 — Diferencia entre peligro y riesgo](curriculo/bloque-01/clase-13.md) *(original)*
+- [MET-01-14 — Exposición y vulnerabilidad](curriculo/bloque-01/clase-14.md) *(original)*
+- [MET-01-15 — Fenómenos naturales y desastres](curriculo/bloque-01/clase-15.md) *(original)*
+- [MET-01-16 — Introducción a alertas oficiales](curriculo/bloque-01/clase-16.md) *(original)*
+- [MET-01-17 — Interpretación de incertidumbre](curriculo/bloque-01/clase-17.md) *(original)*
+- [MET-01-18 — Observación del cielo](curriculo/bloque-01/clase-18.md) *(original)*
+- [MET-01-19 — Diario meteorológico inicial](curriculo/bloque-01/clase-19.md) *(original)*
+- [MET-01-20 — Proyecto: mapa local de amenazas](curriculo/bloque-01/clase-20.md) *(original)*
+- [MET-01-21 — Historia del instrumental meteorológico](curriculo/bloque-01/clase-21.md) *(nueva)*
+- [MET-01-22 — Grandes escuelas de predicción del tiempo](curriculo/bloque-01/clase-22.md) *(nueva)*
+- [MET-01-23 — Escala planetaria y circulación local](curriculo/bloque-01/clase-23.md) *(nueva)*
+- [MET-01-24 — Ciclo diario del tiempo atmosférico](curriculo/bloque-01/clase-24.md) *(nueva)*
+- [MET-01-25 — Interpretación de pronósticos cotidianos](curriculo/bloque-01/clase-25.md) *(nueva)*
+- [MET-01-26 — Métodos de observación comunitaria segura](curriculo/bloque-01/clase-26.md) *(nueva)*
+- [MET-01-27 — Introducción a la meteorología ciudadana](curriculo/bloque-01/clase-27.md) *(nueva)*
+- [MET-01-28 — Lectura de un boletín de tiempo](curriculo/bloque-01/clase-28.md) *(nueva)*
+- [MET-01-29 — Alfabetización sobre desinformación climática](curriculo/bloque-01/clase-29.md) *(nueva)*
+- [MET-01-30 — Proyecto de glosario meteorológico ilustrado](curriculo/bloque-01/clase-30.md) *(nueva)*
+
+### Bloque 02 · Matemáticas aplicadas a la atmósfera
+
+- [MET-02-01 — Álgebra y proporciones](curriculo/bloque-02/clase-01.md) *(original)*
+- [MET-02-02 — Potencias, notación científica y órdenes de magnitud](curriculo/bloque-02/clase-02.md) *(original)*
+- [MET-02-03 — Trigonometría para dirección del viento](curriculo/bloque-02/clase-03.md) *(original)*
+- [MET-02-04 — Funciones y gráficos](curriculo/bloque-02/clase-04.md) *(original)*
+- [MET-02-05 — Derivadas y tasas de cambio](curriculo/bloque-02/clase-05.md) *(original)*
+- [MET-02-06 — Integrales y acumulados](curriculo/bloque-02/clase-06.md) *(original)*
+- [MET-02-07 — Vectores y componentes](curriculo/bloque-02/clase-07.md) *(original)*
+- [MET-02-08 — Matrices y sistemas lineales](curriculo/bloque-02/clase-08.md) *(original)*
+- [MET-02-09 — Gradiente y divergencia](curriculo/bloque-02/clase-09.md) *(original)*
+- [MET-02-10 — Rotacional y circulación](curriculo/bloque-02/clase-10.md) *(original)*
+- [MET-02-11 — Ecuaciones diferenciales ordinarias](curriculo/bloque-02/clase-11.md) *(original)*
+- [MET-02-12 — Ecuaciones en derivadas parciales](curriculo/bloque-02/clase-12.md) *(original)*
+- [MET-02-13 — Aproximación numérica](curriculo/bloque-02/clase-13.md) *(original)*
+- [MET-02-14 — Diferencias finitas](curriculo/bloque-02/clase-14.md) *(original)*
+- [MET-02-15 — Interpolación y extrapolación](curriculo/bloque-02/clase-15.md) *(original)*
+- [MET-02-16 — Escalas logarítmicas](curriculo/bloque-02/clase-16.md) *(original)*
+- [MET-02-17 — Errores numéricos](curriculo/bloque-02/clase-17.md) *(original)*
+- [MET-02-18 — Incertidumbre de mediciones](curriculo/bloque-02/clase-18.md) *(original)*
+- [MET-02-19 — Optimización de parámetros](curriculo/bloque-02/clase-19.md) *(original)*
+- [MET-02-20 — Proyecto: modelo matemático simple](curriculo/bloque-02/clase-20.md) *(original)*
+- [MET-02-21 — Álgebra dimensional y teorema pi de Buckingham](curriculo/bloque-02/clase-21.md) *(nueva)*
+- [MET-02-22 — Conversión de unidades meteorológicas complejas](curriculo/bloque-02/clase-22.md) *(nueva)*
+- [MET-02-23 — Funciones trigonométricas sobre la esfera terrestre](curriculo/bloque-02/clase-23.md) *(nueva)*
+- [MET-02-24 — Geometría esférica para distancias y rumbos](curriculo/bloque-02/clase-24.md) *(nueva)*
+- [MET-02-25 — Cálculo vectorial en coordenadas curvilíneas](curriculo/bloque-02/clase-25.md) *(nueva)*
+- [MET-02-26 — Derivadas materiales y locales](curriculo/bloque-02/clase-26.md) *(nueva)*
+- [MET-02-27 — Operadores diferenciales en presión y altura](curriculo/bloque-02/clase-27.md) *(nueva)*
+- [MET-02-28 — Expansiones de Taylor y truncamiento](curriculo/bloque-02/clase-28.md) *(nueva)*
+- [MET-02-29 — Análisis espectral de series temporales](curriculo/bloque-02/clase-29.md) *(nueva)*
+- [MET-02-30 — Transformada discreta de Fourier](curriculo/bloque-02/clase-30.md) *(nueva)*
+- [MET-02-31 — Autocorrelación y memoria temporal](curriculo/bloque-02/clase-31.md) *(nueva)*
+- [MET-02-32 — Análisis de escalas y órdenes dominantes](curriculo/bloque-02/clase-32.md) *(nueva)*
+- [MET-02-33 — Métodos explícitos e implícitos](curriculo/bloque-02/clase-33.md) *(nueva)*
+- [MET-02-34 — Estabilidad numérica CFL](curriculo/bloque-02/clase-34.md) *(nueva)*
+- [MET-02-35 — Métodos de Runge-Kutta](curriculo/bloque-02/clase-35.md) *(nueva)*
+- [MET-02-36 — Ajuste de curvas no lineales](curriculo/bloque-02/clase-36.md) *(nueva)*
+- [MET-02-37 — Problemas inversos y regularización](curriculo/bloque-02/clase-37.md) *(nueva)*
+- [MET-02-38 — Proyecto de integración numérica de un modelo simple](curriculo/bloque-02/clase-38.md) *(nueva)*
+
+### Bloque 03 · Física, energía y termodinámica
+
+- [MET-03-01 — Magnitudes físicas fundamentales](curriculo/bloque-03/clase-01.md) *(original)*
+- [MET-03-02 — Leyes de Newton](curriculo/bloque-03/clase-02.md) *(original)*
+- [MET-03-03 — Trabajo, potencia y energía](curriculo/bloque-03/clase-03.md) *(original)*
+- [MET-03-04 — Primera ley de la termodinámica](curriculo/bloque-03/clase-04.md) *(original)*
+- [MET-03-05 — Segunda ley y entropía](curriculo/bloque-03/clase-05.md) *(original)*
+- [MET-03-06 — Gases ideales](curriculo/bloque-03/clase-06.md) *(original)*
+- [MET-03-07 — Presión y densidad del aire](curriculo/bloque-03/clase-07.md) *(original)*
+- [MET-03-08 — Calor sensible y latente](curriculo/bloque-03/clase-08.md) *(original)*
+- [MET-03-09 — Capacidad calorífica](curriculo/bloque-03/clase-09.md) *(original)*
+- [MET-03-10 — Conducción, convección y radiación](curriculo/bloque-03/clase-10.md) *(original)*
+- [MET-03-11 — Radiación solar y terrestre](curriculo/bloque-03/clase-11.md) *(original)*
+- [MET-03-12 — Balance de energía planetario](curriculo/bloque-03/clase-12.md) *(original)*
+- [MET-03-13 — Efecto invernadero físico](curriculo/bloque-03/clase-13.md) *(original)*
+- [MET-03-14 — Cambios de fase del agua](curriculo/bloque-03/clase-14.md) *(original)*
+- [MET-03-15 — Procesos adiabáticos](curriculo/bloque-03/clase-15.md) *(original)*
+- [MET-03-16 — Gradiente térmico vertical](curriculo/bloque-03/clase-16.md) *(original)*
+- [MET-03-17 — Estabilidad estática](curriculo/bloque-03/clase-17.md) *(original)*
+- [MET-03-18 — Flotabilidad y convección](curriculo/bloque-03/clase-18.md) *(original)*
+- [MET-03-19 — Conservación de momento](curriculo/bloque-03/clase-19.md) *(original)*
+- [MET-03-20 — Proyecto: perfiles termodinámicos](curriculo/bloque-03/clase-20.md) *(original)*
+- [MET-03-21 — Ecuación hidrostática derivada](curriculo/bloque-03/clase-21.md) *(nueva)*
+- [MET-03-22 — Trabajo de expansión de parcelas de aire](curriculo/bloque-03/clase-22.md) *(nueva)*
+- [MET-03-23 — Ecuación de estado del aire húmedo](curriculo/bloque-03/clase-23.md) *(nueva)*
+- [MET-03-24 — Temperatura virtual y densidad](curriculo/bloque-03/clase-24.md) *(nueva)*
+- [MET-03-25 — Entalpía y energía interna del aire húmedo](curriculo/bloque-03/clase-25.md) *(nueva)*
+- [MET-03-26 — Temperatura de bulbo húmedo](curriculo/bloque-03/clase-26.md) *(nueva)*
+- [MET-03-27 — Temperatura equivalente potencial](curriculo/bloque-03/clase-27.md) *(nueva)*
+- [MET-03-28 — Diagramas de fase del agua](curriculo/bloque-03/clase-28.md) *(nueva)*
+- [MET-03-29 — Ecuación de Clausius-Clapeyron](curriculo/bloque-03/clase-29.md) *(nueva)*
+- [MET-03-30 — Diagramas termodinámicos Skew-T](curriculo/bloque-03/clase-30.md) *(nueva)*
+- [MET-03-31 — Flujos radiativos espectrales](curriculo/bloque-03/clase-31.md) *(nueva)*
+- [MET-03-32 — Ley de Stefan-Boltzmann aplicada](curriculo/bloque-03/clase-32.md) *(nueva)*
+- [MET-03-33 — Ley de Beer-Lambert en la atmósfera](curriculo/bloque-03/clase-33.md) *(nueva)*
+- [MET-03-34 — Transferencia radiativa de dos flujos](curriculo/bloque-03/clase-34.md) *(nueva)*
+- [MET-03-35 — Formación de inversiones por enfriamiento](curriculo/bloque-03/clase-35.md) *(nueva)*
+- [MET-03-36 — Número de Richardson y mezcla](curriculo/bloque-03/clase-36.md) *(nueva)*
+- [MET-03-37 — Eficiencia de procesos convectivos](curriculo/bloque-03/clase-37.md) *(nueva)*
+- [MET-03-38 — Proyecto de balance de energía y estabilidad](curriculo/bloque-03/clase-38.md) *(nueva)*
+
+### Bloque 04 · Composición y estructura atmosférica
+
+- [MET-04-01 — Origen y evolución de la atmósfera](curriculo/bloque-04/clase-01.md) *(original)*
+- [MET-04-02 — Gases principales y trazas](curriculo/bloque-04/clase-02.md) *(original)*
+- [MET-04-03 — Troposfera](curriculo/bloque-04/clase-03.md) *(original)*
+- [MET-04-04 — Estratosfera](curriculo/bloque-04/clase-04.md) *(original)*
+- [MET-04-05 — Mesosfera y termosfera](curriculo/bloque-04/clase-05.md) *(original)*
+- [MET-04-06 — Tropopausa y estratificación](curriculo/bloque-04/clase-06.md) *(original)*
+- [MET-04-07 — Presión con la altitud](curriculo/bloque-04/clase-07.md) *(original)*
+- [MET-04-08 — Temperatura potencial](curriculo/bloque-04/clase-08.md) *(original)*
+- [MET-04-09 — Ozono atmosférico](curriculo/bloque-04/clase-09.md) *(original)*
+- [MET-04-10 — Aerosoles](curriculo/bloque-04/clase-10.md) *(original)*
+- [MET-04-11 — Vapor de agua](curriculo/bloque-04/clase-11.md) *(original)*
+- [MET-04-12 — Partículas y calidad del aire](curriculo/bloque-04/clase-12.md) *(original)*
+- [MET-04-13 — Perfiles verticales](curriculo/bloque-04/clase-13.md) *(original)*
+- [MET-04-14 — Capas límite planetarias](curriculo/bloque-04/clase-14.md) *(original)*
+- [MET-04-15 — Inversiones térmicas](curriculo/bloque-04/clase-15.md) *(original)*
+- [MET-04-16 — Mezcla turbulenta](curriculo/bloque-04/clase-16.md) *(original)*
+- [MET-04-17 — Humedad absoluta y relativa](curriculo/bloque-04/clase-17.md) *(original)*
+- [MET-04-18 — Variación diurna](curriculo/bloque-04/clase-18.md) *(original)*
+- [MET-04-19 — Atmósfera en zonas altas](curriculo/bloque-04/clase-19.md) *(original)*
+- [MET-04-20 — Proyecto: sondeo atmosférico](curriculo/bloque-04/clase-20.md) *(original)*
+- [MET-04-21 — Composición química y ciclos de vida de gases trazas](curriculo/bloque-04/clase-21.md) *(nueva)*
+- [MET-04-22 — Reacciones fotoquímicas troposféricas](curriculo/bloque-04/clase-22.md) *(nueva)*
+- [MET-04-23 — Formación del ozono superficial](curriculo/bloque-04/clase-23.md) *(nueva)*
+- [MET-04-24 — Perfiles de gases de efecto invernadero](curriculo/bloque-04/clase-24.md) *(nueva)*
+- [MET-04-25 — Transporte vertical de contaminantes](curriculo/bloque-04/clase-25.md) *(nueva)*
+- [MET-04-26 — Aerodinámica de deposición de aerosoles](curriculo/bloque-04/clase-26.md) *(nueva)*
+- [MET-04-27 — Estructura detallada de la capa superficial](curriculo/bloque-04/clase-27.md) *(nueva)*
+- [MET-04-28 — Altura de mezcla y métodos de estimación](curriculo/bloque-04/clase-28.md) *(nueva)*
+- [MET-04-29 — Capa límite estable nocturna](curriculo/bloque-04/clase-29.md) *(nueva)*
+- [MET-04-30 — Capa límite convectiva diurna](curriculo/bloque-04/clase-30.md) *(nueva)*
+- [MET-04-31 — Estructura vertical en la Antártica](curriculo/bloque-04/clase-31.md) *(nueva)*
+- [MET-04-32 — Perfil térmico en el desierto costero](curriculo/bloque-04/clase-32.md) *(nueva)*
+- [MET-04-33 — Química de la lluvia ácida](curriculo/bloque-04/clase-33.md) *(nueva)*
+- [MET-04-34 — Ensayos de perfiles atmosféricos comparados](curriculo/bloque-04/clase-34.md) *(nueva)*
+- [MET-04-35 — Proyecto de diagnóstico de inversión urbana](curriculo/bloque-04/clase-35.md) *(nueva)*
+
+### Bloque 05 · Humedad, nubes y precipitaciones
+
+- [MET-05-01 — Evaporación y condensación](curriculo/bloque-05/clase-01.md) *(original)*
+- [MET-05-02 — Presión de vapor](curriculo/bloque-05/clase-02.md) *(original)*
+- [MET-05-03 — Punto de rocío](curriculo/bloque-05/clase-03.md) *(original)*
+- [MET-05-04 — Humedad relativa](curriculo/bloque-05/clase-04.md) *(original)*
+- [MET-05-05 — Saturación y nucleación](curriculo/bloque-05/clase-05.md) *(original)*
+- [MET-05-06 — Formación de gotas](curriculo/bloque-05/clase-06.md) *(original)*
+- [MET-05-07 — Microfísica de hielo](curriculo/bloque-05/clase-07.md) *(original)*
+- [MET-05-08 — Clasificación de nubes](curriculo/bloque-05/clase-08.md) *(original)*
+- [MET-05-09 — Nubes estratiformes](curriculo/bloque-05/clase-09.md) *(original)*
+- [MET-05-10 — Nubes convectivas](curriculo/bloque-05/clase-10.md) *(original)*
+- [MET-05-11 — Niebla y neblina](curriculo/bloque-05/clase-11.md) *(original)*
+- [MET-05-12 — Lluvia](curriculo/bloque-05/clase-12.md) *(original)*
+- [MET-05-13 — Llovizna y chubascos](curriculo/bloque-05/clase-13.md) *(original)*
+- [MET-05-14 — Nieve y aguanieve](curriculo/bloque-05/clase-14.md) *(original)*
+- [MET-05-15 — Granizo](curriculo/bloque-05/clase-15.md) *(original)*
+- [MET-05-16 — Intensidad versus acumulación](curriculo/bloque-05/clase-16.md) *(original)*
+- [MET-05-17 — Procesos orográficos](curriculo/bloque-05/clase-17.md) *(original)*
+- [MET-05-18 — Bandas de precipitación](curriculo/bloque-05/clase-18.md) *(original)*
+- [MET-05-19 — Identificación de precipitación extrema](curriculo/bloque-05/clase-19.md) *(original)*
+- [MET-05-20 — Proyecto: catálogo de nubes y lluvias](curriculo/bloque-05/clase-20.md) *(original)*
+- [MET-05-21 — Distribución de tamaños de gota](curriculo/bloque-05/clase-21.md) *(nueva)*
+- [MET-05-22 — Distribución Marshall-Palmer y su validez](curriculo/bloque-05/clase-22.md) *(nueva)*
+- [MET-05-23 — Colisiones y coalescencia de hidrometeoros](curriculo/bloque-05/clase-23.md) *(nueva)*
+- [MET-05-24 — Activación de núcleos de condensación](curriculo/bloque-05/clase-24.md) *(nueva)*
+- [MET-05-25 — Supersaturación y crecimiento difusivo](curriculo/bloque-05/clase-25.md) *(nueva)*
+- [MET-05-26 — Proceso Bergeron-Findeisen](curriculo/bloque-05/clase-26.md) *(nueva)*
+- [MET-05-27 — Formación de graupel](curriculo/bloque-05/clase-27.md) *(nueva)*
+- [MET-05-28 — Cristales de hielo y hábitos](curriculo/bloque-05/clase-28.md) *(nueva)*
+- [MET-05-29 — Precipitación convectiva y estratiforme comparada](curriculo/bloque-05/clase-29.md) *(nueva)*
+- [MET-05-30 — Nubes lenticulares y ondas orográficas](curriculo/bloque-05/clase-30.md) *(nueva)*
+- [MET-05-31 — Nubes noctilucentes y clasificación](curriculo/bloque-05/clase-31.md) *(nueva)*
+- [MET-05-32 — Niebla de advección costera](curriculo/bloque-05/clase-32.md) *(nueva)*
+- [MET-05-33 — Niebla de radiación e inversión](curriculo/bloque-05/clase-33.md) *(nueva)*
+- [MET-05-34 — Camanchaca: formación y observación](curriculo/bloque-05/clase-34.md) *(nueva)*
+- [MET-05-35 — Lluvia engelante y hielo superficial](curriculo/bloque-05/clase-35.md) *(nueva)*
+- [MET-05-36 — Sublimación de nieve y hielo](curriculo/bloque-05/clase-36.md) *(nueva)*
+- [MET-05-37 — Estimación de equivalente de agua en nieve](curriculo/bloque-05/clase-37.md) *(nueva)*
+- [MET-05-38 — Medición de gotas con disdrómetros](curriculo/bloque-05/clase-38.md) *(nueva)*
+- [MET-05-39 — Eficiencia de precipitación de un sistema](curriculo/bloque-05/clase-39.md) *(nueva)*
+- [MET-05-40 — Corrección de subcaptura de pluviómetros](curriculo/bloque-05/clase-40.md) *(nueva)*
+- [MET-05-41 — Validación de catálogos nubosos](curriculo/bloque-05/clase-41.md) *(nueva)*
+- [MET-05-42 — Proyecto de microfísica con datos sintéticos](curriculo/bloque-05/clase-42.md) *(nueva)*
+
+### Bloque 06 · Vientos y dinámica atmosférica
+
+- [MET-06-01 — Fuerzas atmosféricas](curriculo/bloque-06/clase-01.md) *(original)*
+- [MET-06-02 — Gradiente horizontal de presión](curriculo/bloque-06/clase-02.md) *(original)*
+- [MET-06-03 — Fuerza de Coriolis](curriculo/bloque-06/clase-03.md) *(original)*
+- [MET-06-04 — Viento geostrófico](curriculo/bloque-06/clase-04.md) *(original)*
+- [MET-06-05 — Viento de gradiente](curriculo/bloque-06/clase-05.md) *(original)*
+- [MET-06-06 — Fricción superficial](curriculo/bloque-06/clase-06.md) *(original)*
+- [MET-06-07 — Rachas y ráfagas](curriculo/bloque-06/clase-07.md) *(original)*
+- [MET-06-08 — Convergencia y divergencia](curriculo/bloque-06/clase-08.md) *(original)*
+- [MET-06-09 — Vorticidad](curriculo/bloque-06/clase-09.md) *(original)*
+- [MET-06-10 — Circulación general](curriculo/bloque-06/clase-10.md) *(original)*
+- [MET-06-11 — Celdas de Hadley y Ferrel](curriculo/bloque-06/clase-11.md) *(original)*
+- [MET-06-12 — Corrientes en chorro](curriculo/bloque-06/clase-12.md) *(original)*
+- [MET-06-13 — Brisas marinas y terrestres](curriculo/bloque-06/clase-13.md) *(original)*
+- [MET-06-14 — Vientos valle-montaña](curriculo/bloque-06/clase-14.md) *(original)*
+- [MET-06-15 — Circulación local costera](curriculo/bloque-06/clase-15.md) *(original)*
+- [MET-06-16 — Ondas atmosféricas](curriculo/bloque-06/clase-16.md) *(original)*
+- [MET-06-17 — Turbulencia y cizalladura](curriculo/bloque-06/clase-17.md) *(original)*
+- [MET-06-18 — Transporte de humedad](curriculo/bloque-06/clase-18.md) *(original)*
+- [MET-06-19 — Dinámica de sistemas intensos](curriculo/bloque-06/clase-19.md) *(original)*
+- [MET-06-20 — Proyecto: rosas de viento](curriculo/bloque-06/clase-20.md) *(original)*
+- [MET-06-21 — Balance de fuerzas en coordenadas rotantes](curriculo/bloque-06/clase-21.md) *(nueva)*
+- [MET-06-22 — Derivación de ecuaciones del movimiento](curriculo/bloque-06/clase-22.md) *(nueva)*
+- [MET-06-23 — Ecuación de continuidad del aire](curriculo/bloque-06/clase-23.md) *(nueva)*
+- [MET-06-24 — Aproximación anelástica](curriculo/bloque-06/clase-24.md) *(nueva)*
+- [MET-06-25 — Ecuación omega y movimiento vertical](curriculo/bloque-06/clase-25.md) *(nueva)*
+- [MET-06-26 — Vorticidad potencial de Ertel](curriculo/bloque-06/clase-26.md) *(nueva)*
+- [MET-06-27 — Conservación de vorticidad potencial](curriculo/bloque-06/clase-27.md) *(nueva)*
+- [MET-06-28 — Balance térmico del viento](curriculo/bloque-06/clase-28.md) *(nueva)*
+- [MET-06-29 — Viento térmico y baroclinicidad](curriculo/bloque-06/clase-29.md) *(nueva)*
+- [MET-06-30 — Teoría cuasigeostrófica](curriculo/bloque-06/clase-30.md) *(nueva)*
+- [MET-06-31 — Advección de temperatura](curriculo/bloque-06/clase-31.md) *(nueva)*
+- [MET-06-32 — Advección de vorticidad](curriculo/bloque-06/clase-32.md) *(nueva)*
+- [MET-06-33 — Frentes como zonas de deformación](curriculo/bloque-06/clase-33.md) *(nueva)*
+- [MET-06-34 — Teoría de ondas de Rossby](curriculo/bloque-06/clase-34.md) *(nueva)*
+- [MET-06-35 — Ondas de gravedad internas](curriculo/bloque-06/clase-35.md) *(nueva)*
+- [MET-06-36 — Circulación de Walker](curriculo/bloque-06/clase-36.md) *(nueva)*
+- [MET-06-37 — Oscilación Madden-Julian](curriculo/bloque-06/clase-37.md) *(nueva)*
+- [MET-06-38 — Cizalladura vertical y convección](curriculo/bloque-06/clase-38.md) *(nueva)*
+- [MET-06-39 — Jets de bajo nivel en Sudamérica](curriculo/bloque-06/clase-39.md) *(nueva)*
+- [MET-06-40 — Bloqueos atmosféricos persistentes](curriculo/bloque-06/clase-40.md) *(nueva)*
+- [MET-06-41 — Transporte isentrópico](curriculo/bloque-06/clase-41.md) *(nueva)*
+- [MET-06-42 — Intercambio estratósfera-troposfera](curriculo/bloque-06/clase-42.md) *(nueva)*
+- [MET-06-43 — Mecanismos de ciclogénesis](curriculo/bloque-06/clase-43.md) *(nueva)*
+- [MET-06-44 — Balance de momento en montaña](curriculo/bloque-06/clase-44.md) *(nueva)*
+- [MET-06-45 — Proyecto de diagnóstico dinámico con reanálisis](curriculo/bloque-06/clase-45.md) *(nueva)*
+
+### Bloque 07 · Instrumentos y observación meteorológica
+
+- [MET-07-01 — Diseño de una estación](curriculo/bloque-07/clase-01.md) *(original)*
+- [MET-07-02 — Termómetros y abrigo meteorológico](curriculo/bloque-07/clase-02.md) *(original)*
+- [MET-07-03 — Barómetros](curriculo/bloque-07/clase-03.md) *(original)*
+- [MET-07-04 — Higrómetros](curriculo/bloque-07/clase-04.md) *(original)*
+- [MET-07-05 — Anemómetros y veletas](curriculo/bloque-07/clase-05.md) *(original)*
+- [MET-07-06 — Pluviómetros](curriculo/bloque-07/clase-06.md) *(original)*
+- [MET-07-07 — Radiómetros](curriculo/bloque-07/clase-07.md) *(original)*
+- [MET-07-08 — Sensores de suelo](curriculo/bloque-07/clase-08.md) *(original)*
+- [MET-07-09 — Radiosondas](curriculo/bloque-07/clase-09.md) *(original)*
+- [MET-07-10 — Boyas oceanográficas](curriculo/bloque-07/clase-10.md) *(original)*
+- [MET-07-11 — Metadatos de estación](curriculo/bloque-07/clase-11.md) *(original)*
+- [MET-07-12 — Calibración y trazabilidad](curriculo/bloque-07/clase-12.md) *(original)*
+- [MET-07-13 — Errores y sesgos instrumentales](curriculo/bloque-07/clase-13.md) *(original)*
+- [MET-07-14 — Frecuencia y resolución de muestreo](curriculo/bloque-07/clase-14.md) *(original)*
+- [MET-07-15 — Control de calidad automático](curriculo/bloque-07/clase-15.md) *(original)*
+- [MET-07-16 — Registros SYNOP y METAR](curriculo/bloque-07/clase-16.md) *(original)*
+- [MET-07-17 — Estaciones automáticas](curriculo/bloque-07/clase-17.md) *(original)*
+- [MET-07-18 — Telemetría y alimentación eléctrica](curriculo/bloque-07/clase-18.md) *(original)*
+- [MET-07-19 — Mantenimiento y continuidad](curriculo/bloque-07/clase-19.md) *(original)*
+- [MET-07-20 — Proyecto: red de sensores didáctica](curriculo/bloque-07/clase-20.md) *(original)*
+- [MET-07-21 — Exposición adecuada de instrumentos](curriculo/bloque-07/clase-21.md) *(nueva)*
+- [MET-07-22 — Normativa de emplazamiento y representatividad](curriculo/bloque-07/clase-22.md) *(nueva)*
+- [MET-07-23 — Radiación y sesgo térmico del sensor](curriculo/bloque-07/clase-23.md) *(nueva)*
+- [MET-07-24 — Calibración multipunto de termómetros](curriculo/bloque-07/clase-24.md) *(nueva)*
+- [MET-07-25 — Criterios metrológicos de incertidumbre](curriculo/bloque-07/clase-25.md) *(nueva)*
+- [MET-07-26 — Calibración de anemómetros en túnel de viento](curriculo/bloque-07/clase-26.md) *(nueva)*
+- [MET-07-27 — Medición de precipitación sólida](curriculo/bloque-07/clase-27.md) *(nueva)*
+- [MET-07-28 — Pluviómetros de pesada y basculantes](curriculo/bloque-07/clase-28.md) *(nueva)*
+- [MET-07-29 — Lidar de aerosoles y nubes](curriculo/bloque-07/clase-29.md) *(nueva)*
+- [MET-07-30 — Ceilómetros y altura de nube](curriculo/bloque-07/clase-30.md) *(nueva)*
+- [MET-07-31 — Perfiladores de viento](curriculo/bloque-07/clase-31.md) *(nueva)*
+- [MET-07-32 — Radar de viento en altura](curriculo/bloque-07/clase-32.md) *(nueva)*
+- [MET-07-33 — Sistemas GNSS para vapor precipitable](curriculo/bloque-07/clase-33.md) *(nueva)*
+- [MET-07-34 — Microcontroladores para adquisición](curriculo/bloque-07/clase-34.md) *(nueva)*
+- [MET-07-35 — Comunicación LoRaWAN de sensores](curriculo/bloque-07/clase-35.md) *(nueva)*
+- [MET-07-36 — Protocolos MQTT de telemetría](curriculo/bloque-07/clase-36.md) *(nueva)*
+- [MET-07-37 — Arquitectura energética solar de una estación](curriculo/bloque-07/clase-37.md) *(nueva)*
+- [MET-07-38 — Protección contra sobretensiones](curriculo/bloque-07/clase-38.md) *(nueva)*
+- [MET-07-39 — Redundancia y tolerancia a fallos](curriculo/bloque-07/clase-39.md) *(nueva)*
+- [MET-07-40 — Procesamiento de SYNOP en código abierto](curriculo/bloque-07/clase-40.md) *(nueva)*
+- [MET-07-41 — Identificadores WIGOS de estación](curriculo/bloque-07/clase-41.md) *(nueva)*
+- [MET-07-42 — Metadatos observacionales y trazabilidad](curriculo/bloque-07/clase-42.md) *(nueva)*
+- [MET-07-43 — Auditoría de deriva instrumental](curriculo/bloque-07/clase-43.md) *(nueva)*
+- [MET-07-44 — Programa anual de mantenimiento preventivo](curriculo/bloque-07/clase-44.md) *(nueva)*
+- [MET-07-45 — Proyecto de despliegue instrumentado seguro](curriculo/bloque-07/clase-45.md) *(nueva)*
+
+### Bloque 08 · Satélites, radares y teledetección
+
+- [MET-08-01 — Órbitas geoestacionarias](curriculo/bloque-08/clase-01.md) *(original)*
+- [MET-08-02 — Órbitas polares](curriculo/bloque-08/clase-02.md) *(original)*
+- [MET-08-03 — Radiación visible](curriculo/bloque-08/clase-03.md) *(original)*
+- [MET-08-04 — Infrarrojo térmico](curriculo/bloque-08/clase-04.md) *(original)*
+- [MET-08-05 — Canales de vapor de agua](curriculo/bloque-08/clase-05.md) *(original)*
+- [MET-08-06 — Interpretación de nubosidad](curriculo/bloque-08/clase-06.md) *(original)*
+- [MET-08-07 — Satélites GOES](curriculo/bloque-08/clase-07.md) *(original)*
+- [MET-08-08 — Productos de precipitación satelital](curriculo/bloque-08/clase-08.md) *(original)*
+- [MET-08-09 — Radar meteorológico](curriculo/bloque-08/clase-09.md) *(original)*
+- [MET-08-10 — Reflectividad radar](curriculo/bloque-08/clase-10.md) *(original)*
+- [MET-08-11 — Velocidad Doppler](curriculo/bloque-08/clase-11.md) *(original)*
+- [MET-08-12 — Eco no meteorológico](curriculo/bloque-08/clase-12.md) *(original)*
+- [MET-08-13 — Sesgos de radar](curriculo/bloque-08/clase-13.md) *(original)*
+- [MET-08-14 — Composición multifuente](curriculo/bloque-08/clase-14.md) *(original)*
+- [MET-08-15 — Detección de convección](curriculo/bloque-08/clase-15.md) *(original)*
+- [MET-08-16 — Estimación de precipitación](curriculo/bloque-08/clase-16.md) *(original)*
+- [MET-08-17 — Detección de humo y aerosoles](curriculo/bloque-08/clase-17.md) *(original)*
+- [MET-08-18 — Interpretación de imágenes multitemporales](curriculo/bloque-08/clase-18.md) *(original)*
+- [MET-08-19 — Limitaciones y falsos positivos](curriculo/bloque-08/clase-19.md) *(original)*
+- [MET-08-20 — Proyecto: análisis de un evento histórico](curriculo/bloque-08/clase-20.md) *(original)*
+- [MET-08-21 — Órbitas y geometría del barrido satelital](curriculo/bloque-08/clase-21.md) *(nueva)*
+- [MET-08-22 — Resolución espacial temporal espectral radiométrica](curriculo/bloque-08/clase-22.md) *(nueva)*
+- [MET-08-23 — Funciones de respuesta de sensores](curriculo/bloque-08/clase-23.md) *(nueva)*
+- [MET-08-24 — Calibración radiométrica y geo-referenciación](curriculo/bloque-08/clase-24.md) *(nueva)*
+- [MET-08-25 — Temperatura de brillo y emisividad](curriculo/bloque-08/clase-25.md) *(nueva)*
+- [MET-08-26 — Composición RGB de masas de aire](curriculo/bloque-08/clase-26.md) *(nueva)*
+- [MET-08-27 — Composición RGB de convección severa](curriculo/bloque-08/clase-27.md) *(nueva)*
+- [MET-08-28 — Detección de topes nubosos fríos](curriculo/bloque-08/clase-28.md) *(nueva)*
+- [MET-08-29 — Parallax en nubes elevadas](curriculo/bloque-08/clase-29.md) *(nueva)*
+- [MET-08-30 — Estimación satelital de vapor integrado](curriculo/bloque-08/clase-30.md) *(nueva)*
+- [MET-08-31 — Sensores microondas pasivos](curriculo/bloque-08/clase-31.md) *(nueva)*
+- [MET-08-32 — Radar de apertura sintética y aplicaciones](curriculo/bloque-08/clase-32.md) *(nueva)*
+- [MET-08-33 — Productos de viento atmosférico satelital](curriculo/bloque-08/clase-33.md) *(nueva)*
+- [MET-08-34 — Segmentación de nubosidad con imágenes](curriculo/bloque-08/clase-34.md) *(nueva)*
+- [MET-08-35 — Seguimiento de células convectivas](curriculo/bloque-08/clase-35.md) *(nueva)*
+- [MET-08-36 — Radar dual polarización](curriculo/bloque-08/clase-36.md) *(nueva)*
+- [MET-08-37 — Coeficiente diferencial de reflectividad](curriculo/bloque-08/clase-37.md) *(nueva)*
+- [MET-08-38 — Correlación copolar en granizo](curriculo/bloque-08/clase-38.md) *(nueva)*
+- [MET-08-39 — Corrección de atenuación radar](curriculo/bloque-08/clase-39.md) *(nueva)*
+- [MET-08-40 — Bloqueo del haz y orografía](curriculo/bloque-08/clase-40.md) *(nueva)*
+- [MET-08-41 — Mosaicos radar-satélite](curriculo/bloque-08/clase-41.md) *(nueva)*
+- [MET-08-42 — Predicción inmediata por extrapolación](curriculo/bloque-08/clase-42.md) *(nueva)*
+- [MET-08-43 — Latencia de productos y decisiones](curriculo/bloque-08/clase-43.md) *(nueva)*
+- [MET-08-44 — Proyecto de comparación de sensores](curriculo/bloque-08/clase-44.md) *(nueva)*
+
+### Bloque 09 · Meteorología sinóptica y sistemas frontales
+
+- [MET-09-01 — Mapas de superficie](curriculo/bloque-09/clase-01.md) *(original)*
+- [MET-09-02 — Isobaras y presión reducida](curriculo/bloque-09/clase-02.md) *(original)*
+- [MET-09-03 — Centros de alta y baja presión](curriculo/bloque-09/clase-03.md) *(original)*
+- [MET-09-04 — Masas de aire](curriculo/bloque-09/clase-04.md) *(original)*
+- [MET-09-05 — Frentes fríos](curriculo/bloque-09/clase-05.md) *(original)*
+- [MET-09-06 — Frentes cálidos](curriculo/bloque-09/clase-06.md) *(original)*
+- [MET-09-07 — Frentes ocluidos](curriculo/bloque-09/clase-07.md) *(original)*
+- [MET-09-08 — Ciclogénesis](curriculo/bloque-09/clase-08.md) *(original)*
+- [MET-09-09 — Anticiclones y bloqueos](curriculo/bloque-09/clase-09.md) *(original)*
+- [MET-09-10 — Sistemas frontales chilenos](curriculo/bloque-09/clase-10.md) *(original)*
+- [MET-09-11 — Ríos atmosféricos](curriculo/bloque-09/clase-11.md) *(original)*
+- [MET-09-12 — Vaguadas costeras](curriculo/bloque-09/clase-12.md) *(original)*
+- [MET-09-13 — Ondas y perturbaciones](curriculo/bloque-09/clase-13.md) *(original)*
+- [MET-09-14 — Análisis de espesor](curriculo/bloque-09/clase-14.md) *(original)*
+- [MET-09-15 — Cartas de altura](curriculo/bloque-09/clase-15.md) *(original)*
+- [MET-09-16 — Sondeos y diagramas termodinámicos](curriculo/bloque-09/clase-16.md) *(original)*
+- [MET-09-17 — Pronóstico por analogía](curriculo/bloque-09/clase-17.md) *(original)*
+- [MET-09-18 — Pronóstico de corto plazo](curriculo/bloque-09/clase-18.md) *(original)*
+- [MET-09-19 — Interpretación de alertas meteorológicas](curriculo/bloque-09/clase-19.md) *(original)*
+- [MET-09-20 — Proyecto: informe sinóptico diario](curriculo/bloque-09/clase-20.md) *(original)*
+- [MET-09-21 — Diagnóstico de circulación a 850 hPa](curriculo/bloque-09/clase-21.md) *(nueva)*
+- [MET-09-22 — Diagnóstico de circulación a 500 hPa](curriculo/bloque-09/clase-22.md) *(nueva)*
+- [MET-09-23 — Diagnóstico de chorro a 250 hPa](curriculo/bloque-09/clase-23.md) *(nueva)*
+- [MET-09-24 — Mapas de humedad precipitable](curriculo/bloque-09/clase-24.md) *(nueva)*
+- [MET-09-25 — Diagramas hodógrafos](curriculo/bloque-09/clase-25.md) *(nueva)*
+- [MET-09-26 — CAPE y CIN en pronósticos](curriculo/bloque-09/clase-26.md) *(nueva)*
+- [MET-09-27 — Cizalladura y helicidad](curriculo/bloque-09/clase-27.md) *(nueva)*
+- [MET-09-28 — Parámetros de convección severa](curriculo/bloque-09/clase-28.md) *(nueva)*
+- [MET-09-29 — Ciclo de vida de ciclones frontales](curriculo/bloque-09/clase-29.md) *(nueva)*
+- [MET-09-30 — Estructuras de oclusión cálida y fría](curriculo/bloque-09/clase-30.md) *(nueva)*
+- [MET-09-31 — Estudio de vaguadas en altura](curriculo/bloque-09/clase-31.md) *(nueva)*
+- [MET-09-32 — Anticiclón subtropical del Pacífico](curriculo/bloque-09/clase-32.md) *(nueva)*
+- [MET-09-33 — Zona de convergencia intertropical](curriculo/bloque-09/clase-33.md) *(nueva)*
+- [MET-09-34 — Oscilaciones intraseasonales en pronóstico](curriculo/bloque-09/clase-34.md) *(nueva)*
+- [MET-09-35 — Advección de aire polar](curriculo/bloque-09/clase-35.md) *(nueva)*
+- [MET-09-36 — Nowcasting de precipitación urbana](curriculo/bloque-09/clase-36.md) *(nueva)*
+- [MET-09-37 — Pronóstico a muy corto plazo por radar](curriculo/bloque-09/clase-37.md) *(nueva)*
+- [MET-09-38 — Síntesis multisensor para mesa de análisis](curriculo/bloque-09/clase-38.md) *(nueva)*
+- [MET-09-39 — Interpretación de EFI en extremos](curriculo/bloque-09/clase-39.md) *(nueva)*
+- [MET-09-40 — Pronósticos por escenarios meteorológicos](curriculo/bloque-09/clase-40.md) *(nueva)*
+- [MET-09-41 — Detección de fallos de pronóstico](curriculo/bloque-09/clase-41.md) *(nueva)*
+- [MET-09-42 — Matrices de consenso entre modelos](curriculo/bloque-09/clase-42.md) *(nueva)*
+- [MET-09-43 — Comunicación de incertidumbre sinóptica](curriculo/bloque-09/clase-43.md) *(nueva)*
+- [MET-09-44 — Boletines para audiencias no técnicas](curriculo/bloque-09/clase-44.md) *(nueva)*
+- [MET-09-45 — Estudio histórico de un río atmosférico](curriculo/bloque-09/clase-45.md) *(nueva)*
+- [MET-09-46 — Simulacro de briefing meteorológico](curriculo/bloque-09/clase-46.md) *(nueva)*
+- [MET-09-47 — Proyecto de pronóstico con verificación posterior](curriculo/bloque-09/clase-47.md) *(nueva)*
+
+### Bloque 10 · Oceanografía y climatología
+
+- [MET-10-01 — Circulación oceánica](curriculo/bloque-10/clase-01.md) *(original)*
+- [MET-10-02 — Corriente de Humboldt](curriculo/bloque-10/clase-02.md) *(original)*
+- [MET-10-03 — Temperatura superficial del mar](curriculo/bloque-10/clase-03.md) *(original)*
+- [MET-10-04 — Intercambio océano-atmósfera](curriculo/bloque-10/clase-04.md) *(original)*
+- [MET-10-05 — El Niño y La Niña](curriculo/bloque-10/clase-05.md) *(original)*
+- [MET-10-06 — Oscilación del Sur](curriculo/bloque-10/clase-06.md) *(original)*
+- [MET-10-07 — Oscilación antártica](curriculo/bloque-10/clase-07.md) *(original)*
+- [MET-10-08 — Clima mediterráneo de Chile central](curriculo/bloque-10/clase-08.md) *(original)*
+- [MET-10-09 — Clima desértico y altiplánico](curriculo/bloque-10/clase-09.md) *(original)*
+- [MET-10-10 — Clima austral y polar](curriculo/bloque-10/clase-10.md) *(original)*
+- [MET-10-11 — Criosfera, nieve y glaciares](curriculo/bloque-10/clase-11.md) *(original)*
+- [MET-10-12 — Variabilidad interanual](curriculo/bloque-10/clase-12.md) *(original)*
+- [MET-10-13 — Normal climatológica](curriculo/bloque-10/clase-13.md) *(original)*
+- [MET-10-14 — Anomalías climáticas](curriculo/bloque-10/clase-14.md) *(original)*
+- [MET-10-15 — Homogeneización de series](curriculo/bloque-10/clase-15.md) *(original)*
+- [MET-10-16 — Tendencias climáticas](curriculo/bloque-10/clase-16.md) *(original)*
+- [MET-10-17 — Atribución versus asociación](curriculo/bloque-10/clase-17.md) *(original)*
+- [MET-10-18 — Cambio climático y extremos](curriculo/bloque-10/clase-18.md) *(original)*
+- [MET-10-19 — Escenarios climáticos](curriculo/bloque-10/clase-19.md) *(original)*
+- [MET-10-20 — Proyecto: atlas climático regional](curriculo/bloque-10/clase-20.md) *(original)*
+- [MET-10-21 — Balance de calor oceánico superficial](curriculo/bloque-10/clase-21.md) *(nueva)*
+- [MET-10-22 — Mezcla vertical y termoclina](curriculo/bloque-10/clase-22.md) *(nueva)*
+- [MET-10-23 — Surgencia costera y surgencia ecuatorial](curriculo/bloque-10/clase-23.md) *(nueva)*
+- [MET-10-24 — Ondas Kelvin oceánicas](curriculo/bloque-10/clase-24.md) *(nueva)*
+- [MET-10-25 — Ondas Rossby oceánicas](curriculo/bloque-10/clase-25.md) *(nueva)*
+- [MET-10-26 — Índices ONI y sus limitaciones](curriculo/bloque-10/clase-26.md) *(nueva)*
+- [MET-10-27 — Teleconexiones de ENSO con Chile](curriculo/bloque-10/clase-27.md) *(nueva)*
+- [MET-10-28 — Dipolo del océano Índico](curriculo/bloque-10/clase-28.md) *(nueva)*
+- [MET-10-29 — Oscilación decadal del Pacífico](curriculo/bloque-10/clase-29.md) *(nueva)*
+- [MET-10-30 — Variabilidad multidecadal](curriculo/bloque-10/clase-30.md) *(nueva)*
+- [MET-10-31 — Monzón sudamericano](curriculo/bloque-10/clase-31.md) *(nueva)*
+- [MET-10-32 — Acoplamiento hielo-mar-atmósfera](curriculo/bloque-10/clase-32.md) *(nueva)*
+- [MET-10-33 — Ciclones y flujos de calor latente oceánico](curriculo/bloque-10/clase-33.md) *(nueva)*
+- [MET-10-34 — Climatología urbana e isla de calor](curriculo/bloque-10/clase-34.md) *(nueva)*
+- [MET-10-35 — Climatología de niebla costera](curriculo/bloque-10/clase-35.md) *(nueva)*
+- [MET-10-36 — Estimación de evaporación potencial](curriculo/bloque-10/clase-36.md) *(nueva)*
+- [MET-10-37 — Balance de masa glaciar](curriculo/bloque-10/clase-37.md) *(nueva)*
+- [MET-10-38 — Anillos de árboles y paleoclimatología](curriculo/bloque-10/clase-38.md) *(nueva)*
+- [MET-10-39 — Núcleos de hielo como registro](curriculo/bloque-10/clase-39.md) *(nueva)*
+- [MET-10-40 — Detección y atribución climática](curriculo/bloque-10/clase-40.md) *(nueva)*
+- [MET-10-41 — Reducción de escala estadística climática](curriculo/bloque-10/clase-41.md) *(nueva)*
+- [MET-10-42 — Reducción de escala dinámica climática](curriculo/bloque-10/clase-42.md) *(nueva)*
+- [MET-10-43 — Incertidumbre de proyecciones futuras](curriculo/bloque-10/clase-43.md) *(nueva)*
+- [MET-10-44 — Climatología regional de la Patagonia](curriculo/bloque-10/clase-44.md) *(nueva)*
+- [MET-10-45 — Proyecto de comparación de teleconexiones](curriculo/bloque-10/clase-45.md) *(nueva)*
+
+### Bloque 11 · Estadística, datos y programación científica
+
+- [MET-11-01 — Python y uv para meteorología](curriculo/bloque-11/clase-01.md) *(original)*
+- [MET-11-02 — Tipos y formatos de datos](curriculo/bloque-11/clase-02.md) *(original)*
+- [MET-11-03 — CSV, JSON y NetCDF](curriculo/bloque-11/clase-03.md) *(original)*
+- [MET-11-04 — Limpieza y valores faltantes](curriculo/bloque-11/clase-04.md) *(original)*
+- [MET-11-05 — Unidades y fechas](curriculo/bloque-11/clase-05.md) *(original)*
+- [MET-11-06 — Series temporales](curriculo/bloque-11/clase-06.md) *(original)*
+- [MET-11-07 — Estadística descriptiva](curriculo/bloque-11/clase-07.md) *(original)*
+- [MET-11-08 — Cuantiles y extremos](curriculo/bloque-11/clase-08.md) *(original)*
+- [MET-11-09 — Distribuciones de probabilidad](curriculo/bloque-11/clase-09.md) *(original)*
+- [MET-11-10 — Regresión lineal](curriculo/bloque-11/clase-10.md) *(original)*
+- [MET-11-11 — Correlación y causalidad](curriculo/bloque-11/clase-11.md) *(original)*
+- [MET-11-12 — Muestreo y sesgos](curriculo/bloque-11/clase-12.md) *(original)*
+- [MET-11-13 — Intervalos de confianza](curriculo/bloque-11/clase-13.md) *(original)*
+- [MET-11-14 — Validación temporal](curriculo/bloque-11/clase-14.md) *(original)*
+- [MET-11-15 — Error absoluto y cuadrático](curriculo/bloque-11/clase-15.md) *(original)*
+- [MET-11-16 — Matriz de contingencia](curriculo/bloque-11/clase-16.md) *(original)*
+- [MET-11-17 — Brier score y probabilidades](curriculo/bloque-11/clase-17.md) *(original)*
+- [MET-11-18 — Visualización responsable](curriculo/bloque-11/clase-18.md) *(original)*
+- [MET-11-19 — Procedencia y licencias de datos](curriculo/bloque-11/clase-19.md) *(original)*
+- [MET-11-20 — Proyecto: tablero reproducible](curriculo/bloque-11/clase-20.md) *(original)*
+- [MET-11-21 — Entornos reproducibles y bloqueo de dependencias](curriculo/bloque-11/clase-21.md) *(nueva)*
+- [MET-11-22 — Control de versiones de datos meteorológicos](curriculo/bloque-11/clase-22.md) *(nueva)*
+- [MET-11-23 — Buenas prácticas de notebooks científicos](curriculo/bloque-11/clase-23.md) *(nueva)*
+- [MET-11-24 — Lectura de archivos GRIB2](curriculo/bloque-11/clase-24.md) *(nueva)*
+- [MET-11-25 — Lectura de BUFR meteorológico](curriculo/bloque-11/clase-25.md) *(nueva)*
+- [MET-11-26 — Lectura de Zarr espacial](curriculo/bloque-11/clase-26.md) *(nueva)*
+- [MET-11-27 — Dataset xarray multidimensional](curriculo/bloque-11/clase-27.md) *(nueva)*
+- [MET-11-28 — Rejillas y coordenadas CF conventions](curriculo/bloque-11/clase-28.md) *(nueva)*
+- [MET-11-29 — Calendarios climáticos y zona horaria](curriculo/bloque-11/clase-29.md) *(nueva)*
+- [MET-11-30 — Unidades físicas con pint](curriculo/bloque-11/clase-30.md) *(nueva)*
+- [MET-11-31 — Remuestreo temporal conservativo](curriculo/bloque-11/clase-31.md) *(nueva)*
+- [MET-11-32 — Interpolación espacial y errores](curriculo/bloque-11/clase-32.md) *(nueva)*
+- [MET-11-33 — Reproyección cartográfica de datos](curriculo/bloque-11/clase-33.md) *(nueva)*
+- [MET-11-34 — Vectorización con NumPy](curriculo/bloque-11/clase-34.md) *(nueva)*
+- [MET-11-35 — Cálculo por lotes con Dask](curriculo/bloque-11/clase-35.md) *(nueva)*
+- [MET-11-36 — Pipeline ETL de estaciones](curriculo/bloque-11/clase-36.md) *(nueva)*
+- [MET-11-37 — Análisis exploratorio de extremos](curriculo/bloque-11/clase-37.md) *(nueva)*
+- [MET-11-38 — Valores atípicos y reglas de calidad](curriculo/bloque-11/clase-38.md) *(nueva)*
+- [MET-11-39 — Detección de cambios estructurales](curriculo/bloque-11/clase-39.md) *(nueva)*
+- [MET-11-40 — Teoría de valores extremos GEV](curriculo/bloque-11/clase-40.md) *(nueva)*
+- [MET-11-41 — Peaks-over-threshold y GPD](curriculo/bloque-11/clase-41.md) *(nueva)*
+- [MET-11-42 — Períodos de retorno y comunicación responsable](curriculo/bloque-11/clase-42.md) *(nueva)*
+- [MET-11-43 — Bootstrap bloqueado para series](curriculo/bloque-11/clase-43.md) *(nueva)*
+- [MET-11-44 — Series con autocorrelación espacial](curriculo/bloque-11/clase-44.md) *(nueva)*
+- [MET-11-45 — Muestreo espacial estratificado](curriculo/bloque-11/clase-45.md) *(nueva)*
+- [MET-11-46 — Validación cruzada espacial](curriculo/bloque-11/clase-46.md) *(nueva)*
+- [MET-11-47 — Gestión de secretos y credenciales](curriculo/bloque-11/clase-47.md) *(nueva)*
+- [MET-11-48 — Publicación de conjuntos de datos FAIR](curriculo/bloque-11/clase-48.md) *(nueva)*
+- [MET-11-49 — Pruebas automáticas de calidad de datos](curriculo/bloque-11/clase-49.md) *(nueva)*
+- [MET-11-50 — Proyecto de paquete meteorológico Python](curriculo/bloque-11/clase-50.md) *(nueva)*
+
+### Bloque 12 · Modelos numéricos de predicción
+
+- [MET-12-01 — Ecuaciones primitivas](curriculo/bloque-12/clase-01.md) *(original)*
+- [MET-12-02 — Discretización de la atmósfera](curriculo/bloque-12/clase-02.md) *(original)*
+- [MET-12-03 — Mallas globales y regionales](curriculo/bloque-12/clase-03.md) *(original)*
+- [MET-12-04 — Condiciones iniciales](curriculo/bloque-12/clase-04.md) *(original)*
+- [MET-12-05 — Asimilación de datos](curriculo/bloque-12/clase-05.md) *(original)*
+- [MET-12-06 — Condiciones de contorno](curriculo/bloque-12/clase-06.md) *(original)*
+- [MET-12-07 — Parametrización de nubes](curriculo/bloque-12/clase-07.md) *(original)*
+- [MET-12-08 — Parametrización de superficie](curriculo/bloque-12/clase-08.md) *(original)*
+- [MET-12-09 — Representación del relieve](curriculo/bloque-12/clase-09.md) *(original)*
+- [MET-12-10 — Resolución espacial](curriculo/bloque-12/clase-10.md) *(original)*
+- [MET-12-11 — Horizonte de predictibilidad](curriculo/bloque-12/clase-11.md) *(original)*
+- [MET-12-12 — Caos atmosférico](curriculo/bloque-12/clase-12.md) *(original)*
+- [MET-12-13 — Modelos globales](curriculo/bloque-12/clase-13.md) *(original)*
+- [MET-12-14 — Modelos regionales](curriculo/bloque-12/clase-14.md) *(original)*
+- [MET-12-15 — Ensembles meteorológicos](curriculo/bloque-12/clase-15.md) *(original)*
+- [MET-12-16 — Postprocesamiento estadístico](curriculo/bloque-12/clase-16.md) *(original)*
+- [MET-12-17 — Downscaling y sesgos](curriculo/bloque-12/clase-17.md) *(original)*
+- [MET-12-18 — Verificación de pronósticos](curriculo/bloque-12/clase-18.md) *(original)*
+- [MET-12-19 — Modelos de impacto hidrológico](curriculo/bloque-12/clase-19.md) *(original)*
+- [MET-12-20 — Proyecto: comparación modelo-observación](curriculo/bloque-12/clase-20.md) *(original)*
+- [MET-12-21 — Estructura interna de un modelo de circulación](curriculo/bloque-12/clase-21.md) *(nueva)*
+- [MET-12-22 — Modelos hidrostáticos versus no hidrostáticos](curriculo/bloque-12/clase-22.md) *(nueva)*
+- [MET-12-23 — Condiciones de superficie marina variables](curriculo/bloque-12/clase-23.md) *(nueva)*
+- [MET-12-24 — Superficies de coordenadas sigma](curriculo/bloque-12/clase-24.md) *(nueva)*
+- [MET-12-25 — Coordenadas híbridas de presión](curriculo/bloque-12/clase-25.md) *(nueva)*
+- [MET-12-26 — Esquema numérico de advección](curriculo/bloque-12/clase-26.md) *(nueva)*
+- [MET-12-27 — Difusión artificial y estabilidad](curriculo/bloque-12/clase-27.md) *(nueva)*
+- [MET-12-28 — Conservación de masa en discretización](curriculo/bloque-12/clase-28.md) *(nueva)*
+- [MET-12-29 — Conservación de energía numérica](curriculo/bloque-12/clase-29.md) *(nueva)*
+- [MET-12-30 — Capa límite turbulenta parametrizada](curriculo/bloque-12/clase-30.md) *(nueva)*
+- [MET-12-31 — Interacción suelo-atmósfera](curriculo/bloque-12/clase-31.md) *(nueva)*
+- [MET-12-32 — Parametrización de radiación](curriculo/bloque-12/clase-32.md) *(nueva)*
+- [MET-12-33 — Esquemas de microfísica comparados](curriculo/bloque-12/clase-33.md) *(nueva)*
+- [MET-12-34 — Convección submalla versus explícita](curriculo/bloque-12/clase-34.md) *(nueva)*
+- [MET-12-35 — Asimilación 3D-Var](curriculo/bloque-12/clase-35.md) *(nueva)*
+- [MET-12-36 — Asimilación 4D-Var](curriculo/bloque-12/clase-36.md) *(nueva)*
+- [MET-12-37 — Filtro de Kalman por conjuntos](curriculo/bloque-12/clase-37.md) *(nueva)*
+- [MET-12-38 — Observaciones de radar en asimilación](curriculo/bloque-12/clase-38.md) *(nueva)*
+- [MET-12-39 — Asimilación satelital de radiancias](curriculo/bloque-12/clase-39.md) *(nueva)*
+- [MET-12-40 — Perturbación de condiciones iniciales](curriculo/bloque-12/clase-40.md) *(nueva)*
+- [MET-12-41 — Perturbación de física en ensambles](curriculo/bloque-12/clase-41.md) *(nueva)*
+- [MET-12-42 — Modelos acoplados océano-atmósfera](curriculo/bloque-12/clase-42.md) *(nueva)*
+- [MET-12-43 — Configuración reproducible de WRF](curriculo/bloque-12/clase-43.md) *(nueva)*
+- [MET-12-44 — Descarga de reanálisis ERA5](curriculo/bloque-12/clase-44.md) *(nueva)*
+- [MET-12-45 — Análisis de sesgo sistemático por región](curriculo/bloque-12/clase-45.md) *(nueva)*
+- [MET-12-46 — Verificación por escala temporal](curriculo/bloque-12/clase-46.md) *(nueva)*
+- [MET-12-47 — Diagramas de Taylor y sus límites](curriculo/bloque-12/clase-47.md) *(nueva)*
+- [MET-12-48 — Diagramas de rango para conjuntos](curriculo/bloque-12/clase-48.md) *(nueva)*
+- [MET-12-49 — CRPS y pronóstico probabilístico](curriculo/bloque-12/clase-49.md) *(nueva)*
+- [MET-12-50 — Diagramas de confiabilidad](curriculo/bloque-12/clase-50.md) *(nueva)*
+- [MET-12-51 — Skill scores frente a climatología](curriculo/bloque-12/clase-51.md) *(nueva)*
+- [MET-12-52 — Modelado hidrológico con forzantes meteorológicas](curriculo/bloque-12/clase-52.md) *(nueva)*
+- [MET-12-53 — Incertidumbre estructural y paramétrica](curriculo/bloque-12/clase-53.md) *(nueva)*
+- [MET-12-54 — Costos computacionales y huella energética](curriculo/bloque-12/clase-54.md) *(nueva)*
+- [MET-12-55 — Proyecto de hindcast regional documentado](curriculo/bloque-12/clase-55.md) *(nueva)*
+
+### Bloque 13 · Inteligencia artificial aplicada a meteorología
+
+- [MET-13-01 — Fundamentos de aprendizaje automático](curriculo/bloque-13/clase-01.md) *(original)*
+- [MET-13-02 — Datos de entrenamiento y etiquetas](curriculo/bloque-13/clase-02.md) *(original)*
+- [MET-13-03 — Separación cronológica de datos](curriculo/bloque-13/clase-03.md) *(original)*
+- [MET-13-04 — Ingeniería de características](curriculo/bloque-13/clase-04.md) *(original)*
+- [MET-13-05 — Modelos de regresión](curriculo/bloque-13/clase-05.md) *(original)*
+- [MET-13-06 — Clasificación de eventos](curriculo/bloque-13/clase-06.md) *(original)*
+- [MET-13-07 — Árboles y ensamblados](curriculo/bloque-13/clase-07.md) *(original)*
+- [MET-13-08 — Redes neuronales básicas](curriculo/bloque-13/clase-08.md) *(original)*
+- [MET-13-09 — Modelos de series temporales](curriculo/bloque-13/clase-09.md) *(original)*
+- [MET-13-10 — Aprendizaje profundo espacial](curriculo/bloque-13/clase-10.md) *(original)*
+- [MET-13-11 — Predicción probabilística](curriculo/bloque-13/clase-11.md) *(original)*
+- [MET-13-12 — Calibración](curriculo/bloque-13/clase-12.md) *(original)*
+- [MET-13-13 — Métricas de eventos raros](curriculo/bloque-13/clase-13.md) *(original)*
+- [MET-13-14 — Desbalance de clases](curriculo/bloque-13/clase-14.md) *(original)*
+- [MET-13-15 — Explicabilidad y sensibilidad](curriculo/bloque-13/clase-15.md) *(original)*
+- [MET-13-16 — Cambio de distribución](curriculo/bloque-13/clase-16.md) *(original)*
+- [MET-13-17 — Integración de modelos físicos e IA](curriculo/bloque-13/clase-17.md) *(original)*
+- [MET-13-18 — Gobernanza, sesgos y auditoría](curriculo/bloque-13/clase-18.md) *(original)*
+- [MET-13-19 — IA asistente con aprobación humana](curriculo/bloque-13/clase-19.md) *(original)*
+- [MET-13-20 — Proyecto: pronóstico experimental reproducible](curriculo/bloque-13/clase-20.md) *(original)*
+- [MET-13-21 — Persistencia y climatología como líneas base IA](curriculo/bloque-13/clase-21.md) *(nueva)*
+- [MET-13-22 — Riesgo de fuga temporal en ventanas](curriculo/bloque-13/clase-22.md) *(nueva)*
+- [MET-13-23 — Separación por evento y por estación](curriculo/bloque-13/clase-23.md) *(nueva)*
+- [MET-13-24 — Dependencia espacial entre estaciones](curriculo/bloque-13/clase-24.md) *(nueva)*
+- [MET-13-25 — Imputación entrenada solo con datos históricos](curriculo/bloque-13/clase-25.md) *(nueva)*
+- [MET-13-26 — Ajuste de hiperparámetros sin contaminación](curriculo/bloque-13/clase-26.md) *(nueva)*
+- [MET-13-27 — Ingeniería de rasgos geográficos](curriculo/bloque-13/clase-27.md) *(nueva)*
+- [MET-13-28 — Embeddings de variables meteorológicas](curriculo/bloque-13/clase-28.md) *(nueva)*
+- [MET-13-29 — Gradient boosting para temperatura](curriculo/bloque-13/clase-29.md) *(nueva)*
+- [MET-13-30 — Bosques aleatorios para lluvia](curriculo/bloque-13/clase-30.md) *(nueva)*
+- [MET-13-31 — Cuantiles condicionales con árboles](curriculo/bloque-13/clase-31.md) *(nueva)*
+- [MET-13-32 — Redes LSTM para estaciones](curriculo/bloque-13/clase-32.md) *(nueva)*
+- [MET-13-33 — Redes temporales convolucionales](curriculo/bloque-13/clase-33.md) *(nueva)*
+- [MET-13-34 — Transformers para tiempo atmosférico](curriculo/bloque-13/clase-34.md) *(nueva)*
+- [MET-13-35 — Redes convolucionales de precipitación](curriculo/bloque-13/clase-35.md) *(nueva)*
+- [MET-13-36 — Modelos de grafos para sensores](curriculo/bloque-13/clase-36.md) *(nueva)*
+- [MET-13-37 — Pronósticos de trayectoria de tormentas](curriculo/bloque-13/clase-37.md) *(nueva)*
+- [MET-13-38 — Nowcasting con flujo óptico](curriculo/bloque-13/clase-38.md) *(nueva)*
+- [MET-13-39 — Modelos fundacionales meteorológicos](curriculo/bloque-13/clase-39.md) *(nueva)*
+- [MET-13-40 — Diferencia entre IA y modelos dinámicos](curriculo/bloque-13/clase-40.md) *(nueva)*
+- [MET-13-41 — Predicciones híbridas físico-estadísticas](curriculo/bloque-13/clase-41.md) *(nueva)*
+- [MET-13-42 — Evaluación out-of-distribution](curriculo/bloque-13/clase-42.md) *(nueva)*
+- [MET-13-43 — Incertidumbre epistémica y aleatoria](curriculo/bloque-13/clase-43.md) *(nueva)*
+- [MET-13-44 — Conformal prediction temporal](curriculo/bloque-13/clase-44.md) *(nueva)*
+- [MET-13-45 — Evaluación de intervalos predictivos](curriculo/bloque-13/clase-45.md) *(nueva)*
+- [MET-13-46 — SHAP y límites de interpretabilidad](curriculo/bloque-13/clase-46.md) *(nueva)*
+- [MET-13-47 — Auditoría de sesgos territoriales](curriculo/bloque-13/clase-47.md) *(nueva)*
+- [MET-13-48 — Datos sintéticos para escenarios raros](curriculo/bloque-13/clase-48.md) *(nueva)*
+- [MET-13-49 — Detección de deriva y retraining controlado](curriculo/bloque-13/clase-49.md) *(nueva)*
+- [MET-13-50 — MLOps de modelos meteorológicos](curriculo/bloque-13/clase-50.md) *(nueva)*
+- [MET-13-51 — Seguridad de modelos de predicción](curriculo/bloque-13/clase-51.md) *(nueva)*
+- [MET-13-52 — Explicaciones para usuarios no técnicos](curriculo/bloque-13/clase-52.md) *(nueva)*
+- [MET-13-53 — Proyecto de comparación justa entre IA y NWP](curriculo/bloque-13/clase-53.md) *(nueva)*
+
+### Bloque 14 · Fenómenos meteorológicos extremos
+
+- [MET-14-01 — Conceptos de severidad y rareza](curriculo/bloque-14/clase-01.md) *(original)*
+- [MET-14-02 — Riesgo compuesto](curriculo/bloque-14/clase-02.md) *(original)*
+- [MET-14-03 — Precipitación intensa](curriculo/bloque-14/clase-03.md) *(original)*
+- [MET-14-04 — Tormentas convectivas](curriculo/bloque-14/clase-04.md) *(original)*
+- [MET-14-05 — Rayos y truenos](curriculo/bloque-14/clase-05.md) *(original)*
+- [MET-14-06 — Granizo severo](curriculo/bloque-14/clase-06.md) *(original)*
+- [MET-14-07 — Vientos destructivos](curriculo/bloque-14/clase-07.md) *(original)*
+- [MET-14-08 — Tornados](curriculo/bloque-14/clase-08.md) *(original)*
+- [MET-14-09 — Trombas marinas](curriculo/bloque-14/clase-09.md) *(original)*
+- [MET-14-10 — Nieve intensa](curriculo/bloque-14/clase-10.md) *(original)*
+- [MET-14-11 — Ventiscas y congelamiento](curriculo/bloque-14/clase-11.md) *(original)*
+- [MET-14-12 — Heladas extremas](curriculo/bloque-14/clase-12.md) *(original)*
+- [MET-14-13 — Olas de calor](curriculo/bloque-14/clase-13.md) *(original)*
+- [MET-14-14 — Olas de frío](curriculo/bloque-14/clase-14.md) *(original)*
+- [MET-14-15 — Tormentas de polvo](curriculo/bloque-14/clase-15.md) *(original)*
+- [MET-14-16 — Marejadas y oleaje](curriculo/bloque-14/clase-16.md) *(original)*
+- [MET-14-17 — Ríos atmosféricos extremos](curriculo/bloque-14/clase-17.md) *(original)*
+- [MET-14-18 — Ciclones extratropicales](curriculo/bloque-14/clase-18.md) *(original)*
+- [MET-14-19 — Atribución de eventos extremos](curriculo/bloque-14/clase-19.md) *(original)*
+- [MET-14-20 — Proyecto: fichas de amenazas](curriculo/bloque-14/clase-20.md) *(original)*
+- [MET-14-21 — Índices compuestos de severidad extrema](curriculo/bloque-14/clase-21.md) *(nueva)*
+- [MET-14-22 — Vientos descendentes y microburst](curriculo/bloque-14/clase-22.md) *(nueva)*
+- [MET-14-23 — Derechos meteorológicos y líneas de turbonada](curriculo/bloque-14/clase-23.md) *(nueva)*
+- [MET-14-24 — Superceldas y mesociclones](curriculo/bloque-14/clase-24.md) *(nueva)*
+- [MET-14-25 — Sistemas convectivos de mesoescala](curriculo/bloque-14/clase-25.md) *(nueva)*
+- [MET-14-26 — Complejos convectivos nocturnos](curriculo/bloque-14/clase-26.md) *(nueva)*
+- [MET-14-27 — Entrenamiento de células y lluvias persistentes](curriculo/bloque-14/clase-27.md) *(nueva)*
+- [MET-14-28 — Descargas nube-tierra y nube-nube](curriculo/bloque-14/clase-28.md) *(nueva)*
+- [MET-14-29 — Densidad de rayos e indicadores](curriculo/bloque-14/clase-29.md) *(nueva)*
+- [MET-14-30 — Granizo y estructura vertical tormentosa](curriculo/bloque-14/clase-30.md) *(nueva)*
+- [MET-14-31 — Corrientes ascendentes intensas](curriculo/bloque-14/clase-31.md) *(nueva)*
+- [MET-14-32 — Tornadogénesis y sus incertidumbres](curriculo/bloque-14/clase-32.md) *(nueva)*
+- [MET-14-33 — Climatología de tornados en Chile](curriculo/bloque-14/clase-33.md) *(nueva)*
+- [MET-14-34 — Meteorología del invierno altiplánico](curriculo/bloque-14/clase-34.md) *(nueva)*
+- [MET-14-35 — Tormentas altoandinas de verano](curriculo/bloque-14/clase-35.md) *(nueva)*
+- [MET-14-36 — Ciclones subtropicales atípicos](curriculo/bloque-14/clase-36.md) *(nueva)*
+- [MET-14-37 — Ciclones tropicales y expansión de alcance](curriculo/bloque-14/clase-37.md) *(nueva)*
+- [MET-14-38 — Acumulación extrema de nieve en cordillera](curriculo/bloque-14/clase-38.md) *(nueva)*
+- [MET-14-39 — Ventisqueros y avalanchas como riesgo asociado](curriculo/bloque-14/clase-39.md) *(nueva)*
+- [MET-14-40 — Lluvia cálida sobre nieve](curriculo/bloque-14/clase-40.md) *(nueva)*
+- [MET-14-41 — Incendios con piroconvección](curriculo/bloque-14/clase-41.md) *(nueva)*
+- [MET-14-42 — Incendios y nubes pyrocumulonimbus](curriculo/bloque-14/clase-42.md) *(nueva)*
+- [MET-14-43 — Eventos de calor húmedo](curriculo/bloque-14/clase-43.md) *(nueva)*
+- [MET-14-44 — Temperatura de bulbo húmedo en salud](curriculo/bloque-14/clase-44.md) *(nueva)*
+- [MET-14-45 — Índices WBGT y restricciones](curriculo/bloque-14/clase-45.md) *(nueva)*
+- [MET-14-46 — Frío extremo y congelación de superficies](curriculo/bloque-14/clase-46.md) *(nueva)*
+- [MET-14-47 — Tormentas de arena y polvo árido](curriculo/bloque-14/clase-47.md) *(nueva)*
+- [MET-14-48 — Efectos de aerosoles volcánicos](curriculo/bloque-14/clase-48.md) *(nueva)*
+- [MET-14-49 — Atribución rápida de un extremo](curriculo/bloque-14/clase-49.md) *(nueva)*
+- [MET-14-50 — Riesgo de falsos positivos en extremos](curriculo/bloque-14/clase-50.md) *(nueva)*
+- [MET-14-51 — Mapas multivariados de amenaza extrema](curriculo/bloque-14/clase-51.md) *(nueva)*
+- [MET-14-52 — Proyecto de catálogo regional de eventos severos](curriculo/bloque-14/clase-52.md) *(nueva)*
+
+### Bloque 15 · Hidrometeorología, inundaciones y aluviones
+
+- [MET-15-01 — Ciclo hidrológico en cuencas](curriculo/bloque-15/clase-01.md) *(original)*
+- [MET-15-02 — Balance hídrico](curriculo/bloque-15/clase-02.md) *(original)*
+- [MET-15-03 — Cuenca, subcuenca y quebrada](curriculo/bloque-15/clase-03.md) *(original)*
+- [MET-15-04 — Infiltración y escorrentía](curriculo/bloque-15/clase-04.md) *(original)*
+- [MET-15-05 — Intensidad-duración-frecuencia](curriculo/bloque-15/clase-05.md) *(original)*
+- [MET-15-06 — Humedad antecedente del suelo](curriculo/bloque-15/clase-06.md) *(original)*
+- [MET-15-07 — Respuesta hidrológica](curriculo/bloque-15/clase-07.md) *(original)*
+- [MET-15-08 — Aforos y caudales](curriculo/bloque-15/clase-08.md) *(original)*
+- [MET-15-09 — Estaciones DGA](curriculo/bloque-15/clase-09.md) *(original)*
+- [MET-15-10 — Crecidas repentinas](curriculo/bloque-15/clase-10.md) *(original)*
+- [MET-15-11 — Inundación pluvial](curriculo/bloque-15/clase-11.md) *(original)*
+- [MET-15-12 — Inundación fluvial](curriculo/bloque-15/clase-12.md) *(original)*
+- [MET-15-13 — Desbordes urbanos](curriculo/bloque-15/clase-13.md) *(original)*
+- [MET-15-14 — Aluviones y flujos de detritos](curriculo/bloque-15/clase-14.md) *(original)*
+- [MET-15-15 — Remoción en masa y pendientes](curriculo/bloque-15/clase-15.md) *(original)*
+- [MET-15-16 — Mapas de inundabilidad](curriculo/bloque-15/clase-16.md) *(original)*
+- [MET-15-17 — Modelación de cuencas](curriculo/bloque-15/clase-17.md) *(original)*
+- [MET-15-18 — Umbrales y limitaciones](curriculo/bloque-15/clase-18.md) *(original)*
+- [MET-15-19 — Evacuación según autoridad](curriculo/bloque-15/clase-19.md) *(original)*
+- [MET-15-20 — Proyecto: simulacro inundación-aluvión](curriculo/bloque-15/clase-20.md) *(original)*
+- [MET-15-21 — Separación de flujo base y escorrentía](curriculo/bloque-15/clase-21.md) *(nueva)*
+- [MET-15-22 — Hidrogramas unitarios](curriculo/bloque-15/clase-22.md) *(nueva)*
+- [MET-15-23 — Método racional y límites de aplicación](curriculo/bloque-15/clase-23.md) *(nueva)*
+- [MET-15-24 — Modelación lluvia-escorrentía con HEC-HMS](curriculo/bloque-15/clase-24.md) *(nueva)*
+- [MET-15-25 — Enrutamiento Muskingum](curriculo/bloque-15/clase-25.md) *(nueva)*
+- [MET-15-26 — Modelación hidráulica conceptual con HEC-RAS](curriculo/bloque-15/clase-26.md) *(nueva)*
+- [MET-15-27 — Modelo de elevación digital y errores](curriculo/bloque-15/clase-27.md) *(nueva)*
+- [MET-15-28 — Delimitación automatizada de cuencas](curriculo/bloque-15/clase-28.md) *(nueva)*
+- [MET-15-29 — Red hidrológica y conectividad](curriculo/bloque-15/clase-29.md) *(nueva)*
+- [MET-15-30 — Curvas de gasto y cambios de sección](curriculo/bloque-15/clase-30.md) *(nueva)*
+- [MET-15-31 — Sesgos de sensores de nivel](curriculo/bloque-15/clase-31.md) *(nueva)*
+- [MET-15-32 — Pronóstico de crecidas por conjuntos](curriculo/bloque-15/clase-32.md) *(nueva)*
+- [MET-15-33 — Gestión de embalses y vertederos](curriculo/bloque-15/clase-33.md) *(nueva)*
+- [MET-15-34 — Fallas de drenaje pluvial](curriculo/bloque-15/clase-34.md) *(nueva)*
+- [MET-15-35 — Infraestructura verde y soluciones basadas en naturaleza](curriculo/bloque-15/clase-35.md) *(nueva)*
+- [MET-15-36 — Sistemas de drenaje urbano sostenible](curriculo/bloque-15/clase-36.md) *(nueva)*
+- [MET-15-37 — Inundación repentina en quebradas](curriculo/bloque-15/clase-37.md) *(nueva)*
+- [MET-15-38 — Flujos hiperconcentrados y detritos](curriculo/bloque-15/clase-38.md) *(nueva)*
+- [MET-15-39 — Sedimentos y granulometría](curriculo/bloque-15/clase-39.md) *(nueva)*
+- [MET-15-40 — Geomorfología de abanicos aluviales](curriculo/bloque-15/clase-40.md) *(nueva)*
+- [MET-15-41 — Umbrales de lluvia académicos versus oficiales](curriculo/bloque-15/clase-41.md) *(nueva)*
+- [MET-15-42 — Deslizamientos activados por precipitación](curriculo/bloque-15/clase-42.md) *(nueva)*
+- [MET-15-43 — Caída de rocas tras ciclos de lluvia](curriculo/bloque-15/clase-43.md) *(nueva)*
+- [MET-15-44 — Lluvia sobre nieve y crecidas](curriculo/bloque-15/clase-44.md) *(nueva)*
+- [MET-15-45 — Taponamiento de cauces por material flotante](curriculo/bloque-15/clase-45.md) *(nueva)*
+- [MET-15-46 — Puentes, alcantarillas y vulnerabilidad](curriculo/bloque-15/clase-46.md) *(nueva)*
+- [MET-15-47 — Modelación de inundación con incertidumbre](curriculo/bloque-15/clase-47.md) *(nueva)*
+- [MET-15-48 — Integridad de diques y defensas fluviales](curriculo/bloque-15/clase-48.md) *(nueva)*
+- [MET-15-49 — Consecuencias aguas abajo de fallas hidráulicas](curriculo/bloque-15/clase-49.md) *(nueva)*
+- [MET-15-50 — Contaminación de agua en inundaciones](curriculo/bloque-15/clase-50.md) *(nueva)*
+- [MET-15-51 — Seguridad al volver tras una inundación](curriculo/bloque-15/clase-51.md) *(nueva)*
+- [MET-15-52 — Revisión de eventos históricos del norte de Chile](curriculo/bloque-15/clase-52.md) *(nueva)*
+- [MET-15-53 — Revisión de eventos históricos de Chile central](curriculo/bloque-15/clase-53.md) *(nueva)*
+- [MET-15-54 — Proyecto de simulación de cuenca sintética](curriculo/bloque-15/clase-54.md) *(nueva)*
+
+### Bloque 16 · Incendios forestales, sequías y calor extremo
+
+- [MET-16-01 — Tiempo meteorológico y comportamiento del fuego](curriculo/bloque-16/clase-01.md) *(original)*
+- [MET-16-02 — Combustibles vegetales](curriculo/bloque-16/clase-02.md) *(original)*
+- [MET-16-03 — Humedad de combustibles](curriculo/bloque-16/clase-03.md) *(original)*
+- [MET-16-04 — Viento y propagación](curriculo/bloque-16/clase-04.md) *(original)*
+- [MET-16-05 — Topografía y fuego](curriculo/bloque-16/clase-05.md) *(original)*
+- [MET-16-06 — Índices de peligro de incendio](curriculo/bloque-16/clase-06.md) *(original)*
+- [MET-16-07 — Ignición humana y natural](curriculo/bloque-16/clase-07.md) *(original)*
+- [MET-16-08 — Sequía meteorológica](curriculo/bloque-16/clase-08.md) *(original)*
+- [MET-16-09 — Sequía agrícola e hidrológica](curriculo/bloque-16/clase-09.md) *(original)*
+- [MET-16-10 — Evapotranspiración](curriculo/bloque-16/clase-10.md) *(original)*
+- [MET-16-11 — Estrés hídrico](curriculo/bloque-16/clase-11.md) *(original)*
+- [MET-16-12 — Olas de calor y salud](curriculo/bloque-16/clase-12.md) *(original)*
+- [MET-16-13 — Humedad y sensación térmica](curriculo/bloque-16/clase-13.md) *(original)*
+- [MET-16-14 — Efectos del humo](curriculo/bloque-16/clase-14.md) *(original)*
+- [MET-16-15 — Calidad del aire y partículas](curriculo/bloque-16/clase-15.md) *(original)*
+- [MET-16-16 — Exposición de comunidades](curriculo/bloque-16/clase-16.md) *(original)*
+- [MET-16-17 — Interfaz urbano-rural](curriculo/bloque-16/clase-17.md) *(original)*
+- [MET-16-18 — Planes de evacuación](curriculo/bloque-16/clase-18.md) *(original)*
+- [MET-16-19 — Comunicación de riesgo de incendio](curriculo/bloque-16/clase-19.md) *(original)*
+- [MET-16-20 — Proyecto: plan preventivo territorial](curriculo/bloque-16/clase-20.md) *(original)*
+- [MET-16-21 — Triángulo del fuego y condiciones atmosféricas](curriculo/bloque-16/clase-21.md) *(nueva)*
+- [MET-16-22 — Índice canadiense FWI explicado](curriculo/bloque-16/clase-22.md) *(nueva)*
+- [MET-16-23 — Índices de sequía SPI y SPEI](curriculo/bloque-16/clase-23.md) *(nueva)*
+- [MET-16-24 — Duración de la temporada seca](curriculo/bloque-16/clase-24.md) *(nueva)*
+- [MET-16-25 — Fenología vegetal y riesgo de ignición](curriculo/bloque-16/clase-25.md) *(nueva)*
+- [MET-16-26 — Humedad fina de combustible muerto](curriculo/bloque-16/clase-26.md) *(nueva)*
+- [MET-16-27 — Fuego de copa y transición](curriculo/bloque-16/clase-27.md) *(nueva)*
+- [MET-16-28 — Vientos foehn y episodios de incendios](curriculo/bloque-16/clase-28.md) *(nueva)*
+- [MET-16-29 — Humo como aerosol atmosférico](curriculo/bloque-16/clase-29.md) *(nueva)*
+- [MET-16-30 — Transporte regional de humo](curriculo/bloque-16/clase-30.md) *(nueva)*
+- [MET-16-31 — Dispersión lagrangiana de humo](curriculo/bloque-16/clase-31.md) *(nueva)*
+- [MET-16-32 — Calidad del aire y norma de exposición](curriculo/bloque-16/clase-32.md) *(nueva)*
+- [MET-16-33 — Diseño de refugios de aire limpio](curriculo/bloque-16/clase-33.md) *(nueva)*
+- [MET-16-34 — Plan de enfriamiento para comunidad](curriculo/bloque-16/clase-34.md) *(nueva)*
+- [MET-16-35 — Isla de calor y desigualdad térmica](curriculo/bloque-16/clase-35.md) *(nueva)*
+- [MET-16-36 — Enfermedades por calor y alerta sanitaria](curriculo/bloque-16/clase-36.md) *(nueva)*
+- [MET-16-37 — Riesgos térmicos para trabajadores](curriculo/bloque-16/clase-37.md) *(nueva)*
+- [MET-16-38 — Sequía y suministro de agua urbana](curriculo/bloque-16/clase-38.md) *(nueva)*
+- [MET-16-39 — Sequía y derechos de agua: marco general](curriculo/bloque-16/clase-39.md) *(nueva)*
+- [MET-16-40 — Manejo preventivo del paisaje](curriculo/bloque-16/clase-40.md) *(nueva)*
+- [MET-16-41 — Protección de viviendas en interfaz](curriculo/bloque-16/clase-41.md) *(nueva)*
+- [MET-16-42 — Retorno seguro tras incendios](curriculo/bloque-16/clase-42.md) *(nueva)*
+- [MET-16-43 — Pronóstico de riesgo de incendio con límites](curriculo/bloque-16/clase-43.md) *(nueva)*
+- [MET-16-44 — Ejercicios de refugio frente a humo](curriculo/bloque-16/clase-44.md) *(nueva)*
+- [MET-16-45 — Caso forestal de Chile central](curriculo/bloque-16/clase-45.md) *(nueva)*
+- [MET-16-46 — Proyecto de análisis calor-humo-sequía](curriculo/bloque-16/clase-46.md) *(nueva)*
+
+### Bloque 17 · Catástrofes multiamenaza y efectos en cadena
+
+- [MET-17-01 — Amenazas naturales versus desastres](curriculo/bloque-17/clase-01.md) *(original)*
+- [MET-17-02 — Amenazas simultáneas](curriculo/bloque-17/clase-02.md) *(original)*
+- [MET-17-03 — Lluvia y deslizamiento](curriculo/bloque-17/clase-03.md) *(original)*
+- [MET-17-04 — Lluvia y cortes de energía](curriculo/bloque-17/clase-04.md) *(original)*
+- [MET-17-05 — Tormenta y falla de telecomunicaciones](curriculo/bloque-17/clase-05.md) *(original)*
+- [MET-17-06 — Vientos y daños en techumbres](curriculo/bloque-17/clase-06.md) *(original)*
+- [MET-17-07 — Sequía y fuego](curriculo/bloque-17/clase-07.md) *(original)*
+- [MET-17-08 — Calor y vulnerabilidad sanitaria](curriculo/bloque-17/clase-08.md) *(original)*
+- [MET-17-09 — Incendio y contaminación atmosférica](curriculo/bloque-17/clase-09.md) *(original)*
+- [MET-17-10 — Nieve y aislamiento territorial](curriculo/bloque-17/clase-10.md) *(original)*
+- [MET-17-11 — Costas, marejadas e inundación](curriculo/bloque-17/clase-11.md) *(original)*
+- [MET-17-12 — Sismo y tsunami como amenaza geofísica](curriculo/bloque-17/clase-12.md) *(original)*
+- [MET-17-13 — Volcán y dispersión de ceniza](curriculo/bloque-17/clase-13.md) *(original)*
+- [MET-17-14 — Infraestructura crítica](curriculo/bloque-17/clase-14.md) *(original)*
+- [MET-17-15 — Hospitales y servicios esenciales](curriculo/bloque-17/clase-15.md) *(original)*
+- [MET-17-16 — Transporte, puertos y aeropuertos](curriculo/bloque-17/clase-16.md) *(original)*
+- [MET-17-17 — Seguridad alimentaria y agua](curriculo/bloque-17/clase-17.md) *(original)*
+- [MET-17-18 — Vulnerabilidad social](curriculo/bloque-17/clase-18.md) *(original)*
+- [MET-17-19 — Análisis de escenarios](curriculo/bloque-17/clase-19.md) *(original)*
+- [MET-17-20 — Proyecto: matriz de riesgos encadenados](curriculo/bloque-17/clase-20.md) *(original)*
+- [MET-17-21 — Concepto de riesgo sistémico](curriculo/bloque-17/clase-21.md) *(nueva)*
+- [MET-17-22 — Escenarios de falla en cascada](curriculo/bloque-17/clase-22.md) *(nueva)*
+- [MET-17-23 — Redes interdependientes de infraestructura](curriculo/bloque-17/clase-23.md) *(nueva)*
+- [MET-17-24 — Dependencia agua-energía](curriculo/bloque-17/clase-24.md) *(nueva)*
+- [MET-17-25 — Dependencia energía-telecomunicaciones](curriculo/bloque-17/clase-25.md) *(nueva)*
+- [MET-17-26 — Dependencia transporte-salud](curriculo/bloque-17/clase-26.md) *(nueva)*
+- [MET-17-27 — Riesgos simultáneos en hospitales](curriculo/bloque-17/clase-27.md) *(nueva)*
+- [MET-17-28 — Aluvión y transporte de sustancias peligrosas](curriculo/bloque-17/clase-28.md) *(nueva)*
+- [MET-17-29 — Natech: accidentes tecnológicos por amenazas naturales](curriculo/bloque-17/clase-29.md) *(nueva)*
+- [MET-17-30 — Falla de suministro de combustible](curriculo/bloque-17/clase-30.md) *(nueva)*
+- [MET-17-31 — Corte prolongado de internet](curriculo/bloque-17/clase-31.md) *(nueva)*
+- [MET-17-32 — Aislamiento de territorios rurales](curriculo/bloque-17/clase-32.md) *(nueva)*
+- [MET-17-33 — Evacuación con accesos bloqueados](curriculo/bloque-17/clase-33.md) *(nueva)*
+- [MET-17-34 — Evacuación con movilidad reducida](curriculo/bloque-17/clase-34.md) *(nueva)*
+- [MET-17-35 — Seguridad del agua tras cortes eléctricos](curriculo/bloque-17/clase-35.md) *(nueva)*
+- [MET-17-36 — Seguridad alimentaria después de temporales](curriculo/bloque-17/clase-36.md) *(nueva)*
+- [MET-17-37 — Migración temporal por eventos extremos](curriculo/bloque-17/clase-37.md) *(nueva)*
+- [MET-17-38 — Riesgo sobre comunidades indígenas](curriculo/bloque-17/clase-38.md) *(nueva)*
+- [MET-17-39 — Riesgo en asentamientos informales](curriculo/bloque-17/clase-39.md) *(nueva)*
+- [MET-17-40 — Riesgo para personas sin vivienda](curriculo/bloque-17/clase-40.md) *(nueva)*
+- [MET-17-41 — Riesgo de fauna y animales de compañía](curriculo/bloque-17/clase-41.md) *(nueva)*
+- [MET-17-42 — Escenarios de apagón e inundación](curriculo/bloque-17/clase-42.md) *(nueva)*
+- [MET-17-43 — Cascada de viento y falla de torres](curriculo/bloque-17/clase-43.md) *(nueva)*
+- [MET-17-44 — Cascada de cenizas y afectación aeronáutica](curriculo/bloque-17/clase-44.md) *(nueva)*
+- [MET-17-45 — Riesgo compuesto sequía-calor-incendio](curriculo/bloque-17/clase-45.md) *(nueva)*
+- [MET-17-46 — Riesgo compuesto lluvia-marea-crecida](curriculo/bloque-17/clase-46.md) *(nueva)*
+- [MET-17-47 — Análisis de árboles de falla](curriculo/bloque-17/clase-47.md) *(nueva)*
+- [MET-17-48 — Análisis de modos y efectos FMEA](curriculo/bloque-17/clase-48.md) *(nueva)*
+- [MET-17-49 — Análisis de interdependencias con grafos](curriculo/bloque-17/clase-49.md) *(nueva)*
+- [MET-17-50 — Simulación de interrupciones prolongadas](curriculo/bloque-17/clase-50.md) *(nueva)*
+- [MET-17-51 — Evaluación probabilística de escenarios](curriculo/bloque-17/clase-51.md) *(nueva)*
+- [MET-17-52 — Ejercicio de mesa multiactor](curriculo/bloque-17/clase-52.md) *(nueva)*
+
+### Bloque 18 · Sistemas de alerta temprana y respuesta
+
+- [MET-18-01 — Marco SENAPRED y SINAPRED](curriculo/bloque-18/clase-01.md) *(original)*
+- [MET-18-02 — Rol de MeteoChile](curriculo/bloque-18/clase-02.md) *(original)*
+- [MET-18-03 — Rol de DGA](curriculo/bloque-18/clase-03.md) *(original)*
+- [MET-18-04 — Rol de SHOA y DIRECTEMAR](curriculo/bloque-18/clase-04.md) *(original)*
+- [MET-18-05 — Rol de SERNAGEOMIN](curriculo/bloque-18/clase-05.md) *(original)*
+- [MET-18-06 — Observación y monitoreo multiamenaza](curriculo/bloque-18/clase-06.md) *(original)*
+- [MET-18-07 — Avisos y alertamientos oficiales](curriculo/bloque-18/clase-07.md) *(original)*
+- [MET-18-08 — Diferenciar pronóstico y orden de evacuación](curriculo/bloque-18/clase-08.md) *(original)*
+- [MET-18-09 — Sistema de Alerta de Emergencia SAE](curriculo/bloque-18/clase-09.md) *(original)*
+- [MET-18-10 — Fuentes, sellos de tiempo y actualización](curriculo/bloque-18/clase-10.md) *(original)*
+- [MET-18-11 — Comunicación accesible](curriculo/bloque-18/clase-11.md) *(original)*
+- [MET-18-12 — Mensajes claros y accionables](curriculo/bloque-18/clase-12.md) *(original)*
+- [MET-18-13 — Prevención antes del evento](curriculo/bloque-18/clase-13.md) *(original)*
+- [MET-18-14 — Conducta durante el evento](curriculo/bloque-18/clase-14.md) *(original)*
+- [MET-18-15 — Recuperación después del evento](curriculo/bloque-18/clase-15.md) *(original)*
+- [MET-18-16 — Kit de emergencia familiar](curriculo/bloque-18/clase-16.md) *(original)*
+- [MET-18-17 — Plan Familia Preparada](curriculo/bloque-18/clase-17.md) *(original)*
+- [MET-18-18 — Simulacros y aprendizaje](curriculo/bloque-18/clase-18.md) *(original)*
+- [MET-18-19 — Ética del aviso y control de rumores](curriculo/bloque-18/clase-19.md) *(original)*
+- [MET-18-20 — Proyecto: tablero educativo de información oficial](curriculo/bloque-18/clase-20.md) *(original)*
+- [MET-18-21 — Gobernanza de alertas y competencias institucionales](curriculo/bloque-18/clase-21.md) *(nueva)*
+- [MET-18-22 — Marco Sendai para reducción de riesgos](curriculo/bloque-18/clase-22.md) *(nueva)*
+- [MET-18-23 — Ley 21.364 y SINAPRED](curriculo/bloque-18/clase-23.md) *(nueva)*
+- [MET-18-24 — Planes regionales y comunales de emergencia](curriculo/bloque-18/clase-24.md) *(nueva)*
+- [MET-18-25 — Sistemas de alerta temprana centrados en personas](curriculo/bloque-18/clase-25.md) *(nueva)*
+- [MET-18-26 — Pilar uno: conocimiento de riesgo](curriculo/bloque-18/clase-26.md) *(nueva)*
+- [MET-18-27 — Pilar dos: monitoreo y pronóstico](curriculo/bloque-18/clase-27.md) *(nueva)*
+- [MET-18-28 — Pilar tres: difusión y comunicación](curriculo/bloque-18/clase-28.md) *(nueva)*
+- [MET-18-29 — Pilar cuatro: preparación y respuesta](curriculo/bloque-18/clase-29.md) *(nueva)*
+- [MET-18-30 — Alertamiento meteorológico versus alerta de protección civil](curriculo/bloque-18/clase-30.md) *(nueva)*
+- [MET-18-31 — Ciclo de vida y caducidad de una alerta](curriculo/bloque-18/clase-31.md) *(nueva)*
+- [MET-18-32 — Auditoría de mensaje oficial recibido](curriculo/bloque-18/clase-32.md) *(nueva)*
+- [MET-18-33 — Introducción al protocolo CAP](curriculo/bloque-18/clase-33.md) *(nueva)*
+- [MET-18-34 — Canales alternativos si falla el móvil](curriculo/bloque-18/clase-34.md) *(nueva)*
+- [MET-18-35 — Radio y respaldo de comunicaciones](curriculo/bloque-18/clase-35.md) *(nueva)*
+- [MET-18-36 — Comunicar sin generar pánico](curriculo/bloque-18/clase-36.md) *(nueva)*
+- [MET-18-37 — Diseño de mensajes en lectura fácil](curriculo/bloque-18/clase-37.md) *(nueva)*
+- [MET-18-38 — Diseño inclusivo de alertas para discapacidad auditiva](curriculo/bloque-18/clase-38.md) *(nueva)*
+- [MET-18-39 — Diseño inclusivo para discapacidad visual](curriculo/bloque-18/clase-39.md) *(nueva)*
+- [MET-18-40 — Multilingüismo y pertinencia cultural](curriculo/bloque-18/clase-40.md) *(nueva)*
+- [MET-18-41 — Verificación de identidad de autoridades](curriculo/bloque-18/clase-41.md) *(nueva)*
+- [MET-18-42 — Manejo de rumores y desinformación](curriculo/bloque-18/clase-42.md) *(nueva)*
+- [MET-18-43 — Ética de pronósticos de impacto](curriculo/bloque-18/clase-43.md) *(nueva)*
+- [MET-18-44 — Matriz de responsabilidades RACI](curriculo/bloque-18/clase-44.md) *(nueva)*
+- [MET-18-45 — Activación de planes escolares](curriculo/bloque-18/clase-45.md) *(nueva)*
+- [MET-18-46 — Protocolos familiares con niños](curriculo/bloque-18/clase-46.md) *(nueva)*
+- [MET-18-47 — Protección de personas electrodependientes](curriculo/bloque-18/clase-47.md) *(nueva)*
+- [MET-18-48 — Plan familiar con animales de compañía](curriculo/bloque-18/clase-48.md) *(nueva)*
+- [MET-18-49 — Simulacro de evacuación con movilidad reducida](curriculo/bloque-18/clase-49.md) *(nueva)*
+- [MET-18-50 — Simulacro de confinamiento por humo](curriculo/bloque-18/clase-50.md) *(nueva)*
+- [MET-18-51 — Simulacro ante interrupción de comunicaciones](curriculo/bloque-18/clase-51.md) *(nueva)*
+- [MET-18-52 — Kit de emergencia para 72 horas y ajustes](curriculo/bloque-18/clase-52.md) *(nueva)*
+- [MET-18-53 — Puntos de encuentro y verificación local](curriculo/bloque-18/clase-53.md) *(nueva)*
+- [MET-18-54 — Retorno seguro y autorización](curriculo/bloque-18/clase-54.md) *(nueva)*
+- [MET-18-55 — Coordinación con juntas vecinales](curriculo/bloque-18/clase-55.md) *(nueva)*
+- [MET-18-56 — Registro de decisiones en la emergencia](curriculo/bloque-18/clase-56.md) *(nueva)*
+- [MET-18-57 — Evaluación posterior al ejercicio](curriculo/bloque-18/clase-57.md) *(nueva)*
+- [MET-18-58 — Indicadores de preparación comunitaria](curriculo/bloque-18/clase-58.md) *(nueva)*
+- [MET-18-59 — Simulacro de gabinete lluvia-aluvión](curriculo/bloque-18/clase-59.md) *(nueva)*
+- [MET-18-60 — Proyecto de simulación de mesa interinstitucional](curriculo/bloque-18/clase-60.md) *(nueva)*
+
+### Bloque 19 · Gestión territorial, resiliencia y recuperación
+
+- [MET-19-01 — Enfoque territorial del riesgo](curriculo/bloque-19/clase-01.md) *(original)*
+- [MET-19-02 — Cartografía y GIS](curriculo/bloque-19/clase-02.md) *(original)*
+- [MET-19-03 — Uso de suelo y exposición](curriculo/bloque-19/clase-03.md) *(original)*
+- [MET-19-04 — Infraestructura verde y drenaje](curriculo/bloque-19/clase-04.md) *(original)*
+- [MET-19-05 — Planes municipales](curriculo/bloque-19/clase-05.md) *(original)*
+- [MET-19-06 — Continuidad operacional](curriculo/bloque-19/clase-06.md) *(original)*
+- [MET-19-07 — Planes para establecimientos educativos](curriculo/bloque-19/clase-07.md) *(original)*
+- [MET-19-08 — Planes de hospitales y salud](curriculo/bloque-19/clase-08.md) *(original)*
+- [MET-19-09 — Planes para microempresas](curriculo/bloque-19/clase-09.md) *(original)*
+- [MET-19-10 — Planes para comunidades rurales](curriculo/bloque-19/clase-10.md) *(original)*
+- [MET-19-11 — Accesibilidad e inclusión](curriculo/bloque-19/clase-11.md) *(original)*
+- [MET-19-12 — Protección de animales](curriculo/bloque-19/clase-12.md) *(original)*
+- [MET-19-13 — Salud mental y apoyo comunitario](curriculo/bloque-19/clase-13.md) *(original)*
+- [MET-19-14 — Agua potable y saneamiento](curriculo/bloque-19/clase-14.md) *(original)*
+- [MET-19-15 — Restablecimiento de energía](curriculo/bloque-19/clase-15.md) *(original)*
+- [MET-19-16 — Evaluación de daños y necesidades](curriculo/bloque-19/clase-16.md) *(original)*
+- [MET-19-17 — Documentación de incidencias](curriculo/bloque-19/clase-17.md) *(original)*
+- [MET-19-18 — Comunicación posdesastre](curriculo/bloque-19/clase-18.md) *(original)*
+- [MET-19-19 — Indicadores de resiliencia](curriculo/bloque-19/clase-19.md) *(original)*
+- [MET-19-20 — Proyecto: plan comunal educativo](curriculo/bloque-19/clase-20.md) *(original)*
+- [MET-19-21 — Diagnóstico territorial participativo](curriculo/bloque-19/clase-21.md) *(nueva)*
+- [MET-19-22 — Peligro, exposición y vulnerabilidad cartografiados](curriculo/bloque-19/clase-22.md) *(nueva)*
+- [MET-19-23 — Capas de riesgo en QGIS](curriculo/bloque-19/clase-23.md) *(nueva)*
+- [MET-19-24 — Actualización de mapas territoriales](curriculo/bloque-19/clase-24.md) *(nueva)*
+- [MET-19-25 — Catastro de infraestructura esencial](curriculo/bloque-19/clase-25.md) *(nueva)*
+- [MET-19-26 — Inventario de activos comunitarios](curriculo/bloque-19/clase-26.md) *(nueva)*
+- [MET-19-27 — Indicadores sociales de vulnerabilidad](curriculo/bloque-19/clase-27.md) *(nueva)*
+- [MET-19-28 — Vulnerabilidad urbana al calor](curriculo/bloque-19/clase-28.md) *(nueva)*
+- [MET-19-29 — Planes de sombra y corredores verdes](curriculo/bloque-19/clase-29.md) *(nueva)*
+- [MET-19-30 — Análisis costo-beneficio de adaptación](curriculo/bloque-19/clase-30.md) *(nueva)*
+- [MET-19-31 — Análisis multicriterio territorial](curriculo/bloque-19/clase-31.md) *(nueva)*
+- [MET-19-32 — Incentivos de protección de viviendas](curriculo/bloque-19/clase-32.md) *(nueva)*
+- [MET-19-33 — Ordenamiento territorial preventivo](curriculo/bloque-19/clase-33.md) *(nueva)*
+- [MET-19-34 — Sistemas de drenaje natural](curriculo/bloque-19/clase-34.md) *(nueva)*
+- [MET-19-35 — Criterios de mantención preventiva de cauces](curriculo/bloque-19/clase-35.md) *(nueva)*
+- [MET-19-36 — Obras de contención y supervisión experta](curriculo/bloque-19/clase-36.md) *(nueva)*
+- [MET-19-37 — Seguros y financiamiento de recuperación](curriculo/bloque-19/clase-37.md) *(nueva)*
+- [MET-19-38 — Pérdidas y daños: registro responsable](curriculo/bloque-19/clase-38.md) *(nueva)*
+- [MET-19-39 — Protección de patrimonio cultural](curriculo/bloque-19/clase-39.md) *(nueva)*
+- [MET-19-40 — Plan de continuidad de agua potable rural](curriculo/bloque-19/clase-40.md) *(nueva)*
+- [MET-19-41 — Continuidad de cadenas de frío farmacéuticas](curriculo/bloque-19/clase-41.md) *(nueva)*
+- [MET-19-42 — Resiliencia de redes eléctricas](curriculo/bloque-19/clase-42.md) *(nueva)*
+- [MET-19-43 — Resiliencia de telecomunicaciones](curriculo/bloque-19/clase-43.md) *(nueva)*
+- [MET-19-44 — Planes de contingencia logística](curriculo/bloque-19/clase-44.md) *(nueva)*
+- [MET-19-45 — Reconstrucción con enfoque de riesgo](curriculo/bloque-19/clase-45.md) *(nueva)*
+- [MET-19-46 — Evaluación de impacto ambiental de adaptación](curriculo/bloque-19/clase-46.md) *(nueva)*
+- [MET-19-47 — Ciencia ciudadana y participación](curriculo/bloque-19/clase-47.md) *(nueva)*
+- [MET-19-48 — Justicia climática e inclusión](curriculo/bloque-19/clase-48.md) *(nueva)*
+- [MET-19-49 — Datos abiertos para resiliencia](curriculo/bloque-19/clase-49.md) *(nueva)*
+- [MET-19-50 — Indicadores de evaluación de política pública](curriculo/bloque-19/clase-50.md) *(nueva)*
+- [MET-19-51 — Auditoría de un plan municipal](curriculo/bloque-19/clase-51.md) *(nueva)*
+- [MET-19-52 — Aprendizajes posteriores a inundaciones](curriculo/bloque-19/clase-52.md) *(nueva)*
+- [MET-19-53 — Aprendizajes posteriores a incendios](curriculo/bloque-19/clase-53.md) *(nueva)*
+- [MET-19-54 — Estrategias comunitarias de autocuidado](curriculo/bloque-19/clase-54.md) *(nueva)*
+- [MET-19-55 — Proyecto de plan de adaptación barrial](curriculo/bloque-19/clase-55.md) *(nueva)*
+
+### Bloque 20 · Investigación y proyecto integrador profesional
+
+- [MET-20-01 — Formulación de una pregunta científica](curriculo/bloque-20/clase-01.md) *(original)*
+- [MET-20-02 — Revisión sistemática de fuentes](curriculo/bloque-20/clase-02.md) *(original)*
+- [MET-20-03 — Hipótesis falsables](curriculo/bloque-20/clase-03.md) *(original)*
+- [MET-20-04 — Diseño reproducible](curriculo/bloque-20/clase-04.md) *(original)*
+- [MET-20-05 — Ética de datos y privacidad](curriculo/bloque-20/clase-05.md) *(original)*
+- [MET-20-06 — Selección territorial de un caso](curriculo/bloque-20/clase-06.md) *(original)*
+- [MET-20-07 — Descarga y curaduría de datos](curriculo/bloque-20/clase-07.md) *(original)*
+- [MET-20-08 — Línea base de pronóstico](curriculo/bloque-20/clase-08.md) *(original)*
+- [MET-20-09 — Modelo estadístico](curriculo/bloque-20/clase-09.md) *(original)*
+- [MET-20-10 — Modelo IA opcional](curriculo/bloque-20/clase-10.md) *(original)*
+- [MET-20-11 — Evaluación fuera de muestra](curriculo/bloque-20/clase-11.md) *(original)*
+- [MET-20-12 — Evaluación de eventos raros](curriculo/bloque-20/clase-12.md) *(original)*
+- [MET-20-13 — Calibración de probabilidades](curriculo/bloque-20/clase-13.md) *(original)*
+- [MET-20-14 — Estimación de incertidumbre](curriculo/bloque-20/clase-14.md) *(original)*
+- [MET-20-15 — Interpretabilidad](curriculo/bloque-20/clase-15.md) *(original)*
+- [MET-20-16 — Mapa de riesgos y vulnerabilidad](curriculo/bloque-20/clase-16.md) *(original)*
+- [MET-20-17 — Guía de respuesta oficial por amenaza](curriculo/bloque-20/clase-17.md) *(original)*
+- [MET-20-18 — Prototipo informativo con trazabilidad](curriculo/bloque-20/clase-18.md) *(original)*
+- [MET-20-19 — Informe y defensa técnica](curriculo/bloque-20/clase-19.md) *(original)*
+- [MET-20-20 — Proyecto final: observatorio didáctico](curriculo/bloque-20/clase-20.md) *(original)*
+- [MET-20-21 — Planteamiento del problema y mapa causal](curriculo/bloque-20/clase-21.md) *(nueva)*
+- [MET-20-22 — Marco conceptual y revisión bibliográfica](curriculo/bloque-20/clase-22.md) *(nueva)*
+- [MET-20-23 — Registro previo de hipótesis](curriculo/bloque-20/clase-23.md) *(nueva)*
+- [MET-20-24 — Plan de análisis estadístico](curriculo/bloque-20/clase-24.md) *(nueva)*
+- [MET-20-25 — Registro de datos y diccionario de variables](curriculo/bloque-20/clase-25.md) *(nueva)*
+- [MET-20-26 — Selección de reanálisis y estaciones](curriculo/bloque-20/clase-26.md) *(nueva)*
+- [MET-20-27 — Ética de extracción de datos públicos](curriculo/bloque-20/clase-27.md) *(nueva)*
+- [MET-20-28 — Reproducibilidad del entorno con uv](curriculo/bloque-20/clase-28.md) *(nueva)*
+- [MET-20-29 — Estructura de repositorio de investigación](curriculo/bloque-20/clase-29.md) *(nueva)*
+- [MET-20-30 — Control de cambios y versionamiento](curriculo/bloque-20/clase-30.md) *(nueva)*
+- [MET-20-31 — Pruebas unitarias de ecuaciones](curriculo/bloque-20/clase-31.md) *(nueva)*
+- [MET-20-32 — Pruebas de integridad de fuentes](curriculo/bloque-20/clase-32.md) *(nueva)*
+- [MET-20-33 — Evaluación de incertidumbre observacional](curriculo/bloque-20/clase-33.md) *(nueva)*
+- [MET-20-34 — Propagación de error en modelos](curriculo/bloque-20/clase-34.md) *(nueva)*
+- [MET-20-35 — Comparación con modelo ingenuo](curriculo/bloque-20/clase-35.md) *(nueva)*
+- [MET-20-36 — Experimento fuera de muestra](curriculo/bloque-20/clase-36.md) *(nueva)*
+- [MET-20-37 — Validación por bloqueo temporal](curriculo/bloque-20/clase-37.md) *(nueva)*
+- [MET-20-38 — Validación por bloqueo espacial](curriculo/bloque-20/clase-38.md) *(nueva)*
+- [MET-20-39 — Prueba de robustez bajo eventos raros](curriculo/bloque-20/clase-39.md) *(nueva)*
+- [MET-20-40 — Gráficos científicos accesibles](curriculo/bloque-20/clase-40.md) *(nueva)*
+- [MET-20-41 — Comunicación visual con mapas](curriculo/bloque-20/clase-41.md) *(nueva)*
+- [MET-20-42 — Preparación de documentación metodológica](curriculo/bloque-20/clase-42.md) *(nueva)*
+- [MET-20-43 — Licencias abiertas y citación de datos](curriculo/bloque-20/clase-43.md) *(nueva)*
+- [MET-20-44 — Publicación de datos anonimizados](curriculo/bloque-20/clase-44.md) *(nueva)*
+- [MET-20-45 — Gestión de secretos y permisos](curriculo/bloque-20/clase-45.md) *(nueva)*
+- [MET-20-46 — Integración continua del laboratorio](curriculo/bloque-20/clase-46.md) *(nueva)*
+- [MET-20-47 — Reportes automáticos no operacionales](curriculo/bloque-20/clase-47.md) *(nueva)*
+- [MET-20-48 — Tablero para visualización de observaciones](curriculo/bloque-20/clase-48.md) *(nueva)*
+- [MET-20-49 — Tablero para pronóstico didáctico](curriculo/bloque-20/clase-49.md) *(nueva)*
+- [MET-20-50 — Etiquetas de simulación visibles](curriculo/bloque-20/clase-50.md) *(nueva)*
+- [MET-20-51 — Diseño responsable de interfaces de riesgo](curriculo/bloque-20/clase-51.md) *(nueva)*
+- [MET-20-52 — Política de no emisión de alertas](curriculo/bloque-20/clase-52.md) *(nueva)*
+- [MET-20-53 — Registro de fuentes y timestamps](curriculo/bloque-20/clase-53.md) *(nueva)*
+- [MET-20-54 — Plan de contingencia de plataforma](curriculo/bloque-20/clase-54.md) *(nueva)*
+- [MET-20-55 — Proyecto observatorio para el norte de Chile](curriculo/bloque-20/clase-55.md) *(nueva)*
+- [MET-20-56 — Proyecto observatorio para Chile central](curriculo/bloque-20/clase-56.md) *(nueva)*
+- [MET-20-57 — Proyecto observatorio para la Patagonia](curriculo/bloque-20/clase-57.md) *(nueva)*
+- [MET-20-58 — Proyecto comparativo costa-interior](curriculo/bloque-20/clase-58.md) *(nueva)*
+- [MET-20-59 — Proyecto de agrometeorología aplicada](curriculo/bloque-20/clase-59.md) *(nueva)*
+- [MET-20-60 — Proyecto de energía eólica y solar](curriculo/bloque-20/clase-60.md) *(nueva)*
+- [MET-20-61 — Proyecto de pronóstico de lluvia extrema](curriculo/bloque-20/clase-61.md) *(nueva)*
+- [MET-20-62 — Proyecto de comunicación de riesgo accesible](curriculo/bloque-20/clase-62.md) *(nueva)*
+- [MET-20-63 — Defensa oral con preguntas críticas](curriculo/bloque-20/clase-63.md) *(nueva)*
+- [MET-20-64 — Auditoría externa y plan de mejora](curriculo/bloque-20/clase-64.md) *(nueva)*
