@@ -128,7 +128,7 @@ def portada(d):
         acc += ww
     body.append(f"<rect x='40' y='292' width='880' height='16' rx='3' fill='none' stroke='{BG}' stroke-width='0'/>")
     etiquetas = [(nv, c) for nv, c in NIVELES.items()]
-    anchos = [16 + len(e) * 7.0 + 24 for e, _ in etiquetas]
+    anchos = [round(16 + len(e) * 7.0 + 24) for e, _ in etiquetas]  # enteros: sum() de floats varía entre versiones
     lx = 480 - sum(anchos) / 2
     for (e, color), aw in zip(etiquetas, anchos):
         body.append(f"<rect x='{lx:.1f}' y='327' width='11' height='11' rx='2' fill='{color}'/>")
@@ -334,8 +334,8 @@ def arquitectura(d):
     y = 344
     pasos = [("catalogo.json", "#38bdf8"), ("validar_curriculo.py", "#34d399"), ("unittest", "#a78bfa"),
              ("validar_documentacion.py", "#fbbf24"), ("CI verde en main", "#34d399")]
-    anchos = [len(p) * 7.4 + 26 for p, _ in pasos]
-    gap = (880 - sum(anchos)) / (len(pasos) - 1)
+    anchos = [round(len(p) * 7.4 + 26) for p, _ in pasos]
+    gap = (880 - sum(anchos)) // (len(pasos) - 1)
     x = 40
     for i, (p, c) in enumerate(pasos):
         ww = anchos[i]
