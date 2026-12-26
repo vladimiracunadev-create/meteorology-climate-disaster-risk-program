@@ -24,7 +24,7 @@ Por [Empieza aquí](EMPIEZA-AQUI.md): seguridad, bloques 01–05 y luego una rut
 
 ### ¿Cada clase es un capítulo completo?
 
-No. Es una guía estructurada con pregunta, objetivos, desarrollo, laboratorio, evaluación, conducta responsable y fuentes. La profundidad se construye con lecturas, datos y práctica.
+Todavía no. Hoy cada clase es una ficha de plan con sus contenidos, prerrequisitos y enlaces a las guías de la edición anterior; solo la [clase modelo](../curriculo/bloque-03/clase-039.md) está desarrollada según el [estándar de clase](ESTANDAR_DE_CLASE.md). Las demás se redactarán por bloques cuando se apruebe el plan.
 
 ### ¿Necesito programar?
 

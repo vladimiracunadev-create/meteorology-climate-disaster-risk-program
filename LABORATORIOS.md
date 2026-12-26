@@ -4,7 +4,7 @@
 
 El programa tiene tres niveles de práctica:
 
-1. **Práctica de cada clase:** todas las clases incluyen una actividad segura con pasos, producto verificable y consigna de seguridad.
+1. **Práctica de cada clase:** el [estándar de clase](docs/ESTANDAR_DE_CLASE.md) exige una actividad segura con pasos, producto verificable y consigna de seguridad; la tienen las clases ya desarrolladas.
 2. **Laboratorios avanzados:** fichas de diseño de prácticas integradoras por bloque (tabla siguiente).
 3. **Laboratorios reproducibles con código:** cinco prácticas con datos sintéticos y scripts en Python estándar.
 

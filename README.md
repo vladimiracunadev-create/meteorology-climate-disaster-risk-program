@@ -144,7 +144,7 @@ Ver [validación](docs/VALIDACION.md).
 | 🧪 Datos rotulados | Todo dato es histórico con licencia o **sintético** y declarado como tal |
 | 🔎 Fuentes verificables | Las clases solo citan la [bibliografía](fuentes/BIBLIOGRAFIA.md) del programa; sin fuente, pendiente |
 | 🛡️ Seguridad primero | Ninguna práctica exige exponerse a tormentas, crecidas, incendios ni costa en marejada |
-| 📊 Cifras desde el catálogo | README, figuras y About se generan desde los datos, nunca a mano |
+| 📊 Cifras desde el catálogo | README y figuras se generan desde los datos; el About de GitHub copia esas mismas cifras |
 
 ## 🌐 Familia de programas
 

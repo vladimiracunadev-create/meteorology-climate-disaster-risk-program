@@ -38,14 +38,23 @@
 
 ## 4. Cómo trabajar una clase
 
+Hoy cada clase es una **ficha de plan** (contenidos, prerrequisitos y guías de la edición anterior); una sola está desarrollada como [clase modelo](../curriculo/bloque-03/clase-039.md). Ver el [estándar de clase](ESTANDAR_DE_CLASE.md).
+
+**Con una ficha de plan:**
+
+1. Lee los contenidos y escribe lo que crees saber de cada uno.
+2. Estudia las guías de la edición anterior enlazadas y la [bibliografía](../fuentes/BIBLIOGRAFIA.md) del bloque.
+3. Redacta en tu portafolio una explicación propia de cada contenido, con un ejemplo y sus límites.
+4. Autoevalúate con la [rúbrica](../evaluaciones/RUBRICA.md): apruebas con 70/100 y ninguna falla crítica.
+
+**Con una clase desarrollada:**
+
 ![Componentes de cada clase](../assets/ciclo-clase.svg)
 
 1. Lee la pregunta guía y escribe lo que crees saber.
 2. Estudia conceptos, desarrollo y formulación; reproduce el ejemplo resuelto sin mirar.
 3. Haz la práctica y guarda su producto en tu portafolio.
-4. Resuelve los tres ejercicios **antes** de abrir las soluciones.
-5. Responde las preguntas de recuperación al día siguiente.
-6. Autoevalúate con la [rúbrica](../evaluaciones/RUBRICA.md): apruebas con 70/100 y ninguna falla crítica.
+4. Resuelve los ejercicios **antes** de abrir las soluciones y responde la recuperación al día siguiente.
 
 ## 5. Siguiente paso
 
