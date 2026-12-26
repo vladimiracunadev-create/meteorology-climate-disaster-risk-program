@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[advección](../../docs/glosarios/letra-a.md#advección) · [derivada](../../docs/glosarios/letra-d.md#derivada) · [derivada material](../../docs/glosarios/letra-d.md#derivada-material) · [gradiente](../../docs/glosarios/letra-g.md#gradiente)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

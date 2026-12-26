@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 1 · Describir y preparar datos meteorológicos | inicial | 75 min | [MET-13-004](clase-004.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 1 · Describir y preparar datos meteorológicos | inicial | 75 min | [MET-13-007](clase-007.md), [MET-05-029](../bloque-05/clase-029.md), [MET-05-038](../bloque-05/clase-038.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

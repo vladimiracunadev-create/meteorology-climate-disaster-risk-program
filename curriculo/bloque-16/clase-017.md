@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 2 · Métodos numéricos, mallas y coordenadas | intermedio | 75 min | [MET-16-014](clase-014.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 2 · Métodos numéricos, mallas y coordenadas | intermedio | 75 min | [MET-16-016](clase-016.md), [MET-09-039](../bloque-09/clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Métodos numéricos, mallas y coordenadas:** Convierte las ecuaciones continuas en operaciones discretas y muestra cómo cada decisión numérica introduce errores propios.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[malla](../../docs/glosarios/letra-m.md#malla)
 
 ## 📂 Material de la edición anterior
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 5 · Postproceso y reducción de escala | avanzado | 75 min | [MET-17-039](clase-039.md) | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 5 · Postproceso y reducción de escala | avanzado | 75 min | [MET-17-036](clase-036.md), [MET-13-007](../bloque-13/clase-007.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Postproceso y reducción de escala:** Usa los errores diagnosticados para corregir la salida de los modelos sin destruir su información física ni su honestidad probabilística.
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
+
+## 📖 Términos del glosario
+
+[cuantil](../../docs/glosarios/letra-c.md#cuantil) · [función de pérdida](../../docs/glosarios/letra-f.md#función-de-pérdida)
 
 ---
 

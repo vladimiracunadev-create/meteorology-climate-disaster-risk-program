@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
 
+## 📖 Términos del glosario
+
+[confluencia](../../docs/glosarios/letra-c.md#confluencia) · [difluencia](../../docs/glosarios/letra-d.md#difluencia) · [onda corta](../../docs/glosarios/letra-o.md#onda-corta)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

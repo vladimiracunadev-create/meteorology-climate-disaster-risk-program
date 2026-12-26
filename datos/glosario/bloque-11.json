@@ -1,0 +1,454 @@
+[
+ {
+  "termino": "observación in situ",
+  "simple": "Medición hecha con un instrumento colocado justo en el lugar que se quiere conocer.",
+  "tecnica": "Medición en la que el sensor está en contacto con el medio o dentro del volumen observado, como un termómetro, un pluviómetro o una radiosonda.",
+  "ingles": "in situ observation",
+  "confundir": "No es teledetección: el sensor está en el mismo lugar que la variable medida.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   12
+  ]
+ },
+ {
+  "termino": "exactitud de medida",
+  "simple": "Qué tan cerca queda una medición del valor verdadero.",
+  "tecnica": "Proximidad entre un valor medido y un valor verdadero del mensurando; es un concepto cualitativo que no se expresa con una cifra, según el Vocabulario Internacional de Metrología.",
+  "ingles": "measurement accuracy",
+  "confundir": "No es precisión: unas medidas pueden concordar entre sí y estar todas desviadas.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "precisión de medida",
+  "simple": "Qué tan parecidas salen las mediciones cuando se repiten en las mismas condiciones.",
+  "tecnica": "Proximidad entre indicaciones obtenidas en mediciones repetidas del mismo objeto bajo condiciones especificadas; se cuantifica con desviaciones estándar o varianzas.",
+  "ingles": "measurement precision",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11
+  ]
+ },
+ {
+  "termino": "resolución de un instrumento",
+  "simple": "El cambio más pequeño que un instrumento es capaz de notar y mostrar.",
+  "tecnica": "Mínima variación de la magnitud medida que produce una variación perceptible en la indicación del instrumento; no garantiza exactitud.",
+  "ingles": "instrument resolution",
+  "confundir": "No es exactitud: un sensor puede mostrar décimas y estar desviado varios grados.",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "repetibilidad",
+  "simple": "Acuerdo entre mediciones repetidas por la misma persona, equipo y lugar en poco tiempo.",
+  "tecnica": "Precisión de medida bajo un conjunto de condiciones que incluye el mismo procedimiento, operador, sistema y lugar, con mediciones repetidas en un período corto.",
+  "ingles": "repeatability",
+  "confundir": "No es reproducibilidad, que cambia de operador, equipo o lugar entre las mediciones.",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "reproducibilidad de medida",
+  "simple": "Acuerdo entre mediciones de lo mismo hechas por distintas personas, equipos o lugares.",
+  "tecnica": "Precisión de medida bajo condiciones que incluyen distintos lugares, operadores o sistemas de medida sobre el mismo objeto u objetos similares.",
+  "ingles": "measurement reproducibility",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "emplazamiento",
+  "simple": "El lugar y el entorno donde se instala un instrumento, que influyen mucho en lo que mide.",
+  "tecnica": "Ubicación de un sensor y características de su entorno próximo, evaluadas respecto de obstáculos, superficie, fuentes de calor y sombras según la Guía OMM-N.° 8.",
+  "ingles": "siting",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "clase de emplazamiento",
+  "simple": "Nota de 1 a 5 que indica cuánto puede el entorno alterar la medición.",
+  "tecnica": "Clasificación de la Guía OMM-N.° 8 que asigna, por variable, clases de 1 (sitio de referencia) a 5 según las distancias a obstáculos, fuentes de calor y superficies no representativas.",
+  "ingles": "siting classification",
+  "confundir": "No califica al instrumento sino a su entorno; un buen sensor puede estar en clase 5.",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "representatividad",
+  "simple": "Hasta qué distancia y para qué usos lo medido en un punto vale también alrededor.",
+  "tecnica": "Grado en que una observación describe la variable en la escala espacial y temporal requerida por su aplicación, dependiente del emplazamiento, el terreno y la resolución.",
+  "ingles": "representativeness",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13,
+   17
+  ]
+ },
+ {
+  "termino": "trazabilidad metrológica",
+  "simple": "Cadena documentada de comparaciones que une un instrumento con un patrón reconocido.",
+  "tecnica": "Propiedad de un resultado de medida que puede relacionarse con una referencia mediante una cadena ininterrumpida y documentada de calibraciones, cada una con su incertidumbre.",
+  "ingles": "metrological traceability",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "calibración",
+  "simple": "Comparar un instrumento con uno de referencia para saber cuánto se desvía.",
+  "tecnica": "Operación que establece la relación entre los valores dados por patrones, con sus incertidumbres, y las indicaciones del instrumento, para obtener resultados de medida corregidos.",
+  "ingles": "calibration",
+  "confundir": "No es ajuste: calibrar documenta la desviación; ajustar modifica el instrumento.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   12,
+   27
+  ]
+ },
+ {
+  "termino": "factor de cobertura",
+  "simple": "Número por el que se multiplica la incertidumbre para obtener un intervalo más amplio y confiable.",
+  "tecnica": "Factor numérico que multiplica la incertidumbre típica combinada para obtener la incertidumbre expandida; con distribución normal, k = 2 corresponde aproximadamente a 95 % de cobertura.",
+  "ingles": "coverage factor",
+  "simbolo": "k",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "constante de tiempo",
+  "simple": "Tiempo que tarda un sensor en reaccionar a buena parte de un cambio brusco.",
+  "tecnica": "Tiempo que requiere un sensor de primer orden para alcanzar el 63,2 % de la variación ante un cambio escalón de la magnitud medida.",
+  "ingles": "time constant",
+  "simbolo": "τ",
+  "unidad": "s",
+  "confundir": "No es el intervalo de muestreo, que lo fija el sistema de adquisición y no el sensor.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11
+  ]
+ },
+ {
+  "termino": "aliasing",
+  "simple": "Engaño que aparece al medir demasiado espaciado: una oscilación rápida parece otra lenta.",
+  "tecnica": "Distorsión por la cual componentes de frecuencia superior a la mitad de la frecuencia de muestreo se confunden con frecuencias menores en la serie discreta.",
+  "ingles": "aliasing",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "abrigo meteorológico",
+  "simple": "Caja ventilada, blanca y con rejillas que protege los termómetros del sol y de la lluvia.",
+  "tecnica": "Protector con ventilación natural o forzada que reduce el error por radiación y precipitación en sensores de temperatura y humedad; la caseta Stevenson es un ejemplo.",
+  "ingles": "meteorological screen",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "termistor",
+  "simple": "Pequeño componente cuya resistencia eléctrica cambia mucho con la temperatura, usado como termómetro.",
+  "tecnica": "Sensor semiconductor cuya resistencia varía de forma no lineal con la temperatura, generalmente disminuyendo al calentarse en los de tipo NTC; se linealiza con la ecuación de Steinhart-Hart.",
+  "ingles": "thermistor",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "higrómetro",
+  "simple": "Instrumento que mide cuánta humedad tiene el aire.",
+  "tecnica": "Instrumento que determina una variable de humedad atmosférica mediante principios como la variación de capacitancia, la condensación sobre un espejo enfriado o la psicrometría.",
+  "ingles": "hygrometer",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   11
+  ]
+ },
+ {
+  "termino": "anemómetro ultrasónico",
+  "simple": "Medidor de viento sin piezas móviles que usa el tiempo que tarda el sonido en viajar.",
+  "tecnica": "Instrumento que obtiene las componentes del viento y la temperatura sónica a partir de la diferencia de tiempos de tránsito de pulsos ultrasónicos entre transductores.",
+  "ingles": "ultrasonic anemometer",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   11
+  ]
+ },
+ {
+  "termino": "pluviómetro de balancín",
+  "simple": "Medidor de lluvia con dos pequeñas cubetas que se vuelcan al llenarse y cuentan cada vuelco.",
+  "tecnica": "Pluviómetro registrador que emite un pulso por cada volumen fijo de agua recogida; tiende a subestimar intensidades altas por el agua perdida durante el vuelco.",
+  "ingles": "tipping bucket rain gauge",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   11
+  ]
+ },
+ {
+  "termino": "déficit de captura",
+  "simple": "Lluvia o nieve que se pierde y no entra al pluviómetro, sobre todo por el viento.",
+  "tecnica": "Diferencia negativa entre la precipitación recogida y la real, debida principalmente a la deformación del flujo sobre la boca del instrumento, mayor en precipitación sólida.",
+  "ingles": "undercatch",
+  "confundir": "No es la evaporación del agua ya recogida, otra pérdida distinta del mismo instrumento.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   11
+  ]
+ },
+ {
+  "termino": "pirheliómetro",
+  "simple": "Instrumento que apunta al Sol y mide solo la energía que llega directamente desde él.",
+  "tecnica": "Radiómetro de campo de visión estrecho, montado en un seguidor solar, que mide la irradiancia directa normal.",
+  "ingles": "pyrheliometer",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   11
+  ]
+ },
+ {
+  "termino": "deriva instrumental",
+  "simple": "Cambio lento de un instrumento que hace que sus lecturas se vayan desviando con el tiempo.",
+  "tecnica": "Variación continua o incremental de la indicación de un sistema de medida a lo largo del tiempo, debida a cambios en sus propiedades metrológicas y no en la magnitud medida.",
+  "ingles": "instrumental drift",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "observación paralela",
+  "simple": "Medir un tiempo con el equipo antiguo y el nuevo a la vez para poder compararlos.",
+  "tecnica": "Período de registro simultáneo con dos instrumentos o emplazamientos, destinado a cuantificar las diferencias sistemáticas y preservar la homogeneidad de la serie climática.",
+  "ingles": "parallel measurements",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "radiosonda",
+  "simple": "Aparato ligero que sube colgado de un globo y va transmitiendo cómo está el aire.",
+  "tecnica": "Sonda transportada por globo que mide presión, temperatura y humedad durante el ascenso y las transmite por radio; con posicionamiento satelital permite derivar el viento.",
+  "ingles": "radiosonde",
+  "confundir": "No es el radiosondeo, que es la observación o el perfil obtenido con ella.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   6,
+   11,
+   14
+  ]
+ },
+ {
+  "termino": "ceilómetro",
+  "simple": "Instrumento que lanza un rayo de luz hacia arriba para saber a qué altura está la nube.",
+  "tecnica": "Instrumento, normalmente de tipo lidar, que determina la altura de la base de las nubes a partir del tiempo de retorno de pulsos láser retrodispersados.",
+  "ingles": "ceilometer",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   12
+  ]
+ },
+ {
+  "termino": "lidar",
+  "simple": "Equipo parecido a un radar que usa luz láser para ver partículas y nubes.",
+  "tecnica": "Sistema activo que emite pulsos láser y analiza la radiación retrodispersada en función del tiempo para obtener perfiles de aerosoles, nubes, viento o gases.",
+  "ingles": "lidar",
+  "confundir": "No es radar: trabaja con longitudes de onda ópticas y es atenuado por nubes densas.",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   11,
+   12
+  ]
+ },
+ {
+  "termino": "perfilador de viento",
+  "simple": "Radar que mira hacia arriba y mide el viento a distintas alturas sin lanzar globos.",
+  "tecnica": "Radar Doppler de vista vertical, en bandas VHF o UHF, que deriva perfiles de viento a partir de la retrodispersión por irregularidades turbulentas del índice de refracción.",
+  "ingles": "wind profiler",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "AMDAR",
+  "simple": "Sistema por el que aviones comerciales envían mediciones del tiempo mientras vuelan.",
+  "tecnica": "Programa de la OMM que recopila y transmite automáticamente observaciones meteorológicas de aeronaves, incluidos temperatura y viento en ruta y en ascenso y descenso.",
+  "ingles": "Aircraft Meteorological Data Relay",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "estación meteorológica automática",
+  "simple": "Estación que mide y transmite datos sola, sin que una persona los anote.",
+  "tecnica": "Estación meteorológica en la que las observaciones se efectúan, procesan y transmiten automáticamente mediante sensores, un sistema de adquisición y un enlace de comunicaciones.",
+  "ingles": "automatic weather station",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "datalogger",
+  "simple": "Pequeño computador que lee los sensores, guarda los datos y los envía.",
+  "tecnica": "Unidad electrónica de adquisición que muestrea señales de sensores, aplica conversiones y promedios, asigna marcas de tiempo y almacena o transmite los registros.",
+  "ingles": "data logger",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "telemetría",
+  "simple": "Envío a distancia de las mediciones de un instrumento.",
+  "tecnica": "Transmisión automática de datos medidos en un sitio remoto hacia un centro de recepción, mediante radio, red celular, satélite u otro enlace.",
+  "ingles": "telemetry",
+  "confundir": "No es teledetección: transmite datos de un sensor, no observa a distancia.",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "LoRaWAN",
+  "simple": "Forma de comunicar sensores a kilómetros gastando muy poca batería, con mensajes pequeños.",
+  "tecnica": "Protocolo de red de área amplia y bajo consumo sobre modulación LoRa, con dispositivos, pasarelas y servidor de red, en bandas de uso libre reguladas por cada país.",
+  "ingles": "LoRaWAN",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "MQTT",
+  "simple": "Sistema liviano de mensajes en que los sensores publican y los interesados se suscriben.",
+  "tecnica": "Protocolo de mensajería de publicación y suscripción sobre TCP/IP, mediado por un intermediario, con tres niveles de calidad de servicio; estandarizado por OASIS e ISO/IEC.",
+  "ingles": "MQTT",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "control de calidad automático",
+  "simple": "Revisiones que un programa hace a los datos para marcar los que parecen erróneos.",
+  "tecnica": "Conjunto de pruebas algorítmicas de rango, variación temporal, persistencia y coherencia interna o espacial que asignan banderas a las observaciones sin eliminar el dato original.",
+  "ingles": "automatic quality control",
+  "confundir": "No corrige ni borra datos: los marca para que puedan revisarse.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "METAR",
+  "simple": "Mensaje codificado y breve que describe el tiempo en un aeropuerto a una hora dada.",
+  "tecnica": "Informe meteorológico ordinario de aeródromo en clave, emitido a intervalos regulares, con viento, visibilidad, tiempo presente, nubes, temperatura, punto de rocío y presión QNH.",
+  "ingles": "METAR",
+  "confundir": "No es un pronóstico como el TAF: informa lo observado.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   11,
+   14
+  ]
+ },
+ {
+  "termino": "SYNOP",
+  "simple": "Clave numérica con que las estaciones terrestres informan sus observaciones a todo el mundo.",
+  "tecnica": "Clave de la OMM, FM 12, para transmitir observaciones de superficie de estaciones terrestres en horas sinópticas, mediante grupos numéricos de posición fija.",
+  "ingles": "SYNOP",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   11,
+   14
+  ]
+ },
+ {
+  "termino": "metadatos de estación",
+  "simple": "Información sobre la estación: dónde está, qué instrumentos tiene y qué ha cambiado.",
+  "tecnica": "Datos que describen el contexto de las observaciones, como posición, altitud, instrumentos, emplazamiento, procedimientos e historial, necesarios para interpretarlas; la OMM los normaliza en WMDS.",
+  "ingles": "station metadata",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "WIGOS",
+  "simple": "Marco mundial que coordina los distintos sistemas de observación del tiempo y el clima.",
+  "tecnica": "Sistema Mundial Integrado de Observación de la OMM, que integra las redes de observación bajo normas comunes de calidad, metadatos e identificación de estaciones.",
+  "ingles": "WMO Integrated Global Observing System",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ },
+ {
+  "termino": "mantenimiento preventivo",
+  "simple": "Revisión y limpieza programadas para que los equipos no fallen.",
+  "tecnica": "Actividades planificadas según calendario o uso, como limpieza, inspección, sustitución de consumibles y verificación, destinadas a reducir fallas y deriva.",
+  "ingles": "preventive maintenance",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   27
+  ]
+ },
+ {
+  "termino": "visibilidad meteorológica",
+  "simple": "Hasta qué distancia se pueden ver y reconocer objetos en el aire.",
+  "tecnica": "Distancia máxima a la que puede verse e identificarse un objeto de dimensiones apropiadas sobre el horizonte; los instrumentos estiman el alcance óptico meteorológico a partir de la extinción.",
+  "ingles": "visibility",
+  "unidad": "m",
+  "confundir": "No es el alcance visual en pista, que se calcula para operaciones aeronáuticas.",
+  "falso_amigo": false,
+  "bloques": [
+   11
+  ]
+ }
+]

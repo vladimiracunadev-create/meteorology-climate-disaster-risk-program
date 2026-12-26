@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 3 · Condiciones iniciales y asimilación de datos | avanzado | 75 min | [MET-16-027](clase-027.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 3 · Condiciones iniciales y asimilación de datos | avanzado | 75 min | [MET-16-024](clase-024.md), [MET-12-040](../bloque-12/clase-040.md), [MET-12-038](../bloque-12/clase-038.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Condiciones iniciales y asimilación de datos:** Un buen modelo exige un buen estado inicial, construido combinando observaciones y pronóstico previo según sus errores respectivos.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[velocidad radial](../../docs/glosarios/letra-v.md#velocidad-radial)
 
 ## 📂 Material de la edición anterior
 

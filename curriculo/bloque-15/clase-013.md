@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
 
+## 📖 Términos del glosario
+
+[Corriente Circumpolar Antártica](../../docs/glosarios/letra-c.md#corriente-circumpolar-antártica) · [glaciar](../../docs/glosarios/letra-g.md#glaciar)
+
 ---
 
 <sub>[← MET-15-012](clase-012.md) · [Bloque 15: Océano, criosfera y climas de Chile](README.md) · [Índice](../INDICE.md) · [MET-15-014 →](clase-014.md)</sub>

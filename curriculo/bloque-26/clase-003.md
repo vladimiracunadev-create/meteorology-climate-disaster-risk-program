@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
 
+## 📖 Términos del glosario
+
+[ciencia ciudadana](../../docs/glosarios/letra-c.md#ciencia-ciudadana)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

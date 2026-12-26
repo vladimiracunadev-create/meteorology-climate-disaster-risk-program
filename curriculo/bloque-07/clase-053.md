@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 6 · Organización de la precipitación y relieve | avanzado | 60 min | [MET-07-052](clase-052.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 6 · Organización de la precipitación y relieve | avanzado | 60 min | [MET-07-052](clase-052.md), [MET-03-045](../bloque-03/clase-045.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Organización de la precipitación y relieve:** Analiza cómo se estructura espacialmente la lluvia y cómo los Andes la intensifican o bloquean.
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
+
+## 📖 Términos del glosario
+
+[siembra de nubes](../../docs/glosarios/letra-s.md#siembra-de-nubes)
 
 ## 📂 Material de la edición anterior
 

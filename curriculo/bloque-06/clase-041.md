@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 5 · Aerosoles, material particulado y deposición | intermedio | 60 min | [MET-06-040](clase-040.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 5 · Aerosoles, material particulado y deposición | intermedio | 60 min | [MET-06-039](clase-039.md), [MET-06-036](clase-036.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Aerosoles, material particulado y deposición:** Caracteriza las partículas por origen y tamaño y cómo se remueven, con sus consecuencias sanitarias en ciudades chilenas.
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
+
+## 📖 Términos del glosario
+
+[material particulado](../../docs/glosarios/letra-m.md#material-particulado) · [MP2,5](../../docs/glosarios/letra-m.md#mp25)
 
 ## 📂 Material de la edición anterior
 

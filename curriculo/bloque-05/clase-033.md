@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos.
 
+## 📖 Términos del glosario
+
+[convenciones CF](../../docs/glosarios/letra-c.md#convenciones-cf)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 4 · Tornados, trombas y ciclones | avanzado | 60 min | [MET-21-037](clase-037.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 4 · Tornados, trombas y ciclones | avanzado | 60 min | [MET-21-005](clase-005.md), [MET-21-037](clase-037.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

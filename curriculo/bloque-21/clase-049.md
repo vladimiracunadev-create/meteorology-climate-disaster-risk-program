@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
 
+## 📖 Términos del glosario
+
+[terremoto blanco](../../docs/glosarios/letra-t.md#terremoto-blanco)
+
 ---
 
 <sub>[← MET-21-048](clase-048.md) · [Bloque 21: Fenómenos extremos y tiempo severo](README.md) · [Índice](../INDICE.md) · [MET-21-050 →](clase-050.md)</sub>

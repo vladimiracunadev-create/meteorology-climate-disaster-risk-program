@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
 
+## 📖 Términos del glosario
+
+[inestabilidad baroclínica](../../docs/glosarios/letra-i.md#inestabilidad-baroclínica)
+
 ---
 
 <sub>[← MET-08-061](clase-061.md) · [Bloque 08: Dinámica atmosférica](README.md) · [Índice](../INDICE.md) · [MET-08-063 →](clase-063.md)</sub>

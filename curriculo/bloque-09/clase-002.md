@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[capa residual](../../docs/glosarios/letra-c.md#capa-residual)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

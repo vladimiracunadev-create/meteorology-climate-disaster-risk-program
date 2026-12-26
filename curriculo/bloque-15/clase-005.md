@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
 
+## 📖 Términos del glosario
+
+[corriente de Humboldt](../../docs/glosarios/letra-c.md#corriente-de-humboldt)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

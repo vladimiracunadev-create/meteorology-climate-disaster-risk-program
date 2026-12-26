@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
 
+## 📖 Términos del glosario
+
+[falla de causa común](../../docs/glosarios/letra-f.md#falla-de-causa-común)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[piranómetro](../../docs/glosarios/letra-p.md#piranómetro) · [pirheliómetro](../../docs/glosarios/letra-p.md#pirheliómetro)
+
 ---
 
 <sub>[← MET-04-048](clase-048.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-050 →](clase-050.md)</sub>

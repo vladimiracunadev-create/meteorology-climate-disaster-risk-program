@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
 
+## 📖 Términos del glosario
+
+[análisis multicriterio](../../docs/glosarios/letra-a.md#análisis-multicriterio)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

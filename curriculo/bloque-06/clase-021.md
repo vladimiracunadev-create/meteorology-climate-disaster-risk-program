@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[ciclo de Chapman](../../docs/glosarios/letra-c.md#ciclo-de-chapman) · [estratosfera](../../docs/glosarios/letra-e.md#estratosfera) · [fotólisis](../../docs/glosarios/letra-f.md#fotólisis)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

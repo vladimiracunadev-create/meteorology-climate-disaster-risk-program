@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 7 · Inestabilidades y desarrollo de sistemas | avanzado | 60 min | [MET-08-064](clase-064.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 7 · Inestabilidades y desarrollo de sistemas | avanzado | 60 min | [MET-08-033](clase-033.md), [MET-03-047](../bloque-03/clase-047.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

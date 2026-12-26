@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 3 · Rayos, granizo y vientos violentos | intermedio | 120 min | [MET-21-022](clase-022.md), [MET-21-026](clase-026.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 3 · Rayos, granizo y vientos violentos | intermedio | 120 min | [MET-21-010](clase-010.md), [MET-21-022](clase-022.md), [MET-21-026](clase-026.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

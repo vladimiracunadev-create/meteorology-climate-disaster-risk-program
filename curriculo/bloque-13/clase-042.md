@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 4 · Climatologías, cambios y homogeneidad | avanzado | 90 min | [MET-13-039](clase-039.md), [MET-13-040](clase-040.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 4 · Climatologías, cambios y homogeneidad | avanzado | 90 min | [MET-13-038](clase-038.md), [MET-13-039](clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

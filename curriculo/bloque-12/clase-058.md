@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | intermedio | 75 min | [MET-12-054](clase-054.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | intermedio | 75 min | [MET-12-033](clase-033.md), [MET-12-017](clase-017.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Integración multisensor y nowcasting:** Combina satélite, radar, rayos y estaciones para seguir sistemas a muy corto plazo, haciendo explícitas latencias y falsos positivos.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[tasa base](../../docs/glosarios/letra-t.md#tasa-base) · [teledetección](../../docs/glosarios/letra-t.md#teledetección)
 
 ## 📂 Material de la edición anterior
 

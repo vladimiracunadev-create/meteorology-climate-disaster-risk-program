@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 2 · Estructura vertical y sondeos | inicial | 120 min | [MET-06-012](clase-012.md), [MET-06-016](clase-016.md), [MET-06-019](clase-019.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 2 · Estructura vertical y sondeos | inicial | 120 min | [MET-06-016](clase-016.md), [MET-06-017](clase-017.md), [MET-06-011](clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

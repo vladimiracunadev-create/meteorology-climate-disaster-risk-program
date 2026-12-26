@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | intermedio | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | intermedio | 60 min | [MET-16-014](clase-014.md), [MET-16-019](clase-019.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Predictibilidad, ensambles y modelos operativos:** Explica por qué el pronóstico tiene un horizonte, cómo se cuantifica su dispersión y qué sistemas reales se utilizan.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[resolución efectiva](../../docs/glosarios/letra-r.md#resolución-efectiva)
 
 ## 📂 Material de la edición anterior
 

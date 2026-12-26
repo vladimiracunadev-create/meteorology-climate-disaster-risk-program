@@ -1,0 +1,469 @@
+[
+ {
+  "termino": "carta sinóptica",
+  "simple": "Mapa que muestra el estado del tiempo sobre una región grande a una hora determinada.",
+  "tecnica": "Mapa en el que se representan y analizan observaciones o campos simultáneos, de superficie o de un nivel de presión, para describir la situación meteorológica.",
+  "ingles": "synoptic chart",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "modelo de estación",
+  "simple": "Dibujo compacto en el mapa que resume lo que mide una estación.",
+  "tecnica": "Disposición convencional de números y símbolos alrededor del punto de una estación que representa viento, temperatura, rocío, presión, nubosidad y tiempo presente.",
+  "ingles": "station model",
+  "confundir": "No es un modelo numérico: es una convención gráfica para anotar observaciones.",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "isobara",
+  "simple": "Línea del mapa que une lugares con la misma presión.",
+  "tecnica": "Isolínea de presión constante sobre una superficie dada, habitualmente trazada con presión reducida al nivel medio del mar a intervalos regulares.",
+  "ingles": "isobar",
+  "confundir": "No es una isohipsa, que une puntos de igual altura geopotencial en un nivel.",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "vaguada",
+  "simple": "Zona alargada de baja presión, como un valle en el mapa de presiones.",
+  "tecnica": "Extensión de una región de baja presión o de baja altura geopotencial, sin circulación cerrada, asociada a menudo con ascenso corriente abajo de su eje en altura.",
+  "ingles": "trough",
+  "confundir": "No es una baja cerrada: las isolíneas se curvan sin rodear completamente un centro.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "dorsal",
+  "simple": "Zona alargada de alta presión, como una loma en el mapa.",
+  "tecnica": "Extensión de una región de alta presión o geopotencial sin circulación cerrada, generalmente asociada a subsidencia y tiempo estable.",
+  "ingles": "ridge",
+  "confundir": "No es un anticiclón cerrado, aunque suele prolongarse desde uno.",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "masa de aire",
+  "simple": "Gran volumen de aire con temperatura y humedad parecidas en toda su extensión.",
+  "tecnica": "Cuerpo extenso de aire cuyas propiedades horizontales, sobre todo temperatura y humedad, son relativamente uniformes, adquiridas en su región de origen y modificadas al desplazarse.",
+  "ingles": "air mass",
+  "confundir": "No es un frente, que es la zona de transición entre dos masas.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7,
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "frente frío",
+  "simple": "Límite donde aire más frío avanza y empuja hacia arriba al aire cálido.",
+  "tecnica": "Zona de transición en la que una masa de aire frío reemplaza en superficie a otra más cálida, con caída de temperatura, giro del viento y cambio de tendencia de presión.",
+  "ingles": "cold front",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "frente cálido",
+  "simple": "Límite donde aire cálido avanza y sube suavemente sobre aire más frío.",
+  "tecnica": "Zona de transición en la que aire cálido reemplaza en superficie a aire frío, con ascenso de pendiente suave y precipitación generalmente continua por delante.",
+  "ingles": "warm front",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "frente ocluido",
+  "simple": "Frente que resulta cuando el aire cálido queda levantado y separado del suelo.",
+  "tecnica": "Frente asociado a la etapa madura de un ciclón, en que el aire del sector cálido ha sido elevado y en superficie se encuentran masas relativamente frías.",
+  "ingles": "occluded front",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "línea de corriente",
+  "simple": "Línea que muestra hacia dónde apunta el viento en un instante dado.",
+  "tecnica": "Curva tangente en cada punto al vector del viento en un instante determinado, usada para visualizar el flujo horizontal sobre un mapa.",
+  "ingles": "streamline",
+  "confundir": "No es una trayectoria, que sigue a una misma parcela a lo largo del tiempo.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "isotaca",
+  "simple": "Línea del mapa que une puntos con la misma rapidez del viento.",
+  "tecnica": "Isolínea de rapidez constante del viento, usada en cartas de altura para delimitar corrientes en chorro y sus máximos.",
+  "ingles": "isotach",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "espesor de capa",
+  "simple": "Distancia vertical entre dos niveles de presión; es mayor cuando el aire está más cálido.",
+  "tecnica": "Diferencia de altura geopotencial entre dos superficies isobáricas, proporcional a la temperatura virtual media de la capa según la ecuación hipsométrica.",
+  "ingles": "thickness",
+  "unidad": "mgp",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   14
+  ]
+ },
+ {
+  "termino": "sector cálido",
+  "simple": "Zona de aire templado que queda entre el frente cálido y el frente frío de una tormenta.",
+  "tecnica": "Región de un ciclón extratropical situada entre sus frentes cálido y frío, ocupada por la masa de aire relativamente cálida.",
+  "ingles": "warm sector",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "cinta transportadora cálida",
+  "simple": "Corriente de aire húmedo que sube dentro de una tormenta y produce gran parte de la lluvia.",
+  "tecnica": "Flujo ascendente coherente, relativo al ciclón, que transporta aire cálido y húmedo desde la capa límite del sector cálido hasta la alta tropósfera.",
+  "ingles": "warm conveyor belt",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "seclusión cálida",
+  "simple": "Bolsa de aire templado que queda encerrada cerca del centro de un ciclón intenso.",
+  "tecnica": "Etapa del modelo de Shapiro-Keyser en que aire relativamente cálido queda rodeado por aire más frío en el centro de un ciclón marino maduro.",
+  "ingles": "warm seclusion",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "onda corta",
+  "simple": "Pequeña ondulación del flujo en altura que puede activar o reforzar lluvias.",
+  "tecnica": "Perturbación de escala menor embebida en las ondas largas, que se desplaza más rápido que ellas y modula el ascenso sinóptico.",
+  "ingles": "short-wave trough",
+  "confundir": "No tiene relación con la radiación solar de onda corta.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   10,
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "IVT",
+  "simple": "Cantidad de vapor de agua que viaja horizontalmente sumando toda la altura de la atmósfera.",
+  "tecnica": "Transporte integrado de vapor de agua en la columna, calculado a partir de humedad específica y viento en niveles de presión, usado para identificar ríos atmosféricos.",
+  "ingles": "integrated vapour transport",
+  "simbolo": "IVT",
+  "unidad": "kg·m⁻¹·s⁻¹",
+  "confundir": "No es el agua precipitable, que mide contenido y no transporte.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   14,
+   22
+  ]
+ },
+ {
+  "termino": "isoterma cero",
+  "simple": "Altura en que el aire está a cero grados.",
+  "tecnica": "Altura geopotencial o altitud a la que la temperatura del aire es 0 °C en la atmósfera libre; puede haber más de un nivel si existen inversiones.",
+  "ingles": "freezing level",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   12,
+   14,
+   15,
+   19,
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "hodógrafa",
+  "simple": "Dibujo que une las puntas de las flechas del viento a distintas alturas.",
+  "tecnica": "Curva formada por los extremos de los vectores viento en función de la altura, que muestra la cizalladura vertical y permite evaluar la organización convectiva.",
+  "ingles": "hodograph",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "sistema convectivo de mesoescala",
+  "simple": "Grupo grande y organizado de tormentas que actúa como un solo sistema.",
+  "tecnica": "Conjunto organizado de tormentas que produce un área contigua de precipitación de al menos unos 100 km en alguna dirección y desarrolla circulación propia.",
+  "ingles": "mesoscale convective system",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "análogo meteorológico",
+  "simple": "Situación pasada muy parecida a la actual, usada como referencia.",
+  "tecnica": "Estado atmosférico histórico semejante al presente según una métrica definida, cuya evolución posterior se usa como guía de pronóstico.",
+  "ingles": "weather analogue",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   18
+  ]
+ },
+ {
+  "termino": "EFI",
+  "simple": "Índice que avisa cuando el ensamble prevé algo raro para ese lugar y época.",
+  "tecnica": "Índice del ECMWF que mide la diferencia entre la distribución del ensamble y la climatología del modelo, con valores entre −1 y 1.",
+  "ingles": "Extreme Forecast Index",
+  "confundir": "No es la probabilidad del evento ni una medida del impacto esperado.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16,
+   21
+  ]
+ },
+ {
+  "termino": "escenario de pronóstico",
+  "simple": "Una de las formas posibles en que podría evolucionar el tiempo.",
+  "tecnica": "Evolución meteorológica físicamente coherente con probabilidad estimada, presentada junto a alternativas para describir la incertidumbre del pronóstico.",
+  "ingles": "forecast scenario",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16,
+   25
+  ]
+ },
+ {
+  "termino": "aviso meteorológico",
+  "simple": "Mensaje oficial que anuncia un fenómeno que puede afectar actividades o personas.",
+  "tecnica": "Comunicación emitida por la Dirección Meteorológica de Chile cuando se prevé un fenómeno meteorológico significativo, con área, período y magnitud; se distingue de sus alertas y alarmas.",
+  "ingles": "weather advisory",
+  "confundir": "No es una alerta de SENAPRED, que corresponde al sistema de protección civil.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   25
+  ]
+ },
+ {
+  "termino": "TAF",
+  "simple": "Pronóstico codificado del tiempo esperado en un aeropuerto en las próximas horas.",
+  "tecnica": "Pronóstico de aeródromo en clave, emitido por una oficina meteorológica, con condiciones previstas y sus cambios durante un período de validez definido.",
+  "ingles": "terminal aerodrome forecast",
+  "confundir": "No es el METAR, que informa condiciones observadas.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   20
+  ]
+ },
+ {
+  "termino": "pronóstico basado en impactos",
+  "simple": "Pronóstico que dice no solo qué tiempo habrá, sino qué podría provocar.",
+  "tecnica": "Predicción que combina la probabilidad de la amenaza meteorológica con exposición y vulnerabilidad para estimar consecuencias y orientar decisiones.",
+  "ingles": "impact-based forecast",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   25
+  ]
+ },
+ {
+  "termino": "trowal",
+  "simple": "Lengua de aire cálido que queda levantada en una tormenta ocluida.",
+  "tecnica": "Vaguada de aire cálido en altura asociada a una oclusión, donde la lengua del sector cálido elevada suele concentrar nubosidad y precipitación.",
+  "ingles": "trough of warm air aloft",
+  "confundir": "No se reconoce solo en superficie: es una estructura de la tropósfera baja y media.",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "irrupción de aire polar",
+  "simple": "Avance de aire muy frío desde el sur hacia latitudes menores.",
+  "tecnica": "Desplazamiento de una masa de aire de origen polar o antártico hacia latitudes medias, que provoca descenso marcado de temperatura, chubascos fríos y posibles heladas posteriores.",
+  "ingles": "polar outbreak",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "persistencia",
+  "simple": "Suponer que el tiempo seguirá como está ahora.",
+  "tecnica": "Método de pronóstico que mantiene la condición observada inicial, usado como guía a muy corto plazo y como referencia de habilidad.",
+  "ingles": "persistence forecast",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "cuña de alta presión",
+  "simple": "Prolongación angosta de una alta presión que se mete entre zonas de baja.",
+  "tecnica": "Extensión estrecha y pronunciada de las isobaras de un anticiclón, equivalente a una dorsal de forma aguda en la carta de superficie.",
+  "ingles": "pressure wedge",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "confluencia",
+  "simple": "Zona donde las líneas del viento se van acercando entre sí.",
+  "tecnica": "Acercamiento de líneas de corriente en el sentido del flujo, que no implica necesariamente convergencia de masa si la rapidez aumenta.",
+  "ingles": "confluence",
+  "confundir": "No es sinónimo de convergencia, que se refiere a la acumulación de masa.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "discusión meteorológica",
+  "simple": "Texto en que quien pronostica explica su razonamiento y sus dudas.",
+  "tecnica": "Exposición técnica que acompaña un pronóstico y describe la situación analizada, las guías consideradas, el escenario elegido y su incertidumbre.",
+  "ingles": "forecast discussion",
+  "confundir": "No es el boletín para público general, escrito sin razonamiento técnico detallado.",
+  "falso_amigo": false,
+  "bloques": [
+   14
+  ]
+ },
+ {
+  "termino": "guía numérica",
+  "simple": "Resultados de los modelos que el pronosticador usa como apoyo.",
+  "tecnica": "Conjunto de salidas de modelos numéricos y sus productos derivados que orientan la elaboración del pronóstico sin sustituir el diagnóstico de la situación.",
+  "ingles": "model guidance",
+  "confundir": "No es el pronóstico final, que integra observaciones y juicio profesional.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "consistencia entre corridas",
+  "simple": "Qué tanto cambia un modelo de un cálculo al siguiente.",
+  "tecnica": "Grado de acuerdo entre pronósticos sucesivos de un mismo modelo válidos para el mismo instante, usado con cautela como indicio de confianza.",
+  "ingles": "run-to-run consistency",
+  "confundir": "No garantiza acierto: un modelo puede repetir el mismo error varias veces.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "ciclón extratropical",
+  "simple": "Sistema de baja presión de latitudes medias, con frentes, que trae lluvia y viento.",
+  "tecnica": "Ciclón de escala sinóptica propio de latitudes medias y altas, que obtiene energía principalmente de la baroclinicidad y suele presentar estructura frontal.",
+  "ingles": "extratropical cyclone",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "meteograma",
+  "simple": "Gráfico que muestra cómo cambian varias variables del tiempo en un lugar.",
+  "tecnica": "Representación temporal conjunta de variables meteorológicas observadas o pronosticadas para un punto, como temperatura, presión, viento y precipitación.",
+  "ingles": "meteogram",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "análisis de superficie",
+  "simple": "Mapa interpretado de presión y frentes al nivel del suelo.",
+  "tecnica": "Análisis de observaciones de superficie en que se trazan isobaras, centros de presión, vaguadas y frentes para una hora determinada.",
+  "ingles": "surface analysis",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   14
+  ]
+ },
+ {
+  "termino": "incertidumbre de fase",
+  "simple": "Duda sobre cuándo llegará un fenómeno o dónde estará en cada hora.",
+  "tecnica": "Incertidumbre en la posición o el momento de un sistema pronosticado, distinta de la incertidumbre en su intensidad.",
+  "ingles": "timing uncertainty",
+  "confundir": "No es la fase del agua ni la fase de una oscilación climática.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "difluencia",
+  "simple": "Zona donde las líneas del viento se separan entre sí.",
+  "tecnica": "Separación de líneas de corriente o isohipsas en el sentido del flujo, que no implica por sí sola divergencia de masa.",
+  "ingles": "diffluence",
+  "confundir": "No es lo mismo que divergencia, que además depende de cómo varía la rapidez.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "tendencia de presión",
+  "simple": "Cuánto subió o bajó la presión en las últimas horas y de qué manera.",
+  "tecnica": "Valor y característica del cambio de presión en la estación durante un intervalo especificado, normalmente las tres horas anteriores a la observación.",
+  "ingles": "pressure tendency",
+  "unidad": "hPa",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11,
+   14
+  ]
+ }
+]

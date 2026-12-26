@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 3 · Modelos, validación e incertidumbre | intermedio | 90 min | [MET-27-025](clase-025.md) | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 3 · Modelos, validación e incertidumbre | intermedio | 90 min | [MET-27-025](clase-025.md), [MET-18-017](../bloque-18/clase-017.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Modelos, validación e incertidumbre:** Compara modelos con justicia y cuantifica lo que no se sabe, en el orden de lo simple a lo complejo.
 
 **Resultado de aprendizaje del bloque:** Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado.
+
+## 📖 Términos del glosario
+
+[inteligencia artificial](../../docs/glosarios/letra-i.md#inteligencia-artificial)
 
 ## 📂 Material de la edición anterior
 

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
 
+## 📖 Términos del glosario
+
+[cuantil](../../docs/glosarios/letra-c.md#cuantil) · [función de distribución acumulada](../../docs/glosarios/letra-f.md#función-de-distribución-acumulada)
+
 ---
 
 <sub>[← MET-13-006](clase-006.md) · [Bloque 13: Estadística y análisis de datos meteorológicos](README.md) · [Índice](../INDICE.md) · [MET-13-008 →](clase-008.md)</sub>

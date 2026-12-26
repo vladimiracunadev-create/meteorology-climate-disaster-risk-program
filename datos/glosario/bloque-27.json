@@ -1,0 +1,451 @@
+[
+ {
+  "termino": "pregunta de investigación",
+  "simple": "La duda concreta que un estudio quiere responder.",
+  "tecnica": "Enunciado que delimita población o sistema, variables, período y espacio, y que puede contestarse con evidencia obtenible.",
+  "ingles": "research question",
+  "confundir": "El tema es un área amplia; la pregunta delimita qué se quiere saber y cómo contestarlo.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "criterios FINER",
+  "simple": "Lista para juzgar una pregunta: factible, interesante, novedosa, ética y relevante.",
+  "tecnica": "Conjunto de criterios de factibilidad, interés, novedad, ética y relevancia para evaluar preguntas de investigación.",
+  "ingles": "FINER criteria",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "grafo acíclico dirigido",
+  "simple": "Diagrama de flechas sin vueltas que muestra qué causa qué.",
+  "tecnica": "Grafo de nodos y aristas dirigidas sin ciclos que representa supuestos causales y ayuda a identificar confusores y sesgos.",
+  "ingles": "directed acyclic graph",
+  "simbolo": "DAG",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   27
+  ]
+ },
+ {
+  "termino": "variable de confusión",
+  "simple": "Factor que influye a la vez en la supuesta causa y en el efecto, y engaña.",
+  "tecnica": "Variable asociada causalmente con la exposición y el resultado que distorsiona la estimación de su relación si no se controla.",
+  "ingles": "confounder",
+  "confundir": "El mediador está en el camino causal; ajustar por él puede sesgar el efecto total.",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   27
+  ]
+ },
+ {
+  "termino": "revisión sistemática",
+  "simple": "Búsqueda y evaluación ordenada de todos los estudios sobre un tema.",
+  "tecnica": "Revisión con protocolo explícito de búsqueda, selección y evaluación de evidencia, reproducible y reportada con guías como PRISMA.",
+  "ingles": "systematic review",
+  "confundir": "La revisión narrativa no sigue un protocolo de búsqueda y selección.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "diagrama de flujo PRISMA",
+  "simple": "Esquema que muestra cuántos estudios se encontraron, descartaron e incluyeron.",
+  "tecnica": "Diagrama estándar que documenta las etapas de identificación, cribado e inclusión de registros en una revisión sistemática.",
+  "ingles": "PRISMA flow diagram",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "matriz de evidencia",
+  "simple": "Tabla que ordena qué dice cada estudio y con qué calidad.",
+  "tecnica": "Herramienta de síntesis que compara estudios por pregunta, datos, métodos, resultados y limitaciones en una sola tabla.",
+  "ingles": "evidence matrix",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "hipótesis falsable",
+  "simple": "Afirmación que podría demostrarse errónea con datos al compararla con lo observado.",
+  "tecnica": "Proposición de la que se derivan predicciones observables cuyo incumplimiento obligaría a rechazarla o modificarla, según un criterio fijado de antemano.",
+  "ingles": "falsifiable hypothesis",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "registro previo",
+  "simple": "Anotar el plan de estudio antes de mirar los resultados.",
+  "tecnica": "Depósito fechado de hipótesis, diseño y análisis previsto en una plataforma como OSF, que separa lo confirmatorio de lo exploratorio.",
+  "ingles": "preregistration",
+  "confundir": "No impide explorar los datos; obliga a declarar qué análisis no estaban planificados.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "análisis exploratorio frente a confirmatorio",
+  "simple": "Distinguir entre buscar ideas en los datos y poner a prueba una ya planteada.",
+  "tecnica": "Separación entre análisis que generan hipótesis a partir de los datos y análisis planificados que las contrastan.",
+  "ingles": "exploratory versus confirmatory analysis",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "jardín de senderos que se bifurcan",
+  "simple": "Muchas decisiones de análisis posibles hacen fácil hallar algo por casualidad.",
+  "tecnica": "Problema por el que decisiones dependientes de los datos multiplican comparaciones implícitas e inflan los falsos positivos, aun sin intención.",
+  "ingles": "garden of forking paths",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "comparaciones múltiples",
+  "simple": "Hacer muchas pruebas aumenta la chance de un falso hallazgo.",
+  "tecnica": "Situación en que contrastar varias hipótesis eleva la probabilidad de al menos un error tipo I, lo que exige corrección o control.",
+  "ingles": "multiple comparisons",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "potencia estadística",
+  "simple": "La probabilidad de detectar un efecto que de verdad existe.",
+  "tecnica": "Probabilidad de rechazar la hipótesis nula cuando es falsa, dependiente del tamaño del efecto, la muestra, la variabilidad y el nivel de significancia.",
+  "ingles": "statistical power",
+  "confundir": "El nivel de significancia controla falsos positivos; la potencia se refiere a detectar efectos reales.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "tamaño del efecto",
+  "simple": "Cuán grande es la diferencia o relación, no solo si existe.",
+  "tecnica": "Medida cuantitativa de la magnitud de un fenómeno, independiente en mayor grado del tamaño muestral que un valor p.",
+  "ingles": "effect size",
+  "confundir": "La significancia estadística no indica por sí sola importancia práctica.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "reidentificación",
+  "simple": "Descubrir quién es una persona en datos que parecían anónimos.",
+  "tecnica": "Vinculación de registros sin identificadores directos con individuos mediante cruce de atributos como ubicación y fecha.",
+  "ingles": "re-identification",
+  "confundir": "Quitar nombres no basta: la combinación de lugar y fecha puede identificar a una persona.",
+  "falso_amigo": false,
+  "bloques": [
+   26,
+   27
+  ]
+ },
+ {
+  "termino": "consentimiento informado",
+  "simple": "Permiso que da alguien sabiendo para qué se usarán sus datos.",
+  "tecnica": "Manifestación libre, específica e informada con que una persona autoriza el tratamiento de sus datos o su participación.",
+  "ingles": "informed consent",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "reproducibilidad computacional",
+  "simple": "Que otra persona obtenga los mismos resultados con los mismos datos y código.",
+  "tecnica": "Obtención de resultados consistentes a partir de los datos, código, entorno y configuración originales del estudio, documentados.",
+  "ingles": "computational reproducibility",
+  "confundir": "La replicabilidad usa datos nuevos para responder la misma pregunta.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "semilla aleatoria",
+  "simple": "Número que hace que un proceso al azar se repita igual.",
+  "tecnica": "Valor inicial de un generador pseudoaleatorio que permite reproducir la misma secuencia bajo igual implementación.",
+  "ingles": "random seed",
+  "confundir": "Fijarla permite repetir un resultado, no demuestra que sea robusto ante otras semillas.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "dato crudo inmutable",
+  "simple": "El archivo original que nunca se modifica ni se sobrescribe.",
+  "tecnica": "Copia de los datos tal como se obtuvieron, conservada sin cambios; las transformaciones se generan en archivos derivados mediante código.",
+  "ingles": "immutable raw data",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ },
+ {
+  "termino": "diccionario de variables",
+  "simple": "Lista que explica cada columna: qué es, su unidad y cómo se marca lo que falta.",
+  "tecnica": "Documento que define nombre, significado, unidad, tipo, dominio y codificación de faltantes de cada variable de un conjunto.",
+  "ingles": "data dictionary",
+  "confundir": "El archivo README describe el proyecto; el diccionario define cada campo de los datos.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   11,
+   27
+  ]
+ },
+ {
+  "termino": "identificador de objeto digital",
+  "simple": "Código permanente para citar una publicación o conjunto de datos.",
+  "tecnica": "Identificador persistente DOI que resuelve a metadatos y ubicación de un objeto digital, aunque cambie la dirección web.",
+  "ingles": "Digital Object Identifier",
+  "simbolo": "DOI",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "prueba de integridad de fuentes",
+  "simple": "Revisión automática de que los datos descargados siguen teniendo la forma esperada.",
+  "tecnica": "Comprobación programada de esquema, tipos, unidades, rangos y cobertura que detiene el flujo si la fuente cambia.",
+  "ingles": "source integrity test",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ },
+ {
+  "termino": "línea base ingenua",
+  "simple": "La predicción más simple contra la que se compara un modelo.",
+  "tecnica": "Referencia como persistencia o climatología, evaluada con la misma información y datos, que un modelo debe superar para aportar valor.",
+  "ingles": "naive baseline",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "resultado negativo",
+  "simple": "Hallazgo de que algo no funcionó o no se encontró efecto.",
+  "tecnica": "Resultado que no apoya la hipótesis o no muestra mejora sobre la referencia, informado con su incertidumbre.",
+  "ingles": "negative result",
+  "confundir": "Ausencia de evidencia de efecto no es evidencia de ausencia.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "conjunto de prueba reservado",
+  "simple": "Datos guardados sin mirar para evaluar una sola vez al final.",
+  "tecnica": "Subconjunto no utilizado en ajuste ni selección, evaluado una única vez con código congelado para estimar el desempeño fuera de muestra.",
+  "ingles": "holdout test set",
+  "confundir": "El conjunto de validación se usa repetidamente para elegir modelos.",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "validación anidada",
+  "simple": "Dos niveles de validación: uno para ajustar y otro para evaluar.",
+  "tecnica": "Procedimiento con un bucle interno de selección de hiperparámetros y uno externo de estimación del error, que evita optimismo.",
+  "ingles": "nested cross-validation",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "robustez ante extremos no vistos",
+  "simple": "Ver si el modelo funciona con eventos más fuertes que los que aprendió.",
+  "tecnica": "Evaluación del desempeño al excluir del entrenamiento los eventos mayores o al aplicar escenarios fuera del rango observado.",
+  "ingles": "robustness to unseen extremes",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "presupuesto de incertidumbre del estudio",
+  "simple": "Lista de todo lo que hace dudoso un resultado y cuánto pesa.",
+  "tecnica": "Desglose de las fuentes de incertidumbre, como observación, representatividad, modelo y muestreo, con su contribución estimada.",
+  "ingles": "uncertainty budget",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   27
+  ]
+ },
+ {
+  "termino": "estructura IMRyD",
+  "simple": "Orden típico de un artículo: introducción, métodos, resultados y discusión.",
+  "tecnica": "Organización de un informe científico en Introducción, Métodos, Resultados y Discusión, habitual en revistas de ciencias.",
+  "ingles": "IMRaD structure",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "ficha de datos",
+  "simple": "Hoja que explica de dónde vienen unos datos y cómo usarlos.",
+  "tecnica": "Documento que describe motivación, composición, recolección, procesamiento, usos y limitaciones de un conjunto de datos.",
+  "ingles": "datasheet for datasets",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "revisión por pares",
+  "simple": "Que colegas evalúen un trabajo antes de darlo por bueno.",
+  "tecnica": "Evaluación crítica de un manuscrito o producto por especialistas independientes, con respuesta documentada del autor.",
+  "ingles": "peer review",
+  "confundir": "No garantiza que los resultados sean correctos ni reproduce necesariamente los análisis.",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   27
+  ]
+ },
+ {
+  "termino": "conflicto de interés",
+  "simple": "Situación en que un interés personal puede influir en un juicio.",
+  "tecnica": "Circunstancia en que intereses económicos, personales o institucionales pueden comprometer la imparcialidad y deben declararse.",
+  "ingles": "conflict of interest",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "licencia abierta",
+  "simple": "Permiso claro para que otros reutilicen un trabajo bajo ciertas condiciones.",
+  "tecnica": "Licencia que autoriza uso, modificación y redistribución con condiciones como atribución; por ejemplo CC BY para contenidos y MIT para software.",
+  "ingles": "open licence",
+  "confundir": "Público en internet no significa libre de reutilizar.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ },
+ {
+  "termino": "anonimización",
+  "simple": "Quitar o alterar datos para que no se pueda identificar a nadie.",
+  "tecnica": "Tratamiento irreversible que impide asociar información a una persona identificable, considerando otros datos disponibles razonablemente disponibles.",
+  "ingles": "anonymisation",
+  "confundir": "La seudonimización reemplaza identificadores pero permite volver a vincular.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "prototipo no operacional",
+  "simple": "Herramienta de estudio que no sirve para tomar decisiones de emergencia.",
+  "tecnica": "Producto demostrativo sin garantías de disponibilidad, validación ni mandato oficial, rotulado como tal y sin uso en decisiones de emergencia.",
+  "ingles": "non-operational prototype",
+  "confundir": "Que funcione en línea no lo convierte en un servicio oficial ni confiable para emergencias.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "rótulo de simulación",
+  "simple": "Letrero visible que avisa que algo es ficticio o de ejercicio.",
+  "tecnica": "Marca persistente en figuras, mensajes y tableros que identifica datos sintéticos o escenarios simulados para evitar confusión con información oficial.",
+  "ingles": "simulation label",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   27
+  ]
+ },
+ {
+  "termino": "auditoría independiente del estudio",
+  "simple": "Revisión hecha por alguien ajeno que intenta reproducir y cuestionar el trabajo.",
+  "tecnica": "Examen por terceros de datos, código, métodos y conclusiones, con hallazgos clasificados y plan de corrección.",
+  "ingles": "independent audit",
+  "confundir": "La revisión del manuscrito evalúa el texto; la auditoría intenta reproducir datos y código.",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "defensa técnica",
+  "simple": "Presentar un proyecto y responder preguntas sobre sus decisiones y límites.",
+  "tecnica": "Exposición ante evaluadores en que se justifican métodos y resultados, se reconocen limitaciones y se responden objeciones.",
+  "ingles": "technical defence",
+  "falso_amigo": false,
+  "bloques": [
+   27
+  ]
+ },
+ {
+  "termino": "publicación de desempeño",
+  "simple": "Informar con honestidad cuánto acierta y falla el producto.",
+  "tecnica": "Difusión de métricas, períodos y condiciones de evaluación de un sistema, incluidos sus fallos, junto a la referencia con que se compara.",
+  "ingles": "performance reporting",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   20,
+   27
+  ]
+ },
+ {
+  "termino": "cadena de procedencia de una cifra",
+  "simple": "Camino que permite rastrear cada número hasta su dato de origen.",
+  "tecnica": "Registro de fuentes, versiones, transformaciones y código que enlaza un resultado publicado con los datos con que se obtuvo.",
+  "ingles": "data provenance trail",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ }
+]

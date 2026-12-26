@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 2 · Convección organizada y sus productos | intermedio | 120 min | [MET-21-018](clase-018.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 2 · Convección organizada y sus productos | intermedio | 120 min | [MET-21-010](clase-010.md), [MET-21-013](clase-013.md), [MET-21-018](clase-018.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

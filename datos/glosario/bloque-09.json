@@ -1,0 +1,480 @@
+[
+ {
+  "termino": "capa límite planetaria",
+  "simple": "La capa de aire más baja, que siente directamente el suelo durante el día.",
+  "tecnica": "Parte de la troposfera directamente influida por la superficie terrestre, que responde a sus forzamientos en escalas de aproximadamente una hora o menos.",
+  "ingles": "planetary boundary layer",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   19
+  ]
+ },
+ {
+  "termino": "atmósfera libre",
+  "simple": "El aire que está por encima de la capa influida por el suelo.",
+  "tecnica": "Parte de la atmósfera situada sobre la capa límite, donde los efectos de la fricción superficial son despreciables.",
+  "ingles": "free atmosphere",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "capa superficial",
+  "simple": "Los primeros metros o decenas de metros de aire junto al suelo.",
+  "tecnica": "Parte inferior de la capa límite, cercana a su 10 %, donde los flujos turbulentos varían poco con la altura.",
+  "ingles": "surface layer",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "capa de mezcla",
+  "simple": "Capa en que el calor del día revuelve el aire y lo deja parejo.",
+  "tecnica": "Capa convectiva de la atmósfera baja en que la turbulencia homogeniza la temperatura potencial y la humedad.",
+  "ingles": "mixed layer",
+  "confundir": "No es la altura de mezcla: es la capa misma, mientras la altura indica su tope.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9,
+   11,
+   15
+  ]
+ },
+ {
+  "termino": "capa residual",
+  "simple": "Resto de la capa revuelta del día que queda arriba durante la noche.",
+  "tecnica": "Capa que conserva las propiedades de la capa de mezcla diurna sobre la capa estable nocturna tras cesar la convección.",
+  "ingles": "residual layer",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "capa límite estable",
+  "simple": "La capa de aire frío que se forma junto al suelo en la noche.",
+  "tecnica": "Capa límite estratificada establemente, generada por enfriamiento de la superficie, con turbulencia débil o intermitente.",
+  "ingles": "stable boundary layer",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "turbulencia",
+  "simple": "Movimiento desordenado del aire, con remolinos de muchos tamaños.",
+  "tecnica": "Régimen de flujo irregular, rotacional y disipativo, con fluctuaciones en un amplio intervalo de escalas que mezclan intensamente las propiedades.",
+  "ingles": "turbulence",
+  "confundir": "No es solo la sacudida que sienten los aviones: actúa constantemente cerca del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "cascada de energía",
+  "simple": "Los remolinos grandes pasan su energía a otros cada vez más pequeños hasta volverse calor.",
+  "tecnica": "Transferencia de energía cinética turbulenta desde las escalas grandes hacia las pequeñas, donde se disipa por viscosidad.",
+  "ingles": "energy cascade",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "cizalladura del viento",
+  "simple": "Cambio del viento entre dos puntos, en velocidad o en dirección.",
+  "tecnica": "Variación espacial del vector viento, en magnitud o dirección, por unidad de distancia, tanto en la vertical como en la horizontal.",
+  "ingles": "wind shear",
+  "unidad": "s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9,
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "flujo turbulento",
+  "simple": "La cantidad de calor, humedad o impulso que los remolinos transportan.",
+  "tecnica": "Transporte neto de una propiedad por las fluctuaciones turbulentas, dado por la covarianza entre la velocidad y la propiedad.",
+  "ingles": "turbulent flux",
+  "confundir": "No es la cantidad transportada por el viento medio, sino por las fluctuaciones de los remolinos.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "covarianza de torbellinos",
+  "simple": "Método para medir intercambios entre suelo y aire midiendo muy rápido viento y gases.",
+  "tecnica": "Técnica que calcula flujos turbulentos a partir de la covarianza entre las fluctuaciones de la velocidad vertical y de un escalar medidas a alta frecuencia.",
+  "ingles": "eddy covariance",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9,
+   14
+  ]
+ },
+ {
+  "termino": "problema de clausura",
+  "simple": "Siempre hay más incógnitas que ecuaciones al describir la turbulencia, así que hay que suponer algo.",
+  "tecnica": "Indeterminación que surge al promediar las ecuaciones de movimiento, pues aparecen momentos de orden superior que deben parametrizarse.",
+  "ingles": "closure problem",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   19
+  ]
+ },
+ {
+  "termino": "difusividad turbulenta",
+  "simple": "Número que mide con cuánta fuerza los remolinos mezclan el aire.",
+  "tecnica": "Coeficiente que relaciona el flujo turbulento de una propiedad con su gradiente medio, por analogía con la difusión molecular.",
+  "ingles": "eddy diffusivity",
+  "simbolo": "K",
+  "unidad": "m² s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   9
+  ]
+ },
+ {
+  "termino": "energía cinética turbulenta",
+  "simple": "La energía que llevan los remolinos del aire.",
+  "tecnica": "Energía cinética por unidad de masa asociada a las fluctuaciones de velocidad: la mitad de la suma de sus varianzas.",
+  "ingles": "turbulent kinetic energy",
+  "simbolo": "e",
+  "unidad": "m² s⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   16
+  ]
+ },
+ {
+  "termino": "velocidad de fricción",
+  "simple": "Velocidad que resume cuánto roza el viento contra el suelo.",
+  "tecnica": "Escala de velocidad definida como la raíz cuadrada del esfuerzo tangencial en superficie dividido por la densidad del aire.",
+  "ingles": "friction velocity",
+  "simbolo": "u*",
+  "unidad": "m s⁻¹",
+  "confundir": "No es la velocidad del viento medida por un anemómetro, sino una medida del esfuerzo.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "longitud de rugosidad",
+  "simple": "Medida de cuán áspero es el terreno para el viento.",
+  "tecnica": "Altura a la que el perfil logarítmico del viento extrapolado se anula; depende de la geometría de los elementos de la superficie.",
+  "ingles": "roughness length",
+  "simbolo": "z0",
+  "unidad": "m",
+  "confundir": "No es la altura física de los obstáculos, sino una fracción de ella.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "perfil logarítmico del viento",
+  "simple": "Regla que describe cómo aumenta el viento al subir cerca del suelo.",
+  "tecnica": "Variación del viento medio en la capa superficial neutra, proporcional al logaritmo de la altura sobre la longitud de rugosidad.",
+  "ingles": "logarithmic wind profile",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   21
+  ]
+ },
+ {
+  "termino": "longitud de Obukhov",
+  "simple": "Altura desde la cual la flotabilidad pesa más que el roce en generar turbulencia.",
+  "tecnica": "Escala de longitud que compara la producción mecánica y térmica de turbulencia en la capa superficial; negativa en condiciones inestables y positiva en estables.",
+  "ingles": "Obukhov length",
+  "simbolo": "L",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "racha",
+  "simple": "Aumento breve y brusco de la velocidad del viento.",
+  "tecnica": "Desviación positiva y de corta duración de la velocidad del viento respecto de su media; la OMM recomienda medirla como promedio de 3 segundos.",
+  "ingles": "wind gust",
+  "unidad": "m s⁻¹ o kt",
+  "confundir": "No es lo mismo que el viento medio, que se promedia habitualmente en diez minutos.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9,
+   20
+  ]
+ },
+ {
+  "termino": "altura de mezcla",
+  "simple": "Hasta qué altura se revuelven los contaminantes del aire.",
+  "tecnica": "Altura sobre la superficie de la capa en la que los contaminantes se mezclan verticalmente por turbulencia.",
+  "ingles": "mixing height",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9
+  ]
+ },
+ {
+  "termino": "inversión de subsidencia",
+  "simple": "Capa en que la temperatura sube con la altura porque aire de arriba desciende y se calienta.",
+  "tecnica": "Inversión elevada producida por el calentamiento adiabático del aire en descenso de gran escala, característica de los anticiclones subtropicales.",
+  "ingles": "subsidence inversion",
+  "confundir": "La inversión radiativa nace en el suelo por enfriamiento nocturno, no por descenso de aire.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   6,
+   9,
+   10,
+   12
+  ]
+ },
+ {
+  "termino": "ventilación",
+  "simple": "Capacidad del aire de llevarse y diluir los contaminantes.",
+  "tecnica": "Capacidad de la atmósfera para diluir contaminantes, que suele estimarse como el producto de la altura de mezcla por el viento medio en la capa.",
+  "ingles": "ventilation",
+  "unidad": "m² s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9
+  ]
+ },
+ {
+  "termino": "modelo de pluma gaussiana",
+  "simple": "Cálculo simple de cómo se esparce el humo de una chimenea.",
+  "tecnica": "Solución de dispersión que supone concentraciones con distribución normal en las direcciones transversal y vertical respecto de un viento uniforme y emisión continua.",
+  "ingles": "Gaussian plume model",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9
+  ]
+ },
+ {
+  "termino": "brisa marina",
+  "simple": "Viento que sopla de día desde el mar hacia la tierra.",
+  "tecnica": "Circulación térmica diurna de mesoescala dirigida del mar a tierra en niveles bajos, causada por el mayor calentamiento del suelo.",
+  "ingles": "sea breeze",
+  "confundir": "La brisa terrestre es nocturna, sopla de tierra al mar y suele ser más débil.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   9
+  ]
+ },
+ {
+  "termino": "viento anabático",
+  "simple": "Viento que sube por las laderas cuando el sol las calienta.",
+  "tecnica": "Flujo ascendente por una pendiente debido a la flotabilidad del aire calentado en contacto con ella.",
+  "ingles": "anabatic wind",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "viento catabático",
+  "simple": "Aire frío y pesado que baja por las laderas, sobre todo de noche o sobre glaciares.",
+  "tecnica": "Flujo descendente por una pendiente impulsado por la gravedad sobre aire enfriado y más denso que el circundante.",
+  "ingles": "katabatic wind",
+  "confundir": "No es un foehn: el aire catabático es frío y denso, mientras el foehn llega cálido y seco.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "jet costero de bajo nivel",
+  "simple": "Corriente rápida de viento del sur a pocos cientos de metros frente a la costa chilena.",
+  "tecnica": "Máximo de viento en la capa baja junto a la costa, asociado al gradiente de presión y a la inversión marina, frecuente frente a Chile central.",
+  "ingles": "coastal low-level jet",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "número de Froude",
+  "simple": "Compara la fuerza del viento con la resistencia del aire estable para saber si pasará la montaña.",
+  "tecnica": "En flujo estratificado sobre relieve, cociente U/(NH) entre la velocidad del flujo y el producto de la frecuencia de Brunt-Väisälä por la altura del obstáculo.",
+  "ingles": "Froude number",
+  "simbolo": "Fr",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   9,
+   22
+  ]
+ },
+ {
+  "termino": "efecto foehn",
+  "simple": "Calentamiento y sequedad del aire cuando baja una montaña.",
+  "tecnica": "Viento cálido y seco a sotavento de una cordillera, producto del calentamiento adiabático del aire descendente, con o sin precipitación a barlovento.",
+  "ingles": "foehn effect",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   9,
+   20
+  ]
+ },
+ {
+  "termino": "puelche",
+  "simple": "Viento cálido y seco que baja de la cordillera en el centro-sur de Chile.",
+  "tecnica": "Nombre local del viento del este de tipo foehn que desciende de los Andes hacia el valle central, sobre todo en el centro-sur de Chile.",
+  "ingles": "puelche wind",
+  "confundir": "No debe confundirse con el raco, que es el nombre local del Cajón del Maipo.",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   22
+  ]
+ },
+ {
+  "termino": "raco",
+  "simple": "Viento cálido y seco que baja del Cajón del Maipo en las madrugadas.",
+  "tecnica": "Viento local de descenso andino en el sector del Cajón del Maipo y la zona suroriente de Santiago, habitualmente nocturno o matinal, seco y con rachas.",
+  "ingles": "raco wind",
+  "confundir": "No es una brisa marina: sopla desde la cordillera y suele ser seco y con rachas.",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "terral",
+  "simple": "Viento que sopla desde el interior hacia la costa, a menudo seco y cálido.",
+  "tecnica": "En Chile, viento del este que desciende hacia la costa o los valles del Norte Chico, produciendo aumento de temperatura y descenso de humedad.",
+  "ingles": "land wind (terral)",
+  "confundir": "En sentido general terral también designa la brisa nocturna de tierra, fresca y débil.",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   22
+  ]
+ },
+ {
+  "termino": "vaguada costera",
+  "simple": "Baja de presión pegada a la costa central que cambia bruscamente el tiempo.",
+  "tecnica": "Perturbación de bajo nivel en la costa de Chile con mínimo de presión en superficie, precedida de viento del este y alza de temperatura, y seguida por el retorno de la capa marina.",
+  "ingles": "coastal low",
+  "confundir": "No es la vaguada de los mapas de altura: es un fenómeno somero de la capa baja costera.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9,
+   11,
+   12,
+   14,
+   23
+  ]
+ },
+ {
+  "termino": "rotor orográfico",
+  "simple": "Remolino turbulento bajo las ondas de montaña, peligroso para los aviones.",
+  "tecnica": "Circulación de eje horizontal y fuerte turbulencia que se forma a sotavento de una montaña bajo las crestas de ondas orográficas.",
+  "ingles": "rotor",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   9,
+   20
+  ]
+ },
+ {
+  "termino": "isla de calor urbana",
+  "simple": "La ciudad está más cálida que sus alrededores, sobre todo de noche.",
+  "tecnica": "Exceso de temperatura de un área urbana respecto de su entorno rural, debido al almacenamiento de calor, la menor evaporación, el calor antropogénico y la geometría.",
+  "ingles": "urban heat island",
+  "unidad": "K",
+  "confundir": "La temperatura de superficie vista por satélite puede diferir bastante de la del aire.",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   15
+  ]
+ },
+ {
+  "termino": "cañón urbano",
+  "simple": "Calle encajonada entre edificios altos, que atrapa calor y cambia el viento.",
+  "tecnica": "Unidad geométrica formada por una calle y los edificios que la flanquean, caracterizada por la razón entre altura y ancho y el factor de vista del cielo.",
+  "ingles": "urban canyon",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "calor antropogénico",
+  "simple": "El calor que liberan las actividades humanas, como autos y calefacción.",
+  "tecnica": "Flujo de calor liberado a la atmósfera por el consumo de energía en transporte, edificios, industria y metabolismo.",
+  "ingles": "anthropogenic heat",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "temperatura radiante media",
+  "simple": "El calor por radiación que recibe una persona desde todo lo que la rodea.",
+  "tecnica": "Temperatura uniforme de un recinto negro imaginario que produciría el mismo intercambio radiativo con el cuerpo que el entorno real.",
+  "ingles": "mean radiant temperature",
+  "simbolo": "Tmrt",
+  "unidad": "°C",
+  "falso_amigo": false,
+  "bloques": [
+   9
+  ]
+ },
+ {
+  "termino": "índice UTCI",
+  "simple": "Índice que dice cómo siente el cuerpo el calor o frío al aire libre.",
+  "tecnica": "Índice Universal de Clima Térmico: temperatura equivalente del aire que causaría la misma respuesta fisiológica que las condiciones reales, según un modelo de termorregulación.",
+  "ingles": "Universal Thermal Climate Index",
+  "unidad": "°C",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   22
+  ]
+ },
+ {
+  "termino": "piscina de aire frío",
+  "simple": "Aire frío que se acumula en los fondos de valle y depresiones.",
+  "tecnica": "Acumulación de aire más frío y denso que su entorno en una depresión o fondo de valle, confinada topográficamente y asociada a inversiones.",
+  "ingles": "cold air pool",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   9,
+   22
+  ]
+ }
+]

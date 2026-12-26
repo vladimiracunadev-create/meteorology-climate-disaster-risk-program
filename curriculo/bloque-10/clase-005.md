@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 1 · Balance de energía y circulación media | inicial | 75 min | [MET-10-004](clase-004.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 1 · Balance de energía y circulación media | inicial | 75 min | [MET-10-004](clase-004.md), [MET-08-031](../bloque-08/clase-031.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Balance de energía y circulación media:** Parte del desequilibrio radiativo entre latitudes y reconstruye las celdas, los anticiclones y la convergencia que definen el clima medio.
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
+
+## 📖 Términos del glosario
+
+[inversión de subsidencia](../../docs/glosarios/letra-i.md#inversión-de-subsidencia)
 
 ---
 

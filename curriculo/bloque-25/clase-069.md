@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 25 · Alerta temprana, comunicación y respuesta | 5 · Simulacros, evaluación y sala de crisis | avanzado | 150 min | [MET-25-065](clase-065.md), [MET-25-067](clase-067.md) | 🗂️ planificada |
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 5 · Simulacros, evaluación y sala de crisis | avanzado | 150 min | [MET-25-019](clase-019.md), [MET-25-065](clase-065.md), [MET-25-067](clase-067.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 4 · El Niño-Oscilación del Sur | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 4 · El Niño-Oscilación del Sur | inicial | 60 min | [MET-10-024](clase-024.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · El Niño-Oscilación del Sur:** Dedica un módulo completo al principal modo interanual, desde su mecanismo acoplado hasta sus índices y efectos observados en Chile.
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
+
+## 📖 Términos del glosario
+
+[alisios](../../docs/glosarios/letra-a.md#alisios) · [termoclina](../../docs/glosarios/letra-t.md#termoclina)
 
 ## 📂 Material de la edición anterior
 

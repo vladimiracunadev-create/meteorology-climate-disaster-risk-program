@@ -50,7 +50,7 @@
     "secuencia observar, diagnosticar y pronosticar",
     "bitácora del analista"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-08-011", "MET-11-053"],
    "legado": []
   },
   {
@@ -65,9 +65,7 @@
     "nubosidad en octas",
     "tendencia de presión"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1],
    "legado": []
   },
   {
@@ -82,9 +80,7 @@
     "fricción y cruce de isobaras",
     "rotación en el hemisferio sur"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2, "MET-08-024"],
    "legado": [
     "MET-09-01"
    ]
@@ -101,9 +97,7 @@
     "intervalo de 4 hectopascales",
     "suavizado y errores de estación"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3, "MET-03-022"],
    "legado": [
     "MET-09-02"
    ]
@@ -120,9 +114,7 @@
     "cuñas y vaguadas de superficie",
     "baja térmica del norte grande"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [3, "MET-08-031"],
    "legado": [
     "MET-09-03"
    ]
@@ -139,7 +131,7 @@
     "aire polar marítimo y continental",
     "propiedades conservativas como trazadores"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [1, "MET-03-044"],
    "legado": [
     "MET-09-04"
    ]
@@ -156,9 +148,7 @@
     "heladas posteriores al frente",
     "nevadas a baja cota en la zona central"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [6, "MET-08-032"],
    "legado": [
     "MET-09-35"
    ]
@@ -175,9 +165,7 @@
     "caída y alza de presión",
     "meteograma del paso"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [6, 3, "MET-09-016"],
    "legado": [
     "MET-09-05"
    ]
@@ -194,9 +182,7 @@
     "lluvia continua",
     "rara expresión en Chile central"
    ],
-   "prerrequisitos": [
-    8
-   ],
+   "prerrequisitos": [8, "MET-07-033"],
    "legado": [
     "MET-09-06"
    ]
@@ -213,9 +199,7 @@
     "oclusión y madurez del ciclón",
     "llegada a la costa chilena ya ocluidos"
    ],
-   "prerrequisitos": [
-    9
-   ],
+   "prerrequisitos": [9],
    "legado": [
     "MET-09-07"
    ]
@@ -232,9 +216,7 @@
     "lengua cálida en altura o trowal",
     "debate sobre el proceso de oclusión"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [10, "MET-03-042"],
    "legado": [
     "MET-09-30"
    ]
@@ -251,10 +233,7 @@
     "confluencia y convergencia",
     "errores sobre terreno complejo"
    ],
-   "prerrequisitos": [
-    4,
-    5
-   ],
+   "prerrequisitos": [4, "MET-08-020"],
    "legado": []
   },
   {
@@ -269,10 +248,7 @@
     "gradientes a 850 hPa",
     "frentes difusos y discrepancias entre analistas"
    ],
-   "prerrequisitos": [
-    7,
-    8
-   ],
+   "prerrequisitos": [8, 12, "MET-08-064", "MET-03-042"],
    "legado": []
   },
   {
@@ -287,10 +263,7 @@
     "cronología del cambio de masa de aire",
     "contraste con la carta oficial"
    ],
-   "prerrequisitos": [
-    6,
-    10
-   ],
+   "prerrequisitos": [2, 4, 8],
    "legado": []
   },
   {
@@ -305,7 +278,7 @@
     "vientos frente a la cordillera",
     "nivel cercano al relieve andino"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-08-035", "MET-03-019"],
    "legado": [
     "MET-09-21",
     "MET-09-15"
@@ -323,7 +296,7 @@
     "eje de vaguada",
     "forzante de ascenso"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [15, "MET-08-039", "MET-08-042"],
    "legado": [
     "MET-09-22"
    ]
@@ -340,9 +313,7 @@
     "divergencia en altura",
     "acoplamiento con la superficie"
    ],
-   "prerrequisitos": [
-    16
-   ],
+   "prerrequisitos": [16, "MET-08-065"],
    "legado": [
     "MET-09-23"
    ]
@@ -359,9 +330,7 @@
     "viento térmico en la carta",
     "apoyo para estimar cota de nieve"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15, "MET-08-033"],
    "legado": [
     "MET-09-14"
    ]
@@ -378,9 +347,7 @@
     "difluencia y confluencia",
     "seguimiento en secuencia de cartas"
    ],
-   "prerrequisitos": [
-    16
-   ],
+   "prerrequisitos": [16],
    "legado": [
     "MET-09-13",
     "MET-09-31"
@@ -398,9 +365,7 @@
     "calor latente liberado",
     "ciclogénesis explosiva"
    ],
-   "prerrequisitos": [
-    19
-   ],
+   "prerrequisitos": [19, 17, "MET-08-050", "MET-08-063"],
    "legado": [
     "MET-09-08"
    ]
@@ -417,9 +382,7 @@
     "frente polar",
     "limitaciones históricas"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [10, "MET-08-062"],
    "legado": []
   },
   {
@@ -434,9 +397,7 @@
     "seclusión cálida",
     "ejemplos en el océano Austral"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21],
    "legado": []
   },
   {
@@ -451,10 +412,7 @@
     "imágenes satelitales por etapa",
     "decaimiento contra los Andes"
    ],
-   "prerrequisitos": [
-    21,
-    22
-   ],
+   "prerrequisitos": [20, 21, "MET-12-018"],
    "legado": [
     "MET-09-29"
    ]
@@ -471,10 +429,7 @@
     "pendiente de la zona frontal",
     "construcción con ERA5"
    ],
-   "prerrequisitos": [
-    15,
-    17
-   ],
+   "prerrequisitos": [13, 17, "MET-08-045"],
    "legado": []
   },
   {
@@ -489,10 +444,7 @@
     "comparación con la velocidad vertical del modelo",
     "regiones de forzante débil"
    ],
-   "prerrequisitos": [
-    16,
-    20
-   ],
+   "prerrequisitos": [20],
    "legado": []
   },
   {
@@ -507,10 +459,7 @@
     "modelo conceptual más adecuado",
     "límites del diagnóstico"
    ],
-   "prerrequisitos": [
-    23,
-    25
-   ],
+   "prerrequisitos": [17, 22, 23],
    "legado": []
   },
   {
@@ -525,7 +474,7 @@
     "cota de nieve e isoterma cero",
     "eventos cálidos de invierno"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [8, "MET-07-053"],
    "legado": [
     "MET-09-10"
    ]
@@ -542,9 +491,7 @@
     "ángulo respecto de los Andes",
     "duración sobre una cuenca"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [27, "MET-07-058"],
    "legado": [
     "MET-09-11"
    ]
@@ -561,9 +508,7 @@
     "campos de modelo frente a satélite",
     "relación con la precipitación observada"
    ],
-   "prerrequisitos": [
-    28
-   ],
+   "prerrequisitos": [28, "MET-07-008"],
    "legado": [
     "MET-09-24"
    ]
@@ -580,7 +525,7 @@
     "viento costero sur",
     "mala ventilación en valles"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [5, "MET-10-009"],
    "legado": [
     "MET-09-32"
    ]
@@ -597,9 +542,7 @@
     "olas de calor",
     "desvío de perturbaciones"
    ],
-   "prerrequisitos": [
-    30
-   ],
+   "prerrequisitos": [19, "MET-10-019"],
    "legado": [
     "MET-09-09"
    ]
@@ -616,7 +559,7 @@
     "trayectoria errática",
     "aluvión de Atacama 2015"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [19, "MET-10-021"],
    "legado": []
   },
   {
@@ -631,9 +574,7 @@
     "viento puelche y raco asociados",
     "niebla y llovizna"
    ],
-   "prerrequisitos": [
-    30
-   ],
+   "prerrequisitos": [30, "MET-09-045"],
    "legado": [
     "MET-09-12"
    ]
@@ -650,7 +591,7 @@
     "influencia remota sobre Sudamérica",
     "diferencia con un frente"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-10-007", "MET-12-015"],
    "legado": [
     "MET-09-33"
    ]
@@ -667,7 +608,7 @@
     "tormentas de tarde",
     "avisos para quebradas del norte"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-10-031", "MET-10-026"],
    "legado": []
   },
   {
@@ -682,9 +623,7 @@
     "ventanas húmedas probables",
     "cuándo no usar la señal"
    ],
-   "prerrequisitos": [
-    35
-   ],
+   "prerrequisitos": ["MET-10-029", "MET-10-044"],
    "legado": [
     "MET-09-34"
    ]
@@ -701,9 +640,7 @@
     "consecuencias en crecidas y caminos",
     "cajón del Maipo"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [18, 28, "MET-07-048"],
    "legado": []
   },
   {
@@ -718,9 +655,7 @@
     "olas de calor de febrero de 2023",
     "peligro de incendios en la zona centro-sur"
    ],
-   "prerrequisitos": [
-    33
-   ],
+   "prerrequisitos": [30, "MET-09-043"],
    "legado": []
   },
   {
@@ -735,10 +670,7 @@
     "crecidas del Mataquito y Maule",
     "precursores visibles con anticipación"
    ],
-   "prerrequisitos": [
-    30,
-    31
-   ],
+   "prerrequisitos": [28, 37],
    "legado": [
     "MET-09-45"
    ]
@@ -755,7 +687,7 @@
     "saturación y tipo de nube",
     "lectura de Santo Domingo y Antofagasta"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-03-058", "MET-11-031"],
    "legado": [
     "MET-09-16"
    ]
@@ -772,9 +704,7 @@
     "valores modestos en Chile",
     "mecanismo de disparo"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40, "MET-03-050"],
    "legado": [
     "MET-09-26"
    ]
@@ -791,7 +721,7 @@
     "vector de movimiento de la celda",
     "lectura de capas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-11-031", "MET-09-010"],
    "legado": [
     "MET-09-25"
    ]
@@ -808,9 +738,7 @@
     "signo negativo en el hemisferio sur",
     "organización esperada"
    ],
-   "prerrequisitos": [
-    42
-   ],
+   "prerrequisitos": [42, "MET-08-066"],
    "legado": [
     "MET-09-27"
    ]
@@ -827,9 +755,7 @@
     "umbrales calibrados en otros climas",
     "tornados del Biobío en 2019"
    ],
-   "prerrequisitos": [
-    41
-   ],
+   "prerrequisitos": [41, 43],
    "legado": [
     "MET-09-28"
    ]
@@ -846,9 +772,7 @@
     "piscina fría",
     "identificación en satélite y radar"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": ["MET-12-022", "MET-12-038"],
    "legado": []
   },
   {
@@ -863,9 +787,7 @@
     "resolución vertical",
     "uso donde no hay lanzamientos"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40, "MET-05-044"],
    "legado": []
   },
   {
@@ -880,10 +802,7 @@
     "señales previas y sus límites",
     "lo que no era pronosticable con precisión"
    ],
-   "prerrequisitos": [
-    44,
-    45
-   ],
+   "prerrequisitos": [44, 45],
    "legado": []
   },
   {
@@ -898,7 +817,7 @@
     "guía numérica de alta resolución",
     "ajuste por efectos locales"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-05-044"],
    "legado": [
     "MET-09-18"
    ]
@@ -915,9 +834,7 @@
     "anegamientos en Santiago y ciudades del sur",
     "actualización frecuente"
    ],
-   "prerrequisitos": [
-    48
-   ],
+   "prerrequisitos": [48, "MET-12-057"],
    "legado": [
     "MET-09-36"
    ]
@@ -934,9 +851,7 @@
     "ausencia de radar y uso de GOES",
     "vida útil del pronóstico"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [49, "MET-12-056"],
    "legado": [
     "MET-09-37"
    ]
@@ -953,9 +868,7 @@
     "modelo conceptual único",
     "relevo de turno"
    ],
-   "prerrequisitos": [
-    50
-   ],
+   "prerrequisitos": [14, 40, "MET-12-054"],
    "legado": [
     "MET-09-38"
    ]
@@ -972,9 +885,7 @@
     "umbrales para cambiar el mensaje",
     "versión y hora de cada emisión"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [48, 51],
    "legado": []
   },
   {
@@ -989,10 +900,7 @@
     "registro de aciertos y desvíos",
     "comunicación al equipo"
    ],
-   "prerrequisitos": [
-    49,
-    50
-   ],
+   "prerrequisitos": [52, 50, 27],
    "legado": []
   },
   {
@@ -1007,7 +915,7 @@
     "biblioteca de casos",
     "memoria selectiva del analista"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [53],
    "legado": [
     "MET-09-17"
    ]
@@ -1024,7 +932,7 @@
     "coherencia entre corridas",
     "promedio frente a solución plausible"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [48],
    "legado": [
     "MET-09-42"
    ]
@@ -1041,9 +949,7 @@
     "meteogramas de ensamble",
     "señal de rareza frente a impacto"
    ],
-   "prerrequisitos": [
-    55
-   ],
+   "prerrequisitos": [55, "MET-13-007"],
    "legado": [
     "MET-09-39"
    ]
@@ -1060,9 +966,7 @@
     "disparadores de actualización",
     "peor caso plausible"
    ],
-   "prerrequisitos": [
-    56
-   ],
+   "prerrequisitos": [55, 52],
    "legado": [
     "MET-09-40"
    ]
@@ -1079,9 +983,7 @@
     "revisión sin culpas",
     "lecciones registradas"
    ],
-   "prerrequisitos": [
-    57
-   ],
+   "prerrequisitos": [52, 54],
    "legado": [
     "MET-09-41"
    ]
@@ -1098,7 +1000,7 @@
     "sistema de mensajes CAP",
     "por qué un análisis propio no es alerta"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [1],
    "legado": [
     "MET-09-19"
    ]
@@ -1115,9 +1017,7 @@
     "mapas de confianza",
     "errores de interpretación del público"
    ],
-   "prerrequisitos": [
-    57
-   ],
+   "prerrequisitos": [57],
    "legado": [
     "MET-09-43"
    ]
@@ -1134,9 +1034,7 @@
     "rótulo de ejercicio educativo",
     "accesibilidad del texto y gráficos"
    ],
-   "prerrequisitos": [
-    60
-   ],
+   "prerrequisitos": [60, 59],
    "legado": [
     "MET-09-44"
    ]
@@ -1153,10 +1051,7 @@
     "archivo de evidencias",
     "serie de una semana de informes"
    ],
-   "prerrequisitos": [
-    59,
-    61
-   ],
+   "prerrequisitos": [26, 61, 51],
    "legado": [
     "MET-09-20"
    ]
@@ -1173,10 +1068,7 @@
     "defensa de supuestos",
     "retroalimentación con pauta"
    ],
-   "prerrequisitos": [
-    60,
-    62
-   ],
+   "prerrequisitos": [62, 60],
    "legado": [
     "MET-09-46"
    ]
@@ -1193,9 +1085,7 @@
     "modelo conceptual",
     "redacción de la discusión técnica"
    ],
-   "prerrequisitos": [
-    62
-   ],
+   "prerrequisitos": [17, 18, 40],
    "legado": []
   },
   {
@@ -1210,9 +1100,7 @@
     "marejadas en coordinación con el SHOA",
     "umbrales definidos por el usuario"
    ],
-   "prerrequisitos": [
-    60
-   ],
+   "prerrequisitos": ["MET-11-053", 62],
    "legado": []
   },
   {
@@ -1227,9 +1115,7 @@
     "roles de DMC y SENAPRED",
     "mensajes que evitan emitir órdenes"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59, 60],
    "legado": []
   },
   {
@@ -1244,10 +1130,7 @@
     "contraste con estaciones",
     "informe de errores y aprendizajes"
    ],
-   "prerrequisitos": [
-    65,
-    66
-   ],
+   "prerrequisitos": [57, 58, 62],
    "legado": [
     "MET-09-47"
    ]

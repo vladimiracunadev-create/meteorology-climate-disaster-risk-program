@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos.
 
+## 📖 Términos del glosario
+
+[imputación](../../docs/glosarios/letra-i.md#imputación)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

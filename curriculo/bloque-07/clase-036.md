@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 4 · Nubes y su clasificación | intermedio | 60 min | [MET-07-032](clase-032.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 4 · Nubes y su clasificación | intermedio | 60 min | [MET-07-032](clase-032.md), [MET-03-048](../bloque-03/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

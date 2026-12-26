@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 90 min | [MET-19-004](clase-004.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 90 min | [MET-19-004](clase-004.md), [MET-13-028](../bloque-13/clase-028.md), [MET-13-030](../bloque-13/clase-030.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -22,6 +22,10 @@
 **Módulo 1 · Sistema climático, normales y señales observadas:** Define qué es el clima estadísticamente y cómo se miden sus cambios, base indispensable antes de hablar de causas o proyecciones.
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
+
+## 📖 Términos del glosario
+
+[prueba de Mann-Kendall](../../docs/glosarios/letra-p.md#prueba-de-mann-kendall)
 
 ## 📂 Material de la edición anterior
 

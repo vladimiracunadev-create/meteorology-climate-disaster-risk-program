@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
 
+## 📖 Términos del glosario
+
+[grados-día](../../docs/glosarios/letra-g.md#grados-día)
+
 ---
 
 <sub>[← MET-20-030](clase-030.md) · [Bloque 20: Meteorología aplicada a sectores](README.md) · [Índice](../INDICE.md) · [MET-20-032 →](clase-032.md)</sub>

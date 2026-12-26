@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 4 · Cinemática, movimiento vertical y viento térmico | intermedio | 60 min | [MET-08-031](clase-031.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 4 · Cinemática, movimiento vertical y viento térmico | intermedio | 60 min | [MET-08-030](clase-030.md), [MET-07-008](../bloque-07/clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Cinemática, movimiento vertical y viento térmico:** Relaciona la forma del flujo con ascensos y con la estructura de temperatura, eslabón hacia la vorticidad.
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
+
+## 📖 Términos del glosario
+
+[convergencia](../../docs/glosarios/letra-c.md#convergencia)
 
 ## 📂 Material de la edición anterior
 

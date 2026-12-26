@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
 
+## 📖 Términos del glosario
+
+[correlación copolar](../../docs/glosarios/letra-c.md#correlación-copolar)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

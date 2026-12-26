@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
 
+## 📖 Términos del glosario
+
+[escorrentía](../../docs/glosarios/letra-e.md#escorrentía) · [flujo base](../../docs/glosarios/letra-f.md#flujo-base)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

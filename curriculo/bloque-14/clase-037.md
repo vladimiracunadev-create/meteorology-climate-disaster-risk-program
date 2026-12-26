@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 3 · Fenómenos sinópticos que afectan Chile | intermedio | 75 min | [MET-14-027](clase-027.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 3 · Fenómenos sinópticos que afectan Chile | intermedio | 75 min | [MET-14-018](clase-018.md), [MET-14-028](clase-028.md), [MET-07-048](../bloque-07/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

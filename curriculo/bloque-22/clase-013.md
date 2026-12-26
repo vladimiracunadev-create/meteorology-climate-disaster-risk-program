@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
 
+## 📖 Términos del glosario
+
+[número de curva](../../docs/glosarios/letra-n.md#número-de-curva)
+
 ---
 
 <sub>[← MET-22-012](clase-012.md) · [Bloque 22: Hidrometeorología: crecidas, aluviones y remociones en masa](README.md) · [Índice](../INDICE.md) · [MET-22-014 →](clase-014.md)</sub>

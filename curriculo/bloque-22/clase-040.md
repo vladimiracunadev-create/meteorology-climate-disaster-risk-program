@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
 
+## 📖 Términos del glosario
+
+[soluciones basadas en la naturaleza](../../docs/glosarios/letra-s.md#soluciones-basadas-en-la-naturaleza)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

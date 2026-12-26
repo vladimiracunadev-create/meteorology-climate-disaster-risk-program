@@ -1,0 +1,480 @@
+[
+ {
+  "termino": "sistema climático",
+  "simple": "El conjunto de aire, agua, hielo, suelo y seres vivos que, al intercambiar energía y materia, determina el clima del planeta.",
+  "tecnica": "Sistema formado por atmósfera, hidrosfera, criosfera, litosfera y biosfera, y sus interacciones, que evoluciona por su dinámica interna y por forzamientos externos naturales o antropogénicos.",
+  "ingles": "climate system",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "línea base climática",
+  "simple": "El período pasado que se usa como punto de comparación para decir cuánto ha cambiado el clima.",
+  "tecnica": "Estado o período de referencia respecto del cual se miden cambios; puede o no coincidir con la normal climatológica vigente, según la pregunta que se quiera responder.",
+  "ingles": "climate baseline",
+  "confundir": "Normal climatológica es un promedio estandarizado por la OMM; la línea base es la referencia elegida para comparar.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "señal forzada",
+  "simple": "La parte de un cambio del clima que se debe a causas externas, como los gases emitidos, y no al azar natural.",
+  "tecnica": "Respuesta del sistema climático atribuible a un forzamiento externo, que suele estimarse promediando muchas simulaciones para atenuar la variabilidad interna.",
+  "ingles": "forced signal",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "variabilidad interna",
+  "simple": "Las subidas y bajadas del clima que ocurren por sí solas, sin que nada externo las empuje.",
+  "tecnica": "Fluctuaciones generadas por procesos e interacciones propios del sistema climático, como ENSO, que existen incluso sin cambios en los forzamientos externos.",
+  "ingles": "internal variability",
+  "confundir": "Cambio climático es una alteración persistente del estado del clima; la variabilidad interna oscila sin tendencia forzada.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   19
+  ]
+ },
+ {
+  "termino": "forzamiento radiativo efectivo",
+  "simple": "Cuánto desequilibra un factor la energía que entra y sale del planeta, una vez que la atmósfera se ha ajustado rápidamente.",
+  "tecnica": "Cambio del flujo radiativo neto en el tope de la atmósfera debido a un agente, incluyendo los ajustes rápidos y manteniendo sin responder la temperatura media de la superficie.",
+  "ingles": "effective radiative forcing",
+  "simbolo": "ERF",
+  "unidad": "W/m²",
+  "confundir": "Las retroalimentaciones responden al cambio de temperatura; el forzamiento es el empujón que lo inicia.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   19
+  ]
+ },
+ {
+  "termino": "desequilibrio energético terrestre",
+  "simple": "La diferencia entre la energía que la Tierra recibe y la que devuelve al espacio; si es positiva, el planeta acumula calor.",
+  "tecnica": "Flujo radiativo neto global en el tope de la atmósfera, igual a la radiación solar absorbida menos la radiación infrarroja emitida; se refleja sobre todo en el calentamiento del océano.",
+  "ingles": "Earth's energy imbalance",
+  "simbolo": "EEI",
+  "unidad": "W/m²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   19
+  ]
+ },
+ {
+  "termino": "contenido de calor oceánico",
+  "simple": "La cantidad de calor almacenada en el mar, desde la superficie hasta cierta profundidad.",
+  "tecnica": "Energía térmica integrada en una capa oceánica, obtenida a partir de densidad, calor específico y temperatura; su variación es el principal sumidero del exceso de energía del planeta.",
+  "ingles": "ocean heat content",
+  "simbolo": "OHC",
+  "unidad": "J",
+  "confundir": "La temperatura superficial del mar describe solo la piel del océano, no el calor acumulado en profundidad.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "retroalimentación climática",
+  "simple": "Un proceso que se activa con el calentamiento y luego lo refuerza o lo frena.",
+  "tecnica": "Mecanismo por el cual un cambio en una variable del sistema, inducido por la temperatura, altera el balance radiativo y amplifica o amortigua el cambio inicial.",
+  "ingles": "climate feedback",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   19
+  ]
+ },
+ {
+  "termino": "fracción atmosférica",
+  "simple": "La parte del dióxido de carbono emitido que se queda en el aire; el resto lo absorben el mar y la vegetación.",
+  "tecnica": "Cociente entre el aumento anual de CO2 en la atmósfera y las emisiones antropogénicas de CO2 del mismo año; en las últimas décadas ha rondado algo menos de la mitad.",
+  "ingles": "airborne fraction",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   19
+  ]
+ },
+ {
+  "termino": "sensibilidad climática de equilibrio",
+  "simple": "Cuánto se calentaría el planeta, a la larga, si se duplicara el dióxido de carbono.",
+  "tecnica": "Cambio de equilibrio de la temperatura media global en superficie ante una duplicación de la concentración de CO2 respecto de la preindustrial; el AR6 estima como mejor valor 3 °C.",
+  "ingles": "equilibrium climate sensitivity",
+  "simbolo": "ECS",
+  "unidad": "°C",
+  "confundir": "La respuesta transitoria mide el calentamiento mientras el océano aún no se ha ajustado, y por eso es menor.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "respuesta climática transitoria",
+  "simple": "El calentamiento alcanzado justo cuando el dióxido de carbono se ha duplicado creciendo poco a poco.",
+  "tecnica": "Cambio de la temperatura media global en el momento de duplicar el CO2 en un experimento con aumento de 1 % anual, promediado en torno a ese instante.",
+  "ingles": "transient climate response",
+  "simbolo": "TCR",
+  "unidad": "°C",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "forzamiento volcánico",
+  "simple": "El enfriamiento pasajero que causan las grandes erupciones al lanzar partículas muy alto en la atmósfera.",
+  "tecnica": "Perturbación radiativa negativa producida por aerosoles sulfatados inyectados en la estratosfera, que reflejan radiación solar; suele durar de uno a unos pocos años.",
+  "ingles": "volcanic forcing",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   19,
+   24
+  ]
+ },
+ {
+  "termino": "período preindustrial",
+  "simple": "La época anterior a la quema masiva de carbón y petróleo, usada como punto de partida para medir el calentamiento.",
+  "tecnica": "Intervalo de referencia anterior a la industrialización a gran escala; el IPCC usa 1850-1900 como aproximación por ser el primer período con observaciones casi globales.",
+  "ingles": "pre-industrial period",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "indicador indirecto del clima",
+  "simple": "Una huella natural o un documento antiguo que permite deducir cómo era el clima antes de los instrumentos.",
+  "tecnica": "Variable medida en archivos naturales o históricos que responde a un factor climático y que, calibrada con observaciones, permite reconstruir condiciones pasadas con una incertidumbre estimada.",
+  "ingles": "climate proxy",
+  "falso_amigo": true,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "espeleotema",
+  "simple": "Depósito mineral que crece lentamente en las cuevas, como las estalagmitas, y guarda señales del clima.",
+  "tecnica": "Concreción de carbonato formada en cavernas por precipitación a partir del agua de goteo, datable con series de uranio y cuyas razones isotópicas informan sobre lluvia y temperatura.",
+  "ingles": "speleothem",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "modelo del sistema Tierra",
+  "simple": "Un programa que simula el clima incluyendo además el carbono, la vegetación y la química.",
+  "tecnica": "Modelo climático acoplado que incorpora ciclos biogeoquímicos interactivos, como el del carbono, además de atmósfera, océano, suelo y hielo marino.",
+  "ingles": "Earth system model",
+  "confundir": "El modelo de pronóstico del tiempo parte de un estado observado y predice días, no estadísticas de décadas.",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "CMIP6",
+  "simple": "Un gran proyecto internacional en que muchos modelos corren los mismos experimentos para poder compararlos.",
+  "tecnica": "Sexta fase del Proyecto de Intercomparación de Modelos Acoplados del Programa Mundial de Investigaciones Climáticas, cuyas simulaciones fueron base del Sexto Informe de Evaluación del IPCC.",
+  "ingles": "Coupled Model Intercomparison Project Phase 6",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "trayectorias socioeconómicas compartidas",
+  "simple": "Relatos sobre cómo podría evolucionar la sociedad, combinados con niveles de emisiones, para explorar futuros posibles.",
+  "tecnica": "Conjunto de cinco narrativas socioeconómicas que, combinadas con un nivel de forzamiento al año 2100, definen los escenarios SSPx-y usados en CMIP6.",
+  "ingles": "shared socioeconomic pathways",
+  "simbolo": "SSP",
+  "confundir": "Los RCP solo fijaban el forzamiento; las SSP añaden la historia social que conduce a él.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "escenario de emisiones",
+  "simple": "Un futuro posible que se supone para calcular consecuencias; no es una predicción ni tiene una probabilidad asignada.",
+  "tecnica": "Descripción plausible y coherente de la evolución futura de las emisiones y sus causas, usada como insumo de los modelos para explorar respuestas del clima.",
+  "ingles": "emissions scenario",
+  "confundir": "Un pronóstico afirma qué ocurrirá; un escenario explora qué pasaría bajo ciertos supuestos.",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   24
+  ]
+ },
+ {
+  "termino": "presupuesto de carbono remanente",
+  "simple": "El dióxido de carbono que todavía se podría emitir sin superar cierto nivel de calentamiento.",
+  "tecnica": "Cantidad neta de CO2 antropogénico que puede emitirse desde una fecha dada hasta alcanzar cero neto, limitando el calentamiento a un nivel con una probabilidad especificada.",
+  "ingles": "remaining carbon budget",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "modelo climático regional",
+  "simple": "Un modelo detallado de una zona, alimentado en sus bordes por un modelo de todo el planeta.",
+  "tecnica": "Modelo de área limitada forzado en sus fronteras laterales y superficiales por un modelo global o un reanálisis, que representa mejor la orografía y los contrastes locales.",
+  "ingles": "regional climate model",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "nivel de confianza del IPCC",
+  "simple": "Escala de muy baja a muy alta que indica cuán sólido es un hallazgo según la evidencia y el acuerdo.",
+  "tecnica": "Calificación cualitativa de la validez de un resultado basada en el tipo, cantidad y calidad de la evidencia y en el grado de acuerdo, expresada en cinco niveles.",
+  "ingles": "IPCC confidence level",
+  "confundir": "La probabilidad expresa la posibilidad cuantificada de un resultado; la confianza, la solidez del conocimiento.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "índices ETCCDI",
+  "simple": "Medidas estándar de extremos, como días muy cálidos o lluvia máxima diaria, que permiten comparar lugares.",
+  "tecnica": "Conjunto de 27 índices de temperatura y precipitación definidos por el Equipo de Expertos sobre Detección e Índices de Cambio Climático para calcular extremos a partir de datos diarios.",
+  "ingles": "ETCCDI climate extremes indices",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "detección de cambio",
+  "simple": "Comprobar que un cambio observado es mayor de lo que se esperaría por las variaciones naturales.",
+  "tecnica": "Demostración de que el clima o un sistema afectado por él ha cambiado en sentido estadístico definido, sin explicar todavía la causa del cambio.",
+  "ingles": "detection",
+  "confundir": "La atribución va más allá y asigna contribuciones relativas a distintas causas con un grado de confianza.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "atribución climática",
+  "simple": "Estimar cuánto aporta cada causa, incluida la actividad humana, a un cambio o a un evento extremo.",
+  "tecnica": "Proceso de evaluar las contribuciones relativas de varios factores causales a un cambio o evento, combinando observaciones, modelos y comprensión física, con una confianza explícita.",
+  "ingles": "climate attribution",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   21
+  ]
+ },
+ {
+  "termino": "huella dactilar óptima",
+  "simple": "Método que busca en las observaciones el patrón espacial y temporal propio de cada causa del cambio.",
+  "tecnica": "Técnica de regresión que ajusta las observaciones a patrones de respuesta simulados para cada forzamiento, ponderando según la variabilidad interna para maximizar la relación señal-ruido.",
+  "ingles": "optimal fingerprinting",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "fracción de riesgo atribuible",
+  "simple": "La parte de la probabilidad de un evento extremo que puede asignarse a la influencia humana.",
+  "tecnica": "Cantidad 1 − P0/P1, donde P1 es la probabilidad de superar un umbral en el mundo actual y P0 en un mundo sin la influencia evaluada.",
+  "ingles": "fraction of attributable risk",
+  "simbolo": "FAR",
+  "confundir": "La razón de probabilidades es el cociente P1/P0, no la fracción añadida.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "mundo contrafactual",
+  "simple": "Una simulación del planeta como sería sin la influencia humana, para compararlo con el real.",
+  "tecnica": "Estado climático hipotético en que se eliminan los forzamientos evaluados, usado como referencia en atribución para estimar cómo habría sido la probabilidad o intensidad de un evento.",
+  "ingles": "counterfactual world",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "análogo de circulación",
+  "simple": "Un día del pasado con un mapa del tiempo parecido al del evento que se estudia.",
+  "tecnica": "Situación con campo de presión o geopotencial similar al de un caso objetivo, buscada en reanálisis para separar la componente dinámica de la termodinámica.",
+  "ingles": "flow analogue",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   19
+  ]
+ },
+ {
+  "termino": "megasequía",
+  "simple": "Una sequía excepcionalmente larga que dura una década o más y afecta una gran región.",
+  "tecnica": "Período persistente de déficit de precipitación, muy prolongado respecto de la historia instrumental; en Chile central designa el déficit casi ininterrumpido iniciado en 2010.",
+  "ingles": "megadrought",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   19,
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "mitigación del cambio climático",
+  "simple": "Acciones para reducir las causas del calentamiento, emitiendo menos gases o capturándolos.",
+  "tecnica": "Intervención humana destinada a reducir las emisiones o potenciar los sumideros de gases de efecto invernadero.",
+  "ingles": "climate change mitigation",
+  "confundir": "La adaptación reduce los daños del clima cambiado; la mitigación ataca la causa del cambio.",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "adaptación al cambio climático",
+  "simple": "Ajustarse al clima que cambia para sufrir menos daños y aprovechar posibles beneficios.",
+  "tecnica": "Proceso de ajuste de sistemas humanos o naturales al clima actual o esperado y a sus efectos, para moderar daños o explotar oportunidades beneficiosas.",
+  "ingles": "climate change adaptation",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "contribución determinada a nivel nacional",
+  "simple": "El compromiso climático que cada país presenta y actualiza bajo el Acuerdo de París.",
+  "tecnica": "Plan que cada Parte del Acuerdo de París comunica con sus metas de mitigación, y eventualmente de adaptación, actualizado cada cinco años con ambición creciente.",
+  "ingles": "nationally determined contribution",
+  "simbolo": "NDC",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "carbono neutralidad",
+  "simple": "Estado en que lo que se emite se compensa con lo que se captura, de modo que el balance es cero.",
+  "tecnica": "Equilibrio entre las emisiones antropogénicas de gases de efecto invernadero y su remoción por sumideros en un período; la Ley 21.455 la fija como meta de Chile a 2050.",
+  "ingles": "carbon neutrality",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "maladaptación",
+  "simple": "Una medida de adaptación que termina aumentando el riesgo o trasladándolo a otros.",
+  "tecnica": "Acción que puede incrementar la vulnerabilidad, las emisiones o los impactos adversos actuales o futuros, a menudo de forma involuntaria y con efectos difíciles de revertir.",
+  "ingles": "maladaptation",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "desplazamiento de la distribución de extremos",
+  "simple": "Un cambio pequeño del promedio puede volver mucho más frecuentes los valores extremos.",
+  "tecnica": "Modificación de la posición, dispersión o forma de la distribución de una variable que altera la probabilidad de superar umbrales altos o bajos.",
+  "ingles": "shift in the distribution of extremes",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   21
+  ]
+ },
+ {
+  "termino": "demanda evaporativa atmosférica",
+  "simple": "La capacidad del aire de extraer agua del suelo y las plantas.",
+  "tecnica": "Flujo de evaporación que la atmósfera podría sostener sobre una superficie sin limitación de agua, controlado por radiación, temperatura, humedad y viento.",
+  "ingles": "atmospheric evaporative demand",
+  "confundir": "La evaporación real puede ser mucho menor si el suelo está seco.",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "atribución por narrativas",
+  "simple": "Explicar un evento extremo preguntando cuánto lo agravó el calentamiento, dada la situación atmosférica que ocurrió.",
+  "tecnica": "Enfoque que condiciona en la circulación observada y estima cómo los cambios termodinámicos modificaron el evento, en forma de relatos causales físicamente coherentes.",
+  "ingles": "storyline attribution",
+  "confundir": "El enfoque probabilístico estima cuánto cambió la probabilidad del evento, sin fijar la circulación.",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "atribución rápida",
+  "simple": "Estudio hecho a pocos días de un evento extremo para estimar la influencia humana.",
+  "tecnica": "Análisis de atribución con un protocolo predefinido que entrega resultados poco después del evento, a menudo antes de la revisión por pares.",
+  "ingles": "rapid attribution",
+  "falso_amigo": false,
+  "bloques": [
+   19
+  ]
+ },
+ {
+  "termino": "expansión térmica del océano",
+  "simple": "El mar sube porque el agua caliente ocupa más espacio.",
+  "tecnica": "Aumento de volumen del agua de mar por disminución de su densidad al calentarse, uno de los principales componentes del alza del nivel medio global.",
+  "ingles": "thermal expansion",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "límite de adaptación",
+  "simple": "Punto en que las medidas ya no bastan para evitar daños intolerables.",
+  "tecnica": "Situación en que los objetivos de un actor no pueden protegerse de riesgos intolerables mediante acciones adaptativas; puede ser duro o blando.",
+  "ingles": "adaptation limit",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "sesgo de cobertura espacial",
+  "simple": "Error en un promedio global por faltar mediciones en algunas zonas.",
+  "tecnica": "Diferencia sistemática en una estimación regional o global causada por un muestreo geográfico incompleto y desigual, como la escasez de datos polares.",
+  "ingles": "spatial coverage bias",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ }
+]

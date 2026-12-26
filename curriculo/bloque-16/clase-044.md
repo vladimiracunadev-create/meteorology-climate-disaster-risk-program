@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | intermedio | 90 min | [MET-02-039](../bloque-02/clase-039.md), [MET-02-051](../bloque-02/clase-051.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

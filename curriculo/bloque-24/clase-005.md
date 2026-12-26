@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
 
+## 📖 Términos del glosario
+
+[erosión costera](../../docs/glosarios/letra-e.md#erosión-costera)
+
 ---
 
 <sub>[← MET-24-004](clase-004.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-006 →](clase-006.md)</sub>

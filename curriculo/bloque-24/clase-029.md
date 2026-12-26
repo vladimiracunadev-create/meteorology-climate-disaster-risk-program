@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 3 · Cascadas desde amenazas meteorológicas y climáticas | intermedio | 120 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 3 · Cascadas desde amenazas meteorológicas y climáticas | intermedio | 120 min | [MET-24-002](clase-002.md), [MET-22-050](../bloque-22/clase-050.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Cascadas desde amenazas meteorológicas y climáticas:** Recorre cadenas frecuentes en Chile que nacen en el tiempo o el clima y terminan en fallas de servicios.
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+## 📖 Términos del glosario
+
+[aluvión](../../docs/glosarios/letra-a.md#aluvión)
 
 ## 📂 Material de la edición anterior
 

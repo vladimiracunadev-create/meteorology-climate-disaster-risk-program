@@ -1,0 +1,451 @@
+[
+ {
+  "termino": "cuenca hidrográfica",
+  "simple": "Todo el territorio cuya lluvia y nieve escurren hacia un mismo río o punto de salida.",
+  "tecnica": "Área delimitada por una divisoria de aguas en la que la escorrentía superficial converge a un punto de cierre común, sea una desembocadura, una confluencia o un lago.",
+  "ingles": "catchment",
+  "confundir": "La cuenca hidrogeológica sigue el agua subterránea y puede no coincidir con la divisoria superficial.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   22
+  ]
+ },
+ {
+  "termino": "cuenca endorreica",
+  "simple": "Cuenca cuyas aguas no llegan al mar, sino a un salar o laguna interior.",
+  "tecnica": "Cuenca sin salida superficial hacia el océano, donde el agua se pierde por evaporación o infiltración; es frecuente en el altiplano chileno.",
+  "ingles": "endorheic basin",
+  "confundir": "La cuenca exorreica sí drena finalmente hacia el mar.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "divisoria de aguas",
+  "simple": "La línea de cumbres que separa hacia qué río escurre el agua.",
+  "tecnica": "Línea que une los puntos de mayor cota entre cuencas contiguas y determina la dirección de la escorrentía superficial.",
+  "ingles": "drainage divide",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "curva hipsométrica",
+  "simple": "Gráfico que muestra cuánta superficie de una cuenca hay sobre cada altura.",
+  "tecnica": "Distribución acumulada del área de una cuenca en función de la elevación, usada para estimar el área que recibe lluvia según la isoterma cero.",
+  "ingles": "hypsometric curve",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "tiempo de concentración",
+  "simple": "Lo que tarda el agua desde el punto más alejado de la cuenca en llegar a la salida.",
+  "tecnica": "Tiempo de viaje de la escorrentía desde el punto hidráulicamente más distante hasta el punto de cierre; se estima con fórmulas empíricas como Kirpich o California.",
+  "ingles": "time of concentration",
+  "simbolo": "tc",
+  "unidad": "h",
+  "confundir": "El tiempo al peak se mide en el hidrograma y no es idéntico.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "orden de Strahler",
+  "simple": "Número que indica la jerarquía de un cauce según cómo se unen sus afluentes.",
+  "tecnica": "Clasificación de una red de drenaje en que los cauces sin afluentes son de orden 1 y el orden aumenta solo al unirse dos tramos del mismo orden.",
+  "ingles": "Strahler stream order",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "precipitación areal",
+  "simple": "La lluvia promedio que cayó sobre toda una zona, no en un solo pluviómetro.",
+  "tecnica": "Altura media de precipitación sobre un área, estimada a partir de observaciones puntuales, radar o satélite mediante métodos como Thiessen, isoyetas o interpolación.",
+  "ingles": "areal precipitation",
+  "simbolo": "P",
+  "unidad": "mm",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   22
+  ]
+ },
+ {
+  "termino": "polígonos de Thiessen",
+  "simple": "Forma de repartir una zona entre pluviómetros, dando a cada uno los puntos más cercanos.",
+  "tecnica": "Partición del área según la estación más próxima, cuyas superficies relativas sirven de ponderaciones para calcular la precipitación media.",
+  "ingles": "Thiessen polygons",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   22
+  ]
+ },
+ {
+  "termino": "curva intensidad-duración-frecuencia aplicada al diseño",
+  "simple": "Gráfico que indica qué intensidad de lluvia usar al diseñar obras, según duración y rareza.",
+  "tecnica": "Relación entre intensidad media máxima, duración y período de retorno en un sitio, empleada para definir tormentas de diseño.",
+  "ingles": "design IDF curve",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   22
+  ]
+ },
+ {
+  "termino": "infiltración",
+  "simple": "El agua que penetra desde la superficie hacia el interior del suelo.",
+  "tecnica": "Flujo de agua que atraviesa la superficie del suelo, cuya capacidad máxima decrece durante una lluvia según la textura, la estructura y la humedad previa.",
+  "ingles": "infiltration",
+  "simbolo": "f",
+  "unidad": "mm/h",
+  "confundir": "La percolación es el movimiento posterior del agua hacia zonas más profundas, no su entrada por la superficie.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   22
+  ]
+ },
+ {
+  "termino": "escorrentía",
+  "simple": "El agua de lluvia o deshielo que corre hacia los cauces.",
+  "tecnica": "Parte de la precipitación que fluye hacia la red de drenaje por la superficie, por el interior del suelo o como aporte subterráneo.",
+  "ingles": "runoff",
+  "confundir": "La precipitación efectiva es la lámina que genera escorrentía directa, no toda la lluvia caída.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   7,
+   22
+  ]
+ },
+ {
+  "termino": "coeficiente de escorrentía",
+  "simple": "Qué parte de la lluvia termina escurriendo en vez de infiltrarse o evaporarse.",
+  "tecnica": "Cociente entre el volumen o caudal de escorrentía y la precipitación correspondiente sobre la cuenca, para un evento o un período.",
+  "ingles": "runoff coefficient",
+  "simbolo": "C",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "humedad antecedente",
+  "simple": "Lo mojado que estaba el suelo antes de que empezara la lluvia.",
+  "tecnica": "Contenido de agua del suelo al inicio de un evento, que condiciona la infiltración; se aproxima con la precipitación de días previos o con observaciones satelitales.",
+  "ingles": "antecedent moisture",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "número de curva",
+  "simple": "Un número entre 0 y 100 que resume cuánto escurre un terreno.",
+  "tecnica": "Parámetro empírico del método del Servicio de Conservación de Suelos que depende del grupo hidrológico, uso del suelo y humedad previa, y determina la retención potencial.",
+  "ingles": "curve number",
+  "simbolo": "CN",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "hidrograma",
+  "simple": "Gráfico de cómo cambia el caudal de un río con el tiempo.",
+  "tecnica": "Representación temporal del caudal en una sección, con rama ascendente, máximo y recesión, que refleja la respuesta de la cuenca.",
+  "ingles": "hydrograph",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "caudal",
+  "simple": "El volumen de agua que pasa por un punto del río cada segundo.",
+  "tecnica": "Volumen de agua que atraviesa una sección transversal por unidad de tiempo, igual al producto del área mojada por la velocidad media.",
+  "ingles": "discharge",
+  "simbolo": "Q",
+  "unidad": "m³/s",
+  "confundir": "El nivel o altura del agua no es caudal; se necesita una curva de descarga para convertirlo.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   13,
+   22
+  ]
+ },
+ {
+  "termino": "flujo base",
+  "simple": "El agua que mantiene al río cuando no ha llovido, aportada lentamente desde el subsuelo.",
+  "tecnica": "Componente del caudal procedente de almacenamientos de respuesta lenta, principalmente aguas subterráneas, separada de la escorrentía directa mediante métodos gráficos o filtros.",
+  "ingles": "baseflow",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "hidrograma unitario",
+  "simple": "La respuesta típica de una cuenca a una unidad de lluvia efectiva, usada para calcular crecidas.",
+  "tecnica": "Hidrograma de escorrentía directa producido por una altura unitaria de precipitación efectiva uniforme en una duración dada, bajo supuestos de linealidad e invariancia.",
+  "ingles": "unit hydrograph",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "método racional",
+  "simple": "Fórmula simple que estima el caudal máximo a partir de la lluvia y el área de una cuenca pequeña.",
+  "tecnica": "Relación Q = C·i·A que estima el caudal punta suponiendo lluvia uniforme con duración al menos igual al tiempo de concentración; válida para áreas reducidas.",
+  "ingles": "rational method",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "caudal de diseño",
+  "simple": "El caudal para el que se calcula que una obra debe funcionar.",
+  "tecnica": "Caudal asociado a una probabilidad de excedencia o a un criterio normativo, adoptado para dimensionar puentes, alcantarillas, defensas u otras obras.",
+  "ingles": "design discharge",
+  "simbolo": "Q",
+  "unidad": "m³/s",
+  "confundir": "No es el máximo posible: siempre existe alguna probabilidad de que una crecida lo supere.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "aforo",
+  "simple": "La medición del caudal de un río en un momento dado.",
+  "tecnica": "Determinación del caudal mediante velocidad y área de la sección, perfiladores acústicos, dilución de trazadores u otros métodos.",
+  "ingles": "streamflow gauging",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "curva de descarga",
+  "simple": "La relación que permite convertir la altura del agua en caudal.",
+  "tecnica": "Relación empírica entre nivel y caudal en una sección de control, construida con aforos y que debe revisarse cuando cambia el lecho.",
+  "ingles": "rating curve",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "eficiencia de Nash-Sutcliffe",
+  "simple": "Un puntaje de cuánto mejor predice un modelo de río que usar el promedio observado.",
+  "tecnica": "Estadístico 1 menos la razón entre el error cuadrático del modelo y la varianza de las observaciones; vale 1 si el ajuste es perfecto y 0 si equivale a la media.",
+  "ingles": "Nash-Sutcliffe efficiency",
+  "simbolo": "NSE",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "equifinalidad",
+  "simple": "Que distintas combinaciones de parámetros den resultados igualmente buenos.",
+  "tecnica": "Situación en que múltiples conjuntos de parámetros o estructuras de modelo reproducen de forma aceptable las observaciones, lo que impide identificar uno único.",
+  "ingles": "equifinality",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "tránsito de crecidas",
+  "simple": "Calcular cómo una crecida cambia de forma al avanzar por un río o un embalse.",
+  "tecnica": "Procedimiento que determina el hidrograma de salida de un tramo o almacenamiento a partir del de entrada, representando su retardo y atenuación.",
+  "ingles": "flood routing",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "ecuación de Manning",
+  "simple": "Fórmula para estimar la velocidad del agua en un cauce según su pendiente y rugosidad.",
+  "tecnica": "Relación empírica para flujo uniforme en que la velocidad depende del radio hidráulico elevado a 2/3, la raíz de la pendiente y el inverso del coeficiente de rugosidad.",
+  "ingles": "Manning's equation",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "crecida repentina",
+  "simple": "Una subida del agua muy rápida, pocas horas después de una lluvia intensa.",
+  "tecnica": "Inundación de corta duración con caudal máximo relativamente alto que ocurre pocas horas, a menudo menos de seis, tras el suceso causante.",
+  "ingles": "flash flood",
+  "confundir": "El aluvión arrastra una gran proporción de sedimentos; la crecida repentina es principalmente agua.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   22,
+   24
+  ]
+ },
+ {
+  "termino": "inundación pluvial",
+  "simple": "Anegamiento causado directamente por la lluvia que el terreno o el drenaje no alcanzan a evacuar.",
+  "tecnica": "Acumulación de agua en zonas normalmente secas porque la intensidad de precipitación supera la capacidad de infiltración y drenaje, sin desborde de un cauce.",
+  "ingles": "pluvial flooding",
+  "confundir": "La inundación fluvial proviene del desborde de un río.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "inundación fluvial",
+  "simple": "Anegamiento porque un río se sale de su cauce.",
+  "tecnica": "Sumersión de terrenos adyacentes a un cauce cuando el caudal supera su capacidad o fallan las defensas, propagándose sobre la llanura de inundación.",
+  "ingles": "fluvial flooding",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   24
+  ]
+ },
+ {
+  "termino": "llanura de inundación",
+  "simple": "Terreno plano junto a un río que este cubre cuando crece.",
+  "tecnica": "Superficie aledaña a un cauce, construida por sus depósitos, que se anega periódicamente durante crecidas y cumple funciones de almacenamiento.",
+  "ingles": "floodplain",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "avulsión",
+  "simple": "Cuando un río abandona de golpe su cauce y abre otro.",
+  "tecnica": "Cambio relativamente rápido del curso de un canal hacia una nueva posición en la llanura o abanico, generalmente durante crecidas con gran carga de sedimentos.",
+  "ingles": "avulsion",
+  "confundir": "Un desborde saca agua del cauce temporalmente; la avulsión traslada el cauce mismo.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "laminación de crecidas",
+  "simple": "La reducción del caudal máximo que logra un embalse al guardar parte del agua.",
+  "tecnica": "Atenuación y retardo del hidrograma por almacenamiento temporal en un embalse u obra, de modo que el caudal de salida máximo es menor que el de entrada.",
+  "ingles": "flood attenuation",
+  "confundir": "El embalse no elimina el volumen de la crecida; lo distribuye en más tiempo.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "socavación",
+  "simple": "El río excava el terreno bajo un puente o una defensa y lo deja sin apoyo.",
+  "tecnica": "Remoción de material del lecho u orillas por la acción erosiva del flujo, especialmente intensa alrededor de pilas y estribos durante crecidas.",
+  "ingles": "scour",
+  "confundir": "La erosión de laderas ocurre en la cuenca; la socavación excava el lecho junto a las estructuras.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "aluvión",
+  "simple": "Avalancha de barro, piedras y agua que baja de golpe por una quebrada.",
+  "tecnica": "En el uso chileno, flujo rápido de detritos o barro canalizado en una quebrada, con alta concentración de sólidos y gran capacidad destructiva.",
+  "ingles": "debris flow",
+  "confundir": "En inglés y geología, alluvium es el sedimento depositado, no el fenómeno.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "flujo hiperconcentrado",
+  "simple": "Corriente con mucho más sedimento que un río crecido, pero menos que un flujo de barro.",
+  "tecnica": "Flujo intermedio entre una crecida de agua y un flujo de detritos, con concentración volumétrica de sedimentos aproximadamente entre 20 % y 60 %.",
+  "ingles": "hyperconcentrated flow",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "abanico aluvial",
+  "simple": "Depósito en forma de abanico que se forma donde una quebrada sale a terreno plano.",
+  "tecnica": "Acumulación cónica de sedimentos al pie de un frente montañoso, donde el flujo pierde pendiente y confinamiento y sus canales cambian de posición.",
+  "ingles": "alluvial fan",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "remoción en masa",
+  "simple": "Desplazamiento de tierra o roca ladera abajo por efecto de la gravedad.",
+  "tecnica": "Término genérico para movimientos de material de una pendiente, como deslizamientos, caídas, flujos y reptación, desencadenados por lluvia, sismos o intervención humana.",
+  "ingles": "mass movement",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   24
+  ]
+ },
+ {
+  "termino": "factor de seguridad de una ladera",
+  "simple": "Cuánto resiste una ladera en comparación con la fuerza que la empuja a caer.",
+  "tecnica": "Cociente entre las fuerzas resistentes y las desestabilizadoras sobre una superficie de falla; valores menores que 1 indican inestabilidad.",
+  "ingles": "factor of safety",
+  "simbolo": "FS",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "umbral de lluvia para remociones",
+  "simple": "La cantidad de lluvia a partir de la cual se vuelven probables aluviones o deslizamientos.",
+  "tecnica": "Relación empírica entre intensidad, duración o acumulado de precipitación y la ocurrencia de remociones en una zona, con incertidumbre por el inventario y las condiciones previas.",
+  "ingles": "rainfall threshold",
+  "confundir": "No es un criterio oficial de alerta salvo que la autoridad lo adopte.",
+  "falso_amigo": false,
+  "bloques": [
+   22
+  ]
+ },
+ {
+  "termino": "mapa de inundabilidad",
+  "simple": "Mapa que muestra qué zonas podrían cubrirse de agua en crecidas de cierta rareza.",
+  "tecnica": "Representación cartográfica de extensión, profundidad y a veces velocidad del agua para escenarios con probabilidad de excedencia definida.",
+  "ingles": "flood hazard map",
+  "confundir": "El mapa de riesgo añade exposición y vulnerabilidad al peligro.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ }
+]

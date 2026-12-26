@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 1 · Cuenca, balance hídrico y terreno | inicial | 60 min | [MET-22-001](clase-001.md) | 🗂️ planificada |
+| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 1 · Cuenca, balance hídrico y terreno | inicial | 60 min | [MET-22-001](clase-001.md), [MET-01-022](../bloque-01/clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Cuenca, balance hídrico y terreno:** Presenta la cuenca como unidad de análisis y sus datos de terreno, sin los cuales no se puede modelar ninguna crecida.
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
+
+## 📖 Términos del glosario
+
+[divisoria de aguas](../../docs/glosarios/letra-d.md#divisoria-de-aguas)
 
 ## 📂 Material de la edición anterior
 

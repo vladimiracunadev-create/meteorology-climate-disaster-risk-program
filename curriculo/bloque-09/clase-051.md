@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[isla de calor urbana](../../docs/glosarios/letra-i.md#isla-de-calor-urbana)
+
 ---
 
 <sub>[← MET-09-050](clase-050.md) · [Bloque 09: Capa límite, turbulencia y meteorología local y de montaña](README.md) · [Índice](../INDICE.md) · [MET-09-052 →](clase-052.md)</sub>

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 1 · Balance de energía y circulación media | intermedio | 90 min | [MET-10-004](clase-004.md), [MET-10-007](clase-007.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 1 · Balance de energía y circulación media | intermedio | 90 min | [MET-10-004](clase-004.md), [MET-10-007](clase-007.md), [MET-05-032](../bloque-05/clase-032.md), [MET-05-044](../bloque-05/clase-044.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

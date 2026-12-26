@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | avanzado | 75 min | [MET-16-050](clase-050.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | avanzado | 75 min | [MET-16-002](clase-002.md), [MET-15-017](../bloque-15/clase-017.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Predictibilidad, ensambles y modelos operativos:** Explica por qué el pronóstico tiene un horizonte, cómo se cuantifica su dispersión y qué sistemas reales se utilizan.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[hielo marino](../../docs/glosarios/letra-h.md#hielo-marino)
 
 ## 📂 Material de la edición anterior
 

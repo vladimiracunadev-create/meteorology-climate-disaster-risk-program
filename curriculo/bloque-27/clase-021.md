@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 2 · Datos y repositorio reproducible | intermedio | 45 min | [MET-27-016](clase-016.md) | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 2 · Datos y repositorio reproducible | intermedio | 45 min | [MET-27-016](clase-016.md), [MET-05-047](../bloque-05/clase-047.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

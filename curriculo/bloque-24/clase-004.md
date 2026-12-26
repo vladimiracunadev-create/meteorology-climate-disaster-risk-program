@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 1 · Riesgo encadenado y amenazas costeras | inicial | 90 min | [MET-24-003](clase-003.md) | 🗂️ planificada |
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 1 · Riesgo encadenado y amenazas costeras | inicial | 90 min | [MET-24-003](clase-003.md), [MET-15-011](../bloque-15/clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Riesgo encadenado y amenazas costeras:** Parte del vocabulario de amenaza y desastre y lo aplica a la costa, donde oleaje, marea y lluvia ya se combinan.
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+## 📖 Términos del glosario
+
+[mar de fondo](../../docs/glosarios/letra-m.md#mar-de-fondo) · [runup](../../docs/glosarios/letra-r.md#runup)
 
 ## 📂 Material de la edición anterior
 

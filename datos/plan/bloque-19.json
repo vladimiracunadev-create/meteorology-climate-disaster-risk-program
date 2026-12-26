@@ -50,7 +50,10 @@
     "Ventanas de treinta años",
     "Señal forzada y variabilidad interna"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-002",
+    "MET-13-004"
+   ],
    "legado": []
   },
   {
@@ -66,7 +69,8 @@
     "Normales publicadas por la DMC"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-13-035"
    ],
    "legado": []
   },
@@ -83,7 +87,8 @@
     "Mapas divergentes de anomalías"
    ],
    "prerrequisitos": [
-    2
+    2,
+    "MET-13-027"
    ],
    "legado": [
     "MET-10-14"
@@ -102,7 +107,8 @@
     "Metadatos de estaciones chilenas"
    ],
    "prerrequisitos": [
-    2
+    2,
+    "MET-13-038"
    ],
    "legado": []
   },
@@ -120,7 +126,9 @@
     "Sensibilidad al año inicial"
    ],
    "prerrequisitos": [
-    4
+    4,
+    "MET-13-028",
+    "MET-13-030"
    ],
    "legado": [
     "MET-10-16"
@@ -138,7 +146,9 @@
     "Biosfera y ciclo del carbono",
     "Tiempos de respuesta de cada componente"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-010"
+   ],
    "legado": []
   },
   {
@@ -154,7 +164,9 @@
     "Temperatura de equilibrio planetaria"
    ],
    "prerrequisitos": [
-    6
+    6,
+    "MET-04-031",
+    "MET-04-036"
    ],
    "legado": []
   },
@@ -171,7 +183,8 @@
     "Parámetro de retroalimentación neto"
    ],
    "prerrequisitos": [
-    7
+    7,
+    "MET-04-034"
    ],
    "legado": []
   },
@@ -188,7 +201,8 @@
     "Deshielo del permafrost"
    ],
    "prerrequisitos": [
-    8
+    8,
+    "MET-06-050"
    ],
    "legado": []
   },
@@ -240,7 +254,10 @@
     "Magnitud frente al forzamiento antropogénico",
     "Mediciones satelitales de irradiancia"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-04-010",
+    "MET-04-015"
+   ],
    "legado": []
   },
   {
@@ -256,7 +273,8 @@
     "Duración de la perturbación"
    ],
    "prerrequisitos": [
-    12
+    7,
+    "MET-04-042"
    ],
    "legado": []
   },
@@ -272,7 +290,10 @@
     "Firma isotópica de combustibles fósiles",
     "Inventario nacional de emisiones de Chile"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    7,
+    "MET-06-053"
+   ],
    "legado": []
   },
   {
@@ -288,7 +309,9 @@
     "Agujero de ozono y circulación austral"
    ],
    "prerrequisitos": [
-    14
+    14,
+    "MET-04-042",
+    "MET-06-023"
    ],
    "legado": []
   },
@@ -304,7 +327,10 @@
     "Cobertura espacial desigual",
     "Período preindustrial 1850-1900"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    3,
+    4
+   ],
    "legado": []
   },
   {
@@ -336,7 +362,10 @@
     "Resolución y datación",
     "Archivos disponibles en Chile"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-13-023",
+    "MET-15-056"
+   ],
    "legado": []
   },
   {
@@ -369,7 +398,8 @@
     "Límites de la divergencia"
    ],
    "prerrequisitos": [
-    18
+    18,
+    "MET-15-057"
    ],
    "legado": [
     "MET-10-38"
@@ -388,7 +418,8 @@
     "Varvas de lagos del sur de Chile"
    ],
    "prerrequisitos": [
-    18
+    18,
+    "MET-15-058"
    ],
    "legado": [
     "MET-10-39"
@@ -407,6 +438,7 @@
     "Límites de las analogías"
    ],
    "prerrequisitos": [
+    10,
     20,
     21
    ],
@@ -425,7 +457,7 @@
     "Incertidumbre de la reconstrucción"
    ],
    "prerrequisitos": [
-    18,
+    19,
     20
    ],
    "legado": []
@@ -442,7 +474,10 @@
     "Parametrizaciones y resolución",
     "Diferencia con el pronóstico del tiempo"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    6,
+    "MET-16-002"
+   ],
    "legado": []
   },
   {
@@ -458,7 +493,8 @@
     "Sensibilidad alta en algunos modelos"
    ],
    "prerrequisitos": [
-    24
+    24,
+    "MET-16-053"
    ],
    "legado": []
   },
@@ -475,7 +511,9 @@
     "Diagrama de Taylor"
    ],
    "prerrequisitos": [
-    25
+    25,
+    "MET-10-009",
+    "MET-10-033"
    ],
    "legado": []
   },
@@ -492,6 +530,7 @@
     "Escenarios no son pronósticos"
    ],
    "prerrequisitos": [
+    14,
     25
    ],
    "legado": [
@@ -511,6 +550,8 @@
     "Proyecciones por nivel de calentamiento"
    ],
    "prerrequisitos": [
+    9,
+    10,
     27
    ],
    "legado": []
@@ -527,7 +568,9 @@
     "Informe de síntesis",
     "Atlas interactivo del IPCC"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    1
+   ],
    "legado": []
   },
   {
@@ -560,7 +603,8 @@
     "Errores frecuentes al citar"
    ],
    "prerrequisitos": [
-    29
+    29,
+    "MET-13-018"
    ],
    "legado": []
   },
@@ -577,8 +621,9 @@
     "Partición de Hawkins y Sutton"
    ],
    "prerrequisitos": [
-    28,
-    29
+    1,
+    27,
+    "MET-13-041"
    ],
    "legado": [
     "MET-10-43"
@@ -597,7 +642,8 @@
     "Productos grillados CR2MET"
    ],
    "prerrequisitos": [
-    32
+    32,
+    "MET-17-038"
    ],
    "legado": [
     "MET-10-41"
@@ -616,7 +662,8 @@
     "Herencia de sesgos del modelo global"
    ],
    "prerrequisitos": [
-    33
+    33,
+    "MET-16-040"
    ],
    "legado": [
     "MET-10-42"
@@ -635,8 +682,9 @@
     "Comunicación de cambios relativos"
    ],
    "prerrequisitos": [
+    26,
     31,
-    32
+    34
    ],
    "legado": []
   },
@@ -652,7 +700,10 @@
     "Índices ETCCDI",
     "Períodos de retorno no estacionarios"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    3,
+    "MET-13-043"
+   ],
    "legado": []
   },
   {
@@ -668,7 +719,9 @@
     "Niveles de retorno e intervalos"
    ],
    "prerrequisitos": [
-    36
+    36,
+    "MET-13-044",
+    "MET-13-048"
    ],
    "legado": []
   },
@@ -685,6 +738,7 @@
     "Enfriamiento costero y calentamiento interior"
    ],
    "prerrequisitos": [
+    4,
     36
    ],
    "legado": []
@@ -702,7 +756,8 @@
     "Isoterma cero más alta"
    ],
    "prerrequisitos": [
-    36
+    36,
+    "MET-03-039"
    ],
    "legado": []
   },
@@ -719,7 +774,8 @@
     "Confianza según tipo de sequía"
    ],
    "prerrequisitos": [
-    36
+    36,
+    "MET-10-005"
    ],
    "legado": [
     "MET-10-18"
@@ -755,7 +811,7 @@
     "Frases incorrectas en prensa"
    ],
    "prerrequisitos": [
-    40
+    "MET-13-024"
    ],
    "legado": [
     "MET-10-17"
@@ -774,6 +830,7 @@
     "Razones señal-ruido"
    ],
    "prerrequisitos": [
+    25,
     42
    ],
    "legado": [
@@ -793,7 +850,7 @@
     "Ajuste de distribuciones de extremos"
    ],
    "prerrequisitos": [
-    42,
+    37,
     43
    ],
    "legado": [
@@ -813,7 +870,8 @@
     "Complementariedad con el enfoque probabilístico"
    ],
    "prerrequisitos": [
-    44
+    44,
+    "MET-16-056"
    ],
    "legado": []
   },
@@ -830,6 +888,7 @@
     "Publicación antes de revisión por pares"
    ],
    "prerrequisitos": [
+    26,
     44
    ],
    "legado": [
@@ -850,7 +909,8 @@
    ],
    "prerrequisitos": [
     43,
-    44
+    45,
+    46
    ],
    "legado": []
   },
@@ -866,7 +926,10 @@
     "Contribución antropogénica estimada",
     "Informe CR2 de 2015"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    44,
+    "MET-10-051"
+   ],
    "legado": []
   },
   {
@@ -881,7 +944,10 @@
     "Movimiento vertical por ciclo sísmico",
     "Proyecciones regionales del AR6"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    17,
+    "MET-15-012"
+   ],
    "legado": []
   },
   {
@@ -896,7 +962,10 @@
     "Inventario de glaciares de la DGA",
     "Aporte hídrico en años secos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-15-028",
+    "MET-15-029"
+   ],
    "legado": []
   },
   {
@@ -912,7 +981,8 @@
     "Incertidumbre de proyecciones andinas"
    ],
    "prerrequisitos": [
-    48
+    35,
+    "MET-10-027"
    ],
    "legado": []
   },
@@ -929,6 +999,7 @@
     "Temporada de incendios extendida"
    ],
    "prerrequisitos": [
+    35,
     48
    ],
    "legado": []
@@ -963,7 +1034,8 @@
     "Rapa Nui y Juan Fernández"
    ],
    "prerrequisitos": [
-    49
+    35,
+    "MET-10-043"
    ],
    "legado": []
   },
@@ -980,7 +1052,9 @@
     "Ficha de metadatos y límites"
    ],
    "prerrequisitos": [
-    51
+    3,
+    52,
+    54
    ],
    "legado": [
     "MET-10-20"
@@ -998,7 +1072,10 @@
     "Sumideros forestales",
     "Curvas de costo marginal"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    14,
+    28
+   ],
    "legado": []
   },
   {
@@ -1014,7 +1091,7 @@
     "Financiamiento y pérdidas y daños"
    ],
    "prerrequisitos": [
-    56
+    28
    ],
    "legado": []
   },
@@ -1048,7 +1125,10 @@
     "Riesgo de maladaptación",
     "Límites duros y blandos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-042",
+    "MET-01-043"
+   ],
    "legado": []
   },
   {
@@ -1063,7 +1143,10 @@
     "Mensajes con eficacia percibida",
     "Audiencias con distintos valores"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    31,
+    32
+   ],
    "legado": []
   },
   {
@@ -1079,6 +1162,7 @@
     "Lavado verde empresarial"
    ],
    "prerrequisitos": [
+    42,
     60
    ],
    "legado": []
@@ -1097,7 +1181,7 @@
    ],
    "prerrequisitos": [
     58,
-    60
+    61
    ],
    "legado": []
   }

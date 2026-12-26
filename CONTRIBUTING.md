@@ -12,7 +12,7 @@ Gracias por ayudar a mejorar este programa.
 
 ## Reglas editoriales
 
-- **Edita los datos, no el Markdown generado.** El plan vive en `datos/plan/`, las clases desarrolladas en `datos/clases/` y la bibliografía en `datos/bibliografia.json`; `curriculo/`, `docs/PROGRAMA.md`, `docs/GLOSARIO.md` y las cifras del README se regeneran con `python3 herramientas/construir.py`.
+- **Edita los datos, no el Markdown generado.** El plan vive en `datos/plan/`, las clases desarrolladas en `datos/clases/`, los glosarios en `datos/glosario/` y la bibliografía en `datos/bibliografia.json`; `curriculo/`, `docs/PROGRAMA.md`, `docs/GLOSARIO.md` y las cifras del README se regeneran con `python3 herramientas/construir.py`.
 - Redacta clases según el [estándar de clase](docs/ESTANDAR_DE_CLASE.md) y cita solo IDs de la bibliografía.
 - **No edites el archivo histórico** `auditoria/edicion_950_curriculo/`: sus 400 fichas originales se verifican por SHA-256 y el CI fallará.
 - Rotula todo dato sintético como **SINTÉTICO**.

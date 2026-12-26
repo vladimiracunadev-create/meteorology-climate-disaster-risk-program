@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 01 · Tiempo, clima y sistema Tierra | 6 · Observar, registrar y participar | intermedio | 60 min | [MET-01-052](clase-052.md) | 🗂️ planificada |
+| 🔵 01 · Tiempo, clima y sistema Tierra | 6 · Observar, registrar y participar | intermedio | 60 min | [MET-01-052](clase-052.md), [MET-01-011](clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -1,0 +1,474 @@
+[
+ {
+  "termino": "verificación de pronósticos",
+  "simple": "Comparar lo que se pronosticó con lo que realmente ocurrió, para saber qué tan bueno fue.",
+  "tecnica": "Proceso de evaluar la calidad de pronósticos mediante su comparación sistemática con observaciones o análisis de referencia, con métricas y muestras definidas.",
+  "ingles": "forecast verification",
+  "confundir": "No es validar un modelo una sola vez, sino un seguimiento sistemático de sus pronósticos.",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "pronóstico de referencia",
+  "simple": "Pronóstico muy simple que sirve para saber si otro aporta algo.",
+  "tecnica": "Predicción de bajo costo, como climatología, persistencia o azar, contra la que se mide la habilidad de un sistema.",
+  "ingles": "reference forecast",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "puntaje de habilidad",
+  "simple": "Número que dice cuánto mejora un pronóstico respecto de uno muy simple.",
+  "tecnica": "Medida relativa de la mejora de una métrica respecto de la referencia, con 1 para el pronóstico perfecto, 0 sin mejora y valores negativos si es peor.",
+  "ingles": "skill score",
+  "confundir": "No es la exactitud: un pronóstico puede acertar mucho sin superar a la climatología.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "sesgo de pronóstico",
+  "simple": "Tendencia a pronosticar sistemáticamente de más o de menos.",
+  "tecnica": "Diferencia sistemática entre la media de los pronósticos y la media de las observaciones correspondientes, calculada sobre una misma muestra.",
+  "ingles": "forecast bias",
+  "confundir": "No es el error total: un sesgo nulo puede convivir con errores grandes que se cancelan.",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "error absoluto medio",
+  "simple": "Promedio de cuánto se equivoca un pronóstico, sin importar el signo.",
+  "tecnica": "Media de los valores absolutos de las diferencias entre pronóstico y observación, en las unidades de la variable.",
+  "ingles": "mean absolute error",
+  "simbolo": "MAE",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "raíz del error cuadrático medio",
+  "simple": "Error típico que castiga más las equivocaciones grandes.",
+  "tecnica": "Raíz cuadrada de la media de los cuadrados de las diferencias entre pronóstico y observación, sensible a errores grandes.",
+  "ingles": "root mean square error",
+  "simbolo": "RMSE",
+  "confundir": "No es el error absoluto medio; siempre es igual o mayor que este.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "atributos de calidad",
+  "simple": "Distintos aspectos que hacen bueno a un pronóstico.",
+  "tecnica": "Propiedades de la distribución conjunta de pronósticos y observaciones, como sesgo, exactitud, fiabilidad, resolución, discriminación y agudeza.",
+  "ingles": "forecast quality attributes",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "diagrama de Taylor",
+  "simple": "Gráfico que resume en un punto cuánto se parece un modelo a las observaciones.",
+  "tecnica": "Representación polar que combina correlación, desviación estándar y error cuadrático medio centrado, sin mostrar el sesgo medio.",
+  "ingles": "Taylor diagram",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "tabla de contingencia",
+  "simple": "Cuadro que cuenta aciertos, fallas y falsas alarmas.",
+  "tecnica": "Matriz de frecuencias conjuntas de categorías pronosticadas y observadas, base de las medidas de verificación categórica.",
+  "ingles": "contingency table",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "probabilidad de detección",
+  "simple": "De todos los eventos que ocurrieron, qué parte se había pronosticado.",
+  "tecnica": "Cociente entre aciertos y la suma de aciertos y fallas en una tabla de contingencia.",
+  "ingles": "probability of detection",
+  "simbolo": "POD",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   25
+  ]
+ },
+ {
+  "termino": "razón de falsas alarmas",
+  "simple": "De todas las veces que se anunció un evento, qué parte no ocurrió.",
+  "tecnica": "Cociente entre las falsas alarmas y el número total de pronósticos afirmativos del suceso en una tabla de contingencia.",
+  "ingles": "false alarm ratio",
+  "simbolo": "FAR",
+  "confundir": "No es la tasa de falsa detección, que divide por los casos en que no ocurrió.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   21,
+   25
+  ]
+ },
+ {
+  "termino": "tasa de falsa detección",
+  "simple": "De las veces que no ocurrió nada, en cuántas se anunció igual.",
+  "tecnica": "Cociente entre las falsas alarmas y la suma de falsas alarmas y rechazos correctos, es decir, los casos sin suceso.",
+  "ingles": "probability of false detection",
+  "simbolo": "POFD",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "índice de éxito crítico",
+  "simple": "Proporción de aciertos sin contar las veces en que no se esperaba ni ocurrió nada.",
+  "tecnica": "Cociente entre aciertos y la suma de aciertos, fallas y falsas alarmas; depende de la frecuencia del suceso.",
+  "ingles": "critical success index",
+  "simbolo": "CSI",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "sesgo de frecuencia",
+  "simple": "Compara cuántas veces se anuncia un evento con cuántas ocurre.",
+  "tecnica": "Cociente entre el número de pronósticos afirmativos y el número de sucesos observados; el valor 1 indica ausencia de sesgo.",
+  "ingles": "frequency bias",
+  "confundir": "No mide aciertos: puede valer 1 aunque ningún pronóstico coincida con un evento.",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "puntaje propio",
+  "simple": "Forma de calificar que premia al pronosticador por decir lo que realmente cree.",
+  "tecnica": "Regla de puntuación cuyo valor esperado es óptimo cuando la distribución emitida coincide con la creencia o distribución verdadera; es estricta si ese óptimo es único.",
+  "ingles": "proper scoring rule",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "puntaje de Brier",
+  "simple": "Mide el error de los pronósticos dados como probabilidades; cuanto menor, mejor.",
+  "tecnica": "Media del cuadrado de las diferencias entre la probabilidad pronosticada y el resultado binario observado, con valores de 0 a 1 en su forma habitual.",
+  "ingles": "Brier score",
+  "simbolo": "BS",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   27
+  ]
+ },
+ {
+  "termino": "fiabilidad",
+  "simple": "Que cuando se dice 30 por ciento, el evento ocurra cerca de 3 de cada 10 veces.",
+  "tecnica": "Grado de concordancia entre las probabilidades emitidas y las frecuencias relativas observadas condicionadas a cada una de ellas.",
+  "ingles": "reliability",
+  "confundir": "No basta para ser útil: anunciar siempre la climatología es fiable pero no discrimina.",
+  "falso_amigo": true,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "resolución probabilística",
+  "simple": "Capacidad de distinguir situaciones en que el evento es más o menos frecuente.",
+  "tecnica": "Grado en que las frecuencias observadas, condicionadas a cada pronóstico, se apartan de la frecuencia climatológica global.",
+  "ingles": "forecast resolution",
+  "confundir": "No es la resolución espacial de un modelo, que se refiere a su malla.",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "agudeza",
+  "simple": "Cuánto se atreve un pronóstico a alejarse de lo habitual.",
+  "tecnica": "Concentración de las distribuciones pronosticadas, independiente de las observaciones; probabilidades cercanas a 0 o 1 son más agudas.",
+  "ingles": "sharpness",
+  "confundir": "No es acierto: un pronóstico muy agudo puede estar sistemáticamente equivocado.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "diagrama de fiabilidad",
+  "simple": "Gráfico que compara las probabilidades anunciadas con lo que ocurrió.",
+  "tecnica": "Representación de la frecuencia observada frente a la probabilidad pronosticada por intervalos, acompañada del número de casos de cada uno.",
+  "ingles": "reliability diagram",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "curva ROC",
+  "simple": "Gráfico que muestra si un pronóstico separa bien los casos con y sin evento.",
+  "tecnica": "Curva de probabilidad de detección frente a tasa de falsa detección al variar el umbral de decisión; el área bajo ella resume la discriminación.",
+  "ingles": "relative operating characteristic",
+  "confundir": "No evalúa la calibración: probabilidades sesgadas pueden tener una curva excelente.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "discriminación",
+  "simple": "Capacidad de dar señales distintas cuando el evento va a ocurrir y cuando no.",
+  "tecnica": "Grado en que las distribuciones de los pronósticos difieren entre sí cuando se condicionan a los distintos resultados que finalmente se observaron.",
+  "ingles": "discrimination",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "CRPS",
+  "simple": "Error de un pronóstico que entrega toda una gama de valores posibles.",
+  "tecnica": "Integral del cuadrado de la diferencia entre la función de distribución pronosticada y la escalón de la observación; en un pronóstico determinista equivale al error absoluto.",
+  "ingles": "continuous ranked probability score",
+  "simbolo": "CRPS",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "histograma de rango",
+  "simple": "Gráfico que muestra dónde cae la observación respecto de los miembros de un conjunto.",
+  "tecnica": "Distribución de frecuencias de la posición de la observación entre los miembros ordenados de un ensamble; la forma en U sugiere subdispersión o sesgos condicionales.",
+  "ingles": "rank histogram",
+  "confundir": "Un histograma plano es necesario pero no prueba que el conjunto sea fiable en todo.",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "subdispersión",
+  "simple": "El conjunto de simulaciones varía demasiado poco y parece más seguro de lo que debería.",
+  "tecnica": "Condición en que la dispersión de un ensamble es sistemáticamente menor que el error, de modo que la observación cae fuera de su rango demasiado a menudo.",
+  "ingles": "underdispersion",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "doble penalización",
+  "simple": "Castigar dos veces una lluvia bien prevista pero corrida de lugar.",
+  "tecnica": "Efecto de la verificación punto a punto en que un fenómeno desplazado cuenta a la vez como falla donde ocurrió y falsa alarma donde se pronosticó.",
+  "ingles": "double penalty",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "FSS",
+  "simple": "Puntaje que acepta pequeños desplazamientos al comparar mapas de lluvia.",
+  "tecnica": "Métrica de vecindad que compara la fracción de puntos que superan un umbral en ventanas de distinto tamaño en los campos pronosticado y observado.",
+  "ingles": "Fractions Skill Score",
+  "simbolo": "FSS",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "verificación por objetos",
+  "simple": "Comparar zonas de lluvia como figuras: su tamaño, forma y posición.",
+  "tecnica": "Métodos como SAL o MODE que identifican estructuras coherentes en campos pronosticados y observados y comparan sus atributos.",
+  "ingles": "object-based verification",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "postprocesamiento estadístico",
+  "simple": "Corregir la salida de un modelo usando sus errores pasados.",
+  "tecnica": "Aplicación de relaciones estadísticas entre pronósticos y observaciones históricas para reducir sesgos, calibrar la incertidumbre o predecir variables no resueltas.",
+  "ingles": "statistical post-processing",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "MOS",
+  "simple": "Ajuste que aprende la relación entre lo que dice el modelo y lo que mide la estación.",
+  "tecnica": "Técnica de postproceso que relaciona estadísticamente observaciones con variables pronosticadas por un modelo para cada lugar y plazo.",
+  "ingles": "model output statistics",
+  "confundir": "El enfoque perfect prog, en cambio, ajusta la relación con datos analizados y no pronosticados.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "corrección de sesgo",
+  "simple": "Restar o ajustar el error que un modelo repite.",
+  "tecnica": "Transformación de la salida de un modelo para reducir diferencias sistemáticas respecto de observaciones, estimada en un período de referencia independiente.",
+  "ingles": "bias correction",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ {
+  "termino": "mapeo de cuantiles",
+  "simple": "Ajustar los valores del modelo para que se repartan como los observados.",
+  "tecnica": "Corrección que transforma cada valor modelado según la correspondencia entre las funciones de distribución del modelo y de las observaciones.",
+  "ingles": "quantile mapping",
+  "confundir": "No corrige la secuencia temporal ni la ubicación errada de los eventos.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "reducción de escala",
+  "simple": "Pasar de información de poca resolución a detalles propios de un lugar.",
+  "tecnica": "Obtención de información de mayor resolución a partir de modelos gruesos mediante simulación regional o relaciones estadísticas con factores locales.",
+  "ingles": "downscaling",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   19
+  ]
+ },
+ {
+  "termino": "calibración de probabilidades",
+  "simple": "Ajustar las probabilidades para que coincidan con lo que de verdad ocurre.",
+  "tecnica": "Postproceso que transforma probabilidades o distribuciones para mejorar su fiabilidad usando datos independientes del ajuste del modelo.",
+  "ingles": "probability calibration",
+  "confundir": "No es la calibración de un instrumento contra un patrón físico.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "EMOS",
+  "simple": "Método que convierte un conjunto de simulaciones en probabilidades mejor ajustadas.",
+  "tecnica": "Regresión no homogénea que modela los parámetros de una distribución predictiva en función de estadísticos del ensamble, ajustada habitualmente minimizando el CRPS.",
+  "ingles": "ensemble model output statistics",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "promediado bayesiano de modelos",
+  "simple": "Mezcla varios pronósticos dando más peso a los que han funcionado mejor.",
+  "tecnica": "Distribución predictiva formada como suma ponderada de densidades centradas en cada miembro corregido, con pesos estimados en un período de entrenamiento.",
+  "ingles": "Bayesian model averaging",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "modelo costo-pérdida",
+  "simple": "Cálculo simple para decidir si conviene protegerse según la probabilidad de un evento.",
+  "tecnica": "Modelo de decisión en que conviene actuar cuando la probabilidad del suceso supera la razón entre el costo de protegerse y la pérdida evitable.",
+  "ingles": "cost-loss model",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   20,
+   25
+  ]
+ },
+ {
+  "termino": "valor de un pronóstico",
+  "simple": "Beneficio que obtiene alguien al usar un pronóstico para decidir.",
+  "tecnica": "Ganancia esperada o pérdida evitada por un usuario al basar sus decisiones en los pronósticos, respecto de una estrategia sin ellos.",
+  "ingles": "forecast value",
+  "confundir": "No es la calidad: un pronóstico preciso puede no cambiar ninguna decisión.",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ },
+ {
+  "termino": "paradoja de la acción preventiva",
+  "simple": "Cuando actuar bien evita el daño y el aviso parece exagerado.",
+  "tecnica": "Situación en que la respuesta a un aviso reduce los impactos, de modo que su verificación posterior por daños puede sugerir falsamente que no era necesario.",
+  "ingles": "preparedness paradox",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   25
+  ]
+ },
+ {
+  "termino": "rechazo correcto",
+  "simple": "Caso en que no se anunció el evento y efectivamente no ocurrió.",
+  "tecnica": "Casilla de la tabla de contingencia que cuenta las veces en que el suceso no fue pronosticado ni observado.",
+  "ingles": "correct rejection",
+  "confundir": "En sucesos raros domina la muestra y puede inflar la proporción de aciertos.",
+  "falso_amigo": false,
+  "bloques": [
+   17
+  ]
+ }
+]

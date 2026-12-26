@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 6 · Estabilidad, flotabilidad y convección | avanzado | 90 min | [MET-03-049](clase-049.md), [MET-03-052](clase-052.md), [MET-03-055](clase-055.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 6 · Estabilidad, flotabilidad y convección | avanzado | 90 min | [MET-03-050](clase-050.md), [MET-03-055](clase-055.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

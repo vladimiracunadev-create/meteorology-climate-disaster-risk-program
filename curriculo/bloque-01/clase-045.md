@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
 
+## 📖 Términos del glosario
+
+[alerta](../../docs/glosarios/letra-a.md#alerta) · [alerta temprana preventiva](../../docs/glosarios/letra-a.md#alerta-temprana-preventiva) · [Sistema de Alerta de Emergencia](../../docs/glosarios/letra-s.md#sistema-de-alerta-de-emergencia)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

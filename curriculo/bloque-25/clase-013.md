@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 25 · Alerta temprana, comunicación y respuesta | 1 · Marcos, gobernanza e instituciones | inicial | 120 min | [MET-25-005](clase-005.md), [MET-25-011](clase-011.md) | 🗂️ planificada |
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 1 · Marcos, gobernanza e instituciones | inicial | 120 min | [MET-25-012](clase-012.md), [MET-22-064](../bloque-22/clase-064.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

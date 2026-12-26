@@ -1,0 +1,457 @@
+[
+ {
+  "termino": "terminal",
+  "simple": "Ventana donde se le dan órdenes al computador escribiendo texto.",
+  "tecnica": "Interfaz de línea de órdenes mediante la cual se ejecutan programas y se administran archivos a través de un intérprete de comandos.",
+  "ingles": "terminal",
+  "confundir": "No es lo mismo que el intérprete: la terminal muestra la ventana y el intérprete ejecuta las órdenes.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "ruta relativa",
+  "simple": "Dirección de un archivo contada desde la carpeta en la que se está.",
+  "tecnica": "Especificación de la ubicación de un archivo o directorio respecto del directorio de trabajo actual, a diferencia de la ruta absoluta que parte de la raíz.",
+  "ingles": "relative path",
+  "confundir": "Una ruta absoluta funciona desde cualquier carpeta, pero suele fallar al mover el proyecto a otro computador.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "codificación UTF-8",
+  "simple": "Forma estándar de guardar letras y símbolos, incluidas tildes y eñes, en un archivo.",
+  "tecnica": "Codificación de longitud variable de los caracteres Unicode en secuencias de uno a cuatro bytes, compatible con ASCII.",
+  "ingles": "UTF-8 encoding",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "entorno virtual",
+  "simple": "Caja separada con las bibliotecas que necesita un proyecto, para que no choquen con las de otros.",
+  "tecnica": "Directorio aislado con un intérprete de Python y un conjunto propio de paquetes instalados, independiente de la instalación del sistema.",
+  "ingles": "virtual environment",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "archivo de bloqueo",
+  "simple": "Lista exacta de las versiones instaladas para que otra persona obtenga lo mismo.",
+  "tecnica": "Archivo generado por el gestor de paquetes que fija las versiones resueltas y las sumas de verificación de todas las dependencias, directas e indirectas.",
+  "ingles": "lock file",
+  "confundir": "El archivo pyproject.toml declara los requisitos admisibles; el de bloqueo registra las versiones concretas resueltas.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "control de versiones",
+  "simple": "Sistema que guarda la historia de los cambios de los archivos y permite volver atrás.",
+  "tecnica": "Sistema que registra revisiones sucesivas de un conjunto de archivos, con autoría y mensajes, y permite compararlas, ramificarlas y recuperarlas.",
+  "ingles": "version control",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5
+  ]
+ },
+ {
+  "termino": "confirmación de Git",
+  "simple": "Una foto guardada del proyecto en un momento, con un mensaje que explica el cambio.",
+  "tecnica": "Objeto de Git que registra una instantánea del árbol de archivos preparados, con autor, fecha, mensaje y referencia a sus confirmaciones anteriores.",
+  "ingles": "commit",
+  "confundir": "Confirmar guarda en el repositorio local; no envía nada al servidor hasta hacer un envío.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "NetCDF",
+  "simple": "Formato de archivo para guardar datos científicos en rejillas junto con su descripción.",
+  "tecnica": "Conjunto de formatos y bibliotecas autodescriptivos para arreglos multidimensionales con dimensiones, variables y atributos, mantenido por Unidata.",
+  "ingles": "Network Common Data Form",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   18
+  ]
+ },
+ {
+  "termino": "GRIB2",
+  "simple": "Formato compacto en que se distribuyen los resultados de los modelos del tiempo.",
+  "tecnica": "Formato binario de la OMM, edición 2, que codifica campos en rejilla como mensajes independientes con metadatos tabulados sobre parámetro, nivel y tiempo.",
+  "ingles": "GRIB edition 2",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   19
+  ]
+ },
+ {
+  "termino": "BUFR",
+  "simple": "Formato binario de la OMM para transmitir observaciones meteorológicas.",
+  "tecnica": "Forma binaria universal de representación de datos meteorológicos de la OMM, autodescrita mediante tablas de descriptores, usada para sondeos, estaciones y satélites.",
+  "ingles": "Binary Universal Form for the Representation of meteorological data",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "Zarr",
+  "simple": "Forma de guardar grandes arreglos de datos en trozos que se pueden leer por separado.",
+  "tecnica": "Formato y especificación abiertos para arreglos multidimensionales divididos en fragmentos comprimidos, apto para almacenamiento de objetos en la nube.",
+  "ingles": "Zarr",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "metadatos",
+  "simple": "Datos que describen a otros datos: quién midió, dónde, cuándo y con qué unidad.",
+  "tecnica": "Información estructurada sobre el contenido, calidad, procedencia y condiciones de un conjunto de datos, necesaria para interpretarlo y reutilizarlo.",
+  "ingles": "metadata",
+  "confundir": "No son las mediciones mismas, sino la información necesaria para interpretarlas correctamente.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "año hidrológico",
+  "simple": "Periodo de doce meses usado para contar las lluvias y los ríos; en Chile suele partir en abril.",
+  "tecnica": "Periodo anual continuo de doce meses elegido para que los cambios de almacenamiento de agua sean mínimos; en Chile central se usa habitualmente de abril a marzo.",
+  "ingles": "water year",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   23
+  ]
+ },
+ {
+  "termino": "valor de relleno",
+  "simple": "Número especial que marca que en esa casilla no hay dato.",
+  "tecnica": "Valor reservado, declarado en los metadatos, que indica ausencia de dato en una posición de un arreglo y debe excluirse de los cálculos.",
+  "ingles": "fill value",
+  "confundir": "No es un cero: confundirlo con una medición nula distorsiona promedios y acumulados.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "arreglo multidimensional",
+  "simple": "Tabla de números que puede tener varias direcciones, como tiempo, latitud y longitud.",
+  "tecnica": "Estructura de datos homogénea indexada por varios ejes, con forma y tipo de dato definidos, base de cálculo de NumPy.",
+  "ingles": "multidimensional array",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "difusión de arreglos",
+  "simple": "Regla que permite operar arreglos de tamaños distintos repitiendo valores sin copiarlos.",
+  "tecnica": "Mecanismo de NumPy que expande virtualmente dimensiones compatibles de los operandos para efectuar operaciones elemento a elemento.",
+  "ingles": "broadcasting",
+  "falso_amigo": true,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "vectorización",
+  "simple": "Hacer la operación sobre todos los datos de una vez, sin recorrerlos uno por uno.",
+  "tecnica": "Expresión de cálculos como operaciones sobre arreglos completos, ejecutadas en código compilado en lugar de ciclos explícitos del intérprete.",
+  "ingles": "vectorization",
+  "confundir": "No es lo mismo que paralelizar: puede acelerar el cálculo usando un solo núcleo.",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "DataFrame",
+  "simple": "Tabla con filas y columnas con nombre, como una planilla dentro de Python.",
+  "tecnica": "Estructura bidimensional de pandas con columnas etiquetadas de tipos posiblemente distintos y un índice de filas.",
+  "ingles": "data frame",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "remuestreo temporal",
+  "simple": "Cambiar la frecuencia de una serie, por ejemplo de horas a días.",
+  "tecnica": "Conversión de una serie temporal a otra resolución mediante agregación o interpolación, con un método acorde a si la variable es instantánea o acumulada.",
+  "ingles": "temporal resampling",
+  "confundir": "La lluvia se suma al pasar a días, mientras la temperatura suele promediarse.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "imputación",
+  "simple": "Rellenar un dato que falta con una estimación, dejando constancia de ello.",
+  "tecnica": "Sustitución de valores ausentes por estimaciones obtenidas con un método declarado, que debe quedar marcada para distinguirlas de las observaciones.",
+  "ingles": "imputation",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "control de calidad de datos",
+  "simple": "Revisar que los datos sean posibles y coherentes antes de usarlos.",
+  "tecnica": "Conjunto de procedimientos que verifican rangos, consistencia temporal, interna y espacial de las observaciones y asignan banderas a los valores dudosos.",
+  "ingles": "data quality control",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "bandera de calidad",
+  "simple": "Marca junto a cada dato que dice si es confiable, sospechoso o erróneo.",
+  "tecnica": "Código asociado a un valor que registra el resultado de las pruebas de control de calidad sin alterar el dato original.",
+  "ingles": "quality flag",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "rosa de vientos",
+  "simple": "Dibujo en forma de estrella que muestra desde dónde sopla más el viento.",
+  "tecnica": "Diagrama polar de la frecuencia del viento por sectores de dirección y clases de velocidad durante un periodo.",
+  "ingles": "wind rose",
+  "confundir": "Cada pétalo indica la dirección desde la que viene el viento, no hacia la que se dirige.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   8,
+   13,
+   21
+  ]
+ },
+ {
+  "termino": "convenciones CF",
+  "simple": "Reglas comunes para nombrar variables y coordenadas en archivos científicos.",
+  "tecnica": "Convenciones de metadatos para archivos NetCDF sobre clima y pronóstico que normalizan nombres, unidades y coordenadas para su interoperabilidad.",
+  "ingles": "Climate and Forecast conventions",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ },
+ {
+  "termino": "proyección cartográfica",
+  "simple": "Manera de dibujar la superficie redonda de la Tierra en un plano, siempre con algo de deformación.",
+  "tecnica": "Transformación matemática que asigna a cada punto del elipsoide una posición en el plano, conservando algunas propiedades como área o ángulos a costa de otras.",
+  "ingles": "map projection",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "interpolación espacial",
+  "simple": "Estimar el valor en un lugar sin medición usando lugares vecinos.",
+  "tecnica": "Estimación de un campo en posiciones no observadas a partir de valores circundantes, mediante métodos como vecino más cercano, distancia inversa o geoestadística.",
+  "ingles": "spatial interpolation",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   14,
+   23
+  ]
+ },
+ {
+  "termino": "regrillado conservativo",
+  "simple": "Pasar datos a otra rejilla sin que cambie el total, por ejemplo de lluvia.",
+  "tecnica": "Remapeo entre mallas que preserva la integral por área del campo ponderando según la superposición de las celdas de origen y destino.",
+  "ingles": "conservative remapping",
+  "confundir": "La interpolación bilineal suaviza valores pero no garantiza conservar el total sobre el área.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   19
+  ]
+ },
+ {
+  "termino": "modelo digital de elevación",
+  "simple": "Mapa en el computador que guarda la altura del terreno en cada cuadrito.",
+  "tecnica": "Representación ráster de la altitud del terreno en una malla regular, usada para derivar pendientes, orientación y corregir variables por altura.",
+  "ingles": "digital elevation model",
+  "confundir": "Un modelo digital de superficie incluye además edificios y vegetación sobre el terreno.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5,
+   23
+  ]
+ },
+ {
+  "termino": "GeoTIFF",
+  "simple": "Imagen que además guarda en qué lugar del planeta está cada píxel.",
+  "tecnica": "Formato de archivo TIFF con etiquetas estandarizadas que georreferencian la imagen mediante su sistema de coordenadas, ampliamente usado para datos ráster.",
+  "ingles": "GeoTIFF",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "datos vectoriales",
+  "simple": "Datos geográficos dibujados como puntos, líneas y zonas con límites.",
+  "tecnica": "Representación de elementos geográficos discretos mediante geometrías de puntos, líneas y polígonos, definidas por coordenadas y acompañadas de atributos asociados.",
+  "ingles": "vector data",
+  "confundir": "Los datos ráster dividen el espacio en celdas regulares, mientras los vectoriales describen contornos.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   26
+  ]
+ },
+ {
+  "termino": "reanálisis",
+  "simple": "Reconstrucción del tiempo pasado que combina observaciones antiguas con un modelo actual.",
+  "tecnica": "Conjunto de datos en rejilla obtenido al asimilar observaciones históricas con un sistema fijo de modelo y asimilación; ERA5 es un ejemplo.",
+  "ingles": "reanalysis",
+  "confundir": "No es una observación directa: su calidad depende de los datos disponibles y del modelo usado.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   8,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "suma de verificación",
+  "simple": "Código corto que permite comprobar que un archivo llegó sin alteraciones.",
+  "tecnica": "Valor calculado a partir del contenido de un archivo, por ejemplo con SHA-256, para detectar cambios o errores de transferencia.",
+  "ingles": "checksum",
+  "confundir": "No es un cifrado: detecta cambios, pero no oculta ni protege el contenido del archivo.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   11,
+   16
+  ]
+ },
+ {
+  "termino": "principios FAIR",
+  "simple": "Guía para que los datos se puedan encontrar, abrir, combinar y reutilizar.",
+  "tecnica": "Principios de gestión de datos que exigen que sean localizables, accesibles, interoperables y reutilizables por personas y máquinas.",
+  "ingles": "FAIR principles",
+  "confundir": "FAIR no significa necesariamente abierto: un dato puede ser accesible bajo condiciones declaradas.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   26
+  ]
+ },
+ {
+  "termino": "procedencia de datos",
+  "simple": "Historia de un dato: de dónde salió y qué se le hizo.",
+  "tecnica": "Registro documentado del origen y de las transformaciones que ha experimentado un conjunto de datos, con agentes, fechas y programas.",
+  "ingles": "data provenance",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "proceso ETL",
+  "simple": "Pasos para sacar datos de una fuente, ordenarlos y guardarlos en otro lugar.",
+  "tecnica": "Flujo de extracción, transformación y carga de datos desde una o varias fuentes hacia un destino preparado para el análisis.",
+  "ingles": "extract, transform, load",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "carga idempotente",
+  "simple": "Proceso que se puede repetir sin duplicar datos.",
+  "tecnica": "Operación de escritura cuyo resultado es el mismo si se ejecuta una o varias veces con la misma entrada.",
+  "ingles": "idempotent load",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "Parquet",
+  "simple": "Formato de tabla que guarda los datos por columnas y ocupa poco.",
+  "tecnica": "Formato de almacenamiento columnar abierto de Apache, con compresión y estadísticas por bloque que permiten lecturas selectivas.",
+  "ingles": "Apache Parquet",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "cálculo diferido",
+  "simple": "Anotar las operaciones y ejecutarlas solo cuando se pide el resultado.",
+  "tecnica": "Estrategia en la que las operaciones construyen un grafo de tareas que se evalúa únicamente al solicitar el resultado, como en Dask.",
+  "ingles": "lazy evaluation",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ },
+ {
+  "termino": "prueba automática",
+  "simple": "Pequeño programa que comprueba solo que el código entregue lo esperado.",
+  "tecnica": "Código que ejecuta una función con entradas conocidas y verifica automáticamente que la salida cumpla lo esperado dentro de tolerancias.",
+  "ingles": "automated test",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   19
+  ]
+ },
+ {
+  "termino": "integración continua",
+  "simple": "Revisar automáticamente el proyecto cada vez que se suben cambios.",
+  "tecnica": "Práctica de integrar cambios con frecuencia y verificarlos mediante compilación, pruebas y análisis automáticos en un servidor.",
+  "ingles": "continuous integration",
+  "confundir": "No es un respaldo ni un despliegue automático; su función principal es verificar los cambios.",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   27
+  ]
+ },
+ {
+  "termino": "versionado semántico",
+  "simple": "Numerar versiones de modo que el número diga si el cambio rompe algo.",
+  "tecnica": "Convención de números MAYOR.MENOR.PARCHE en que se incrementan según cambios incompatibles, funciones compatibles o correcciones.",
+  "ingles": "semantic versioning",
+  "falso_amigo": false,
+  "bloques": [
+   5
+  ]
+ }
+]

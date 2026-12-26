@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 2 · Sensores de superficie: aire, viento y precipitación | avanzado | 75 min | [MET-11-019](clase-019.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 2 · Sensores de superficie: aire, viento y precipitación | avanzado | 75 min | [MET-11-019](clase-019.md), [MET-07-064](../bloque-07/clase-064.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

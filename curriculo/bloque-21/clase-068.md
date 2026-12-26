@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 6 · Índices, mapas y catálogo de eventos severos | avanzado | 90 min | [MET-21-067](clase-067.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 6 · Índices, mapas y catálogo de eventos severos | avanzado | 90 min | [MET-21-006](clase-006.md), [MET-21-067](clase-067.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Índices, mapas y catálogo de eventos severos:** Integra los fenómenos mediante herramientas de diagnóstico, verificación y registro que permiten evaluar el riesgo sin exagerarlo.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[catálogo de eventos severos](../../docs/glosarios/letra-c.md#catálogo-de-eventos-severos)
 
 ---
 

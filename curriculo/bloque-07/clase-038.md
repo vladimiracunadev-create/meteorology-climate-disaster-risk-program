@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 4 · Nubes y su clasificación | intermedio | 60 min | [MET-07-035](clase-035.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 4 · Nubes y su clasificación | intermedio | 60 min | [MET-07-035](clase-035.md), [MET-04-019](../bloque-04/clase-019.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Nubes y su clasificación:** Enseña a identificar géneros nubosos y relacionarlos con los movimientos del aire que los generan.
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
+
+## 📖 Términos del glosario
+
+[camanchaca](../../docs/glosarios/letra-c.md#camanchaca)
 
 ---
 

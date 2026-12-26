@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 4 · Agrometeorología | intermedio | 75 min | [MET-20-034](clase-034.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 4 · Agrometeorología | intermedio | 75 min | [MET-20-034](clase-034.md), [MET-12-032](../bloque-12/clase-032.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

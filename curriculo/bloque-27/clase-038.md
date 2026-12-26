@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 3 · Modelos, validación e incertidumbre | intermedio | 120 min | [MET-27-030](clase-030.md), [MET-27-035](clase-035.md) | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 3 · Modelos, validación e incertidumbre | intermedio | 120 min | [MET-27-024](clase-024.md), [MET-27-030](clase-030.md), [MET-27-037](clase-037.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

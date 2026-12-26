@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
 
+## 📖 Términos del glosario
+
+[curva hipsométrica](../../docs/glosarios/letra-c.md#curva-hipsométrica) · [tiempo de concentración](../../docs/glosarios/letra-t.md#tiempo-de-concentración)
+
 ---
 
 <sub>[← MET-22-003](clase-003.md) · [Bloque 22: Hidrometeorología: crecidas, aluviones y remociones en masa](README.md) · [Índice](../INDICE.md) · [MET-22-005 →](clase-005.md)</sub>

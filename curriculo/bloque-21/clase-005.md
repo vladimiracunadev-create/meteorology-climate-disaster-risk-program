@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 1 · Severidad, rareza y lectura de la amenaza | inicial | 45 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 1 · Severidad, rareza y lectura de la amenaza | inicial | 45 min | [MET-01-052](../bloque-01/clase-052.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

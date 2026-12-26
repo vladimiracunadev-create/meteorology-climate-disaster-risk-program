@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 2 · Ciclones extratropicales y estructura vertical | intermedio | 60 min | [MET-14-015](clase-015.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 2 · Ciclones extratropicales y estructura vertical | intermedio | 60 min | [MET-14-015](clase-015.md), [MET-08-033](../bloque-08/clase-033.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Ciclones extratropicales y estructura vertical:** Une la superficie con los niveles altos para explicar por qué se forman, intensifican y decaen los sistemas que llegan a Chile.
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
+
+## 📖 Términos del glosario
+
+[cota de nieve](../../docs/glosarios/letra-c.md#cota-de-nieve) · [ecuación hipsométrica](../../docs/glosarios/letra-e.md#ecuación-hipsométrica) · [viento térmico](../../docs/glosarios/letra-v.md#viento-térmico)
 
 ## 📂 Material de la edición anterior
 

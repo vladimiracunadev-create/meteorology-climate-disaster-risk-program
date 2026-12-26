@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
 
+## 📖 Términos del glosario
+
+[ecuación omega](../../docs/glosarios/letra-e.md#ecuación-omega)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

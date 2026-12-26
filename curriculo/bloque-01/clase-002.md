@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
 
+## 📖 Términos del glosario
+
+[atmósfera](../../docs/glosarios/letra-a.md#atmósfera) · [clima](../../docs/glosarios/letra-c.md#clima) · [tiempo atmosférico](../../docs/glosarios/letra-t.md#tiempo-atmosférico)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

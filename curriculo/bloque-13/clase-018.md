@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
 
+## 📖 Términos del glosario
+
+[comparaciones múltiples](../../docs/glosarios/letra-c.md#comparaciones-múltiples) · [significancia de campo](../../docs/glosarios/letra-s.md#significancia-de-campo) · [valor p](../../docs/glosarios/letra-v.md#valor-p)
+
 ---
 
 <sub>[← MET-13-017](clase-017.md) · [Bloque 13: Estadística y análisis de datos meteorológicos](README.md) · [Índice](../INDICE.md) · [MET-13-019 →](clase-019.md)</sub>

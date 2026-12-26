@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 6 · Respuesta climática, ley y comunicación | avanzado | 75 min | [MET-19-060](clase-060.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 6 · Respuesta climática, ley y comunicación | avanzado | 75 min | [MET-19-042](clase-042.md), [MET-19-060](clase-060.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

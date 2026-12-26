@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 5 · Ecuaciones diferenciales de la atmósfera | avanzado | 60 min | [MET-02-041](clase-041.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 5 · Ecuaciones diferenciales de la atmósfera | avanzado | 60 min | [MET-02-041](clase-041.md), [MET-02-042](clase-042.md), [MET-02-007](clase-007.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

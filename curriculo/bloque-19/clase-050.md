@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 5 · Chile que cambia: sequía, mar y hielo | avanzado | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 5 · Chile que cambia: sequía, mar y hielo | avanzado | 90 min | [MET-15-028](../bloque-15/clase-028.md), [MET-15-029](../bloque-15/clase-029.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Chile que cambia: sequía, mar y hielo:** Aplica la evidencia al territorio chileno por sistema y por macrozona, integrando observaciones y proyecciones ya estudiadas.
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
+
+## 📖 Términos del glosario
+
+[balance de masa glaciar](../../docs/glosarios/letra-b.md#balance-de-masa-glaciar)
 
 ---
 

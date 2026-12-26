@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 1 · Origen y composición de la atmósfera | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 1 · Origen y composición de la atmósfera | inicial | 60 min | [MET-01-011](../bloque-01/clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Origen y composición de la atmósfera:** Parte de qué gases hay, de dónde vienen y cómo se expresan sus cantidades, antes de estudiar su distribución.
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
+
+## 📖 Términos del glosario
+
+[Gran Oxidación](../../docs/glosarios/letra-g.md#gran-oxidación)
 
 ## 📂 Material de la edición anterior
 

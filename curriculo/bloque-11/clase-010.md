@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 1 · Metrología y emplazamiento de estaciones | intermedio | 90 min | [MET-11-005](clase-005.md), [MET-11-006](clase-006.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 1 · Metrología y emplazamiento de estaciones | intermedio | 90 min | [MET-11-005](clase-005.md), [MET-11-007](clase-007.md), [MET-11-008](clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

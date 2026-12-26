@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 1 · Cuentas, escalas y análisis dimensional | inicial | 90 min | [MET-02-003](clase-003.md), [MET-02-006](clase-006.md), [MET-02-008](clase-008.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 1 · Cuentas, escalas y análisis dimensional | inicial | 90 min | [MET-02-006](clase-006.md), [MET-02-008](clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Cuentas, escalas y análisis dimensional:** Consolida el cálculo aritmético y algebraico con magnitudes reales, porque todo lo posterior depende de unidades y órdenes correctos.
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
+
+## 📖 Términos del glosario
+
+[orden de magnitud](../../docs/glosarios/letra-o.md#orden-de-magnitud)
 
 ---
 

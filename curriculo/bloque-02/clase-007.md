@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[análisis de escala](../../docs/glosarios/letra-a.md#análisis-de-escala) · [número de Rossby](../../docs/glosarios/letra-n.md#número-de-rossby)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

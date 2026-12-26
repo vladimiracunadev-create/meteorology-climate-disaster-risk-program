@@ -1,0 +1,470 @@
+[
+ {
+  "termino": "salinidad",
+  "simple": "Cantidad de sales disueltas en el agua de mar.",
+  "tecnica": "Contenido de sales del agua de mar, determinado por conductividad y expresado como salinidad práctica adimensional o salinidad absoluta en gramos por kilogramo.",
+  "ingles": "salinity",
+  "simbolo": "S",
+  "unidad": "g/kg",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "masa de agua",
+  "simple": "Gran volumen de agua del océano con temperatura y salinidad propias, según dónde se formó.",
+  "tecnica": "Cuerpo de agua oceánica con un origen común y un intervalo característico de temperatura, salinidad y otras propiedades, identificable en diagramas T-S.",
+  "ingles": "water mass",
+  "confundir": "No es una masa de aire ni un volumen definido solo por su ubicación actual.",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "transporte de Ekman",
+  "simple": "Movimiento neto del agua superficial hacia un lado del viento por efecto de la rotación terrestre.",
+  "tecnica": "Transporte integrado en la capa de Ekman, perpendicular al esfuerzo del viento: hacia la izquierda en el hemisferio sur y hacia la derecha en el norte.",
+  "ingles": "Ekman transport",
+  "confundir": "No es la corriente en la superficie, que forma unos 45 grados con el viento en teoría.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   15
+  ]
+ },
+ {
+  "termino": "giro subtropical",
+  "simple": "Enorme circuito de corrientes que da la vuelta a un océano en latitudes subtropicales.",
+  "tecnica": "Circulación oceánica anticiclónica de escala de cuenca impulsada por los alisios y los vientos del oeste, con corriente intensa en su borde occidental.",
+  "ingles": "subtropical gyre",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "circulación termohalina",
+  "simple": "Lento circuito oceánico profundo movido por diferencias de temperatura y sal.",
+  "tecnica": "Componente de la circulación oceánica asociado a diferencias de densidad por temperatura y salinidad, con formación de aguas profundas; requiere además mezcla y viento.",
+  "ingles": "thermohaline circulation",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "corriente de Humboldt",
+  "simple": "Sistema de corrientes frías que sube hacia el norte frente a Chile y Perú.",
+  "tecnica": "Sistema de corriente de borde oriental del Pacífico Sur, con flujos superficiales hacia el ecuador, surgencia costera y contracorrientes subsuperficiales hacia el polo.",
+  "ingles": "Humboldt Current",
+  "confundir": "No es la surgencia, aunque ambas enfrían las aguas costeras chilenas.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   9,
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "surgencia costera",
+  "simple": "Subida de agua fría y rica en nutrientes desde las profundidades cerca de la costa.",
+  "tecnica": "Ascenso de agua subsuperficial provocado por la divergencia del transporte de Ekman cuando el viento sopla paralelo a la costa; en Chile la favorece el viento del sur.",
+  "ingles": "coastal upwelling",
+  "confundir": "No implica agua traída del fondo marino: asciende desde decenas o cientos de metros.",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   15,
+   20
+  ]
+ },
+ {
+  "termino": "capa de mezcla oceánica",
+  "simple": "Capa superior del mar donde el agua está revuelta y tiene casi la misma temperatura.",
+  "tecnica": "Capa superficial de temperatura, salinidad y densidad casi uniformes, mantenida por la mezcla del viento y el enfriamiento, limitada abajo por un fuerte gradiente.",
+  "ingles": "ocean mixed layer",
+  "confundir": "No es la capa de mezcla atmosférica, que está en la parte baja del aire.",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "termoclina",
+  "simple": "Capa del mar donde la temperatura baja rápidamente al profundizar.",
+  "tecnica": "Capa oceánica de máximo gradiente vertical de temperatura, que separa las aguas superficiales cálidas de las profundas frías.",
+  "ingles": "thermocline",
+  "confundir": "No es la picnoclina, definida por el gradiente de densidad, aunque suelen coincidir.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "onda Kelvin oceánica",
+  "simple": "Onda larga del mar que viaja pegada al ecuador o a la costa.",
+  "tecnica": "Onda atrapada en el ecuador o en una costa, en que el balance geostrófico se cumple perpendicularmente a la dirección de propagación; hacia el este en el ecuador.",
+  "ingles": "oceanic Kelvin wave",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "oleaje de fondo",
+  "simple": "Olas ordenadas y de largo período que llegan desde tormentas lejanas.",
+  "tecnica": "Olas generadas por viento en otra zona que se propagan fuera del área de generación, con períodos largos y crestas regulares.",
+  "ingles": "swell",
+  "confundir": "No es mar de viento, generado por el viento local y más irregular.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "altura significativa de ola",
+  "simple": "Altura que representa el oleaje: el promedio del tercio de olas más altas.",
+  "tecnica": "Media de la altura del tercio superior de las olas de un registro, o cuatro veces la raíz de la varianza de la superficie; hay olas individuales bastante mayores.",
+  "ingles": "significant wave height",
+  "simbolo": "Hs",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "marejada",
+  "simple": "Oleaje fuerte que golpea la costa y puede sobrepasar defensas.",
+  "tecnica": "En Chile, evento de oleaje de altura o período anómalos que afecta la costa, anunciado por el servicio de marejadas y capaz de causar sobrepasos y daños.",
+  "ingles": "storm swell",
+  "confundir": "No es un tsunami, originado por sismos u otros desplazamientos bruscos del agua.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "nivel medio del mar",
+  "simple": "Altura promedio del mar una vez descontadas las olas y las mareas.",
+  "tecnica": "Promedio de la altura de la superficie marina en un lugar durante un período suficientemente largo, respecto de una referencia fija.",
+  "ingles": "mean sea level",
+  "unidad": "m",
+  "confundir": "No es el nivel instantáneo, que incluye mareas, oleaje y efectos meteorológicos.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19,
+   24
+  ]
+ },
+ {
+  "termino": "surgencia ecuatorial",
+  "simple": "Subida de agua fría a lo largo del ecuador causada por los alisios.",
+  "tecnica": "Ascenso producido por la divergencia del transporte de Ekman hacia lados opuestos del ecuador bajo vientos del este.",
+  "ingles": "equatorial upwelling",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "acidificación del océano",
+  "simple": "El mar se vuelve menos alcalino al absorber dióxido de carbono.",
+  "tecnica": "Disminución sostenida del pH del agua de mar, principalmente por absorción de dióxido de carbono atmosférico, que reduce la disponibilidad de carbonato.",
+  "ingles": "ocean acidification",
+  "confundir": "No significa que el mar ya sea ácido: su pH sigue sobre 7.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "ola de calor marina",
+  "simple": "Período prolongado en que el mar está mucho más caliente de lo normal.",
+  "tecnica": "Episodio de al menos cinco días con temperatura superficial sobre el percentil 90 climatológico estacional, según la definición de Hobday y colaboradores.",
+  "ingles": "marine heatwave",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "balance de masa glaciar",
+  "simple": "Diferencia entre el hielo que gana y el que pierde un glaciar.",
+  "tecnica": "Variación de la masa de un glaciar en un período, resultado de la acumulación menos la ablación, a menudo expresada en metros de agua equivalente.",
+  "ingles": "glacier mass balance",
+  "unidad": "m eq. agua",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "línea de equilibrio glaciar",
+  "simple": "Altura del glaciar donde en un año se gana tanto como se pierde.",
+  "tecnica": "Conjunto de puntos, o altitud media, donde el balance de masa anual de un glaciar es cero.",
+  "ingles": "equilibrium line altitude",
+  "simbolo": "ELA",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "glaciar rocoso",
+  "simple": "Cuerpo de rocas y hielo que se desliza lentamente por la montaña.",
+  "tecnica": "Geoforma de detritos con hielo intersticial o masivo que fluye por deformación, indicadora de permafrost en muchas regiones andinas.",
+  "ingles": "rock glacier",
+  "confundir": "No es un glaciar cubierto, que es hielo glaciar bajo una capa de detritos.",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "permafrost",
+  "simple": "Suelo o roca que permanece congelado durante varios años seguidos.",
+  "tecnica": "Terreno cuya temperatura se mantiene a 0 °C o menos durante al menos dos años consecutivos, tenga o no hielo.",
+  "ingles": "permafrost",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19,
+   22
+  ]
+ },
+ {
+  "termino": "hielo marino",
+  "simple": "Hielo que se forma al congelarse el agua del mar.",
+  "tecnica": "Hielo originado por la congelación de agua de mar, que flota en el océano y modula el albedo y el intercambio de calor y humedad.",
+  "ingles": "sea ice",
+  "confundir": "No son los témpanos, que se desprenden de glaciares y son hielo de origen terrestre.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15,
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "lago glaciar",
+  "simple": "Lago formado junto a un glaciar y a veces retenido por hielo o escombros.",
+  "tecnica": "Masa de agua en contacto o asociada con un glaciar, represada por hielo, morrena o roca, cuyo vaciamiento brusco puede generar crecidas.",
+  "ingles": "glacial lake",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   22
+  ]
+ },
+ {
+  "termino": "clasificación de Köppen-Geiger",
+  "simple": "Sistema que pone nombres de letras a los climas según temperatura y lluvia.",
+  "tecnica": "Clasificación climática empírica basada en umbrales de temperatura y precipitación mensuales y anuales, con grupos principales y subtipos.",
+  "ingles": "Köppen-Geiger classification",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "índice de aridez",
+  "simple": "Número que compara lo que llueve con lo que podría evaporarse.",
+  "tecnica": "Razón entre la precipitación anual media y la evapotranspiración potencial media, usada por el PNUMA para clasificar zonas áridas.",
+  "ingles": "aridity index",
+  "confundir": "No es sequía, que es un déficit temporal respecto de lo normal del lugar.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   23
+  ]
+ },
+ {
+  "termino": "bofedal",
+  "simple": "Humedal de altura en el altiplano, siempre verde, alimentado por aguas subterráneas y deshielo.",
+  "tecnica": "Humedal altoandino de vegetación compacta, saturado permanente o estacionalmente, con turba frecuente y alta sensibilidad al balance hídrico.",
+  "ingles": "high Andean wetland",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "zona climática local",
+  "simple": "Tipo de barrio o terreno clasificado según cómo afecta la temperatura.",
+  "tecnica": "Categoría de la clasificación de Stewart y Oke, definida por estructura, cobertura, materiales y actividad humana, para comparar estudios de clima urbano.",
+  "ingles": "local climate zone",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "registro indirecto",
+  "simple": "Huella natural que permite deducir cómo fue el clima antes de que hubiera instrumentos.",
+  "tecnica": "Variable física, química o biológica preservada en archivos naturales que, calibrada, permite inferir condiciones climáticas pasadas.",
+  "ingles": "climate proxy",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "dendrocronología",
+  "simple": "Estudio de los anillos de los árboles para fechar y conocer el clima pasado.",
+  "tecnica": "Datación anual de los anillos de crecimiento de los árboles mediante cofechado entre muchas muestras, base para reconstrucciones climáticas e hidrológicas.",
+  "ingles": "dendrochronology",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "testigo de hielo",
+  "simple": "Cilindro de hielo extraído en profundidad que guarda información de épocas pasadas.",
+  "tecnica": "Muestra cilíndrica perforada en glaciares o mantos de hielo, cuyas capas conservan isótopos, aire atrapado, aerosoles y cenizas.",
+  "ingles": "ice core",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "polinia",
+  "simple": "Zona de agua abierta rodeada de hielo marino.",
+  "tecnica": "Área persistente o recurrente de agua libre o hielo delgado dentro del hielo marino, mantenida por viento o calor oceánico.",
+  "ingles": "polynya",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "ablación",
+  "simple": "Toda la pérdida de hielo y nieve de un glaciar.",
+  "tecnica": "Conjunto de procesos que reducen la masa de un glaciar o manto de nieve: fusión, sublimación, desprendimiento de témpanos y remoción por el viento.",
+  "ingles": "ablation",
+  "confundir": "No es solo derretimiento: incluye sublimación y desprendimientos, importantes en ciertos glaciares chilenos.",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "Corriente Circumpolar Antártica",
+  "simple": "Enorme corriente que rodea la Antártica de oeste a este sin tocar continentes.",
+  "tecnica": "Corriente oceánica que fluye hacia el este alrededor de la Antártica, con el mayor transporte del planeta, organizada en frentes como el subantártico y el polar.",
+  "ingles": "Antarctic Circumpolar Current",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "zona de mínimo de oxígeno",
+  "simple": "Capa del mar donde queda muy poco oxígeno disuelto.",
+  "tecnica": "Capa subsuperficial de concentración de oxígeno muy baja, originada por alta respiración de materia orgánica y débil ventilación, marcada frente a Perú y el norte de Chile.",
+  "ingles": "oxygen minimum zone",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "sicigia",
+  "simple": "Alineación del Sol, la Tierra y la Luna que produce las mareas más amplias.",
+  "tecnica": "Configuración de luna nueva o llena en que las fuerzas de marea lunar y solar se refuerzan, con mayor rango de marea.",
+  "ingles": "syzygy",
+  "confundir": "La cuadratura es la situación opuesta, con mareas de menor amplitud.",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ },
+ {
+  "termino": "clima mediterráneo",
+  "simple": "Clima de veranos secos e inviernos lluviosos, como en la zona central de Chile.",
+  "tecnica": "Clima templado con estación seca estival prolongada y precipitación concentrada en los meses fríos, tipos Cs de Köppen-Geiger.",
+  "ingles": "Mediterranean climate",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15
+  ]
+ },
+ {
+  "termino": "ola de viento",
+  "simple": "Olas cortas e irregulares que levanta el viento en el mismo lugar.",
+  "tecnica": "Olas generadas por el viento local que aún reciben su energía, con períodos cortos y crestas irregulares, en contraste con el oleaje de fondo.",
+  "ingles": "wind sea",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "mareógrafo",
+  "simple": "Instrumento en la costa que registra cómo sube y baja el nivel del mar.",
+  "tecnica": "Instrumento que mide de forma continua la altura del mar respecto de una referencia local en tierra, por lo que incluye movimientos verticales del terreno.",
+  "ingles": "tide gauge",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "recarga de acuíferos",
+  "simple": "Agua que se infiltra y vuelve a llenar las reservas subterráneas.",
+  "tecnica": "Flujo de agua que alcanza la zona saturada desde la superficie o zonas adyacentes, por infiltración de lluvia, deshielo o ríos.",
+  "ingles": "groundwater recharge",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   22
+  ]
+ },
+ {
+  "termino": "deshielo",
+  "simple": "Derretimiento de la nieve que alimenta ríos en primavera y verano.",
+  "tecnica": "Fusión de la nieve o el hielo por aporte neto de energía, cuya agua contribuye a la escorrentía y la infiltración.",
+  "ingles": "snowmelt",
+  "confundir": "No incluye la sublimación, en que la nieve pasa directamente a vapor.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   22
+  ]
+ },
+ {
+  "termino": "continentalidad",
+  "simple": "Cuánto se nota la lejanía del mar en las temperaturas de un lugar.",
+  "tecnica": "Grado en que el clima de un lugar refleja la influencia continental, caracterizado por mayor amplitud térmica anual y diaria.",
+  "ingles": "continentality",
+  "falso_amigo": false,
+  "bloques": [
+   15
+  ]
+ }
+]

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 60 min | [MET-09-010](../bloque-09/clase-010.md), [MET-09-014](../bloque-09/clase-014.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Nieve, frío, cordillera y polvo:** Reúne los extremos de fase sólida, bajas temperaturas, montaña y ambientes áridos propios del territorio chileno.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[saltación](../../docs/glosarios/letra-s.md#saltación) · [velocidad umbral de fricción](../../docs/glosarios/letra-v.md#velocidad-umbral-de-fricción)
 
 ## 📂 Material de la edición anterior
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 3 · Redes neuronales para series y campos | avanzado | 90 min | [MET-18-024](clase-024.md) | 🗂️ planificada |
+| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 3 · Redes neuronales para series y campos | avanzado | 90 min | [MET-18-023](clase-023.md), [MET-09-028](../bloque-09/clase-028.md), [MET-16-014](../bloque-16/clase-014.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

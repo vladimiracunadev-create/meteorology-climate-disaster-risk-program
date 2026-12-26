@@ -62,6 +62,12 @@ Cada clase tiene hoy una **ficha de plan**. Al desarrollarse según el [estánda
 Mira una clase completa como ejemplo: [MET-03-039 · Ecuación de Clausius-Clapeyron](curriculo/bloque-03/clase-039.md).
 <!-- ejemplo:fin -->
 
+## 📖 Glosarios profesionales
+
+Glosario simple y técnico, magnitudes con símbolo y unidad, conceptos que se confunden, inglés técnico con falsos amigos, siglas e instituciones, por letra y por bloque, con cada término enlazado a las clases donde se estudia.
+
+[![Los glosarios del programa](assets/glosarios.svg)](docs/GLOSARIO.md)
+
 ## 🌪️ Del fenómeno a la protección de las personas
 
 La etapa de riesgo se organiza alrededor de la cadena **amenaza × exposición × vulnerabilidad = riesgo** y de los cuatro pilares de la iniciativa *Early Warnings for All* de la OMM.

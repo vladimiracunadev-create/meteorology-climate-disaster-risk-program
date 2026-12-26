@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 4 · Vectores, matrices y cálculo vectorial | intermedio | 90 min | [MET-02-031](clase-031.md), [MET-02-034](clase-034.md), [MET-02-036](clase-036.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 4 · Vectores, matrices y cálculo vectorial | intermedio | 90 min | [MET-02-031](clase-031.md), [MET-02-035](clase-035.md), [MET-02-036](clase-036.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Vectores, matrices y cálculo vectorial:** Extiende el cálculo al espacio tridimensional y a las coordenadas que usa la atmósfera real.
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
+
+## 📖 Términos del glosario
+
+[gradiente](../../docs/glosarios/letra-g.md#gradiente) · [teorema de Stokes](../../docs/glosarios/letra-t.md#teorema-de-stokes)
 
 ---
 

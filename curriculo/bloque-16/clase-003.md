@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 1 · Fundamentos dinámicos de un modelo | inicial | 90 min | [MET-16-002](clase-002.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 1 · Fundamentos dinámicos de un modelo | inicial | 90 min | [MET-08-010](../bloque-08/clase-010.md), [MET-08-014](../bloque-08/clase-014.md), [MET-03-013](../bloque-03/clase-013.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Fundamentos dinámicos de un modelo:** Presenta qué es un modelo numérico y cuáles ecuaciones resuelve, antes de discutir cómo se discretizan en un computador.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[ecuaciones primitivas](../../docs/glosarios/letra-e.md#ecuaciones-primitivas)
 
 ## 📂 Material de la edición anterior
 

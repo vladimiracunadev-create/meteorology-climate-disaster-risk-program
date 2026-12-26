@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[atmósfera](../../docs/glosarios/letra-a.md#atmósfera) · [ionósfera](../../docs/glosarios/letra-i.md#ionósfera)
+
 ---
 
 <sub>[← MET-06-008](clase-008.md) · [Bloque 06: Composición, estructura y química atmosférica](README.md) · [Índice](../INDICE.md) · [MET-06-010 →](clase-010.md)</sub>

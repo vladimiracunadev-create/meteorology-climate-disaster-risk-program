@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 5 · Sequía y agua | avanzado | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 5 · Sequía y agua | avanzado | 75 min | [MET-07-007](../bloque-07/clase-007.md), [MET-15-051](../bloque-15/clase-051.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Sequía y agua:** Define los tipos de sequía y sus índices, y examina la megasequía y el abastecimiento de agua en Chile.
 
 **Resultado de aprendizaje del bloque:** Explicar cómo el tiempo y el clima condicionan incendios, sequías, olas de calor y humo, y cómo se reduce la exposición.
+
+## 📖 Términos del glosario
+
+[déficit de presión de vapor](../../docs/glosarios/letra-d.md#déficit-de-presión-de-vapor) · [presión de vapor](../../docs/glosarios/letra-p.md#presión-de-vapor)
 
 ## 📂 Material de la edición anterior
 

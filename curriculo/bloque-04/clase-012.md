@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[insolación](../../docs/glosarios/letra-i.md#insolación)
+
 ---
 
 <sub>[← MET-04-011](clase-011.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-013 →](clase-013.md)</sub>

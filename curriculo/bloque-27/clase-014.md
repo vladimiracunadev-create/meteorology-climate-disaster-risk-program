@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 2 · Datos y repositorio reproducible | intermedio | 60 min | [MET-27-013](clase-013.md) | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 2 · Datos y repositorio reproducible | intermedio | 60 min | [MET-27-013](clase-013.md), [MET-05-033](../bloque-05/clase-033.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -22,6 +22,10 @@
 **Módulo 2 · Datos y repositorio reproducible:** Construye la base empírica y la infraestructura de trabajo para que cualquiera pueda repetir los resultados.
 
 **Resultado de aprendizaje del bloque:** Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado.
+
+## 📖 Términos del glosario
+
+[convenciones CF](../../docs/glosarios/letra-c.md#convenciones-cf) · [diccionario de variables](../../docs/glosarios/letra-d.md#diccionario-de-variables)
 
 ## 📂 Material de la edición anterior
 

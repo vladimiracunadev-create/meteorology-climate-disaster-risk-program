@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 25 · Alerta temprana, comunicación y respuesta | 4 · Preparación de familias, escuelas y comunidades | intermedio | 75 min | [MET-25-051](clase-051.md) | 🗂️ planificada |
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 4 · Preparación de familias, escuelas y comunidades | intermedio | 75 min | [MET-25-011](clase-011.md), [MET-25-051](clase-051.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Preparación de familias, escuelas y comunidades:** Convierte el mensaje en capacidad de actuar antes, durante y después, con planes adaptados a cada persona.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
+
+## 📖 Términos del glosario
+
+[Plan Integral de Seguridad Escolar](../../docs/glosarios/letra-p.md#plan-integral-de-seguridad-escolar)
 
 ## 📂 Material de la edición anterior
 

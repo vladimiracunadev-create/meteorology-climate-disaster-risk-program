@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
 
+## 📖 Términos del glosario
+
+[calibración](../../docs/glosarios/letra-c.md#calibración)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[condensación](../../docs/glosarios/letra-c.md#condensación) · [nivel de condensación por ascenso](../../docs/glosarios/letra-n.md#nivel-de-condensación-por-ascenso)
+
 ---
 
 <sub>[← MET-03-048](clase-048.md) · [Bloque 03: Física y termodinámica de la atmósfera](README.md) · [Índice](../INDICE.md) · [MET-03-050 →](clase-050.md)</sub>

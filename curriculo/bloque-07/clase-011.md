@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[calor latente](../../docs/glosarios/letra-c.md#calor-latente) · [sublimación](../../docs/glosarios/letra-s.md#sublimación)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

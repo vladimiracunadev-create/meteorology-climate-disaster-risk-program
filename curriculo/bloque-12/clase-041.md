@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 4 · Radar meteorológico: principios y señal | intermedio | 60 min | [MET-12-035](clase-035.md), [MET-12-036](clase-036.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 4 · Radar meteorológico: principios y señal | intermedio | 60 min | [MET-12-036](clase-036.md), [MET-11-010](../bloque-11/clase-010.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -27,6 +27,8 @@
 | `datos/clases/bloque-XX/mYY.json` | Un módulo con sus clases |
 | [`datos/bibliografia.json`](../datos/bibliografia.json) | Referencias citables por ID |
 | [`datos/EJEMPLO_CLASE.json`](../datos/EJEMPLO_CLASE.json) | Clase modelo |
+| `datos/plan/bloque-XX.json` | Módulos y fichas de plan de cada clase |
+| `datos/glosario/bloque-XX.json`, [`siglas.json`](../datos/glosario/siglas.json), [`pares.json`](../datos/glosario/pares.json) | Términos (simple, técnica, inglés, magnitud, confusiones), siglas por ámbito y pares de conceptos |
 
 ### Campos de una clase
 
@@ -38,7 +40,8 @@
 |---|---|
 | `curriculo/bloque-XX/clase-NNN.md` y `README.md` de cada bloque | `construir.py` |
 | [`curriculo/INDICE.md`](../curriculo/INDICE.md), [`catalogo.json`](../curriculo/catalogo.json), [`catalogo.csv`](../curriculo/catalogo.csv) | `construir.py` |
-| [`docs/PROGRAMA.md`](PROGRAMA.md), [`docs/GLOSARIO.md`](GLOSARIO.md), [`fuentes/BIBLIOGRAFIA.md`](../fuentes/BIBLIOGRAFIA.md), [`auditoria/MAPEO_950.md`](../auditoria/MAPEO_950.md) | `construir.py` |
+| [`docs/GLOSARIO.md`](GLOSARIO.md), `docs/GLOSARIO_SIMPLE.md`, `docs/GLOSARIO_TECNICO.md`, `docs/glosarios/**` | `construir.py` vía [`glosarios.py`](../herramientas/glosarios.py) |
+| [`docs/PROGRAMA.md`](PROGRAMA.md), [`fuentes/BIBLIOGRAFIA.md`](../fuentes/BIBLIOGRAFIA.md), [`auditoria/MAPEO_950.md`](../auditoria/MAPEO_950.md) | `construir.py` |
 | Cifras del [README](../README.md) (entre marcadores `<!-- … -->`) | `construir.py` |
 | [`assets/*.svg`](../assets/) | `generar_svg.py` |
 
@@ -49,6 +52,7 @@ Los esquemas de cada clase son diagramas Mermaid y las fórmulas usan LaTeX; Git
 | Script | Función |
 |---|---|
 | [`construir.py`](../herramientas/construir.py) | Valida los datos y genera el currículo; `--check` detecta salidas desactualizadas; `--bloque N` valida un bloque |
+| [`glosarios.py`](../herramientas/glosarios.py) | Valida y genera los glosarios; `--validar [--bloque N]` |
 | [`validar_curriculo.py`](../herramientas/validar_curriculo.py) | Catálogo, secciones, extensión, mapeo de la edición 950 y SHA-256 de originales |
 | [`generar_svg.py`](../herramientas/generar_svg.py) | Figuras desde el catálogo; `--check` detecta desfases |
 | [`validar_documentacion.py`](../herramientas/validar_documentacion.py) | Enlaces relativos y SVG |

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 5 · Flujos de montaña y barrera andina | avanzado | 60 min | [MET-09-045](clase-045.md) | 🗂️ planificada |
+| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 5 · Flujos de montaña y barrera andina | avanzado | 60 min | [MET-09-041](clase-041.md), [MET-09-044](clase-044.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

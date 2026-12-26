@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos.
 
+## 📖 Términos del glosario
+
+[Parquet](../../docs/glosarios/letra-p.md#parquet)
+
 ---
 
 <sub>[← MET-05-052](clase-052.md) · [Bloque 05: Programación científica y datos meteorológicos](README.md) · [Índice](../INDICE.md) · [MET-05-054 →](clase-054.md)</sub>

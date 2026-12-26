@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 25 · Alerta temprana, comunicación y respuesta | 2 · Monitoreo, avisos y ciclo de la alerta | intermedio | 120 min | [MET-25-020](clase-020.md), [MET-25-026](clase-026.md) | 🗂️ planificada |
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 2 · Monitoreo, avisos y ciclo de la alerta | intermedio | 120 min | [MET-25-016](clase-016.md), [MET-25-026](clase-026.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

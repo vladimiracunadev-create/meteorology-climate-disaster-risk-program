@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
 
+## 📖 Términos del glosario
+
+[storm track](../../docs/glosarios/letra-s.md#storm-track)
+
 ---
 
 <sub>[← MET-10-016](clase-016.md) · [Bloque 10: Circulación general y variabilidad climática](README.md) · [Índice](../INDICE.md) · [MET-10-018 →](clase-018.md)</sub>

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
 
+## 📖 Términos del glosario
+
+[exposición](../../docs/glosarios/letra-e.md#exposición) · [vulnerabilidad](../../docs/glosarios/letra-v.md#vulnerabilidad)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
 
+## 📖 Términos del glosario
+
+[aceleración centrípeta](../../docs/glosarios/letra-a.md#aceleración-centrípeta) · [fuerza centrífuga](../../docs/glosarios/letra-f.md#fuerza-centrífuga) · [gravedad efectiva](../../docs/glosarios/letra-g.md#gravedad-efectiva)
+
 ---
 
 <sub>[← MET-08-003](clase-003.md) · [Bloque 08: Dinámica atmosférica](README.md) · [Índice](../INDICE.md) · [MET-08-005 →](clase-005.md)</sub>

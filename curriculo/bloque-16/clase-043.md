@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 4 · Parametrizaciones físicas y bordes | avanzado | 90 min | [MET-16-039](clase-039.md), [MET-16-042](clase-042.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 4 · Parametrizaciones físicas y bordes | avanzado | 90 min | [MET-16-038](clase-038.md), [MET-16-039](clase-039.md), [MET-16-040](clase-040.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

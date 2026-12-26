@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
 
+## 📖 Términos del glosario
+
+[Niño costero](../../docs/glosarios/letra-n.md#niño-costero)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

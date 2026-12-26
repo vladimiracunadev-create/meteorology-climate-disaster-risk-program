@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | avanzado | 90 min | [MET-12-055](clase-055.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | avanzado | 90 min | [MET-12-055](clase-055.md), [MET-12-054](clase-054.md), [MET-05-061](../bloque-05/clase-061.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Integración multisensor y nowcasting:** Combina satélite, radar, rayos y estaciones para seguir sistemas a muy corto plazo, haciendo explícitas latencias y falsos positivos.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[flujo óptico](../../docs/glosarios/letra-f.md#flujo-óptico) · [nowcasting](../../docs/glosarios/letra-n.md#nowcasting)
 
 ## 📂 Material de la edición anterior
 

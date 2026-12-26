@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 60 min | [MET-21-054](clase-054.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 60 min | [MET-21-054](clase-054.md), [MET-07-049](../bloque-07/clase-049.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Nieve, frío, cordillera y polvo:** Reúne los extremos de fase sólida, bajas temperaturas, montaña y ambientes áridos propios del territorio chileno.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[hielo negro](../../docs/glosarios/letra-h.md#hielo-negro)
 
 ## 📂 Material de la edición anterior
 

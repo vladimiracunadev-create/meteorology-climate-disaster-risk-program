@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 2 · Lectura de canales e imágenes | inicial | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 2 · Lectura de canales e imágenes | inicial | 75 min | [MET-12-008](clase-008.md), [MET-04-005](../bloque-04/clase-005.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

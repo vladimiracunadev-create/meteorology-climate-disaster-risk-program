@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 1 · Metrología y emplazamiento de estaciones | intermedio | 75 min | [MET-11-006](clase-006.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 1 · Metrología y emplazamiento de estaciones | intermedio | 75 min | [MET-11-006](clase-006.md), [MET-02-061](../bloque-02/clase-061.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Metrología y emplazamiento de estaciones:** Antes de tocar un sensor se define qué se quiere medir, con qué incertidumbre aceptable y en qué lugar la medición representa algo.
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
+
+## 📖 Términos del glosario
+
+[aliasing](../../docs/glosarios/letra-a.md#aliasing) · [constante de tiempo](../../docs/glosarios/letra-c.md#constante-de-tiempo) · [frecuencia de Nyquist](../../docs/glosarios/letra-f.md#frecuencia-de-nyquist)
 
 ## 📂 Material de la edición anterior
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 75 min | [MET-19-007](clase-007.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 75 min | [MET-19-007](clase-007.md), [MET-04-034](../bloque-04/clase-034.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

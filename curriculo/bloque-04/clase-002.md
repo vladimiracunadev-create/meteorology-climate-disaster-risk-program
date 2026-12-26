@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[ángulo sólido](../../docs/glosarios/letra-a.md#ángulo-sólido) · [irradiancia](../../docs/glosarios/letra-i.md#irradiancia) · [radiancia](../../docs/glosarios/letra-r.md#radiancia)
+
 ---
 
 <sub>[← MET-04-001](clase-001.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-003 →](clase-003.md)</sub>

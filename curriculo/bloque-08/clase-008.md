@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 1 · Referencia rotante y fuerzas | intermedio | 60 min | [MET-08-004](clase-004.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 1 · Referencia rotante y fuerzas | intermedio | 60 min | [MET-08-005](clase-005.md), [MET-02-039](../bloque-02/clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 7 · Diagramas termodinámicos y mezcla | avanzado | 60 min | [MET-03-058](clase-058.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 7 · Diagramas termodinámicos y mezcla | avanzado | 60 min | [MET-03-058](clase-058.md), [MET-03-050](clase-050.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 7 · Diagramas termodinámicos y mezcla:** Reúne el bloque en la lectura gráfica de sondeos y en el equilibrio entre estratificación y cizalladura.
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
+
+## 📖 Términos del glosario
+
+[agua precipitable](../../docs/glosarios/letra-a.md#agua-precipitable)
 
 ---
 

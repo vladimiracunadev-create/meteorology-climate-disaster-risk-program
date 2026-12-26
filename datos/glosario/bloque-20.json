@@ -1,0 +1,471 @@
+[
+ {
+  "termino": "umbral operativo",
+  "simple": "El valor de una variable a partir del cual un usuario cambia lo que hace, por ejemplo suspender una faena.",
+  "tecnica": "Valor crítico de una variable o índice meteorológico que activa una decisión o procedimiento, definido según la sensibilidad de la actividad y no solo por la climatología.",
+  "ingles": "operational threshold",
+  "confundir": "El umbral de una alerta lo fija la autoridad; el operativo lo define cada usuario para su actividad.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "razón costo-pérdida",
+  "simple": "La comparación entre lo que cuesta protegerse y lo que se perdería sin protección.",
+  "tecnica": "Cociente C/L entre el costo de una medida y la pérdida evitable; en el modelo simple conviene actuar cuando la probabilidad del evento supera ese cociente.",
+  "ingles": "cost-loss ratio",
+  "simbolo": "C/L",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   20
+  ]
+ },
+ {
+  "termino": "servicio climático",
+  "simple": "Información del clima preparada y entregada para ayudar a alguien a tomar decisiones.",
+  "tecnica": "Provisión de datos y conocimiento climáticos adaptados a las necesidades de usuarios, con participación de estos, para apoyar la planificación y la gestión de riesgos.",
+  "ingles": "climate service",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "SPECI",
+  "simple": "Informe especial que se emite entre los regulares cuando el tiempo en un aeródromo cambia de forma importante.",
+  "tecnica": "Informe meteorológico especial de aeródromo en clave, emitido fuera del horario ordinario cuando se cumplen criterios de cambio de viento, visibilidad, fenómenos o nubosidad.",
+  "ingles": "aerodrome special meteorological report",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   20
+  ]
+ },
+ {
+  "termino": "SIGMET",
+  "simple": "Aviso a los pilotos sobre fenómenos peligrosos en ruta, como tormentas, hielo severo o ceniza.",
+  "tecnica": "Información emitida por una oficina de vigilancia meteorológica sobre la presencia o previsión de fenómenos en ruta que pueden afectar la seguridad de las aeronaves.",
+  "ingles": "SIGMET information",
+  "confundir": "El AIRMET cubre fenómenos de menor intensidad que afectan sobre todo vuelos en niveles bajos.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21,
+   24
+  ]
+ },
+ {
+  "termino": "altitud de densidad",
+  "simple": "La altura que \"siente\" un avión según lo delgado que esté el aire en ese momento.",
+  "tecnica": "Altitud de la atmósfera estándar a la que la densidad del aire coincide con la observada; aumenta con la temperatura y reduce el rendimiento de las aeronaves.",
+  "ingles": "density altitude",
+  "unidad": "m",
+  "confundir": "La altitud de presión no corrige por temperatura; la de densidad sí.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   20
+  ]
+ },
+ {
+  "termino": "engelamiento",
+  "simple": "Formación de hielo en el avión al atravesar nubes con gotas líquidas bajo cero.",
+  "tecnica": "Acumulación de hielo sobre una aeronave por congelación de gotas subfundidas al impacto, que altera la aerodinámica, el peso y los sensores.",
+  "ingles": "aircraft icing",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   20
+  ]
+ },
+ {
+  "termino": "turbulencia en aire claro",
+  "simple": "Sacudidas que sufre un avión sin que haya nubes que avisen del peligro.",
+  "tecnica": "Turbulencia en la atmósfera libre fuera de nubes convectivas, asociada sobre todo a cizalladura intensa cerca de corrientes en chorro y a ondas de montaña.",
+  "ingles": "clear-air turbulence",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   20
+  ]
+ },
+ {
+  "termino": "reventón descendente",
+  "simple": "Un chorro de aire que cae con fuerza desde una tormenta y se abre al tocar el suelo.",
+  "tecnica": "Corriente descendente intensa que produce vientos divergentes dañinos en superficie; si su extensión es menor de 4 km se denomina microrreventón.",
+  "ingles": "downburst",
+  "confundir": "El tornado es un vórtice convergente; el reventón produce daños en abanico que divergen.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "alcance visual en la pista",
+  "simple": "La distancia a la que un piloto puede ver las marcas o luces de la pista.",
+  "tecnica": "Distancia hasta la cual el piloto de una aeronave sobre el eje de pista puede ver las señales de superficie o las luces que la delimitan o marcan su eje.",
+  "ingles": "runway visual range",
+  "simbolo": "RVR",
+  "unidad": "m",
+  "confundir": "La visibilidad meteorológica describe el entorno general, no lo visible a lo largo de la pista.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   20
+  ]
+ },
+ {
+  "termino": "mar de fondo",
+  "simple": "Olas largas y regulares que llegan desde una tormenta lejana, aunque localmente no haya viento.",
+  "tecnica": "Oleaje que ha salido de su zona de generación y se propaga de forma independiente del viento local, con períodos largos y crestas regulares.",
+  "ingles": "swell",
+  "confundir": "El mar de viento lo genera el viento presente y es más corto e irregular.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   20,
+   24
+  ]
+ },
+ {
+  "termino": "red Agromet",
+  "simple": "Red chilena de estaciones que miden el tiempo para la agricultura, con datos públicos.",
+  "tecnica": "Red agrometeorológica nacional coordinada con participación del INIA y otras instituciones, que publica observaciones de estaciones automáticas en zonas productivas.",
+  "ingles": "Chilean agrometeorological network",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   20,
+   27
+  ]
+ },
+ {
+  "termino": "grados-día",
+  "simple": "Una suma del calor útil acumulado día a día que sirve para prever el desarrollo de cultivos o la demanda de energía.",
+  "tecnica": "Integral temporal de la diferencia entre la temperatura y una temperatura base, contando solo el lado relevante; se expresa en grados Celsius por día.",
+  "ingles": "degree-days",
+  "simbolo": "GDD",
+  "unidad": "°C·día",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "horas de frío",
+  "simple": "La cantidad de horas invernales frías que ciertos frutales necesitan para brotar bien.",
+  "tecnica": "Número acumulado de horas con temperatura inferior a un umbral, comúnmente 7,2 °C, usado como medida de la satisfacción del reposo invernal de frutales.",
+  "ingles": "chilling hours",
+  "unidad": "h",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "fenología",
+  "simple": "El estudio de cuándo ocurren las etapas de las plantas, como brotar, florecer o madurar, según el clima.",
+  "tecnica": "Disciplina que observa los eventos periódicos del ciclo de vida de los organismos y su relación con las condiciones ambientales, codificados en cultivos con la escala BBCH.",
+  "ingles": "phenology",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   23
+  ]
+ },
+ {
+  "termino": "coeficiente de cultivo",
+  "simple": "Un factor que ajusta el consumo de agua de referencia al de un cultivo concreto y su etapa.",
+  "tecnica": "Cociente entre la evapotranspiración de un cultivo sin estrés y la de referencia; varía con la especie y la fase de desarrollo.",
+  "ingles": "crop coefficient",
+  "simbolo": "Kc",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "agua fácilmente aprovechable",
+  "simple": "La parte del agua del suelo que la planta puede extraer sin sufrir estrés.",
+  "tecnica": "Fracción del agua disponible total en la zona radicular, entre capacidad de campo y marchitez, que puede agotarse antes de que se reduzca la transpiración.",
+  "ingles": "readily available water",
+  "unidad": "mm",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "helada radiativa",
+  "simple": "Helada de noches despejadas y sin viento, cuando el suelo pierde calor y enfría el aire cercano.",
+  "tecnica": "Descenso de la temperatura a 0 °C o menos por pérdida neta de radiación de onda larga en condiciones de cielo despejado y viento débil, con inversión térmica.",
+  "ingles": "radiation frost",
+  "confundir": "La helada advectiva llega con una masa de aire frío y viento, y es más difícil de controlar.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "golpe de sol",
+  "simple": "Quemadura de frutos u hojas por exceso de calor y radiación.",
+  "tecnica": "Daño fisiológico de tejidos vegetales causado por la combinación de alta temperatura superficial y radiación solar intensa, con pérdida de calidad comercial.",
+  "ingles": "sunburn damage",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "horas de mojado foliar",
+  "simple": "El tiempo en que las hojas permanecen húmedas, clave para que se desarrollen ciertas enfermedades.",
+  "tecnica": "Duración de la presencia de agua líquida sobre la superficie vegetal por lluvia, rocío o riego, variable de entrada de modelos de infección de patógenos.",
+  "ingles": "leaf wetness duration",
+  "unidad": "h",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "densidad de potencia del viento",
+  "simple": "Cuánta potencia lleva el viento por cada metro cuadrado que atraviesa.",
+  "tecnica": "Flujo de energía cinética por unidad de área perpendicular al viento, igual a la mitad de la densidad del aire por el cubo de la velocidad, promediado en el tiempo.",
+  "ingles": "wind power density",
+  "simbolo": "P/A",
+  "unidad": "W/m²",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "límite de Betz",
+  "simple": "El máximo de energía del viento que una turbina ideal puede aprovechar: cerca de 59 %.",
+  "tecnica": "Límite teórico de 16/27 para la fracción de la potencia cinética del flujo que puede extraer un rotor ideal en corriente libre.",
+  "ingles": "Betz limit",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "curva de potencia",
+  "simple": "Gráfico que indica cuánta electricidad entrega una turbina según la velocidad del viento.",
+  "tecnica": "Relación entre la velocidad del viento a la altura del buje y la potencia eléctrica de un aerogenerador, con velocidades de arranque, nominal y de corte.",
+  "ingles": "power curve",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "factor de planta",
+  "simple": "Qué fracción de su capacidad máxima produce en promedio una central.",
+  "tecnica": "Cociente entre la energía generada en un período y la que se habría producido operando todo el tiempo a potencia nominal.",
+  "ingles": "capacity factor",
+  "unidad": "%",
+  "confundir": "La eficiencia compara energía útil con energía recibida; el factor de planta mide aprovechamiento de la capacidad.",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "irradiancia horizontal global",
+  "simple": "La potencia solar total que llega a una superficie horizontal, directa más difusa.",
+  "tecnica": "Irradiancia solar recibida sobre un plano horizontal, suma de la componente directa proyectada y la difusa del cielo.",
+  "ingles": "global horizontal irradiance",
+  "simbolo": "GHI",
+  "unidad": "W/m²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   20
+  ]
+ },
+ {
+  "termino": "rampa de potencia",
+  "simple": "Un cambio grande y rápido en la generación eólica o solar.",
+  "tecnica": "Variación de la potencia generada que supera un umbral en un intervalo corto, causada por cambios de viento o nubosidad y relevante para la operación del sistema eléctrico.",
+  "ingles": "power ramp",
+  "confundir": "Una racha es un aumento breve del viento; la rampa es el cambio de la potencia generada.",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "probabilidad de excedencia",
+  "simple": "La posibilidad de que un valor, como el caudal de deshielo, supere cierta cantidad.",
+  "tecnica": "Probabilidad de que una variable iguale o supere un valor dado; en hidrología chilena caracteriza pronósticos de volúmenes de deshielo y la condición del año.",
+  "ingles": "exceedance probability",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   20,
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "viento blanco",
+  "simple": "Viento fuerte que levanta nieve y deja sin visibilidad.",
+  "tecnica": "Ventisca de montaña en que la nieve en suspensión, con o sin precipitación, reduce drásticamente la visibilidad y los contrastes y agrava el enfriamiento corporal.",
+  "ingles": "blowing snow whiteout",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "presión dinámica del viento",
+  "simple": "El empuje por metro cuadrado que ejerce el viento al frenarse contra un obstáculo.",
+  "tecnica": "Energía cinética por unidad de volumen, igual a la mitad de la densidad del aire por la velocidad al cuadrado, base del cálculo de cargas en estructuras.",
+  "ingles": "dynamic wind pressure",
+  "simbolo": "q",
+  "unidad": "Pa",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   20,
+   24
+  ]
+ },
+ {
+  "termino": "ventana de clima",
+  "simple": "El intervalo en que el tiempo permite ejecutar una tarea con seguridad.",
+  "tecnica": "Período continuo, de duración suficiente, en el que las variables relevantes se mantienen dentro de los umbrales operativos de una maniobra o faena.",
+  "ingles": "weather window",
+  "confundir": "Un pronóstico favorable en un instante no basta: la ventana exige continuidad durante toda la maniobra.",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "factor de enfriamiento por viento",
+  "simple": "Cuánto más frío se siente el cuerpo cuando hay viento.",
+  "tecnica": "Índice que estima la temperatura equivalente percibida por la piel expuesta según la temperatura del aire y la velocidad del viento; no altera la temperatura real.",
+  "ingles": "wind chill factor",
+  "falso_amigo": true,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "seguro paramétrico",
+  "simple": "Un seguro que paga cuando una medición supera un valor acordado, sin evaluar daños uno a uno.",
+  "tecnica": "Contrato cuyo pago se activa por un índice objetivo, como lluvia o viento en un lugar, según una fórmula previa y con independencia de la pérdida individual verificada.",
+  "ingles": "parametric insurance",
+  "confundir": "El seguro indemnizatorio paga según el daño peritado, no según el índice.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "riesgo base",
+  "simple": "La posibilidad de que el índice del seguro no coincida con el daño que realmente se sufrió.",
+  "tecnica": "Discrepancia entre el pago determinado por un índice y la pérdida efectiva del asegurado, por diferencias espaciales, temporales o de sensibilidad.",
+  "ingles": "basis risk",
+  "confundir": "El riesgo de base de un escenario es el nivel de referencia; aquí es el desajuste índice-pérdida.",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "riesgo físico climático",
+  "simple": "El daño económico que el tiempo y el clima pueden causar a una empresa o inversión.",
+  "tecnica": "Riesgo financiero derivado de eventos extremos (agudo) o de cambios graduales del clima (crónico), distinto del riesgo asociado a la transición a bajas emisiones.",
+  "ingles": "physical climate risk",
+  "confundir": "El riesgo de transición proviene de políticas, tecnología y mercados, no del fenómeno físico.",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ },
+ {
+  "termino": "PIREP",
+  "simple": "Aviso que da un piloto sobre el tiempo que encontró en vuelo.",
+  "tecnica": "Informe de aeronave sobre condiciones observadas, como turbulencia, engelamiento o cizalladura, con posición, hora y altitud; complementa las observaciones de superficie y remotas.",
+  "ingles": "pilot report",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   20
+  ]
+ },
+ {
+  "termino": "mar de viento",
+  "simple": "Olas cortas e irregulares creadas por el viento que sopla en ese momento en el lugar.",
+  "tecnica": "Componente del oleaje generada y aún alimentada por el viento local, con períodos cortos, crestas empinadas y dirección próxima a la del viento.",
+  "ingles": "wind sea",
+  "confundir": "El mar de fondo proviene de lejos y es más regular y de período largo.",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   20
+  ]
+ },
+ {
+  "termino": "exceso de mortalidad",
+  "simple": "Las muertes que ocurren por encima de las que se esperaban en un período.",
+  "tecnica": "Diferencia entre las defunciones observadas y las esperadas según una línea base estadística, usada para estimar el efecto de eventos como olas de calor o frío.",
+  "ingles": "excess mortality",
+  "confundir": "No equivale a las muertes certificadas como causadas por calor, que suelen subestimar el efecto.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   23
+  ]
+ },
+ {
+  "termino": "modelo de catástrofe",
+  "simple": "Programa que estima cuánto podrían costar terremotos, temporales u otros desastres a una cartera asegurada.",
+  "tecnica": "Herramienta que combina módulos de amenaza, exposición, vulnerabilidad y pérdida financiera para estimar la distribución de pérdidas de eventos raros.",
+  "ingles": "catastrophe model",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "cizalladura en aproximación",
+  "simple": "Cambio brusco del viento cerca de la pista que puede desestabilizar a un avión al aterrizar.",
+  "tecnica": "Variación significativa de la velocidad o dirección del viento en una distancia corta en las trayectorias de aproximación o despegue, detectable con sistemas como LLWAS.",
+  "ingles": "low-level wind shear",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "ruteo meteorológico",
+  "simple": "Elegir la ruta de un barco según el viento y el oleaje previstos.",
+  "tecnica": "Planificación de trayectorias marítimas que optimiza seguridad, tiempo o combustible usando pronósticos de viento, oleaje y corrientes.",
+  "ingles": "weather routing",
+  "falso_amigo": false,
+  "bloques": [
+   20
+  ]
+ }
+]

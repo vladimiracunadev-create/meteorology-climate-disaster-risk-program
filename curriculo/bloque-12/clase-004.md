@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 1 · Plataformas satelitales y física de la señal | intermedio | 75 min | [MET-12-002](clase-002.md), [MET-12-003](clase-003.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 1 · Plataformas satelitales y física de la señal | intermedio | 75 min | [MET-12-002](clase-002.md), [MET-12-003](clase-003.md), [MET-02-016](../bloque-02/clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Plataformas satelitales y física de la señal:** Explica desde dónde y cómo mide un satélite, requisito para interpretar cualquier canal sin confundir radiancia con fenómeno.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[ángulo cenital satelital](../../docs/glosarios/letra-a.md#ángulo-cenital-satelital)
 
 ## 📂 Material de la edición anterior
 

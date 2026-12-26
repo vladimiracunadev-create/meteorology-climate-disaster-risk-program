@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 3 · Adaptación y soluciones basadas en la naturaleza | intermedio | 75 min | [MET-26-022](clase-022.md) | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 3 · Adaptación y soluciones basadas en la naturaleza | intermedio | 75 min | [MET-26-022](clase-022.md), [MET-22-039](../bloque-22/clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Adaptación y soluciones basadas en la naturaleza:** Desarrolla medidas que reducen riesgo climático urbano y rural, evaluando sus beneficios, efectos y equidad.
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
+
+## 📖 Términos del glosario
+
+[infraestructura verde](../../docs/glosarios/letra-i.md#infraestructura-verde)
 
 ## 📂 Material de la edición anterior
 

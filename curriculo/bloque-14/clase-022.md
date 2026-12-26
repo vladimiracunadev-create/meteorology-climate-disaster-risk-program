@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
 
+## 📖 Términos del glosario
+
+[seclusión cálida](../../docs/glosarios/letra-s.md#seclusión-cálida)
+
 ---
 
 <sub>[← MET-14-021](clase-021.md) · [Bloque 14: Meteorología sinóptica y de mesoescala](README.md) · [Índice](../INDICE.md) · [MET-14-023 →](clase-023.md)</sub>

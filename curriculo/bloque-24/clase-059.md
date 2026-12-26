@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 6 · Métodos de análisis de escenarios encadenados | avanzado | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 6 · Métodos de análisis de escenarios encadenados | avanzado | 75 min | [MET-24-031](clase-031.md), [MET-24-056](clase-056.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Métodos de análisis de escenarios encadenados:** Cierra con herramientas formales para representar, cuantificar y ejercitar cadenas, una vez conocidos los sistemas y las personas.
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+## 📖 Términos del glosario
+
+[análisis de modos y efectos de falla](../../docs/glosarios/letra-a.md#análisis-de-modos-y-efectos-de-falla)
 
 ## 📂 Material de la edición anterior
 

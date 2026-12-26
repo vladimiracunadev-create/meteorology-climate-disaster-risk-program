@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 01 · Tiempo, clima y sistema Tierra | 4 · Pensamiento científico, medidas y fuentes | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🔵 01 · Tiempo, clima y sistema Tierra | 4 · Pensamiento científico, medidas y fuentes | inicial | 60 min | [MET-01-002](clase-002.md), [MET-01-036](clase-036.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Pensamiento científico, medidas y fuentes:** Instala los hábitos de método, unidades, incertidumbre y verificación de fuentes que todo el programa exige desde el inicio.
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
+
+## 📖 Términos del glosario
+
+[desinformación](../../docs/glosarios/letra-d.md#desinformación)
 
 ## 📂 Material de la edición anterior
 

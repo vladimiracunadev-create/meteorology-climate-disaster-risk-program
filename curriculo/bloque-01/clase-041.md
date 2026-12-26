@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 01 · Tiempo, clima y sistema Tierra | 5 · Riesgo de desastres y avisos oficiales | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🔵 01 · Tiempo, clima y sistema Tierra | 5 · Riesgo de desastres y avisos oficiales | inicial | 60 min | [MET-01-010](clase-010.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Riesgo de desastres y avisos oficiales:** Introduce peligro, exposición, vulnerabilidad y riesgo y muestra quién informa y alerta en Chile, sin suplantar a la autoridad.
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
+
+## 📖 Términos del glosario
+
+[desastre](../../docs/glosarios/letra-d.md#desastre) · [Marco de Sendai](../../docs/glosarios/letra-m.md#marco-de-sendai)
 
 ## 📂 Material de la edición anterior
 

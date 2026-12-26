@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[humedad específica](../../docs/glosarios/letra-h.md#humedad-específica) · [presión de vapor](../../docs/glosarios/letra-p.md#presión-de-vapor) · [razón de mezcla](../../docs/glosarios/letra-r.md#razón-de-mezcla)
+
 ---
 
 <sub>[← MET-03-011](clase-011.md) · [Bloque 03: Física y termodinámica de la atmósfera](README.md) · [Índice](../INDICE.md) · [MET-03-013 →](clase-013.md)</sub>

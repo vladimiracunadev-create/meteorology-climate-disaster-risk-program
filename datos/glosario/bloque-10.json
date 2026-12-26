@@ -1,0 +1,474 @@
+[
+ {
+  "termino": "circulación general de la atmósfera",
+  "simple": "El conjunto de grandes vientos que, en promedio, mueven aire y calor alrededor de todo el planeta.",
+  "tecnica": "Conjunto de movimientos atmosféricos de escala planetaria, promediados en el tiempo, que redistribuyen energía, momento angular y vapor de agua entre latitudes y niveles.",
+  "ingles": "atmospheric general circulation",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   19
+  ]
+ },
+ {
+  "termino": "transporte meridional de calor",
+  "simple": "El traslado de calor desde las zonas cálidas cercanas al ecuador hacia los polos, por el aire y el océano.",
+  "tecnica": "Flujo neto de energía a través de un círculo de latitud, realizado por atmósfera y océano, necesario para compensar el desequilibrio latitudinal de radiación; suele expresarse en petavatios.",
+  "ingles": "meridional heat transport",
+  "unidad": "PW",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "célula de Hadley",
+  "simple": "Gran giro de aire tropical: sube cerca del ecuador, viaja hacia los polos en altura y baja en los subtrópicos.",
+  "tecnica": "Circulación meridional térmicamente directa entre el ecuador y los subtrópicos, con ascenso en la zona de convergencia intertropical, flujo hacia el polo en la alta tropósfera y subsidencia subtropical.",
+  "ingles": "Hadley cell",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   19
+  ]
+ },
+ {
+  "termino": "célula de Ferrel",
+  "simple": "Giro débil de aire en latitudes medias que aparece al promediar muchos días y muchas tormentas.",
+  "tecnica": "Circulación meridional media e indirecta de latitudes medias, resultado estadístico del transporte de los remolinos, con ascenso hacia los 60° y descenso hacia los 30° de latitud.",
+  "ingles": "Ferrel cell",
+  "confundir": "No es un circuito que el aire recorra realmente; emerge de promediar el efecto de muchas tormentas.",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "célula polar",
+  "simple": "Giro débil de aire sobre las regiones polares: baja sobre el polo y sale por la superficie hacia latitudes menores.",
+  "tecnica": "Circulación meridional térmicamente directa y débil de latitudes altas, con subsidencia polar, flujo superficial hacia latitudes menores y ascenso cerca de los 60°.",
+  "ingles": "polar cell",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "momento angular absoluto",
+  "simple": "La cantidad de giro que lleva una parcela de aire, sumando la rotación de la Tierra y su propio viento.",
+  "tecnica": "Momento angular por unidad de masa respecto del eje terrestre, M = (Ω a cos φ + u) a cos φ, que se conserva en ausencia de pares de fuerza como la fricción y los gradientes zonales de presión.",
+  "ingles": "absolute angular momentum",
+  "simbolo": "M",
+  "unidad": "m²/s",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "alisios",
+  "simple": "Vientos persistentes de los trópicos que soplan desde el este hacia el ecuador.",
+  "tecnica": "Vientos de niveles bajos que fluyen desde las altas presiones subtropicales hacia la vaguada ecuatorial, con componente sureste en el hemisferio sur y noreste en el hemisferio norte.",
+  "ingles": "trade winds",
+  "confundir": "No son los vientos del oeste: soplan desde el este y en latitudes tropicales.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "vientos del oeste de latitudes medias",
+  "simple": "Cinturón de vientos que soplan desde el oeste y traen la mayoría de las tormentas al sur de Chile.",
+  "tecnica": "Flujo predominante del oeste entre aproximadamente 35° y 60° de latitud, que se intensifica con la altura y en el que se desplazan los ciclones extratropicales.",
+  "ingles": "mid-latitude westerlies",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   15
+  ]
+ },
+ {
+  "termino": "anticiclón subtropical del Pacífico Sur",
+  "simple": "Gran zona de alta presión sobre el océano frente a Chile que aleja las lluvias y favorece cielos estables.",
+  "tecnica": "Centro de acción semipermanente de alta presión sobre el Pacífico suroriental, asociado a subsidencia, inversión térmica y viento del sur frente a Chile, con desplazamiento estacional en latitud.",
+  "ingles": "South Pacific subtropical high",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   10,
+   14,
+   15
+  ]
+ },
+ {
+  "termino": "zona de convergencia intertropical",
+  "simple": "Franja cerca del ecuador donde se juntan vientos de ambos hemisferios y crecen nubes de gran desarrollo.",
+  "tecnica": "Banda de convergencia de los alisios en niveles bajos, con convección profunda y abundante precipitación, que migra estacionalmente y se sitúa en promedio al norte del ecuador en el Pacífico oriental.",
+  "ingles": "intertropical convergence zone",
+  "confundir": "No es un frente: separa poco contraste térmico y se define por convergencia y convección.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "vórtice polar estratosférico",
+  "simple": "Gran remolino de vientos muy fuertes que rodea el polo en invierno, a muchos kilómetros de altura.",
+  "tecnica": "Circulación ciclónica estratosférica de invierno alrededor del polo, limitada por un chorro nocturno polar, que aísla el aire frío interior y favorece la destrucción de ozono antártico.",
+  "ingles": "stratospheric polar vortex",
+  "confundir": "No es la masa de aire frío de superficie que algunos medios llaman vórtice polar.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   10
+  ]
+ },
+ {
+  "termino": "calentamiento estratosférico súbito",
+  "simple": "Aumento brusco de la temperatura muy arriba sobre un polo, que debilita los vientos que lo rodean.",
+  "tecnica": "Elevación rápida, de decenas de grados en pocos días, de la temperatura estratosférica polar, acompañada de desaceleración o inversión del vórtice, causada por ondas propagadas desde la tropósfera.",
+  "ingles": "sudden stratospheric warming",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "corriente en chorro subtropical",
+  "simple": "Banda de vientos muy veloces, a unos doce kilómetros de altura, cerca de los 30 grados de latitud.",
+  "tecnica": "Máximo de viento del oeste en la alta tropósfera, cerca del borde polar de la célula de Hadley, mantenido principalmente por el transporte de momento angular.",
+  "ingles": "subtropical jet stream",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "corriente en chorro polar",
+  "simple": "Río de viento muy rápido en altura sobre las latitudes medias, ligado al contraste entre aire frío y cálido.",
+  "tecnica": "Máximo de viento del oeste cercano a la tropopausa, asociado a la zona baroclínica de latitudes medias e impulsado por remolinos, muy variable en posición e intensidad.",
+  "ingles": "polar front jet stream",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "índice de bloqueo",
+  "simple": "Cálculo que detecta cuándo el flujo normal de oeste a este queda obstruido en una región.",
+  "tecnica": "Criterio objetivo, como el de Tibaldi y Molteni, basado en la inversión del gradiente meridional de altura geopotencial en 500 hPa sobre longitudes determinadas, con exigencia de persistencia.",
+  "ingles": "blocking index",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14
+  ]
+ },
+ {
+  "termino": "bloqueo atmosférico",
+  "simple": "Un gran sistema de alta presión que se queda casi quieto por días y desvía las tormentas.",
+  "tecnica": "Configuración de flujo persistente, de una semana o más, con anticiclón casi estacionario en latitudes medias o altas que interrumpe la corriente del oeste y desvía las perturbaciones.",
+  "ingles": "atmospheric blocking",
+  "confundir": "No es cualquier dorsal: exige persistencia e interrupción del flujo del oeste.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "storm track",
+  "simple": "Franja del planeta por donde suelen pasar las tormentas de latitudes medias.",
+  "tecnica": "Región de máxima actividad estadística de ciclones y remolinos transientes, diagnosticada por densidad de trayectorias o por varianza filtrada de presión o geopotencial.",
+  "ingles": "storm track",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   19
+  ]
+ },
+ {
+  "termino": "ruptura de ondas de Rossby",
+  "simple": "Cuando una gran onda del flujo de altura se deforma, se enrolla y termina rompiéndose.",
+  "tecnica": "Deformación irreversible de contornos de vorticidad potencial asociada a la disipación de ondas de Rossby, con giro anticiclónico o ciclónico, que puede originar bloqueos y bajas segregadas.",
+  "ingles": "Rossby wave breaking",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "circulación de Walker",
+  "simple": "Giro de aire a lo largo del ecuador: sube sobre aguas cálidas y baja sobre aguas frías.",
+  "tecnica": "Circulación zonal térmicamente directa sobre el ecuador, especialmente en el Pacífico, con ascenso en el sector occidental cálido y subsidencia en el oriental frío.",
+  "ingles": "Walker circulation",
+  "confundir": "No es la célula de Hadley, que es meridional; Walker es un giro este-oeste.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "monzón sudamericano",
+  "simple": "Temporada de lluvias de verano sobre gran parte de Sudamérica, alimentada por humedad desde la Amazonia.",
+  "tecnica": "Régimen estacional de convección y precipitación de verano en Sudamérica tropical y subtropical, asociado al calentamiento continental, la alta de Bolivia y la zona de convergencia del Atlántico Sur.",
+  "ingles": "South American monsoon",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "alta de Bolivia",
+  "simple": "Zona de alta presión en altura sobre Bolivia en verano, que favorece la llegada de humedad al altiplano.",
+  "tecnica": "Anticiclón de la alta tropósfera, visible en torno a 200 hPa durante el verano austral, mantenido por el calor latente liberado por la convección amazónica.",
+  "ingles": "Bolivian high",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   15,
+   21
+  ]
+ },
+ {
+  "termino": "invierno altiplánico",
+  "simple": "Nombre popular de las lluvias de verano en el norte de Chile, aunque ocurren en plena época cálida.",
+  "tecnica": "Período de precipitaciones convectivas del verano austral en el altiplano, con humedad advectada desde el este y gran variabilidad intraestacional de fases húmedas y secas.",
+  "ingles": "Altiplano summer rainy season",
+  "confundir": "No ocurre en el invierno astronómico: se presenta principalmente entre diciembre y marzo.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   7,
+   10,
+   14,
+   15,
+   21
+  ]
+ },
+ {
+  "termino": "oscilación de Madden-Julian",
+  "simple": "Un pulso de lluvia y nubes tropicales que da la vuelta hacia el este cada uno a dos meses.",
+  "tecnica": "Principal modo de variabilidad intraestacional tropical, con período de 30 a 90 días, caracterizado por una envolvente de convección realzada y suprimida que se propaga hacia el este.",
+  "ingles": "Madden-Julian oscillation",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "onda ecuatorial atrapada",
+  "simple": "Ondas de la atmósfera u océano que solo pueden viajar cerca del ecuador.",
+  "tecnica": "Solución ondulatoria de las ecuaciones en el plano beta ecuatorial, confinada meridionalmente, que incluye ondas de Kelvin, Rossby ecuatoriales, mixtas e inercio-gravitatorias.",
+  "ingles": "equatorially trapped wave",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "El Niño-Oscilación del Sur",
+  "simple": "Vaivén natural del océano y la atmósfera en el Pacífico tropical que alterna fases cálidas y frías.",
+  "tecnica": "Modo acoplado océano-atmósfera de variabilidad interanual en el Pacífico tropical, con fases El Niño, La Niña y neutral, y período irregular de aproximadamente dos a siete años.",
+  "ingles": "El Niño-Southern Oscillation",
+  "confundir": "No es solo calentamiento del mar: incluye el cambio acoplado de presión y vientos.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "Niño costero",
+  "simple": "Calentamiento fuerte del mar frente a Perú y Ecuador, aunque el resto del Pacífico no esté cálido.",
+  "tecnica": "Anomalía cálida concentrada en la región Niño 1+2, con lluvias intensas en la costa norte de Perú y Ecuador, que puede ocurrir sin un episodio de El Niño en el Pacífico central.",
+  "ingles": "coastal El Niño",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "índice de Oscilación del Sur",
+  "simple": "Número que compara la presión de aire en Tahití y Darwin para seguir el fenómeno de El Niño.",
+  "tecnica": "Diferencia estandarizada de presión a nivel del mar entre Tahití y Darwin; valores persistentemente negativos acompañan a El Niño y positivos a La Niña.",
+  "ingles": "Southern Oscillation Index",
+  "simbolo": "SOI",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "Índice Oceánico de El Niño",
+  "simple": "Promedio de tres meses de cuánto más cálido o frío está el mar en el Pacífico central.",
+  "tecnica": "Media móvil trimestral de la anomalía de temperatura superficial del mar en la región Niño 3.4, usada por NOAA con umbrales de ±0,5 °C y criterio de persistencia.",
+  "ingles": "Oceanic Niño Index",
+  "simbolo": "ONI",
+  "unidad": "°C",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "retroalimentación de Bjerknes",
+  "simple": "Círculo en que el cambio de vientos calienta o enfría el mar, y eso cambia aún más los vientos.",
+  "tecnica": "Retroalimentación positiva entre el gradiente zonal de temperatura superficial, los vientos alisios y la inclinación de la termoclina en el Pacífico ecuatorial.",
+  "ingles": "Bjerknes feedback",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15
+  ]
+ },
+ {
+  "termino": "teleconexión",
+  "simple": "Relación entre lo que ocurre en una región del planeta y el tiempo en otra muy lejana.",
+  "tecnica": "Correlación significativa y físicamente explicable entre anomalías climáticas de regiones distantes, habitualmente transmitida por ondas de Rossby o cambios de la circulación.",
+  "ingles": "teleconnection",
+  "confundir": "No implica que una región cause directamente el tiempo de otra en cada episodio.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "Modo Anular del Sur",
+  "simple": "Vaivén que acerca o aleja de la Antártica el cinturón de vientos del oeste y sus tormentas.",
+  "tecnica": "Principal modo de variabilidad extratropical del hemisferio sur, medido como diferencia zonal de presión entre latitudes medias y altas; la fase positiva desplaza los oestes hacia el polo.",
+  "ingles": "Southern Annular Mode",
+  "confundir": "No es un centro de presión local, sino un patrón anular que abarca todo el hemisferio.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   14,
+   19
+  ]
+ },
+ {
+  "termino": "Oscilación Decadal del Pacífico",
+  "simple": "Patrón de temperatura del Pacífico que cambia de fase lentamente, a lo largo de décadas.",
+  "tecnica": "Primer modo de variabilidad de la temperatura superficial del mar del Pacífico Norte extratropical, con persistencia decadal; no es un fenómeno físico único.",
+  "ingles": "Pacific Decadal Oscillation",
+  "confundir": "Se parece a El Niño en su patrón, pero dura décadas y tiene origen múltiple.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   19
+  ]
+ },
+ {
+  "termino": "dipolo del océano Índico",
+  "simple": "Contraste de temperatura entre el oeste y el este del océano Índico que cambia el tiempo en lugares lejanos.",
+  "tecnica": "Modo acoplado del Índico tropical medido como diferencia de anomalías de temperatura superficial entre su sector occidental y suroriental, con máximo desarrollo durante la primavera austral.",
+  "ingles": "Indian Ocean Dipole",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ },
+ {
+  "termino": "composite",
+  "simple": "Promedio de todos los casos que cumplen una condición, para ver qué tienen en común.",
+  "tecnica": "Técnica que promedia campos o anomalías de fechas seleccionadas según un criterio y contrasta su significancia frente a la climatología o frente a otro grupo.",
+  "ingles": "composite analysis",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   13,
+   15
+  ]
+ },
+ {
+  "termino": "megasequía de Chile central",
+  "simple": "Sequía muy larga, desde 2010, con lluvias persistentemente bajo lo normal en el centro de Chile.",
+  "tecnica": "Período de déficit de precipitación casi ininterrumpido en Chile central desde 2010, documentado por el Centro de Ciencia del Clima y la Resiliencia, con causas naturales y antrópicas.",
+  "ingles": "central Chile megadrought",
+  "confundir": "No es una sequía de un año: su persistencia acumula efectos en embalses y acuíferos.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   19,
+   23
+  ]
+ },
+ {
+  "termino": "predictibilidad estacional",
+  "simple": "La medida en que se puede anticipar si una estación vendrá más lluviosa o cálida de lo normal.",
+  "tecnica": "Fracción de la variabilidad estacional que puede anticiparse gracias a condiciones de borde lentas, como la temperatura del mar o la humedad del suelo, frente al ruido atmosférico interno.",
+  "ingles": "seasonal predictability",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   16
+  ]
+ },
+ {
+  "termino": "pronóstico por terciles",
+  "simple": "Pronóstico que reparte probabilidades entre bajo lo normal, normal y sobre lo normal.",
+  "tecnica": "Predicción probabilística en tres categorías de igual frecuencia climatológica, separadas por los percentiles 33 y 67 del período de referencia, con probabilidad base de un tercio cada una.",
+  "ingles": "tercile forecast",
+  "confundir": "El normal no es el promedio exacto, sino el tercio central de los casos históricos.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "pronóstico subestacional",
+  "simple": "Pronóstico para las próximas dos a seis semanas, con tendencias generales y no detalles diarios.",
+  "tecnica": "Predicción para plazos de dos semanas a dos meses, entre el medio plazo y el estacional, expresada como anomalías o probabilidades promediadas semanalmente.",
+  "ingles": "subseasonal forecast",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   16
+  ]
+ },
+ {
+  "termino": "hindcast",
+  "simple": "Pronóstico hecho ahora para fechas pasadas, usado para saber qué tan bien funciona un modelo.",
+  "tecnica": "Integración retrospectiva de un sistema de predicción con datos disponibles en la fecha inicial, empleada para calibrar sesgos y estimar la habilidad del pronóstico.",
+  "ingles": "hindcast",
+  "confundir": "No es un reanálisis: el hindcast pronostica sin usar observaciones posteriores al inicio.",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "barrera de predictibilidad de primavera",
+  "simple": "Dificultad de anticipar El Niño cuando el pronóstico debe atravesar el otoño del hemisferio sur.",
+  "tecnica": "Caída marcada de la habilidad de los pronósticos de ENSO iniciados antes de la primavera boreal, época en que la señal acoplada es débil respecto del ruido.",
+  "ingles": "spring predictability barrier",
+  "falso_amigo": false,
+  "bloques": [
+   10
+  ]
+ }
+]

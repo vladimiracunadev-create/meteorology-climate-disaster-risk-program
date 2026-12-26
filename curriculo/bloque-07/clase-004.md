@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[humedad relativa](../../docs/glosarios/letra-h.md#humedad-relativa)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

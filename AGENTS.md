@@ -10,7 +10,7 @@ Currículo abierto en español de meteorología, clima y riesgo de desastres, co
 
 | Editar | No editar a mano (se genera) |
 |---|---|
-| `datos/programa.json`, `datos/plan/**`, `datos/clases/**`, `datos/bibliografia.json`, `datos/glosario_base.json` | `curriculo/**`, `docs/PROGRAMA.md`, `docs/GLOSARIO.md`, `fuentes/BIBLIOGRAFIA.md`, `auditoria/MAPEO_950.md` |
+| `datos/programa.json`, `datos/plan/**`, `datos/clases/**`, `datos/bibliografia.json`, `datos/glosario/**` | `curriculo/**`, `docs/PROGRAMA.md`, `docs/GLOSARIO*.md`, `docs/glosarios/**`, `fuentes/BIBLIOGRAFIA.md`, `auditoria/MAPEO_950.md` |
 | `herramientas/*.py` | `assets/*.svg` (los produce `generar_svg.py`) |
 | Documentos de `docs/` no listados arriba, `README.md` y archivos raíz | `auditoria/edicion_950_curriculo/**` y `auditoria/linea_base_400/**` (archivo histórico intocable) |
 

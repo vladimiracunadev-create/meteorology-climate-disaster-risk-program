@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 1 · Python y el taller reproducible | inicial | 90 min | [MET-05-004](clase-004.md), [MET-05-007](clase-007.md), [MET-05-009](clase-009.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 1 · Python y el taller reproducible | inicial | 90 min | [MET-05-007](clase-007.md), [MET-05-009](clase-009.md), [MET-05-006](clase-006.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

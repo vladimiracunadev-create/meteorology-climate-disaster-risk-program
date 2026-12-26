@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[homogeneidad dimensional](../../docs/glosarios/letra-h.md#homogeneidad-dimensional)
+
 ---
 
 <sub>[← MET-02-004](clase-004.md) · [Bloque 02: Matemáticas para las ciencias atmosféricas](README.md) · [Índice](../INDICE.md) · [MET-02-006 →](clase-006.md)</sub>

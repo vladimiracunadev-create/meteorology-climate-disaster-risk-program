@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 6 · Índices, mapas y catálogo de eventos severos | avanzado | 150 min | [MET-21-066](clase-066.md), [MET-21-068](clase-068.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 6 · Índices, mapas y catálogo de eventos severos | avanzado | 150 min | [MET-21-065](clase-065.md), [MET-21-066](clase-066.md), [MET-21-068](clase-068.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

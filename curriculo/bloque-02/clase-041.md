@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[advección](../../docs/glosarios/letra-a.md#advección)
+
 ---
 
 <sub>[← MET-02-040](clase-040.md) · [Bloque 02: Matemáticas para las ciencias atmosféricas](README.md) · [Índice](../INDICE.md) · [MET-02-042 →](clase-042.md)</sub>

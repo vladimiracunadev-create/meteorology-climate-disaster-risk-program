@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar cómo el tiempo y el clima condicionan incendios, sequías, olas de calor y humo, y cómo se reduce la exposición.
 
+## 📖 Términos del glosario
+
+[humedad del combustible](../../docs/glosarios/letra-h.md#humedad-del-combustible) · [tiempo de retardo](../../docs/glosarios/letra-t.md#tiempo-de-retardo)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

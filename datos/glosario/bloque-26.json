@@ -1,0 +1,455 @@
+[
+ {
+  "termino": "enfoque territorial del riesgo",
+  "simple": "Mirar el riesgo en un lugar concreto, con su gente, su historia y su uso del suelo.",
+  "tecnica": "Perspectiva que entiende el riesgo como resultado de procesos sociales, ambientales e institucionales que configuran un territorio a distintas escalas.",
+  "ingles": "territorial risk approach",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "modelo de presión y liberación",
+  "simple": "Explica el desastre como el choque entre una amenaza y presiones que hacen vulnerable a la gente.",
+  "tecnica": "Modelo que encadena causas de fondo, presiones dinámicas y condiciones inseguras como origen de la vulnerabilidad que se cruza con la amenaza.",
+  "ingles": "pressure and release model",
+  "simbolo": "PAR",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "mapa parlante",
+  "simple": "Mapa dibujado por la propia comunidad con lo que sabe de su territorio.",
+  "tecnica": "Técnica participativa en que los habitantes representan amenazas, recursos, vulnerabilidades y cambios sobre un croquis o mapa base.",
+  "ingles": "participatory sketch map",
+  "confundir": "No es un plano a escala: recoge percepciones y saberes que deben contrastarse en terreno.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "caminata transversal",
+  "simple": "Recorrido a pie con vecinos para observar y conversar sobre el territorio.",
+  "tecnica": "Método de diagnóstico participativo que atraviesa una zona registrando rasgos físicos, usos, riesgos y saberes locales.",
+  "ingles": "transect walk",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "sistema de información geográfica",
+  "simple": "Programa para guardar, cruzar y mapear datos con ubicación.",
+  "tecnica": "Sistema para capturar, almacenar, analizar y representar información georreferenciada mediante capas vectoriales y ráster, para analizar el territorio.",
+  "ingles": "geographic information system",
+  "simbolo": "SIG",
+  "falso_amigo": false,
+  "bloques": [
+   5,
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "superposición ponderada",
+  "simple": "Sumar capas de un mapa dando más peso a unas que a otras.",
+  "tecnica": "Operación de análisis espacial que combina criterios normalizados mediante ponderaciones para obtener un índice por unidad territorial.",
+  "ingles": "weighted overlay",
+  "confundir": "El puntaje resultante no es una probabilidad de daño, solo un índice relativo.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "índice de vulnerabilidad social",
+  "simple": "Número que resume varias características que hacen a una población más frágil ante desastres.",
+  "tecnica": "Indicador compuesto de variables socioeconómicas y demográficas, normalizadas y agregadas, cuyo resultado depende de la selección y ponderación.",
+  "ingles": "social vulnerability index",
+  "falso_amigo": false,
+  "bloques": [
+   26,
+   27
+  ]
+ },
+ {
+  "termino": "exposición territorial",
+  "simple": "Qué personas y bienes están en los lugares que pueden verse afectados.",
+  "tecnica": "Situación de personas, viviendas, infraestructura y actividades ubicadas en zonas susceptibles a una amenaza y que por ello podrían sufrir pérdidas.",
+  "ingles": "exposure",
+  "confundir": "La vulnerabilidad describe cuán susceptibles son, no solo dónde están.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "plan regulador comunal",
+  "simple": "El instrumento que dice dónde y cómo se puede construir en una comuna.",
+  "tecnica": "Instrumento de planificación territorial que regula usos de suelo, zonas y normas urbanísticas, incluyendo áreas de riesgo.",
+  "ingles": "communal zoning plan",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "área de riesgo",
+  "simple": "Zona donde se limita construir porque puede haber amenazas naturales.",
+  "tecnica": "Territorio definido en un instrumento de planificación según la normativa de urbanismo, donde se restringe o condiciona la edificación y se exigen estudios.",
+  "ingles": "risk-restricted area",
+  "confundir": "No equivale a zona de exclusión absoluta ni cubre todo el peligro existente.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "riesgo residual",
+  "simple": "El peligro que queda aun después de tomar medidas.",
+  "tecnica": "Riesgo que permanece pese a las medidas de reducción aplicadas y que requiere preparación, respuesta y recuperación.",
+  "ingles": "residual risk",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "piscina decantadora",
+  "simple": "Obra que retiene barro y piedras de una quebrada antes de que lleguen a la ciudad.",
+  "tecnica": "Estructura que reduce la velocidad del flujo para depositar sedimentos y atenuar aluviones, y que requiere limpieza periódica.",
+  "ingles": "debris basin",
+  "confundir": "No es un embalse de regulación: su función principal es retener sedimentos.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "daño anual esperado",
+  "simple": "El promedio de pérdidas por año que se estima a largo plazo.",
+  "tecnica": "Integral del daño sobre la probabilidad de excedencia de todos los eventos considerados, usada para evaluar beneficios de medidas.",
+  "ingles": "expected annual damage",
+  "simbolo": "EAD",
+  "unidad": "CLP/año",
+  "confundir": "No es el daño que ocurrirá cada año, sino un promedio de largo plazo.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "análisis costo-beneficio",
+  "simple": "Comparar en dinero lo que cuesta una medida con lo que evita o aporta.",
+  "tecnica": "Evaluación que descuenta a valor presente costos y beneficios sociales de alternativas para estimar su rentabilidad.",
+  "ingles": "cost-benefit analysis",
+  "confundir": "El análisis de costo-efectividad compara costos para un mismo objetivo sin monetizar beneficios.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "tasa social de descuento",
+  "simple": "Cuánto menos valen hoy, para la sociedad, los beneficios que llegan en el futuro.",
+  "tecnica": "Tasa usada en la evaluación pública para convertir flujos futuros a valor presente; en Chile la fija el Sistema Nacional de Inversiones.",
+  "ingles": "social discount rate",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "análisis multicriterio",
+  "simple": "Método para elegir considerando varias cosas a la vez, no solo el dinero.",
+  "tecnica": "Conjunto de técnicas que evalúan alternativas según criterios ponderados, como AHP, con revisión de sensibilidad a las ponderaciones.",
+  "ingles": "multi-criteria analysis",
+  "confundir": "Sus ponderaciones reflejan juicios de valor; no entrega una respuesta objetiva única.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "soluciones basadas en la naturaleza",
+  "simple": "Usar o recuperar ecosistemas para enfrentar problemas como inundaciones o calor.",
+  "tecnica": "Acciones para proteger, gestionar y restaurar ecosistemas que abordan desafíos sociales con beneficios para las personas y la biodiversidad.",
+  "ingles": "nature-based solutions",
+  "confundir": "La infraestructura gris usa obras de ingeniería; ambas pueden combinarse.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "infraestructura verde",
+  "simple": "Red de parques, suelos y vegetación que cumple funciones como retener agua o enfriar.",
+  "tecnica": "Red planificada de espacios naturales y seminaturales gestionada para proveer servicios ecosistémicos en el territorio.",
+  "ingles": "green infrastructure",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   23,
+   26
+  ]
+ },
+ {
+  "termino": "jardín de lluvia",
+  "simple": "Jardín hundido que recibe agua de lluvia y la deja infiltrar.",
+  "tecnica": "Depresión vegetada con sustrato permeable que capta escorrentía, la filtra e infiltra, reduciendo volúmenes hacia el drenaje.",
+  "ingles": "rain garden",
+  "confundir": "No es un humedal permanente: está diseñado para vaciarse en horas o pocos días.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   26
+  ]
+ },
+ {
+  "termino": "biofiltro",
+  "simple": "Franja con plantas y suelo especial que limpia y retiene el agua que escurre.",
+  "tecnica": "Sistema de bioretención que trata escorrentía mediante filtración en un sustrato vegetado, con infiltración o descarga controlada.",
+  "ingles": "biofilter",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "justicia climática",
+  "simple": "Repartir con equidad las cargas y protecciones frente al cambio climático.",
+  "tecnica": "Enfoque que considera la distribución de impactos, responsabilidades y beneficios y la participación en las decisiones climáticas.",
+  "ingles": "climate justice",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "zona de sacrificio",
+  "simple": "Lugar donde se concentran industrias contaminantes y daños que sufren sus habitantes.",
+  "tecnica": "Territorio con concentración desproporcionada de actividades contaminantes y sus impactos en salud y ambiente, como Quintero-Puchuncaví.",
+  "ingles": "sacrifice zone",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "gentrificación verde",
+  "simple": "Cuando mejorar áreas verdes encarece el barrio y expulsa a sus antiguos vecinos.",
+  "tecnica": "Desplazamiento de población de menores ingresos asociado al alza de valores del suelo tras inversiones ambientales.",
+  "ingles": "green gentrification",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "continuidad operacional",
+  "simple": "Capacidad de seguir haciendo lo esencial aunque haya una interrupción.",
+  "tecnica": "Capacidad de una organización de entregar productos o servicios en niveles aceptables y predefinidos tras una disrupción.",
+  "ingles": "business continuity",
+  "confundir": "La respuesta a la emergencia protege vidas; la continuidad mantiene las funciones esenciales.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "análisis de impacto en el negocio",
+  "simple": "Estudio de qué funciones son vitales y qué pasa si se detienen.",
+  "tecnica": "Proceso que identifica actividades críticas, sus dependencias y el efecto de su interrupción en el tiempo para fijar prioridades de recuperación.",
+  "ingles": "business impact analysis",
+  "simbolo": "BIA",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "tiempo objetivo de recuperación",
+  "simple": "El plazo máximo en que se quiere reanudar una función tras fallar.",
+  "tecnica": "Período fijado tras una interrupción dentro del cual debe restablecerse una actividad o recurso a un nivel mínimo aceptable.",
+  "ingles": "recovery time objective",
+  "simbolo": "RTO",
+  "unidad": "h",
+  "confundir": "El objetivo de punto de recuperación se refiere a cuántos datos se pueden perder.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "agua potable rural",
+  "simple": "Sistema que abastece de agua a localidades rurales, a menudo gestionado por los vecinos.",
+  "tecnica": "Servicio sanitario rural de agua potable y saneamiento regulado por la Ley 20.998 y operado por comités o cooperativas.",
+  "ingles": "rural drinking water system",
+  "simbolo": "APR",
+  "falso_amigo": false,
+  "bloques": [
+   10,
+   22,
+   23,
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "estándares Esfera",
+  "simple": "Normas mínimas internacionales para ayudar con dignidad tras un desastre.",
+  "tecnica": "Carta humanitaria y normas mínimas del proyecto Sphere sobre agua, saneamiento, alimentación, alojamiento y salud en respuesta humanitaria.",
+  "ingles": "Sphere standards",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "microrred",
+  "simple": "Pequeña red eléctrica local que puede funcionar aunque se corte la red principal.",
+  "tecnica": "Conjunto de cargas, generación y almacenamiento con control propio que puede operar conectado o aislado del sistema eléctrico.",
+  "ingles": "microgrid",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "evaluación de daños y necesidades",
+  "simple": "Levantar qué se dañó y qué se necesita para responder y recuperar.",
+  "tecnica": "Proceso que estima afectación a personas, bienes y servicios y prioriza necesidades, con instrumentos como informes ALFA, DELTA, FIBE o PDNA.",
+  "ingles": "damage and needs assessment",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "Ficha Básica de Emergencia",
+  "simple": "Encuesta chilena a cada hogar afectado para asignar ayudas.",
+  "tecnica": "Instrumento FIBE que registra datos de hogares y daños en viviendas tras una emergencia para focalizar asistencia.",
+  "ingles": "Basic Emergency Record",
+  "simbolo": "FIBE",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "primeros auxilios psicológicos",
+  "simple": "Apoyo humano y práctico inmediato a quien ha vivido una crisis.",
+  "tecnica": "Intervención de apoyo breve y no intrusiva que escucha, atiende necesidades básicas y conecta con ayuda, sin forzar relatos.",
+  "ingles": "psychological first aid",
+  "confundir": "No es psicoterapia ni el debriefing obligatorio tras el trauma.",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "pérdidas y daños",
+  "simple": "Lo que se pierde por el cambio climático y los desastres, aun habiendo tratado de evitarlo.",
+  "tecnica": "Impactos adversos, económicos y no económicos, no evitados mediante mitigación o adaptación; tema de la UNFCCC con un fondo específico.",
+  "ingles": "loss and damage",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   26
+  ]
+ },
+ {
+  "termino": "brecha de protección del seguro",
+  "simple": "La parte de las pérdidas que ningún seguro cubre.",
+  "tecnica": "Diferencia entre las pérdidas económicas totales por un evento y las pérdidas aseguradas, indicador de cuánto queda sin transferir.",
+  "ingles": "insurance protection gap",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "bono catastrófico",
+  "simple": "Inversión que se pierde parcial o totalmente si ocurre una catástrofe, para financiar la respuesta.",
+  "tecnica": "Instrumento que transfiere riesgo de catástrofe al mercado de capitales: el principal se libera al emisor si se cumplen condiciones de activación.",
+  "ingles": "catastrophe bond",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "reconstruir mejor",
+  "simple": "Rehacer tras el desastre de modo que quede menos vulnerable que antes.",
+  "tecnica": "Principio del Marco de Sendai de usar la recuperación, rehabilitación y reconstrucción para integrar la reducción del riesgo y aumentar la resiliencia.",
+  "ingles": "build back better",
+  "confundir": "Reponer lo destruido igual que antes restituye el riesgo que causó el desastre.",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "resiliencia",
+  "simple": "Capacidad de resistir, adaptarse y recuperarse de un golpe.",
+  "tecnica": "Capacidad de un sistema, comunidad o sociedad expuesta para resistir, absorber, adaptarse, transformarse y recuperarse de los efectos de una amenaza de manera oportuna.",
+  "ingles": "resilience",
+  "confundir": "No es solo resistir ni volver a lo anterior: incluye adaptarse y transformarse.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "indicador de resiliencia",
+  "simple": "Medida que permite seguir si una comunidad está mejor preparada.",
+  "tecnica": "Variable o índice, como el DROP, que aproxima dimensiones de resiliencia y permite comparar con una línea base.",
+  "ingles": "resilience indicator",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "teoría del cambio",
+  "simple": "Explicación de cómo se espera que las acciones produzcan resultados.",
+  "tecnica": "Modelo que explicita la cadena causal entre insumos, actividades, productos, resultados e impactos, con sus supuestos.",
+  "ingles": "theory of change",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ },
+ {
+  "termino": "actualización cartográfica",
+  "simple": "Poner al día los mapas cuando cambia el territorio.",
+  "tecnica": "Proceso de revisar y versionar las capas de un mapa según cambios de uso, población u obras, registrando fecha de vigencia y validación en terreno.",
+  "ingles": "map updating",
+  "falso_amigo": false,
+  "bloques": [
+   26
+  ]
+ }
+]

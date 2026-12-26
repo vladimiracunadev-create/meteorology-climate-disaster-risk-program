@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
 
+## 📖 Términos del glosario
+
+[divergencia](../../docs/glosarios/letra-d.md#divergencia)
+
 ---
 
 <sub>[← MET-08-030](clase-030.md) · [Bloque 08: Dinámica atmosférica](README.md) · [Índice](../INDICE.md) · [MET-08-032 →](clase-032.md)</sub>

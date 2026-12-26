@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
 
+## 📖 Términos del glosario
+
+[protección civil](../../docs/glosarios/letra-p.md#protección-civil)
+
 ---
 
 <sub>[← MET-24-015](clase-015.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-017 →](clase-017.md)</sub>

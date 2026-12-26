@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | avanzado | 75 min | [MET-11-034](clase-034.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | avanzado | 75 min | [MET-11-034](clase-034.md), [MET-04-019](../bloque-04/clase-019.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Observación en altura y marina:** Sube desde la superficie con globos y perfiladores activos, y se extiende al océano donde las observaciones escasean.
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
+
+## 📖 Términos del glosario
+
+[lidar](../../docs/glosarios/letra-l.md#lidar)
 
 ## 📂 Material de la edición anterior
 

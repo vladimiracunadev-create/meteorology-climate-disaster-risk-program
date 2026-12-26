@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 2 · Evaporación, condensación y nucleación | intermedio | 90 min | [MET-07-012](clase-012.md), [MET-07-015](clase-015.md), [MET-07-017](clase-017.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 2 · Evaporación, condensación y nucleación | intermedio | 90 min | [MET-07-012](clase-012.md), [MET-07-015](clase-015.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Evaporación, condensación y nucleación:** Explica cómo el agua pasa a la atmósfera y cómo nacen gotas y cristales a partir de partículas.
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
+
+## 📖 Términos del glosario
+
+[nube](../../docs/glosarios/letra-n.md#nube) · [sobresaturación](../../docs/glosarios/letra-s.md#sobresaturación)
 
 ---
 

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[ionósfera](../../docs/glosarios/letra-i.md#ionósfera) · [mesosfera](../../docs/glosarios/letra-m.md#mesosfera) · [termosfera](../../docs/glosarios/letra-t.md#termosfera)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

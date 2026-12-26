@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 1 · Comportamiento del fuego y su ambiente | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 1 · Comportamiento del fuego y su ambiente | inicial | 60 min | [MET-23-001](clase-001.md), [MET-21-022](../bloque-21/clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 1 · Referencia rotante y fuerzas | intermedio | 60 min | [MET-08-002](clase-002.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 1 · Referencia rotante y fuerzas | intermedio | 60 min | [MET-08-002](clase-002.md), [MET-02-029](../bloque-02/clase-029.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Referencia rotante y fuerzas:** Parte del análisis de las fuerzas reales y aparentes, base de toda la dinámica en un planeta que gira.
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
+
+## 📖 Términos del glosario
+
+[vector](../../docs/glosarios/letra-v.md#vector)
 
 ---
 

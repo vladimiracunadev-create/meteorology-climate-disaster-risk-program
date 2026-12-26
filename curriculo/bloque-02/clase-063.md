@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[asimilación de datos](../../docs/glosarios/letra-a.md#asimilación-de-datos) · [regularización](../../docs/glosarios/letra-r.md#regularización)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

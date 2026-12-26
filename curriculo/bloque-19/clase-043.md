@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 90 min | [MET-19-042](clase-042.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 90 min | [MET-19-025](clase-025.md), [MET-19-042](clase-042.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Extremos, detección y atribución:** Separa asociación de causalidad y aplica métodos de atribución a extremos, una vez dominados los modelos y la estadística del cambio.
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
+
+## 📖 Términos del glosario
+
+[variabilidad interna](../../docs/glosarios/letra-v.md#variabilidad-interna)
 
 ## 📂 Material de la edición anterior
 

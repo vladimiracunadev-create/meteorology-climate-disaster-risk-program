@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
 
+## 📖 Términos del glosario
+
+[decisión de acción protectora](../../docs/glosarios/letra-d.md#decisión-de-acción-protectora)
+
 ---
 
 <sub>[← MET-25-029](clase-029.md) · [Bloque 25: Alerta temprana, comunicación y respuesta](README.md) · [Índice](../INDICE.md) · [MET-25-031 →](clase-031.md)</sub>

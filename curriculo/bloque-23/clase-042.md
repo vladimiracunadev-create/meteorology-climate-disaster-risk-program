@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 5 · Sequía y agua | avanzado | 75 min | [MET-23-041](clase-041.md) | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 5 · Sequía y agua | avanzado | 75 min | [MET-23-041](clase-041.md), [MET-22-002](../bloque-22/clase-002.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

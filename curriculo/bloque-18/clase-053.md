@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 5 · Probabilidad, explicabilidad y robustez | avanzado | 90 min | [MET-18-045](clase-045.md), [MET-18-050](clase-050.md) | 🗂️ planificada |
+| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 5 · Probabilidad, explicabilidad y robustez | avanzado | 90 min | [MET-18-046](clase-046.md), [MET-18-047](clase-047.md), [MET-18-049](clase-049.md), [MET-18-051](clase-051.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

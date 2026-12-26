@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 3 · Relaciones y series temporales | intermedio | 60 min | [MET-13-023](clase-023.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 3 · Relaciones y series temporales | intermedio | 60 min | [MET-13-018](clase-018.md), [MET-13-012](clase-012.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

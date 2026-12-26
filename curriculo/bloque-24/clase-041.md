@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
 
+## 📖 Términos del glosario
+
+[tsunami](../../docs/glosarios/letra-t.md#tsunami)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

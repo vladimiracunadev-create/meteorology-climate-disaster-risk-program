@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 3 · Interfaz, prevención y protección de comunidades | intermedio | 120 min | [MET-23-025](clase-025.md), [MET-23-028](clase-028.md) | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 3 · Interfaz, prevención y protección de comunidades | intermedio | 120 min | [MET-23-025](clase-025.md), [MET-23-026](clase-026.md), [MET-23-029](clase-029.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

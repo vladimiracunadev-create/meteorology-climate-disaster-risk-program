@@ -23,6 +23,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
 
+## 📖 Términos del glosario
+
+[carbono neutralidad](../../docs/glosarios/letra-c.md#carbono-neutralidad)
+
 ---
 
 <sub>[← MET-19-057](clase-057.md) · [Bloque 19: Clima y cambio climático](README.md) · [Índice](../INDICE.md) · [MET-19-059 →](clase-059.md)</sub>

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
 
+## 📖 Términos del glosario
+
+[TAF](../../docs/glosarios/letra-t.md#taf)
+
 ---
 
 <sub>[← MET-20-011](clase-011.md) · [Bloque 20: Meteorología aplicada a sectores](README.md) · [Índice](../INDICE.md) · [MET-20-013 →](clase-013.md)</sub>

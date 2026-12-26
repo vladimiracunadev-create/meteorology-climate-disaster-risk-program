@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
 
+## 📖 Términos del glosario
+
+[punto triple](../../docs/glosarios/letra-p.md#punto-triple)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

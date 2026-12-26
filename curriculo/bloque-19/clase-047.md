@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 120 min | [MET-19-043](clase-043.md), [MET-19-044](clase-044.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 120 min | [MET-19-043](clase-043.md), [MET-19-045](clase-045.md), [MET-19-046](clase-046.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 3 · Modelos, escenarios y proyecciones | avanzado | 120 min | [MET-19-031](clase-031.md), [MET-19-032](clase-032.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 3 · Modelos, escenarios y proyecciones | avanzado | 120 min | [MET-19-026](clase-026.md), [MET-19-031](clase-031.md), [MET-19-034](clase-034.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

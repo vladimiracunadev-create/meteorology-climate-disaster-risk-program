@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 3 · Criosfera andina y polar | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 3 · Criosfera andina y polar | inicial | 60 min | [MET-04-014](../bloque-04/clase-014.md), [MET-03-034](../bloque-03/clase-034.md), [MET-01-013](../bloque-01/clase-013.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Criosfera andina y polar:** Recorre nieve, hielo marino, glaciares y suelos congelados como reservas de agua y sensores del clima de Chile.
 
 **Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
+
+## 📖 Términos del glosario
+
+[criosfera](../../docs/glosarios/letra-c.md#criosfera)
 
 ## 📂 Material de la edición anterior
 

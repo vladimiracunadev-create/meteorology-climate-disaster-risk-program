@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 3 · Interfaz, prevención y protección de comunidades | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 3 · Interfaz, prevención y protección de comunidades | intermedio | 75 min | [MET-23-003](clase-003.md), [MET-01-043](../bloque-01/clase-043.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Interfaz, prevención y protección de comunidades:** Traslada el conocimiento del fuego a viviendas y barrios expuestos, con prevención, comunicación y evacuación.
 
 **Resultado de aprendizaje del bloque:** Explicar cómo el tiempo y el clima condicionan incendios, sequías, olas de calor y humo, y cómo se reduce la exposición.
+
+## 📖 Términos del glosario
+
+[interfaz urbano-forestal](../../docs/glosarios/letra-i.md#interfaz-urbano-forestal)
 
 ## 📂 Material de la edición anterior
 

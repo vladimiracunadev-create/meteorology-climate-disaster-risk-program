@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 2 · Interacción océano-atmósfera | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 2 · Interacción océano-atmósfera | intermedio | 75 min | [MET-09-017](../bloque-09/clase-017.md), [MET-09-011](../bloque-09/clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

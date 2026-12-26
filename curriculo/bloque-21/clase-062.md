@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 120 min | [MET-21-061](clase-061.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 5 · Nieve, frío, cordillera y polvo | avanzado | 120 min | [MET-21-049](clase-049.md), [MET-21-051](clase-051.md), [MET-21-053](clase-053.md), [MET-21-058](clase-058.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

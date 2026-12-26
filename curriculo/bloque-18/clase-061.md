@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 6 · Operación responsable y gobernanza | avanzado | 120 min | [MET-18-053](clase-053.md), [MET-18-057](clase-057.md) | 🗂️ planificada |
+| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 6 · Operación responsable y gobernanza | avanzado | 120 min | [MET-18-036](clase-036.md), [MET-18-009](clase-009.md), [MET-17-018](../bloque-17/clase-018.md), [MET-17-050](../bloque-17/clase-050.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

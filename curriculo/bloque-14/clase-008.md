@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 1 · Análisis de superficie y masas de aire | inicial | 75 min | [MET-14-005](clase-005.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 1 · Análisis de superficie y masas de aire | inicial | 75 min | [MET-14-006](clase-006.md), [MET-14-003](clase-003.md), [MET-09-016](../bloque-09/clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Análisis de superficie y masas de aire:** Comienza por la carta de superficie, el producto más directo, para aprender a trazar campos y reconocer masas de aire y frentes.
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
+
+## 📖 Términos del glosario
+
+[meteograma](../../docs/glosarios/letra-m.md#meteograma)
 
 ## 📂 Material de la edición anterior
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 4 · Rejillas, coordenadas y mapas | intermedio | 60 min | [MET-05-036](clase-036.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 4 · Rejillas, coordenadas y mapas | intermedio | 60 min | [MET-05-035](clase-035.md), [MET-01-022](../bloque-01/clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Rejillas, coordenadas y mapas:** Extiende el análisis a campos multidimensionales y a su representación cartográfica correcta.
 
 **Resultado de aprendizaje del bloque:** Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos.
+
+## 📖 Términos del glosario
+
+[GeoTIFF](../../docs/glosarios/letra-g.md#geotiff)
 
 ---
 

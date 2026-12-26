@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[altura de escala](../../docs/glosarios/letra-a.md#altura-de-escala)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

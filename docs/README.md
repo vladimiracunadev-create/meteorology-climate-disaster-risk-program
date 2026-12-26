@@ -28,7 +28,7 @@
 |---|---|
 | [🎒 Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) | Portafolio, ritmo, autoevaluación y uso responsable de IA |
 | [🧑‍🏫 Guía del formador](GUIA_DEL_FORMADOR.md) | Cómo adaptar bloques y módulos a cursos, talleres y simulacros |
-| [📖 Glosario](GLOSARIO.md) | Términos definidos en las clases, con enlace a cada una |
+| [📖 Glosarios](GLOSARIO.md) | Simple y técnico, magnitudes, pares que se confunden, inglés, siglas e instituciones, por letra y por bloque |
 | [📚 Bibliografía](../fuentes/BIBLIOGRAFIA.md) | Referencias citables y cuántas clases usan cada una |
 | [❓ Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) | Dudas sobre uso, alcance y licencias |
 

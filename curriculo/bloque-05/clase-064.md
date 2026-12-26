@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 7 · Pruebas, empaquetado y entrega | avanzado | 60 min | [MET-05-061](clase-061.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 7 · Pruebas, empaquetado y entrega | avanzado | 60 min | [MET-05-009](clase-009.md), [MET-05-063](clase-063.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

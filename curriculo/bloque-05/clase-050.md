@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 5 · Datos abiertos, procedencia y gestión responsable | intermedio | 60 min | [MET-05-047](clase-047.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 5 · Datos abiertos, procedencia y gestión responsable | intermedio | 60 min | [MET-05-046](clase-046.md), [MET-05-016](clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

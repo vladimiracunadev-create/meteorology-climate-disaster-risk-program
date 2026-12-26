@@ -1,0 +1,471 @@
+[
+ {
+  "termino": "mediana",
+  "simple": "El valor del medio cuando se ordenan los datos de menor a mayor.",
+  "tecnica": "Cuantil de orden 0,5: valor que divide una distribución o muestra ordenada en dos mitades; es resistente a valores extremos.",
+  "ingles": "median",
+  "confundir": "No es la media: en lluvia diaria suelen diferir mucho por la asimetría.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   13
+  ]
+ },
+ {
+  "termino": "desviación estándar",
+  "simple": "Medida de cuánto se apartan normalmente los datos de su promedio.",
+  "tecnica": "Raíz cuadrada positiva de la varianza, con las mismas unidades que la variable; en muestras se suele calcular con divisor n − 1.",
+  "ingles": "standard deviation",
+  "simbolo": "s",
+  "confundir": "No es el error estándar, que mide la incertidumbre de la media estimada.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17
+  ]
+ },
+ {
+  "termino": "rango intercuartílico",
+  "simple": "La distancia entre el valor que deja un cuarto abajo y el que deja tres cuartos.",
+  "tecnica": "Diferencia entre los percentiles 75 y 25, medida robusta de dispersión que contiene la mitad central de los datos.",
+  "ingles": "interquartile range",
+  "simbolo": "IQR",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "desviación absoluta mediana",
+  "simple": "Forma de medir la dispersión que casi no se altera por datos disparatados.",
+  "tecnica": "Mediana de los valores absolutos de las diferencias entre cada dato y la mediana de la muestra.",
+  "ingles": "median absolute deviation",
+  "simbolo": "MAD",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "valor atípico",
+  "simple": "Dato que se aleja mucho de los demás y que puede ser un error o algo extraordinario real.",
+  "tecnica": "Observación notablemente inconsistente con el resto de la muestra según un criterio dado; su exclusión requiere evidencia de error y no solo su rareza.",
+  "ingles": "outlier",
+  "confundir": "No es sinónimo de dato erróneo: muchos extremos reales parecen atípicos.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "cuantil",
+  "simple": "Valor que deja por debajo una proporción dada de los datos.",
+  "tecnica": "Valor de la variable en el que la función de distribución acumulada alcanza una probabilidad especificada; percentiles, cuartiles y terciles son casos particulares.",
+  "ingles": "quantile",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "función de distribución acumulada",
+  "simple": "Curva que indica la probabilidad de que un valor sea igual o menor que otro.",
+  "tecnica": "Función que asigna a cada valor x la probabilidad de que la variable aleatoria sea menor o igual que x; la versión empírica usa las frecuencias de la muestra.",
+  "ingles": "cumulative distribution function",
+  "simbolo": "F(x)",
+  "confundir": "No es la función de densidad, que describe la concentración de probabilidad en cada valor.",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "completitud de datos",
+  "simple": "Qué parte de los datos esperados realmente está disponible.",
+  "tecnica": "Proporción de observaciones válidas respecto de las esperadas en un período, con umbrales mínimos para calcular agregados como valores mensuales o normales.",
+  "ingles": "data completeness",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "tasa base",
+  "simple": "Con qué frecuencia ocurre algo en general, antes de mirar cualquier pronóstico o señal.",
+  "tecnica": "Probabilidad marginal o frecuencia climatológica de un suceso en la población considerada, necesaria para interpretar correctamente probabilidades condicionales.",
+  "ingles": "base rate",
+  "confundir": "No es la probabilidad de acertar de un pronóstico, sino la frecuencia del suceso.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   13,
+   17,
+   18,
+   21
+  ]
+ },
+ {
+  "termino": "distribución gamma",
+  "simple": "Curva de probabilidad para cantidades positivas y asimétricas, como la lluvia acumulada.",
+  "tecnica": "Distribución continua de soporte positivo definida por un parámetro de forma y otro de escala, usada para acumulados de precipitación; los ceros se tratan aparte.",
+  "ingles": "gamma distribution",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   13,
+   17,
+   19,
+   23
+  ]
+ },
+ {
+  "termino": "distribución de Weibull",
+  "simple": "Curva de probabilidad muy usada para describir la velocidad del viento.",
+  "tecnica": "Distribución continua de soporte positivo con parámetros de forma y escala; con forma igual a 2 coincide con la distribución de Rayleigh.",
+  "ingles": "Weibull distribution",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "prueba de bondad de ajuste",
+  "simple": "Comprobación de si una curva teórica describe razonablemente los datos.",
+  "tecnica": "Contraste estadístico entre la distribución empírica y una distribución propuesta, como Kolmogorov-Smirnov o Anderson-Darling, cuyos valores críticos cambian si los parámetros se estiman de la muestra.",
+  "ingles": "goodness-of-fit test",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "intervalo de confianza",
+  "simple": "Rango calculado que expresa la incertidumbre de una estimación.",
+  "tecnica": "Intervalo construido por un procedimiento que, repetido sobre muchas muestras, contendría el parámetro verdadero en una proporción igual al nivel de confianza.",
+  "ingles": "confidence interval",
+  "confundir": "No significa que el parámetro tenga 95 % de probabilidad de estar en ese intervalo concreto.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17
+  ]
+ },
+ {
+  "termino": "valor p",
+  "simple": "Probabilidad de ver datos así de raros, o más, si no hubiera ningún efecto.",
+  "tecnica": "Probabilidad, calculada bajo la hipótesis nula, de obtener un estadístico al menos tan extremo como el observado.",
+  "ingles": "p-value",
+  "simbolo": "p",
+  "confundir": "No es la probabilidad de que la hipótesis nula sea cierta ni mide el tamaño del efecto.",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "significancia de campo",
+  "simple": "Revisar si un mapa lleno de resultados significativos podría deberse al azar.",
+  "tecnica": "Evaluación conjunta de múltiples pruebas locales correlacionadas espacialmente, que controla los falsos hallazgos, por ejemplo mediante la tasa de falsos descubrimientos.",
+  "ingles": "field significance",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "bootstrap",
+  "simple": "Repetir muchas veces un sorteo con los mismos datos para saber cuánto podría variar un resultado.",
+  "tecnica": "Método de remuestreo con reemplazo que aproxima la distribución muestral de un estadístico sin suponer una forma teórica.",
+  "ingles": "bootstrap",
+  "confundir": "No crea información nueva: solo explora la variabilidad contenida en la muestra disponible.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17
+  ]
+ },
+ {
+  "termino": "día pluviométrico",
+  "simple": "El día de 24 horas, de hora fija a hora fija, que se usa para sumar la lluvia.",
+  "tecnica": "Período convencional de 24 horas, definido por cada red, al que se asigna la precipitación acumulada; no necesariamente coincide con el día civil.",
+  "ingles": "rainfall day",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13
+  ]
+ },
+ {
+  "termino": "correlación de Spearman",
+  "simple": "Mide si dos variables suben o bajan juntas, mirando solo su orden.",
+  "tecnica": "Coeficiente de correlación de Pearson calculado sobre los rangos, que cuantifica relaciones monótonas y es menos sensible a valores extremos.",
+  "ingles": "Spearman rank correlation",
+  "simbolo": "ρ_s",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "correlación espuria",
+  "simple": "Relación aparente entre dos cosas que se debe a otra causa o a la casualidad.",
+  "tecnica": "Asociación estadística sin vínculo causal directo, originada por una variable común, tendencias o estacionalidad compartidas, o por el azar.",
+  "ingles": "spurious correlation",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "variable confusora",
+  "simple": "Tercer factor que influye en dos variables y hace parecer que una causa la otra.",
+  "tecnica": "Variable asociada tanto a la supuesta causa como al efecto, que sesga la estimación de su relación si no se controla.",
+  "ingles": "confounding variable",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "residuo",
+  "simple": "Lo que queda sin explicar: la diferencia entre lo observado y lo calculado por un modelo estadístico.",
+  "tecnica": "Diferencia entre el valor observado y el valor ajustado por un modelo; su patrón revela incumplimientos de supuestos.",
+  "ingles": "residual",
+  "confundir": "No es el error teórico del modelo, que no puede observarse directamente.",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "colinealidad",
+  "simple": "Cuando dos o más predictores dicen casi lo mismo y enredan el cálculo.",
+  "tecnica": "Dependencia lineal fuerte entre variables explicativas que infla la varianza de los coeficientes de regresión, diagnosticada con el factor de inflación de varianza.",
+  "ingles": "multicollinearity",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   18
+  ]
+ },
+ {
+  "termino": "anomalía estandarizada",
+  "simple": "Cuánto se aparta un valor de lo normal, medido en desviaciones típicas.",
+  "tecnica": "Diferencia entre un valor y su media climatológica dividida por la desviación estándar del mismo período del año.",
+  "ingles": "standardized anomaly",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "tamaño efectivo de muestra",
+  "simple": "Cuántos datos realmente independientes hay cuando los valores se parecen a sus vecinos.",
+  "tecnica": "Número equivalente de observaciones independientes que daría la misma varianza del estimador, menor que el número de datos si hay autocorrelación positiva.",
+  "ingles": "effective sample size",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "tendencia de Theil-Sen",
+  "simple": "Forma de calcular una tendencia que resiste bien los datos raros.",
+  "tecnica": "Estimador no paramétrico de la pendiente igual a la mediana de las pendientes entre todos los pares de puntos.",
+  "ingles": "Theil-Sen slope",
+  "confundir": "No indica significancia; para ello suele acompañarse de la prueba de Mann-Kendall.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "prueba de Mann-Kendall",
+  "simple": "Prueba para ver si una serie tiende a subir o bajar de forma consistente.",
+  "tecnica": "Contraste no paramétrico de tendencia monótona basado en el signo de las diferencias entre pares de observaciones ordenadas en el tiempo; requiere independencia o corrección por autocorrelación.",
+  "ingles": "Mann-Kendall test",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "homogeneización",
+  "simple": "Corregir en una serie los saltos causados por cambios de instrumento, lugar o método.",
+  "tecnica": "Proceso de detección y ajuste de variaciones no climáticas en series temporales, mediante metadatos y comparación con series de referencia, conservando los datos originales.",
+  "ingles": "homogenization",
+  "confundir": "No es control de calidad de datos aislados: ajusta cambios sistemáticos de la serie.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "punto de quiebre",
+  "simple": "Momento en que una serie cambia bruscamente de comportamiento.",
+  "tecnica": "Instante a partir del cual cambian las propiedades estadísticas de una serie, detectable con pruebas como Pettitt o SNHT.",
+  "ingles": "change point",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "relleno de datos",
+  "simple": "Estimar los datos que faltan usando otras mediciones relacionadas.",
+  "tecnica": "Imputación de valores ausentes mediante métodos como regresión o razón normal con estaciones vecinas, que debe marcarse y considerar su incertidumbre.",
+  "ingles": "gap filling",
+  "confundir": "El valor imputado no es una observación y nunca debe presentarse como tal.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   13,
+   18
+  ]
+ },
+ {
+  "termino": "teoría de valores extremos",
+  "simple": "Rama de la estadística que estudia los máximos y mínimos más raros.",
+  "tecnica": "Teoría probabilística que describe la distribución límite de máximos de bloques y de excedencias sobre umbrales altos.",
+  "ingles": "extreme value theory",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "distribución GEV",
+  "simple": "Curva que se usa para describir los máximos anuales, como la mayor lluvia de cada año.",
+  "tecnica": "Distribución generalizada de valores extremos, con parámetros de ubicación, escala y forma, que reúne las familias Gumbel, Fréchet y Weibull.",
+  "ingles": "generalized extreme value distribution",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "distribución de Pareto generalizada",
+  "simple": "Curva para describir cuánto se pasan los eventos por sobre un umbral alto.",
+  "tecnica": "Distribución límite de las excedencias sobre un umbral suficientemente elevado, definida por parámetros de escala y forma.",
+  "ingles": "generalized Pareto distribution",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "período de retorno",
+  "simple": "Cada cuántos años, en promedio, se espera superar cierto valor.",
+  "tecnica": "Inverso de la probabilidad anual de excedencia de un valor, bajo un modelo dado; no implica periodicidad ni intervalo fijo entre sucesos.",
+  "ingles": "return period",
+  "simbolo": "T",
+  "unidad": "años",
+  "confundir": "Un evento de 100 años puede ocurrir dos años seguidos; significa 1 % de probabilidad anual.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19,
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "curva IDF",
+  "simple": "Gráfico que relaciona cuán intensa es la lluvia, cuánto dura y cada cuánto ocurre.",
+  "tecnica": "Familia de relaciones entre intensidad media de precipitación, duración y período de retorno, ajustadas a máximos observados y usadas en diseño hidráulico.",
+  "ingles": "intensity-duration-frequency curve",
+  "confundir": "No describe un temporal concreto, sino máximos estadísticos de muchos años.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   22
+  ]
+ },
+ {
+  "termino": "evento compuesto",
+  "simple": "Varios factores que ocurren juntos o seguidos y causan un daño mayor.",
+  "tecnica": "Combinación de múltiples forzantes o amenazas, simultáneas o sucesivas, que contribuye a un riesgo social o ambiental.",
+  "ingles": "compound event",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   19,
+   21,
+   24
+  ]
+ },
+ {
+  "termino": "semivariograma",
+  "simple": "Gráfico que muestra cuánto se diferencian dos puntos según la distancia que los separa.",
+  "tecnica": "Función que describe la mitad de la varianza esperada de las diferencias entre valores separados por una distancia, con parámetros de pepita, meseta y alcance.",
+  "ingles": "semivariogram",
+  "simbolo": "γ(h)",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "kriging",
+  "simple": "Método para estimar valores entre estaciones que además dice cuánta duda queda.",
+  "tecnica": "Familia de métodos de interpolación lineal óptima basados en la estructura espacial de covarianza, que minimizan la varianza del error de estimación.",
+  "ingles": "kriging",
+  "confundir": "No es la ponderación por distancia inversa, que no usa la estructura de covarianza.",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ },
+ {
+  "termino": "función empírica ortogonal",
+  "simple": "Patrones que resumen cómo suele variar un mapa a lo largo del tiempo.",
+  "tecnica": "Vectores propios de la matriz de covarianza espacial que descomponen un campo en modos ortogonales ordenados por varianza explicada.",
+  "ingles": "empirical orthogonal function",
+  "simbolo": "EOF",
+  "confundir": "Los modos son estadísticos y no necesariamente corresponden a mecanismos físicos.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   10,
+   13
+  ]
+ },
+ {
+  "termino": "validación cruzada",
+  "simple": "Probar un modelo con datos que no usó para ajustarse, repitiendo por turnos.",
+  "tecnica": "Procedimiento que divide los datos en subconjuntos de ajuste y evaluación rotativos, respetando la dependencia temporal y espacial, para estimar el desempeño fuera de muestra.",
+  "ingles": "cross-validation",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "media circular",
+  "simple": "Promedio correcto para direcciones o fechas, donde 359 y 1 grado están muy cerca.",
+  "tecnica": "Dirección del vector resultante obtenido al sumar los vectores unitarios de cada ángulo; evita los errores del promedio aritmético de direcciones.",
+  "ingles": "circular mean",
+  "unidad": "°",
+  "confundir": "No es el promedio aritmético de los ángulos, que daría 180 entre 359 y 1.",
+  "falso_amigo": false,
+  "bloques": [
+   13
+  ]
+ }
+]

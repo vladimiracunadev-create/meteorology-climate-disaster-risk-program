@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 4 · Química troposférica y ozono superficial | intermedio | 90 min | [MET-06-031](clase-031.md), [MET-06-034](clase-034.md), [MET-06-036](clase-036.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 4 · Química troposférica y ozono superficial | intermedio | 90 min | [MET-06-035](clase-035.md), [MET-06-036](clase-036.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

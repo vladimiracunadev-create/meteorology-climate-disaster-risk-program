@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 2 · Funciones, trigonometría y geometría sobre la esfera | inicial | 90 min | [MET-02-012](clase-012.md), [MET-02-015](clase-015.md), [MET-02-017](clase-017.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 2 · Funciones, trigonometría y geometría sobre la esfera | inicial | 90 min | [MET-02-016](clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

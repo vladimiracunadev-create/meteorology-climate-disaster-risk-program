@@ -1,0 +1,515 @@
+[
+ {
+  "termino": "razón y proporción",
+  "simple": "Comparar dos cantidades dividiéndolas, y reconocer cuando dos comparaciones son iguales.",
+  "tecnica": "Una razón es el cociente entre dos cantidades; una proporción es la igualdad de dos razones y permite calcular un valor desconocido cuando la relación es lineal.",
+  "ingles": "ratio and proportion",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   2
+  ]
+ },
+ {
+  "termino": "anomalía",
+  "simple": "Cuánto se aparta un valor de lo que es habitual para ese lugar y fecha.",
+  "tecnica": "Diferencia entre el valor de una variable y su valor medio de referencia para el mismo lugar y periodo del año; puede expresarse en unidades absolutas o como porcentaje.",
+  "ingles": "anomaly",
+  "confundir": "No es un error ni algo anormal por definición: toda serie tiene anomalías positivas y negativas.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   5,
+   14,
+   15
+  ]
+ },
+ {
+  "termino": "notación científica",
+  "simple": "Manera corta de escribir números muy grandes o muy pequeños usando potencias de diez.",
+  "tecnica": "Representación de un número como el producto de un coeficiente, con valor absoluto entre 1 y 10, por una potencia entera de diez.",
+  "ingles": "scientific notation",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "orden de magnitud",
+  "simple": "La potencia de diez más cercana a un valor; sirve para saber si algo es cientos, miles o millones.",
+  "tecnica": "Aproximación de una cantidad a la potencia de diez más representativa, usada para comparar términos y comprobar la verosimilitud de un resultado.",
+  "ingles": "order of magnitude",
+  "confundir": "No es un valor exacto: indica solo la potencia de diez aproximada de una cantidad.",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "homogeneidad dimensional",
+  "simple": "Regla de que ambos lados de una fórmula deben medir el mismo tipo de cosa.",
+  "tecnica": "Condición según la cual todos los términos sumados o igualados en una ecuación física deben tener las mismas dimensiones fundamentales.",
+  "ingles": "dimensional homogeneity",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "número adimensional",
+  "simple": "Un número sin unidades que sirve para comparar el peso de dos procesos físicos.",
+  "tecnica": "Combinación de magnitudes cuyas dimensiones se cancelan; su valor caracteriza el régimen de un flujo, como los números de Reynolds, Rossby o Froude.",
+  "ingles": "dimensionless number",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "teorema pi de Buckingham",
+  "simple": "Método para agrupar las variables de un problema en unos pocos números sin unidades.",
+  "tecnica": "Teorema según el cual una relación entre n variables con k dimensiones independientes puede expresarse mediante n menos k grupos adimensionales independientes.",
+  "ingles": "Buckingham pi theorem",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "análisis de escala",
+  "simple": "Estimar el tamaño de cada parte de una ecuación para quedarse con las que más importan.",
+  "tecnica": "Técnica que asigna valores característicos a las variables para comparar la magnitud de los términos de una ecuación y despreciar los pequeños en un régimen dado.",
+  "ingles": "scale analysis",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   16
+  ]
+ },
+ {
+  "termino": "media móvil",
+  "simple": "Promedio que se va desplazando en el tiempo para suavizar los altibajos de una serie.",
+  "tecnica": "Serie obtenida al promediar, en cada instante, los valores de una ventana de longitud fija que se desplaza sobre los datos; atenúa las fluctuaciones rápidas.",
+  "ingles": "moving average",
+  "confundir": "No es la media de toda la serie, porque cambia con cada ventana y atrasa o recorta los extremos.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   5,
+   17
+  ]
+ },
+ {
+  "termino": "función exponencial",
+  "simple": "Relación en la que algo crece o disminuye en una proporción constante.",
+  "tecnica": "Función de la forma y = a·exp(kx), cuya tasa de cambio es proporcional a su propio valor; describe decaimientos y crecimientos como la presión con la altura.",
+  "ingles": "exponential function",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "logaritmo",
+  "simple": "La operación que responde a qué potencia hay que elevar una base para obtener un número.",
+  "tecnica": "Función inversa de la exponencial: el logaritmo en base b de x es el exponente al que debe elevarse b para obtener x; convierte productos en sumas.",
+  "ingles": "logarithm",
+  "confundir": "No es una división: indica un exponente, y no está definido para números negativos o cero en los reales.",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "componentes del viento",
+  "simple": "Dividir el viento en cuánto sopla hacia el este y cuánto hacia el norte.",
+  "tecnica": "Proyecciones del vector viento horizontal: u, componente zonal positiva hacia el este, y v, componente meridional positiva hacia el norte.",
+  "ingles": "wind components",
+  "simbolo": "u, v",
+  "unidad": "m s⁻¹",
+  "confundir": "La dirección meteorológica indica desde dónde sopla el viento, no hacia dónde apunta el vector.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   5,
+   8,
+   18
+  ]
+ },
+ {
+  "termino": "ángulo cenital solar",
+  "simple": "El ángulo entre el Sol y la vertical justo sobre tu cabeza.",
+  "tecnica": "Ángulo formado entre la dirección al centro del disco solar y la vertical local; es el complemento de la altura solar sobre el horizonte.",
+  "ingles": "solar zenith angle",
+  "simbolo": "θz",
+  "unidad": "grados",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   4
+  ]
+ },
+ {
+  "termino": "declinación solar",
+  "simple": "La latitud donde el Sol cae justo vertical a mediodía; cambia a lo largo del año.",
+  "tecnica": "Distancia angular del Sol al ecuador celeste, que varía anualmente entre unos 23,4 grados sur y 23,4 grados norte.",
+  "ingles": "solar declination",
+  "simbolo": "δ",
+  "unidad": "grados",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   4
+  ]
+ },
+ {
+  "termino": "ortodrómica",
+  "simple": "El camino más corto entre dos puntos sobre la superficie redonda de la Tierra.",
+  "tecnica": "Arco de círculo máximo que une dos puntos de una esfera y constituye la trayectoria de menor longitud entre ellos.",
+  "ingles": "great circle route",
+  "confundir": "La loxodrómica mantiene rumbo constante y en general es más larga que el arco de círculo máximo.",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "derivada",
+  "simple": "La rapidez con que cambia una cantidad en un punto o instante preciso.",
+  "tecnica": "Límite del cociente entre el incremento de una función y el incremento de su variable cuando este tiende a cero; geométricamente, la pendiente de la tangente.",
+  "ingles": "derivative",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "integral definida",
+  "simple": "La suma de muchísimos pedacitos para obtener un total acumulado, como la lluvia de todo un día.",
+  "tecnica": "Límite de las sumas de Riemann de una función en un intervalo; representa el área con signo bajo la curva y permite calcular acumulados.",
+  "ingles": "definite integral",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "derivada parcial",
+  "simple": "Cómo cambia algo al variar solo una de las cosas de las que depende, dejando fijas las otras.",
+  "tecnica": "Derivada de una función de varias variables respecto de una de ellas manteniendo las demás constantes.",
+  "ingles": "partial derivative",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "derivada material",
+  "simple": "El cambio que sentiría una porción de aire mientras se mueve.",
+  "tecnica": "Tasa de cambio temporal de una propiedad siguiendo a una parcela de fluido; es la suma de la variación local y del término advectivo.",
+  "ingles": "material derivative",
+  "simbolo": "D/Dt",
+  "confundir": "La derivada local mide el cambio en un punto fijo, aunque pase por él aire distinto.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "advección",
+  "simple": "Transporte de calor, humedad u otra propiedad llevado por el movimiento del aire.",
+  "tecnica": "Transporte de una propiedad atmosférica por el movimiento de masa del aire; su contribución local es el producto, con signo negativo, del viento por el gradiente.",
+  "ingles": "advection",
+  "confundir": "La convección suele referirse al transporte vertical por flotabilidad; advección alude en general al movimiento horizontal.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   12
+  ]
+ },
+ {
+  "termino": "serie de Taylor",
+  "simple": "Aproximar una función complicada cerca de un punto sumando términos cada vez más pequeños.",
+  "tecnica": "Representación de una función como suma infinita de potencias de la distancia a un punto, con coeficientes dados por sus derivadas en él.",
+  "ingles": "Taylor series",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "vector",
+  "simple": "Cantidad que tiene tamaño y dirección, como el viento.",
+  "tecnica": "Magnitud definida por módulo, dirección y sentido que se suma según la regla del paralelogramo y se representa por sus componentes en una base.",
+  "ingles": "vector",
+  "confundir": "Un escalar, como la temperatura, queda definido solo por su valor y unidad, sin dirección.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "producto vectorial",
+  "simple": "Operación entre dos flechas que da una tercera perpendicular a ambas.",
+  "tecnica": "Operación entre dos vectores tridimensionales cuyo resultado es perpendicular a ambos, con módulo igual al producto de sus normas por el seno del ángulo que forman.",
+  "ingles": "cross product",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "autovalor",
+  "simple": "Número que indica cuánto se estira una dirección especial cuando se aplica una matriz.",
+  "tecnica": "Escalar λ para el cual existe un vector no nulo v que cumple A·v = λ·v; el vector v es el autovector asociado.",
+  "ingles": "eigenvalue",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "gradiente",
+  "simple": "Flecha que indica hacia dónde sube más rápido una cantidad y cuánto sube por distancia.",
+  "tecnica": "Vector formado por las derivadas espaciales de un campo escalar; apunta en la dirección de máximo aumento y su módulo es la tasa de cambio en ella.",
+  "ingles": "gradient",
+  "simbolo": "∇",
+  "confundir": "En meteorología, el gradiente térmico vertical suele definirse con signo contrario: positivo si la temperatura baja al subir.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "divergencia",
+  "simple": "Medida de cuánto el aire se está separando o juntando alrededor de un punto.",
+  "tecnica": "Operador escalar que mide el flujo neto saliente de un campo vectorial por unidad de volumen o de área; un valor negativo se denomina convergencia.",
+  "ingles": "divergence",
+  "unidad": "s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "rotacional",
+  "simple": "Medida de cuánto gira localmente el flujo de aire en torno a un punto.",
+  "tecnica": "Operador vectorial que expresa la circulación local de un campo por unidad de área; aplicado al viento define el vector vorticidad.",
+  "ingles": "curl",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "teorema de Stokes",
+  "simple": "Relaciona el giro dentro de una superficie con lo que circula por su borde.",
+  "tecnica": "Teorema integral que iguala la circulación de un campo vectorial a lo largo de una curva cerrada con el flujo de su rotacional a través de una superficie que ella limita.",
+  "ingles": "Stokes' theorem",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "velocidad vertical omega",
+  "simple": "La rapidez con que una porción de aire cambia de presión; negativa significa que sube.",
+  "tecnica": "Derivada material de la presión, usada como velocidad vertical en coordenadas isobáricas; valores negativos indican ascenso.",
+  "ingles": "omega vertical velocity",
+  "simbolo": "ω",
+  "unidad": "Pa s⁻¹",
+  "confundir": "Su signo es opuesto al de la velocidad vertical w medida en metros por segundo.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "ecuación diferencial ordinaria",
+  "simple": "Ecuación que relaciona una cantidad con la rapidez con que cambia respecto de una sola variable.",
+  "tecnica": "Ecuación que involucra una función de una sola variable independiente y una o más de sus derivadas.",
+  "ingles": "ordinary differential equation",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "ecuación en derivadas parciales",
+  "simple": "Ecuación con cambios respecto de varias cosas a la vez, como el espacio y el tiempo.",
+  "tecnica": "Ecuación que relaciona una función de varias variables independientes con sus derivadas parciales; se clasifica, en el caso lineal de segundo orden, en elíptica, parabólica o hiperbólica.",
+  "ingles": "partial differential equation",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "sistema caótico",
+  "simple": "Sistema con reglas fijas donde diferencias diminutas al inicio terminan en resultados muy distintos.",
+  "tecnica": "Sistema dinámico determinista y no lineal con dependencia sensible a las condiciones iniciales, lo que limita su predictibilidad.",
+  "ingles": "chaotic system",
+  "confundir": "Caótico no significa aleatorio: las ecuaciones son deterministas, pero los errores iniciales crecen.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   19
+  ]
+ },
+ {
+  "termino": "condiciones de borde",
+  "simple": "Los valores que hay que fijar en los límites de la zona de cálculo para resolver el problema.",
+  "tecnica": "Restricciones impuestas a la solución o a sus derivadas en la frontera del dominio, necesarias para que un problema de ecuaciones diferenciales esté bien planteado.",
+  "ingles": "boundary conditions",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   4,
+   8,
+   10,
+   19,
+   22
+  ]
+ },
+ {
+  "termino": "número de Courant",
+  "simple": "Compara cuánto viaja una señal en un paso de cálculo con el tamaño de la celda.",
+  "tecnica": "Razón entre el producto de la velocidad de propagación por el paso de tiempo y el espaciamiento de la malla; los esquemas explícitos exigen que no supere un límite para ser estables.",
+  "ingles": "Courant number",
+  "simbolo": "C",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   19
+  ]
+ },
+ {
+  "termino": "diferencias finitas",
+  "simple": "Calcular cambios restando valores en puntos vecinos de una rejilla.",
+  "tecnica": "Método numérico que aproxima las derivadas mediante diferencias entre valores de la función en puntos discretos de una malla.",
+  "ingles": "finite differences",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "error de truncamiento",
+  "simple": "El error que aparece por usar una fórmula aproximada en lugar de la exacta.",
+  "tecnica": "Diferencia entre el operador matemático exacto y su aproximación numérica, debida a omitir términos de orden superior.",
+  "ingles": "truncation error",
+  "confundir": "El error de redondeo proviene de representar los números con precisión finita en el computador.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "interpolación",
+  "simple": "Calcular un valor que falta entre dos datos que sí se conocen.",
+  "tecnica": "Estimación del valor de una función en un punto situado dentro del intervalo de los datos conocidos, mediante una función que se ajusta a ellos.",
+  "ingles": "interpolation",
+  "confundir": "La extrapolación estima fuera del rango observado y suele ser mucho menos fiable.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   5
+  ]
+ },
+ {
+  "termino": "método de Runge-Kutta",
+  "simple": "Forma de avanzar paso a paso una ecuación probando varias pendientes en cada paso.",
+  "tecnica": "Familia de métodos de un paso para integrar ecuaciones diferenciales que combinan varias evaluaciones de la derivada dentro del intervalo para lograr mayor orden de precisión.",
+  "ingles": "Runge-Kutta method",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "propagación de incertidumbre",
+  "simple": "Calcular cuánto afectan las dudas de las mediciones al resultado final.",
+  "tecnica": "Procedimiento que obtiene la incertidumbre de una magnitud calculada a partir de las incertidumbres de sus entradas, mediante derivadas de sensibilidad o simulación de Monte Carlo.",
+  "ingles": "propagation of uncertainty",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   14
+  ]
+ },
+ {
+  "termino": "serie de Fourier",
+  "simple": "Descomponer un ciclo repetido en una suma de ondas simples.",
+  "tecnica": "Representación de una función periódica como suma de senos y cosenos cuyas frecuencias son múltiplos enteros de una frecuencia fundamental.",
+  "ingles": "Fourier series",
+  "falso_amigo": false,
+  "bloques": [
+   2
+  ]
+ },
+ {
+  "termino": "frecuencia de Nyquist",
+  "simple": "La oscilación más rápida que se puede reconocer según cada cuánto se mide.",
+  "tecnica": "Mitad de la frecuencia de muestreo; las oscilaciones superiores a ella se confunden con otras más lentas, fenómeno llamado aliasing.",
+  "ingles": "Nyquist frequency",
+  "unidad": "Hz",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   11
+  ]
+ },
+ {
+  "termino": "autocorrelación",
+  "simple": "Cuánto se parece una serie a sí misma desplazada en el tiempo.",
+  "tecnica": "Correlación de una serie temporal consigo misma en función del desfase; indica su memoria o persistencia.",
+  "ingles": "autocorrelation",
+  "confundir": "La correlación cruzada compara dos series distintas, mientras la autocorrelación compara una serie consigo misma.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   14
+  ]
+ },
+ {
+  "termino": "problema inverso",
+  "simple": "Deducir las causas a partir de los efectos que se miden.",
+  "tecnica": "Estimación de los parámetros o del estado de un sistema a partir de observaciones indirectas; suele estar mal condicionado y requiere regularización.",
+  "ingles": "inverse problem",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "método de Monte Carlo",
+  "simple": "Repetir un cálculo muchas veces con valores al azar para ver el abanico de resultados.",
+  "tecnica": "Técnica numérica que aproxima cantidades o distribuciones mediante muestreo aleatorio repetido de las variables de entrada.",
+  "ingles": "Monte Carlo method",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   19
+  ]
+ }
+]

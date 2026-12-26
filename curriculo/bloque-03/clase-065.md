@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 7 · Diagramas termodinámicos y mezcla | avanzado | 60 min | [MET-03-064](clase-064.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 7 · Diagramas termodinámicos y mezcla | avanzado | 60 min | [MET-03-043](clase-043.md), [MET-03-044](clase-044.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -1,0 +1,525 @@
+[
+ {
+  "termino": "parcela de aire",
+  "simple": "Una porción imaginaria de aire que se sigue como si fuera un globo sin envoltura.",
+  "tecnica": "Volumen de aire idealizado, pequeño pero con muchas moléculas, de propiedades uniformes, que se desplaza sin mezclarse apreciablemente con su entorno.",
+  "ingles": "air parcel",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "variable de estado",
+  "simple": "Cantidad que describe cómo está el aire en un momento, como presión o temperatura.",
+  "tecnica": "Propiedad de un sistema termodinámico cuyo valor depende solo de su estado actual y no del camino seguido para alcanzarlo.",
+  "ingles": "state variable",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "temperatura",
+  "simple": "Medida de cuán caliente o frío está algo, ligada a la agitación de sus moléculas.",
+  "tecnica": "Magnitud que determina el equilibrio térmico entre sistemas; en un gas ideal es proporcional a la energía cinética media de traslación de sus moléculas.",
+  "ingles": "temperature",
+  "simbolo": "T",
+  "unidad": "K",
+  "confundir": "No es calor: el calor es energía transferida entre cuerpos a distinta temperatura.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   3
+  ]
+ },
+ {
+  "termino": "presión atmosférica",
+  "simple": "El peso del aire que hay encima, repartido sobre cada trozo de superficie.",
+  "tecnica": "Fuerza por unidad de área ejercida por la atmósfera sobre una superficie; en equilibrio hidrostático equivale al peso de la columna de aire situada por encima.",
+  "ingles": "atmospheric pressure",
+  "simbolo": "p",
+  "unidad": "hPa",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   3,
+   8,
+   21
+  ]
+ },
+ {
+  "termino": "densidad del aire",
+  "simple": "Cuánta masa de aire cabe en un metro cúbico.",
+  "tecnica": "Masa de aire por unidad de volumen; depende de la presión, la temperatura y el contenido de vapor, con valor cercano a 1,2 kg m⁻³ a nivel del mar.",
+  "ingles": "air density",
+  "simbolo": "ρ",
+  "unidad": "kg m⁻³",
+  "confundir": "No es la presión: a igual presión, el aire cálido o húmedo es menos denso que el frío y seco.",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "altura geopotencial",
+  "simple": "Altura corregida según la gravedad, usada en los mapas de altura.",
+  "tecnica": "Altura obtenida al dividir el geopotencial por la gravedad estándar de 9,80665 m s⁻²; difiere ligeramente de la altura geométrica.",
+  "ingles": "geopotential height",
+  "simbolo": "Z",
+  "unidad": "mgp",
+  "confundir": "No es la altura medida con regla: considera cómo cambia la gravedad con la latitud y la altitud.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   16
+  ]
+ },
+ {
+  "termino": "ecuación de estado del gas ideal",
+  "simple": "Fórmula que une la presión, la densidad y la temperatura de un gas.",
+  "tecnica": "Relación p = ρRT entre presión, densidad y temperatura absoluta de un gas ideal, donde R es la constante específica del gas.",
+  "ingles": "ideal gas law",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   6
+  ]
+ },
+ {
+  "termino": "razón de mezcla",
+  "simple": "Gramos de vapor de agua que acompañan a cada kilogramo de aire seco.",
+  "tecnica": "Cociente entre la masa de vapor de agua y la masa de aire seco con el que está mezclada.",
+  "ingles": "mixing ratio",
+  "simbolo": "r",
+  "unidad": "g kg⁻¹",
+  "confundir": "La humedad específica divide por la masa total de aire húmedo, no solo por la de aire seco.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   3,
+   7
+  ]
+ },
+ {
+  "termino": "humedad específica",
+  "simple": "Gramos de vapor en cada kilogramo de aire, contando también el vapor.",
+  "tecnica": "Cociente entre la masa de vapor de agua y la masa total del aire húmedo que lo contiene.",
+  "ingles": "specific humidity",
+  "simbolo": "q",
+  "unidad": "g kg⁻¹",
+  "falso_amigo": true,
+  "bloques": [
+   3,
+   7,
+   19
+  ]
+ },
+ {
+  "termino": "presión de vapor",
+  "simple": "La parte de la presión del aire que corresponde solo al vapor de agua.",
+  "tecnica": "Presión parcial ejercida por el vapor de agua presente en una mezcla gaseosa como el aire, proporcional a su fracción molar en la mezcla.",
+  "ingles": "vapour pressure",
+  "simbolo": "e",
+  "unidad": "hPa",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "temperatura virtual",
+  "simple": "La temperatura que debería tener el aire seco para ser tan liviano como el aire húmedo.",
+  "tecnica": "Temperatura que tendría el aire seco para igualar la densidad del aire húmedo a la misma presión; es igual o mayor que la temperatura real.",
+  "ingles": "virtual temperature",
+  "simbolo": "Tv",
+  "unidad": "K",
+  "confundir": "No es una temperatura que marque un termómetro; es un artificio para calcular densidad.",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "equilibrio hidrostático",
+  "simple": "Situación en que el empuje de la presión hacia arriba compensa el peso del aire.",
+  "tecnica": "Balance entre la fuerza vertical del gradiente de presión y la gravedad, expresado como dp/dz = -ρg; válido cuando las aceleraciones verticales son pequeñas.",
+  "ingles": "hydrostatic equilibrium",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8
+  ]
+ },
+ {
+  "termino": "ecuación hipsométrica",
+  "simple": "Fórmula que dice que una capa de aire cálido es más gruesa que una fría.",
+  "tecnica": "Relación que iguala el espesor entre dos niveles de presión a la temperatura virtual media de la capa por el logaritmo del cociente de presiones, escalado por R/g.",
+  "ingles": "hypsometric equation",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "altura de escala",
+  "simple": "La altura que hay que subir para que la presión baje a cerca de un tercio.",
+  "tecnica": "Distancia vertical en la que la presión de una atmósfera isoterma disminuye en un factor e; en la troposfera ronda los 7 a 8 kilómetros.",
+  "ingles": "scale height",
+  "simbolo": "H",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   3,
+   6
+  ]
+ },
+ {
+  "termino": "QNH",
+  "simple": "Ajuste del altímetro que hace que marque la elevación del aeródromo cuando el avión está en tierra.",
+  "tecnica": "Reglaje de altímetro para que en tierra indique la elevación sobre el nivel medio del mar, calculado reduciendo la presión de la estación con la atmósfera estándar.",
+  "ingles": "QNH altimeter setting",
+  "unidad": "hPa",
+  "confundir": "El QFE es la presión al nivel del aeródromo y hace que el altímetro marque cero en pista.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "atmósfera estándar",
+  "simple": "Un perfil de aire promedio inventado por convenio para calibrar instrumentos y comparar.",
+  "tecnica": "Modelo convencional de la variación vertical de presión, temperatura y densidad, adoptado por la OACI, con 1013,25 hPa y 15 °C al nivel del mar.",
+  "ingles": "standard atmosphere",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   6
+  ]
+ },
+ {
+  "termino": "primera ley de la termodinámica",
+  "simple": "La energía no se crea ni se pierde: el calor que entra cambia la energía interna o hace trabajo.",
+  "tecnica": "Principio de conservación de la energía según el cual el calor suministrado a un sistema es igual a la variación de su energía interna más el trabajo que realiza.",
+  "ingles": "first law of thermodynamics",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "calor específico",
+  "simple": "La energía necesaria para subir un grado la temperatura de un kilogramo de algo.",
+  "tecnica": "Cantidad de calor por unidad de masa requerida para elevar en un kelvin la temperatura de una sustancia en condiciones especificadas.",
+  "ingles": "specific heat capacity",
+  "simbolo": "c",
+  "unidad": "J kg⁻¹ K⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "entalpía",
+  "simple": "Forma de contabilizar la energía del aire que incluye la que usa para expandirse.",
+  "tecnica": "Función de estado definida como la energía interna más el producto de presión por volumen; a presión constante su variación iguala el calor intercambiado.",
+  "ingles": "enthalpy",
+  "simbolo": "h",
+  "unidad": "J kg⁻¹",
+  "confundir": "No es lo mismo que la energía interna, porque incluye además el término de presión por volumen.",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "proceso adiabático",
+  "simple": "Cambio en que el aire no recibe ni entrega calor; si sube, se enfría al expandirse.",
+  "tecnica": "Transformación termodinámica sin intercambio de calor entre el sistema y su entorno; los cambios de temperatura provienen del trabajo de expansión o compresión.",
+  "ingles": "adiabatic process",
+  "confundir": "Adiabático no significa isotérmico: la temperatura cambia aunque no se intercambie calor.",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "temperatura potencial",
+  "simple": "La temperatura que tendría una porción de aire si se la llevara sin intercambiar calor a una presión de referencia.",
+  "tecnica": "Temperatura que alcanzaría una parcela de aire seco al llevarla adiabáticamente a 1000 hPa; se conserva en movimientos adiabáticos secos.",
+  "ingles": "potential temperature",
+  "simbolo": "θ",
+  "unidad": "K",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   9,
+   14
+  ]
+ },
+ {
+  "termino": "gradiente adiabático seco",
+  "simple": "Cuánto se enfría el aire no saturado al subir: unos 10 grados por kilómetro.",
+  "tecnica": "Tasa de disminución de la temperatura con la altura de una parcela no saturada en ascenso adiabático, igual a g/cp, cercana a 9,8 K por kilómetro.",
+  "ingles": "dry adiabatic lapse rate",
+  "simbolo": "Γd",
+  "unidad": "K km⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   9
+  ]
+ },
+ {
+  "termino": "calor sensible",
+  "simple": "El calor que cambia la temperatura y que se siente en el termómetro.",
+  "tecnica": "Energía intercambiada en forma de calor que modifica la temperatura de un cuerpo o fluido sin que ocurra un cambio de fase.",
+  "ingles": "sensible heat",
+  "unidad": "J",
+  "falso_amigo": true,
+  "bloques": [
+   3,
+   4,
+   9,
+   10
+  ]
+ },
+ {
+  "termino": "calor latente",
+  "simple": "Energía que se gasta o se libera cuando el agua cambia de estado sin cambiar de temperatura.",
+  "tecnica": "Energía absorbida o liberada por unidad de masa en un cambio de fase a temperatura constante; para la vaporización del agua ronda 2,5 MJ kg⁻¹ a 0 °C.",
+  "ingles": "latent heat",
+  "simbolo": "L",
+  "unidad": "J kg⁻¹",
+  "confundir": "A diferencia del calor sensible, no produce cambio de temperatura mientras dura el cambio de fase.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   4,
+   7,
+   8,
+   10,
+   14,
+   15,
+   22
+  ]
+ },
+ {
+  "termino": "punto triple",
+  "simple": "La única combinación de temperatura y presión en que conviven hielo, agua y vapor.",
+  "tecnica": "Estado en que las tres fases de una sustancia coexisten en equilibrio; para el agua ocurre a 273,16 K y unos 6,11 hPa.",
+  "ingles": "triple point",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   14
+  ]
+ },
+ {
+  "termino": "entropía",
+  "simple": "Medida de cuánto se ha repartido la energía y que nunca disminuye en un sistema aislado.",
+  "tecnica": "Función de estado cuya variación en un proceso reversible es el calor intercambiado dividido por la temperatura absoluta.",
+  "ingles": "entropy",
+  "simbolo": "s",
+  "unidad": "J kg⁻¹ K⁻¹",
+  "confundir": "No es energía ni simple desorden visual: es una función de estado medida en joules por kelvin.",
+  "falso_amigo": false,
+  "bloques": [
+   3
+  ]
+ },
+ {
+  "termino": "ecuación de Clausius-Clapeyron",
+  "simple": "Fórmula que explica por qué el aire caliente admite mucho más vapor antes de condensar.",
+  "tecnica": "Relación que expresa la variación con la temperatura de la presión de saturación entre dos fases en función del calor latente; cerca de la superficie implica unos 7 % por kelvin.",
+  "ingles": "Clausius-Clapeyron equation",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   15
+  ]
+ },
+ {
+  "termino": "temperatura de bulbo húmedo",
+  "simple": "La temperatura más baja a la que se puede enfriar el aire evaporando agua en él.",
+  "tecnica": "Temperatura que alcanza una parcela al enfriarse isobáricamente hasta saturación evaporando agua en ella, aportando la parcela el calor latente.",
+  "ingles": "wet-bulb temperature",
+  "simbolo": "Tw",
+  "unidad": "°C",
+  "confundir": "No es el punto de rocío: este se alcanza enfriando sin agregar vapor y es menor o igual.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "gradiente adiabático saturado",
+  "simple": "Cuánto se enfría al subir el aire que ya está formando nube; menos que el aire seco.",
+  "tecnica": "Tasa de enfriamiento con la altura de una parcela saturada en ascenso; es menor que la seca porque la condensación libera calor y depende de temperatura y presión.",
+  "ingles": "saturated adiabatic lapse rate",
+  "simbolo": "Γs",
+  "unidad": "K km⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   9
+  ]
+ },
+ {
+  "termino": "temperatura potencial equivalente",
+  "simple": "Temperatura potencial que incluye el calor que liberaría todo el vapor al condensar.",
+  "tecnica": "Temperatura potencial que tendría una parcela después de condensar todo su vapor y retirar el agua, liberando el calor latente; se conserva en procesos pseudoadiabáticos.",
+  "ingles": "equivalent potential temperature",
+  "simbolo": "θe",
+  "unidad": "K",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   14
+  ]
+ },
+ {
+  "termino": "estabilidad estática",
+  "simple": "Si una porción de aire empujada hacia arriba vuelve a su lugar o sigue subiendo.",
+  "tecnica": "Propiedad de la estratificación vertical que determina si una parcela desplazada experimenta una fuerza restauradora, nula o que amplifica el desplazamiento.",
+  "ingles": "static stability",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "inestabilidad condicional",
+  "simple": "Aire que solo se vuelve inestable si llega a saturarse.",
+  "tecnica": "Estado en que el gradiente térmico ambiental está comprendido entre el adiabático saturado y el adiabático seco, estable para parcelas secas e inestable para saturadas.",
+  "ingles": "conditional instability",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   21
+  ]
+ },
+ {
+  "termino": "frecuencia de Brunt-Väisälä",
+  "simple": "La rapidez con que oscila una porción de aire desplazada en una atmósfera estable.",
+  "tecnica": "Frecuencia angular de oscilación vertical de una parcela en una atmósfera estáticamente estable, proporcional a la raíz del gradiente vertical de temperatura potencial.",
+  "ingles": "Brunt-Väisälä frequency",
+  "simbolo": "N",
+  "unidad": "s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "nivel de condensación por ascenso",
+  "simple": "La altura donde el aire que sube se satura y empieza a formar nube.",
+  "tecnica": "Nivel en que una parcela elevada adiabáticamente desde su estado inicial alcanza la saturación; aproxima la base de las nubes convectivas forzadas.",
+  "ingles": "lifting condensation level",
+  "unidad": "hPa o m",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   9,
+   14
+  ]
+ },
+ {
+  "termino": "CAPE",
+  "simple": "La energía disponible para que el aire suba con fuerza y forme tormentas.",
+  "tecnica": "Energía potencial convectiva disponible: integral de la flotabilidad positiva de una parcela entre el nivel de convección libre y el nivel de equilibrio.",
+  "ingles": "convective available potential energy",
+  "unidad": "J kg⁻¹",
+  "confundir": "Un valor alto no asegura tormentas; se requiere además un mecanismo que dispare el ascenso.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   13
+  ]
+ },
+ {
+  "termino": "CIN",
+  "simple": "La barrera de energía que el aire debe vencer antes de poder subir solo.",
+  "tecnica": "Inhibición convectiva: trabajo necesario para elevar una parcela a través de la capa en que es más densa que su entorno, hasta el nivel de convección libre.",
+  "ingles": "convective inhibition",
+  "unidad": "J kg⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   13
+  ]
+ },
+ {
+  "termino": "inversión térmica",
+  "simple": "Capa en que la temperatura sube al ascender, al revés de lo habitual.",
+  "tecnica": "Capa de la atmósfera en la que la temperatura aumenta con la altura, muy estable, que limita la mezcla vertical.",
+  "ingles": "temperature inversion",
+  "confundir": "No es un fenómeno de contaminación en sí, sino la condición que impide dispersar los contaminantes.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   6,
+   9,
+   11,
+   15,
+   20
+  ]
+ },
+ {
+  "termino": "diagrama Skew-T",
+  "simple": "Gráfico donde se dibuja el perfil de temperatura y humedad del aire con la altura.",
+  "tecnica": "Diagrama aerológico con isobaras horizontales en escala logarítmica e isotermas inclinadas, donde se representan sondeos y procesos de parcelas.",
+  "ingles": "skew-T log-p diagram",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   14
+  ]
+ },
+ {
+  "termino": "radiosondeo",
+  "simple": "Medición del aire en altura con instrumentos que suben colgados de un globo.",
+  "tecnica": "Observación de presión, temperatura, humedad y viento en la atmósfera mediante una radiosonda transportada por un globo, con transmisión por radio.",
+  "ingles": "radiosonde sounding",
+  "confundir": "No es un perfil remoto de satélite: la sonda mide directamente el aire que atraviesa.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "número de Richardson",
+  "simple": "Compara la estabilidad del aire con la fuerza del cambio de viento para saber si habrá turbulencia.",
+  "tecnica": "Cociente adimensional entre el efecto de la estratificación y el de la cizalladura vertical del viento; valores bajo 0,25 favorecen la inestabilidad de Kelvin-Helmholtz.",
+  "ingles": "Richardson number",
+  "simbolo": "Ri",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   9
+  ]
+ }
+]

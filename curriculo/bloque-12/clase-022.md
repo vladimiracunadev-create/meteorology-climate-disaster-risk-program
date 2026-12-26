@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | intermedio | 75 min | [MET-12-012](clase-012.md), [MET-12-018](clase-018.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Productos satelitales derivados:** Pasa de la imagen a las variables estimadas por algoritmos y a sus incertidumbres frente a la observación en superficie.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[temperatura de brillo](../../docs/glosarios/letra-t.md#temperatura-de-brillo)
 
 ## 📂 Material de la edición anterior
 

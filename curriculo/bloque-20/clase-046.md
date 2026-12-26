@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 5 · Energía | avanzado | 120 min | [MET-20-041](clase-041.md), [MET-20-042](clase-042.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 5 · Energía | avanzado | 120 min | [MET-20-002](clase-002.md), [MET-20-042](clase-042.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Energía:** Trata la generación y la demanda eléctrica, que dependen del recurso atmosférico y exigen estadística y pronóstico.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[factor de planta](../../docs/glosarios/letra-f.md#factor-de-planta)
 
 ## 📂 Material de la edición anterior
 

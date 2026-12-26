@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 1 · Describir y preparar datos meteorológicos | intermedio | 90 min | [MET-13-002](clase-002.md), [MET-13-009](clase-009.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 1 · Describir y preparar datos meteorológicos | intermedio | 90 min | [MET-13-008](clase-008.md), [MET-13-009](clase-009.md), [MET-13-010](clase-010.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Describir y preparar datos meteorológicos:** Todo análisis comienza conociendo el origen, la calidad y la forma de los datos antes de calcular cualquier estadístico.
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
+
+## 📖 Términos del glosario
+
+[mediana](../../docs/glosarios/letra-m.md#mediana)
 
 ---
 

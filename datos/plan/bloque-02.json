@@ -56,7 +56,7 @@
     "Porcentaje de anomalía de lluvia",
     "Cambio absoluto y relativo"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-01-033"],
    "legado": [
     "MET-02-01"
    ]
@@ -73,9 +73,7 @@
     "Sistemas de dos incógnitas",
     "Comprobación por sustitución"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1],
    "legado": []
   },
   {
@@ -90,9 +88,7 @@
     "Estimaciones tipo Fermi de agua precipitable",
     "Cifras significativas en cálculos"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2],
    "legado": [
     "MET-02-02"
    ]
@@ -109,9 +105,7 @@
     "Geopotencial y metros geopotenciales",
     "Concentraciones en ppm y microgramos"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3],
    "legado": [
     "MET-02-22"
    ]
@@ -128,9 +122,7 @@
     "Constantes con dimensiones",
     "Grupos adimensionales sencillos"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4],
    "legado": []
   },
   {
@@ -145,9 +137,7 @@
     "Deducción del número de Froude",
     "Similitud entre modelo y atmósfera"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [5],
    "legado": [
     "MET-02-21"
    ]
@@ -164,9 +154,7 @@
     "Número de Rossby",
     "Cuándo despreciar un término"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [6],
    "legado": [
     "MET-02-32"
    ]
@@ -183,9 +171,7 @@
     "Media diaria con distintas horas de observación",
     "Suavizado por media móvil"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [2],
    "legado": []
   },
   {
@@ -200,11 +186,7 @@
     "Orden de magnitud del caudal medio",
     "Supuestos y errores declarados"
    ],
-   "prerrequisitos": [
-    3,
-    6,
-    8
-   ],
+   "prerrequisitos": [6, 8],
    "legado": []
   },
   {
@@ -219,9 +201,7 @@
     "Lectura de ejes dobles",
     "Composición de funciones"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2],
    "legado": [
     "MET-02-04"
    ]
@@ -238,9 +218,7 @@
     "Enfriamiento newtoniano",
     "Vida media de un contaminante"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [10],
    "legado": []
   },
   {
@@ -255,9 +233,7 @@
     "Decibeles de reflectividad radar",
     "Presión logarítmica en diagramas"
    ],
-   "prerrequisitos": [
-    11
-   ],
+   "prerrequisitos": [11],
    "legado": [
     "MET-02-16"
    ]
@@ -274,9 +250,7 @@
     "Componentes zonal y meridional",
     "Uso de atan2 sin errores de cuadrante"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2],
    "legado": [
     "MET-02-03"
    ]
@@ -293,9 +267,7 @@
     "Promedios de ángulos",
     "Armónico anual de temperatura"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": []
   },
   {
@@ -310,9 +282,7 @@
     "Declinación y ángulo horario",
     "Duración del día en Arica y Punta Arenas"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": [
     "MET-02-23"
    ]
@@ -329,9 +299,7 @@
     "Rumbo inicial y final",
     "Error de la aproximación plana"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15],
    "legado": [
     "MET-02-24"
    ]
@@ -348,9 +316,7 @@
     "Rotación de vectores de viento",
     "Fasores para señales periódicas"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [14],
    "legado": []
   },
   {
@@ -365,11 +331,7 @@
     "Proyección del viento sobre un eje",
     "Verificación con datos sintéticos"
    ],
-   "prerrequisitos": [
-    12,
-    15,
-    17
-   ],
+   "prerrequisitos": [16],
    "legado": []
   },
   {
@@ -384,9 +346,7 @@
     "Límite como idea numérica",
     "Saltos en el paso de un frente"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [10],
    "legado": []
   },
   {
@@ -401,9 +361,7 @@
     "Máximos y mínimos",
     "Segunda derivada y curvatura"
    ],
-   "prerrequisitos": [
-    19
-   ],
+   "prerrequisitos": [19],
    "legado": [
     "MET-02-05"
    ]
@@ -420,9 +378,7 @@
     "Grados-día",
     "Teorema fundamental del cálculo"
    ],
-   "prerrequisitos": [
-    20
-   ],
+   "prerrequisitos": [20],
    "legado": [
     "MET-02-06"
    ]
@@ -439,9 +395,7 @@
     "Masa de una columna de aire",
     "Agua precipitable como integral"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [11, 21],
    "legado": []
   },
   {
@@ -456,9 +410,7 @@
     "Linealización de la saturación",
     "Radio de validez"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21],
    "legado": [
     "MET-02-28"
    ]
@@ -475,9 +427,7 @@
     "Diferenciales exactos en termodinámica",
     "Sensibilidad de una función"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21],
    "legado": []
   },
   {
@@ -492,9 +442,7 @@
     "Parcela que cruza un gradiente",
     "Ejemplo de advección costera"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24],
    "legado": [
     "MET-02-26"
    ]
@@ -511,9 +459,7 @@
     "Ajuste de parámetros por mínimos cuadrados",
     "Restricciones y multiplicadores de Lagrange"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24],
    "legado": [
     "MET-02-19"
    ]
@@ -530,9 +476,7 @@
     "Promedio ponderado por coseno de latitud",
     "Integración de masa en una columna"
    ],
-   "prerrequisitos": [
-    25
-   ],
+   "prerrequisitos": [15, 24],
    "legado": []
   },
   {
@@ -547,11 +491,7 @@
     "Aproximación lineal y su error",
     "Datos sintéticos de una estación central"
    ],
-   "prerrequisitos": [
-    22,
-    25,
-    27
-   ],
+   "prerrequisitos": [22, 25, 27],
    "legado": []
   },
   {
@@ -566,9 +506,7 @@
     "Producto cruz y regla de la mano derecha",
     "Vector de rotación terrestre"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": [
     "MET-02-07"
    ]
@@ -585,9 +523,7 @@
     "Condicionamiento de un sistema",
     "Solución con NumPy a modo ilustrativo"
    ],
-   "prerrequisitos": [
-    29
-   ],
+   "prerrequisitos": [29],
    "legado": [
     "MET-02-08"
    ]
@@ -604,9 +540,7 @@
     "Modos de un sistema acoplado",
     "Base para componentes principales"
    ],
-   "prerrequisitos": [
-    30
-   ],
+   "prerrequisitos": [30],
    "legado": []
   },
   {
@@ -621,9 +555,7 @@
     "Divergencia del viento",
     "Laplaciano como suavizado"
    ],
-   "prerrequisitos": [
-    29
-   ],
+   "prerrequisitos": [29, 24],
    "legado": [
     "MET-02-09"
    ]
@@ -640,9 +572,7 @@
     "Teorema de Stokes",
     "Teorema de Gauss y flujos"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32, 27],
    "legado": [
     "MET-02-10"
    ]
@@ -659,9 +589,7 @@
     "Términos de curvatura",
     "Operadores en coordenadas esféricas"
    ],
-   "prerrequisitos": [
-    33
-   ],
+   "prerrequisitos": [32, 15],
    "legado": [
     "MET-02-25"
    ]
@@ -678,9 +606,7 @@
     "Velocidad vertical omega",
     "Coordenada sigma que sigue el terreno"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [34],
    "legado": [
     "MET-02-27"
    ]
@@ -697,9 +623,7 @@
     "Teorema de Helmholtz",
     "Función corriente y potencial de velocidad"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [33],
    "legado": []
   },
   {
@@ -714,11 +638,7 @@
     "Verificación con el teorema de Stokes",
     "Interpretación para Chile austral"
    ],
-   "prerrequisitos": [
-    31,
-    34,
-    36
-   ],
+   "prerrequisitos": [31, 35, 36],
    "legado": []
   },
   {
@@ -733,9 +653,7 @@
     "Condición inicial",
     "Velocidad terminal de una gota"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21, 11],
    "legado": [
     "MET-02-11"
    ]
@@ -752,9 +670,7 @@
     "Plano de fase",
     "Sistema caótico de Lorenz"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [38, 14],
    "legado": []
   },
   {
@@ -769,9 +685,7 @@
     "Problema bien planteado",
     "Superposición lineal"
    ],
-   "prerrequisitos": [
-    39
-   ],
+   "prerrequisitos": [39, 24],
    "legado": [
     "MET-02-12"
    ]
@@ -788,9 +702,7 @@
     "Advección de un pulso de temperatura",
     "Límite de la solución analítica"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40],
    "legado": []
   },
   {
@@ -805,9 +717,7 @@
     "Penetración de la onda térmica diaria",
     "Difusividad turbulenta como analogía"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40],
    "legado": []
   },
   {
@@ -822,9 +732,7 @@
     "Linealización por perturbaciones",
     "Ondas de aguas someras"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40],
    "legado": []
   },
   {
@@ -839,9 +747,7 @@
     "Número de Reynolds",
     "Parámetros pequeños y perturbación"
    ],
-   "prerrequisitos": [
-    41
-   ],
+   "prerrequisitos": [41, 42, 7],
    "legado": []
   },
   {
@@ -856,9 +762,7 @@
     "Función de Green",
     "Obtención de la función corriente"
    ],
-   "prerrequisitos": [
-    42
-   ],
+   "prerrequisitos": [42, 32],
    "legado": []
   },
   {
@@ -873,11 +777,7 @@
     "Solución idealizada de una pluma",
     "Supuestos frente a un valle chileno"
    ],
-   "prerrequisitos": [
-    40,
-    43,
-    45
-   ],
+   "prerrequisitos": [43, 44, 45],
    "legado": []
   },
   {
@@ -892,9 +792,7 @@
     "Error de redondeo y truncamiento",
     "Comparación con tolerancias"
    ],
-   "prerrequisitos": [
-    41
-   ],
+   "prerrequisitos": [3],
    "legado": [
     "MET-02-13",
     "MET-02-17"
@@ -912,9 +810,7 @@
     "Cálculo iterativo de temperatura de saturación",
     "Criterios de detención"
    ],
-   "prerrequisitos": [
-    47
-   ],
+   "prerrequisitos": [47, 23],
    "legado": []
   },
   {
@@ -929,9 +825,7 @@
     "Niveles de presión faltantes",
     "Riesgos de extrapolar"
    ],
-   "prerrequisitos": [
-    48
-   ],
+   "prerrequisitos": [48],
    "legado": [
     "MET-02-15"
    ]
@@ -948,9 +842,7 @@
     "Mallas escalonadas",
     "Derivadas en los bordes"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [49],
    "legado": [
     "MET-02-14"
    ]
@@ -967,9 +859,7 @@
     "Runge-Kutta de cuarto orden",
     "Paso adaptativo"
    ],
-   "prerrequisitos": [
-    50
-   ],
+   "prerrequisitos": [50, 38],
    "legado": [
     "MET-02-35"
    ]
@@ -986,9 +876,7 @@
     "Difusión y dispersión numéricas",
     "Elección del paso de tiempo"
    ],
-   "prerrequisitos": [
-    50
-   ],
+   "prerrequisitos": [50, 41],
    "legado": [
     "MET-02-34"
    ]
@@ -1005,9 +893,7 @@
     "Rigidez de un sistema",
     "Costo frente a estabilidad"
    ],
-   "prerrequisitos": [
-    52
-   ],
+   "prerrequisitos": [52, 30],
    "legado": [
     "MET-02-33"
    ]
@@ -1024,9 +910,7 @@
     "Residuo y convergencia",
     "Resolución numérica de la ecuación de Poisson"
    ],
-   "prerrequisitos": [
-    53
-   ],
+   "prerrequisitos": [45, 53],
    "legado": []
   },
   {
@@ -1041,9 +925,7 @@
     "Conservación de flujos en celdas",
     "Comparación con diferencias finitas"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [54, 27],
    "legado": []
   },
   {
@@ -1058,11 +940,7 @@
     "Comparación con solución analítica",
     "Informe de estabilidad observada"
    ],
-   "prerrequisitos": [
-    50,
-    53,
-    55
-   ],
+   "prerrequisitos": [51, 55],
    "legado": []
   },
   {
@@ -1077,9 +955,7 @@
     "Método de Monte Carlo",
     "Incertidumbre del punto de rocío"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24, "MET-01-034"],
    "legado": [
     "MET-02-18"
    ]
@@ -1096,9 +972,7 @@
     "Ciclo diario y semidiario",
     "Fenómeno de Gibbs"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [14, 21],
    "legado": []
   },
   {
@@ -1113,9 +987,7 @@
     "Aliasing en muestreos lentos",
     "Ventanas y fuga espectral"
    ],
-   "prerrequisitos": [
-    58
-   ],
+   "prerrequisitos": [58, 17],
    "legado": [
     "MET-02-30"
    ]
@@ -1132,9 +1004,7 @@
     "Periodicidades interanuales",
     "Ruido rojo como referencia"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59],
    "legado": [
     "MET-02-29"
    ]
@@ -1151,9 +1021,7 @@
     "Proceso autorregresivo simple",
     "Tamaño de muestra efectivo"
    ],
-   "prerrequisitos": [
-    60
-   ],
+   "prerrequisitos": [59, 8],
    "legado": [
     "MET-02-31"
    ]
@@ -1170,9 +1038,7 @@
     "Valores iniciales",
     "Análisis de residuos"
    ],
-   "prerrequisitos": [
-    26
-   ],
+   "prerrequisitos": [26, 30],
    "legado": [
     "MET-02-36"
    ]
@@ -1189,9 +1055,7 @@
     "Regularización de Tikhonov",
     "Vínculo con asimilación de datos"
    ],
-   "prerrequisitos": [
-    62
-   ],
+   "prerrequisitos": [62],
    "legado": [
     "MET-02-37"
    ]
@@ -1208,9 +1072,7 @@
     "Dispersión de trayectorias de Lorenz",
     "Convergencia con el tamaño muestral"
    ],
-   "prerrequisitos": [
-    62
-   ],
+   "prerrequisitos": [39, 48],
    "legado": []
   },
   {
@@ -1225,9 +1087,7 @@
     "Escalograma y cono de influencia",
     "Lectura de un evento intermitente"
    ],
-   "prerrequisitos": [
-    61
-   ],
+   "prerrequisitos": [60],
    "legado": []
   },
   {
@@ -1242,11 +1102,7 @@
     "Presupuesto de incertidumbre",
     "Comunicación de supuestos"
    ],
-   "prerrequisitos": [
-    60,
-    63,
-    65
-   ],
+   "prerrequisitos": [57, 63],
    "legado": [
     "MET-02-20",
     "MET-02-38"

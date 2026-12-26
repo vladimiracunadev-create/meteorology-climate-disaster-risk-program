@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 2 · Estructura vertical y sondeos | inicial | 60 min | [MET-06-011](clase-011.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 2 · Estructura vertical y sondeos | inicial | 60 min | [MET-06-011](clase-011.md), [MET-04-047](../bloque-04/clase-047.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Estructura vertical y sondeos:** Describe las capas según temperatura y composición, y cómo se observan en distintos ambientes chilenos.
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
+
+## 📖 Términos del glosario
+
+[circulación de Brewer-Dobson](../../docs/glosarios/letra-c.md#circulación-de-brewer-dobson) · [estratosfera](../../docs/glosarios/letra-e.md#estratosfera)
 
 ## 📂 Material de la edición anterior
 

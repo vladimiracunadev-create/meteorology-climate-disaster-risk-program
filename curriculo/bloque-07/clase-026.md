@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[granizo](../../docs/glosarios/letra-g.md#granizo)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

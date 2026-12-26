@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[coordenada sigma](../../docs/glosarios/letra-c.md#coordenada-sigma) · [gradiente](../../docs/glosarios/letra-g.md#gradiente) · [velocidad vertical omega](../../docs/glosarios/letra-v.md#velocidad-vertical-omega)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

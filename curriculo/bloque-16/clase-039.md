@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 4 · Parametrizaciones físicas y bordes | avanzado | 90 min | [MET-16-038](clase-038.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 4 · Parametrizaciones físicas y bordes | avanzado | 90 min | [MET-16-032](clase-032.md), [MET-03-050](../bloque-03/clase-050.md), [MET-07-052](../bloque-07/clase-052.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Parametrizaciones físicas y bordes:** Trata los procesos que la malla no resuelve y las condiciones en superficie y contorno que gobiernan el resultado.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[zona gris](../../docs/glosarios/letra-z.md#zona-gris)
 
 ## 📂 Material de la edición anterior
 

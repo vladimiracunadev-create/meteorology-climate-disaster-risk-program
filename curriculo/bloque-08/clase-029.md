@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 3 · Vientos de equilibrio y fricción | intermedio | 90 min | [MET-08-023](clase-023.md), [MET-08-026](clase-026.md), [MET-08-028](clase-028.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 3 · Vientos de equilibrio y fricción | intermedio | 90 min | [MET-08-026](clase-026.md), [MET-08-028](clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Vientos de equilibrio y fricción:** Construye los modelos de viento que aproximan el flujo observado y sus desviaciones.
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
+
+## 📖 Términos del glosario
+
+[viento geostrófico](../../docs/glosarios/letra-v.md#viento-geostrófico)
 
 ## 📂 Material de la edición anterior
 

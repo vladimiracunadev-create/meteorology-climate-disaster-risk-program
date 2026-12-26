@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
 
+## 📖 Términos del glosario
+
+[sensibilidad climática de equilibrio](../../docs/glosarios/letra-s.md#sensibilidad-climática-de-equilibrio)
+
 ---
 
 <sub>[← MET-19-009](clase-009.md) · [Bloque 19: Clima y cambio climático](README.md) · [Índice](../INDICE.md) · [MET-19-011 →](clase-011.md)</sub>

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 04 · Radiación y balance de energía | 4 · Transferencia radiativa e invernadero | avanzado | 60 min | [MET-04-029](clase-029.md) | 🗂️ planificada |
+| 🔵 04 · Radiación y balance de energía | 4 · Transferencia radiativa e invernadero | avanzado | 60 min | [MET-04-028](clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Transferencia radiativa e invernadero:** Resuelve la propagación vertical de flujos para explicar físicamente el efecto invernadero y el forzamiento.
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
+
+## 📖 Términos del glosario
+
+[equilibrio radiativo](../../docs/glosarios/letra-e.md#equilibrio-radiativo)
 
 ---
 

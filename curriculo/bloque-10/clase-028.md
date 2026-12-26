@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 3 · Circulaciones tropicales y monzón sudamericano | intermedio | 75 min | [MET-10-024](clase-024.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 3 · Circulaciones tropicales y monzón sudamericano | intermedio | 75 min | [MET-10-024](clase-024.md), [MET-04-033](../bloque-04/clase-033.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

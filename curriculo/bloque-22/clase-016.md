@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
 
+## 📖 Términos del glosario
+
+[hidrograma](../../docs/glosarios/letra-h.md#hidrograma) · [hidrograma unitario](../../docs/glosarios/letra-h.md#hidrograma-unitario)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

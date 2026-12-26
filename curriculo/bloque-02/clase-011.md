@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[constante de tiempo](../../docs/glosarios/letra-c.md#constante-de-tiempo)
+
 ---
 
 <sub>[← MET-02-010](clase-010.md) · [Bloque 02: Matemáticas para las ciencias atmosféricas](README.md) · [Índice](../INDICE.md) · [MET-02-012 →](clase-012.md)</sub>

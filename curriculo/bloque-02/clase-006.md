@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
 
+## 📖 Términos del glosario
+
+[número de Froude](../../docs/glosarios/letra-n.md#número-de-froude) · [teorema pi de Buckingham](../../docs/glosarios/letra-t.md#teorema-pi-de-buckingham)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

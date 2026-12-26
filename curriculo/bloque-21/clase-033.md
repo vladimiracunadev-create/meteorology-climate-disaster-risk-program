@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 4 · Tornados, trombas y ciclones | avanzado | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 4 · Tornados, trombas y ciclones | avanzado | 75 min | [MET-21-014](clase-014.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Tornados, trombas y ciclones:** Aborda los vórtices desde la escala de tornado hasta los ciclones, distinguiendo mecanismos e incertidumbres.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[escala Fujita mejorada](../../docs/glosarios/letra-e.md#escala-fujita-mejorada)
 
 ## 📂 Material de la edición anterior
 

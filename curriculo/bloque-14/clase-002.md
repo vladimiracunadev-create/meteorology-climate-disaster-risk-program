@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
 
+## 📖 Términos del glosario
+
+[modelo de estación](../../docs/glosarios/letra-m.md#modelo-de-estación) · [tendencia de presión](../../docs/glosarios/letra-t.md#tendencia-de-presión)
+
 ---
 
 <sub>[← MET-14-001](clase-001.md) · [Bloque 14: Meteorología sinóptica y de mesoescala](README.md) · [Índice](../INDICE.md) · [MET-14-003 →](clase-003.md)</sub>

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[raco](../../docs/glosarios/letra-r.md#raco) · [terral](../../docs/glosarios/letra-t.md#terral)
+
 ---
 
 <sub>[← MET-09-042](clase-042.md) · [Bloque 09: Capa límite, turbulencia y meteorología local y de montaña](README.md) · [Índice](../INDICE.md) · [MET-09-044 →](clase-044.md)</sub>

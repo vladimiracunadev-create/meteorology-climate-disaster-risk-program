@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 3 · Ozono estratosférico | intermedio | 60 min | [MET-06-022](clase-022.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 3 · Ozono estratosférico | intermedio | 60 min | [MET-06-021](clase-021.md), [MET-04-021](../bloque-04/clase-021.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 2 · Tsunami y volcanes | intermedio | 75 min | [MET-24-013](clase-013.md) | 🗂️ planificada |
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 2 · Tsunami y volcanes | intermedio | 75 min | [MET-24-013](clase-013.md), [MET-06-038](../bloque-06/clase-038.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Tsunami y volcanes:** Estudia amenazas geofísicas que no se pronostican con modelos meteorológicos, pero cuyos efectos interactúan con la atmósfera.
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+## 📖 Términos del glosario
+
+[lluvia ácida](../../docs/glosarios/letra-l.md#lluvia-ácida)
 
 ## 📂 Material de la edición anterior
 

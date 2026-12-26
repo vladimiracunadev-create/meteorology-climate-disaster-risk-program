@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
 
+## 📖 Términos del glosario
+
+[desviación absoluta mediana](../../docs/glosarios/letra-d.md#desviación-absoluta-mediana) · [mediana](../../docs/glosarios/letra-m.md#mediana) · [punto de quiebre](../../docs/glosarios/letra-p.md#punto-de-quiebre)
+
 ---
 
 <sub>[← MET-13-004](clase-004.md) · [Bloque 13: Estadística y análisis de datos meteorológicos](README.md) · [Índice](../INDICE.md) · [MET-13-006 →](clase-006.md)</sub>

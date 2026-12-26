@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado.
 
+## 📖 Términos del glosario
+
+[jardín de senderos que se bifurcan](../../docs/glosarios/letra-j.md#jardín-de-senderos-que-se-bifurcan) · [registro previo](../../docs/glosarios/letra-r.md#registro-previo)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

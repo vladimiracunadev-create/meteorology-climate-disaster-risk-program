@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[atmósfera estándar](../../docs/glosarios/letra-a.md#atmósfera-estándar) · [QNH](../../docs/glosarios/letra-q.md#qnh)
+
 ---
 
 <sub>[← MET-03-020](clase-020.md) · [Bloque 03: Física y termodinámica de la atmósfera](README.md) · [Índice](../INDICE.md) · [MET-03-022 →](clase-022.md)</sub>

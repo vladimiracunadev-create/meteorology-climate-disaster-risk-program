@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 1 · Diagnóstico territorial del riesgo | inicial | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 1 · Diagnóstico territorial del riesgo | inicial | 75 min | [MET-01-020](../bloque-01/clase-020.md), [MET-05-034](../bloque-05/clase-034.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Diagnóstico territorial del riesgo:** Comienza por comprender el territorio y sus habitantes con participación y cartografía, base de cualquier plan.
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
+
+## 📖 Términos del glosario
+
+[datos vectoriales](../../docs/glosarios/letra-d.md#datos-vectoriales)
 
 ## 📂 Material de la edición anterior
 

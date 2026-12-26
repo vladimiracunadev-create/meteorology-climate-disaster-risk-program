@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 1 · Decisiones sectoriales y servicios climáticos | inicial | 75 min | [MET-20-001](clase-001.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 1 · Decisiones sectoriales y servicios climáticos | inicial | 75 min | [MET-20-001](clase-001.md), [MET-17-045](../bloque-17/clase-045.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Decisiones sectoriales y servicios climáticos:** Establece cómo una variable meteorológica se transforma en decisión, con umbrales y responsabilidades, antes de entrar a cada sector.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[modelo costo-pérdida](../../docs/glosarios/letra-m.md#modelo-costo-pérdida) · [tabla de contingencia](../../docs/glosarios/letra-t.md#tabla-de-contingencia)
 
 ---
 

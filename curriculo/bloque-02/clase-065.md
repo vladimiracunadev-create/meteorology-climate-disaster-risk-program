@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-061](clase-061.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-060](clase-060.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

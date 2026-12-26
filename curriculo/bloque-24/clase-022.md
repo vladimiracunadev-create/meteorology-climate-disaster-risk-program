@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 3 · Cascadas desde amenazas meteorológicas y climáticas | intermedio | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 3 · Cascadas desde amenazas meteorológicas y climáticas | intermedio | 60 min | [MET-24-001](clase-001.md), [MET-21-028](../bloque-21/clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

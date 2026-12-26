@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 01 · Tiempo, clima y sistema Tierra | 2 · La Tierra como sistema y sus escalas | inicial | 90 min | [MET-01-012](clase-012.md), [MET-01-014](clase-014.md), [MET-01-016](clase-016.md) | 🗂️ planificada |
+| 🔵 01 · Tiempo, clima y sistema Tierra | 2 · La Tierra como sistema y sus escalas | inicial | 90 min | [MET-01-013](clase-013.md), [MET-01-016](clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

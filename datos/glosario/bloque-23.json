@@ -1,0 +1,456 @@
+[
+ {
+  "termino": "triángulo del fuego",
+  "simple": "Los tres ingredientes que un fuego necesita: combustible, oxígeno y calor.",
+  "tecnica": "Modelo que representa las condiciones necesarias para la combustión; eliminar cualquiera de sus tres componentes extingue el fuego.",
+  "ingles": "fire triangle",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "combustible forestal",
+  "simple": "Todo material vegetal que puede arder en un incendio.",
+  "tecnica": "Biomasa viva o muerta susceptible de combustión, descrita por carga, tamaño, continuidad, disposición y contenido de humedad.",
+  "ingles": "forest fuel",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "modelo de combustible",
+  "simple": "Descripción numérica típica de una vegetación para simular cómo ardería.",
+  "tecnica": "Conjunto de parámetros de carga, relación superficie-volumen, profundidad del lecho y humedad de extinción que representa un tipo de combustible en modelos de propagación.",
+  "ingles": "fuel model",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "humedad del combustible",
+  "simple": "La cantidad de agua que contiene la vegetación respecto de su peso seco.",
+  "tecnica": "Masa de agua expresada como porcentaje de la masa seca del combustible; determina la facilidad de ignición y la velocidad de propagación.",
+  "ingles": "fuel moisture content",
+  "unidad": "%",
+  "confundir": "La humedad relativa describe el aire, no el combustible.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "tiempo de retardo",
+  "simple": "Cuánto demora un combustible muerto en adaptar su humedad a la del aire.",
+  "tecnica": "Tiempo necesario para que un combustible pierda o gane cerca del 63 % de la diferencia entre su humedad y la de equilibrio; clases de 1, 10, 100 y 1000 horas.",
+  "ingles": "timelag",
+  "simbolo": "τ",
+  "unidad": "h",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "regla 30-30-30",
+  "simple": "Advertencia práctica de que calor, aire seco y viento fuerte juntos vuelven muy peligroso un incendio.",
+  "tecnica": "Criterio orientativo que señala alto peligro cuando la temperatura supera 30 °C, la humedad relativa baja de 30 % y el viento excede 30 km/h.",
+  "ingles": "30-30-30 rule",
+  "confundir": "No es un índice físico ni un umbral oficial universal; el peligro puede ser alto sin cumplirse.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "velocidad de propagación del fuego",
+  "simple": "Qué tan rápido avanza el frente de un incendio.",
+  "tecnica": "Distancia recorrida por el frente de llamas por unidad de tiempo, dependiente del combustible, su humedad, el viento y la pendiente.",
+  "ingles": "rate of spread",
+  "simbolo": "R",
+  "unidad": "m/min",
+  "confundir": "La velocidad del viento no es la del fuego, que depende además del combustible y la pendiente.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "pavesa",
+  "simple": "Trocito encendido que el viento lleva lejos y puede iniciar otro fuego.",
+  "tecnica": "Fragmento de combustible incandescente transportado por la columna y el viento, capaz de provocar focos secundarios e ingresar a viviendas.",
+  "ingles": "firebrand",
+  "confundir": "La radiación térmica calienta a distancia; las pavesas transportan material encendido y alcanzan mucho más lejos.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "foco secundario",
+  "simple": "Un incendio nuevo encendido por pavesas lejos del frente principal.",
+  "tecnica": "Ignición producida más allá del perímetro principal por material incandescente transportado, que puede saltar cortafuegos y rodear a combatientes.",
+  "ingles": "spot fire",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "índice meteorológico de incendios canadiense",
+  "simple": "Sistema que resume, con datos del tiempo, cuán peligrosas son las condiciones para un incendio.",
+  "tecnica": "Sistema FWI basado en temperatura, humedad, viento y lluvia, que calcula códigos de humedad de combustibles e índices de propagación y combustible disponible.",
+  "ingles": "Fire Weather Index",
+  "simbolo": "FWI",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "Botón Rojo",
+  "simple": "Herramienta de CONAF que señala lugares y horas con alta probabilidad de ignición y propagación.",
+  "tecnica": "Sistema operativo chileno que combina variables meteorológicas y humedad del combustible fino para identificar zonas críticas de ocurrencia y propagación de incendios.",
+  "ingles": "Red Button fire-danger tool",
+  "confundir": "No es una alerta oficial de evacuación; orienta la prevención y el despliegue de recursos.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "peligro de incendio",
+  "simple": "La facilidad con que un fuego puede empezar, extenderse y costar de controlar según las condiciones.",
+  "tecnica": "Evaluación de los factores fijos y variables del ambiente que determinan la ignición, propagación, dificultad de control e impacto de un incendio.",
+  "ingles": "fire danger",
+  "confundir": "El riesgo suele referirse a la probabilidad de ignición y sus consecuencias sobre lo expuesto.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "foco activo satelital",
+  "simple": "Punto caliente que un satélite detecta y que puede indicar un incendio.",
+  "tecnica": "Píxel clasificado como anomalía térmica a partir de sensores como MODIS o VIIRS; puede corresponder a incendios, quemas, industrias o volcanes.",
+  "ingles": "active fire detection",
+  "confundir": "Un píxel caliente no delimita el área quemada ni confirma un incendio forestal.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   23
+  ]
+ },
+ {
+  "termino": "potencia radiativa del fuego",
+  "simple": "La energía que el incendio emite como radiación cada segundo.",
+  "tecnica": "Tasa de emisión de energía radiante de un fuego estimada desde sensores térmicos, relacionada con la tasa de consumo de combustible.",
+  "ingles": "fire radiative power",
+  "simbolo": "FRP",
+  "unidad": "MW",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   23
+  ]
+ },
+ {
+  "termino": "índice NBR",
+  "simple": "Cálculo con imágenes satelitales que ayuda a delimitar zonas quemadas y su severidad.",
+  "tecnica": "Razón de quemado normalizada, diferencia entre reflectancia infrarroja cercana e infrarroja de onda corta dividida por su suma; su cambio indica severidad.",
+  "ingles": "normalized burn ratio",
+  "simbolo": "NBR",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   23
+  ]
+ },
+ {
+  "termino": "intensidad lineal del fuego",
+  "simple": "La energía que libera cada metro del frente de llamas por segundo.",
+  "tecnica": "Intensidad de Byram, producto del calor de combustión, el combustible consumido por área y la velocidad de propagación.",
+  "ingles": "fireline intensity",
+  "simbolo": "I",
+  "unidad": "kW/m",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "incendio de copas",
+  "simple": "Fuego que avanza por las ramas altas de los árboles.",
+  "tecnica": "Incendio que se propaga por el dosel, de forma pasiva o activa, tras la transferencia del fuego desde superficie a través de combustibles en escalera.",
+  "ingles": "crown fire",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "piroconvección",
+  "simple": "Ascensos de aire producidos por el calor de un incendio, que forman una gran columna.",
+  "tecnica": "Convección inducida o intensificada por el calor y la humedad liberados por un fuego, que puede modificar el viento local y formar nubes.",
+  "ingles": "pyroconvection",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   23
+  ]
+ },
+ {
+  "termino": "pirocumulonimbo",
+  "simple": "Nube de tormenta generada por el calor de un incendio muy intenso.",
+  "tecnica": "Cumulonimbo originado por una fuente de calor de fuego, capaz de producir rayos, ráfagas descendentes e inyectar humo en la baja estratosfera.",
+  "ingles": "pyrocumulonimbus",
+  "confundir": "El pirocúmulo no alcanza el desarrollo ni los efectos de tormenta.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   23
+  ]
+ },
+ {
+  "termino": "interfaz urbano-forestal",
+  "simple": "Zona donde las casas se mezclan o tocan con la vegetación que puede arder.",
+  "tecnica": "Área donde edificaciones e infraestructura se encuentran o entremezclan con vegetación combustible, con alta exposición a incendios.",
+  "ingles": "wildland-urban interface",
+  "simbolo": "WUI",
+  "falso_amigo": false,
+  "bloques": [
+   23,
+   26
+  ]
+ },
+ {
+  "termino": "espacio defendible",
+  "simple": "Franja alrededor de una casa donde se reduce lo que puede arder.",
+  "tecnica": "Área circundante a una edificación manejada para reducir la carga y continuidad de combustible y facilitar su protección ante un incendio.",
+  "ingles": "defensible space",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "cortafuego",
+  "simple": "Franja sin vegetación que busca detener o frenar el avance del fuego.",
+  "tecnica": "Faja donde se elimina el combustible hasta el suelo mineral para interrumpir la propagación y servir de línea de apoyo al control.",
+  "ingles": "firebreak",
+  "confundir": "El cortacombustible reduce la vegetación sin eliminarla por completo.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "quema prescrita",
+  "simple": "Fuego encendido a propósito y bajo control para reducir combustible o manejar ecosistemas.",
+  "tecnica": "Aplicación planificada del fuego en condiciones meteorológicas y de combustible definidas, con objetivos de manejo y medidas de control.",
+  "ingles": "prescribed burn",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "protocolo LACES",
+  "simple": "Lista de seguridad para brigadistas: vigía, anclaje, comunicaciones, rutas de escape y zonas seguras.",
+  "tecnica": "Regla de seguridad en combate de incendios forestales que exige observadores, punto de anclaje, comunicación, vías de escape y zonas de seguridad.",
+  "ingles": "LACES safety protocol",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "régimen de incendios",
+  "simple": "La forma en que suele ocurrir el fuego en un lugar: cuán seguido, fuerte y en qué época.",
+  "tecnica": "Patrón espacial y temporal de frecuencia, intensidad, estacionalidad, tamaño y severidad del fuego en un ecosistema durante largos períodos.",
+  "ingles": "fire regime",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "espesor óptico de aerosoles",
+  "simple": "Medida de cuánto apagan la luz las partículas suspendidas en toda la columna de aire.",
+  "tecnica": "Integral vertical del coeficiente de extinción de los aerosoles a una longitud de onda dada, adimensional y observable desde satélites y fotómetros.",
+  "ingles": "aerosol optical depth",
+  "simbolo": "AOD",
+  "confundir": "No es la concentración en superficie, que requiere conocer la distribución vertical.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12,
+   23
+  ]
+ },
+ {
+  "termino": "modelo lagrangiano de dispersión",
+  "simple": "Programa que sigue el recorrido de parcelas o partículas para ver dónde llega el humo.",
+  "tecnica": "Modelo que calcula trayectorias de parcelas o partículas emitidas, con dispersión turbulenta y deposición, a partir de campos meteorológicos.",
+  "ingles": "Lagrangian dispersion model",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   23
+  ]
+ },
+ {
+  "termino": "MP2,5",
+  "simple": "Partículas diminutas, de hasta 2,5 micrómetros, que penetran hondo en los pulmones.",
+  "tecnica": "Material particulado con diámetro aerodinámico menor o igual a 2,5 µm, cuya masa por volumen de aire es indicador de calidad del aire.",
+  "ingles": "fine particulate matter PM2.5",
+  "unidad": "µg/m³",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   23
+  ]
+ },
+ {
+  "termino": "refugio de aire limpio",
+  "simple": "Espacio cerrado con aire filtrado donde protegerse del humo.",
+  "tecnica": "Recinto habilitado con filtración de alta eficiencia y ventilación controlada para reducir la exposición a partículas durante episodios de humo.",
+  "ingles": "clean air shelter",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "tasa de entrega de aire limpio",
+  "simple": "Cuánto aire libre de partículas entrega un purificador por hora.",
+  "tecnica": "Caudal equivalente de aire sin partículas que aporta un purificador, producto de la eficiencia de filtrado por el flujo, para un tamaño de partícula.",
+  "ingles": "clean air delivery rate",
+  "simbolo": "CADR",
+  "unidad": "m³/h",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "sequía meteorológica",
+  "simple": "Un período con mucha menos precipitación que lo normal.",
+  "tecnica": "Déficit prolongado de precipitación respecto de la climatología de una región, sin considerar aún sus efectos en suelo, caudales o demanda.",
+  "ingles": "meteorological drought",
+  "confundir": "La aridez es una condición permanente del clima, no un déficit temporal.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "sequía hidrológica",
+  "simple": "Falta de agua en ríos, embalses y napas por un período largo.",
+  "tecnica": "Déficit de caudales, niveles de lagos, embalses o aguas subterráneas respecto de lo normal, con retardo respecto de la sequía meteorológica.",
+  "ingles": "hydrological drought",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "índice de precipitación estandarizado",
+  "simple": "Número que indica cuán seco o lluvioso ha estado un período comparado con lo habitual.",
+  "tecnica": "Índice SPI que transforma la precipitación acumulada en una escala dada a una variable normal estándar mediante una distribución ajustada.",
+  "ingles": "Standardized Precipitation Index",
+  "simbolo": "SPI",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   23
+  ]
+ },
+ {
+  "termino": "índice SPEI",
+  "simple": "Como el SPI, pero considera además la demanda de agua de la atmósfera.",
+  "tecnica": "Índice estandarizado de precipitación y evapotranspiración, basado en el balance climático P menos evapotranspiración potencial acumulado en distintas escalas.",
+  "ingles": "Standardized Precipitation-Evapotranspiration Index",
+  "simbolo": "SPEI",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   23
+  ]
+ },
+ {
+  "termino": "estrés hídrico",
+  "simple": "Cuando el agua que se demanda se acerca o supera a la disponible.",
+  "tecnica": "Situación en que la extracción o la demanda de agua representa una fracción elevada de los recursos renovables disponibles, comprometiendo usos y ecosistemas.",
+  "ingles": "water stress",
+  "confundir": "La sequía es un déficit temporal; el estrés puede existir sin sequía por sobreexplotación.",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "ola de calor",
+  "simple": "Varios días seguidos con temperaturas muy altas para el lugar y la época.",
+  "tecnica": "Período persistente de calor anormal definido por superar un percentil de la temperatura máxima durante días consecutivos; la DMC exige al menos tres días sobre el percentil 90.",
+  "ingles": "heatwave",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   15,
+   19,
+   21,
+   23
+  ]
+ },
+ {
+  "termino": "golpe de calor",
+  "simple": "Emergencia en que el cuerpo no logra enfriarse y su temperatura sube peligrosamente.",
+  "tecnica": "Hipertermia grave con temperatura corporal habitualmente superior a 40 °C y alteración neurológica, que requiere enfriamiento y atención médica inmediatos.",
+  "ingles": "heat stroke",
+  "confundir": "El agotamiento por calor cursa sin alteración neurológica y es menos grave.",
+  "falso_amigo": false,
+  "bloques": [
+   23,
+   24
+  ]
+ },
+ {
+  "termino": "índice de calor",
+  "simple": "Temperatura que el cuerpo parece sentir al combinar calor y humedad.",
+  "tecnica": "Índice empírico que combina temperatura del aire y humedad relativa para estimar la sensación térmica en sombra con viento leve.",
+  "ingles": "heat index",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ },
+ {
+  "termino": "índice WBGT",
+  "simple": "Medida de estrés por calor que considera temperatura, humedad, viento y sol.",
+  "tecnica": "Índice de temperatura de globo y bulbo húmedo, promedio ponderado de bulbo húmedo natural, globo negro y, con sol, temperatura del aire, usado para limitar actividades.",
+  "ingles": "wet-bulb globe temperature",
+  "simbolo": "WBGT",
+  "unidad": "°C",
+  "confundir": "No es la temperatura de bulbo húmedo, que no incluye la radiación.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   23
+  ]
+ },
+ {
+  "termino": "humedad de equilibrio",
+  "simple": "La humedad que alcanza un combustible si el aire se mantiene igual mucho tiempo.",
+  "tecnica": "Contenido de agua al que un material combustible muerto no gana ni pierde humedad en un ambiente de temperatura y humedad relativa constantes.",
+  "ingles": "equilibrium moisture content",
+  "falso_amigo": false,
+  "bloques": [
+   23
+  ]
+ }
+]

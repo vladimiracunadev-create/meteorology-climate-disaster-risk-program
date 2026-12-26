@@ -19,6 +19,10 @@ Cada clase pasa por dos estados. El constructor ([`construir.py`](../herramienta
 
 ![Componentes de cada clase](../assets/ciclo-clase.svg)
 
+## Prerrequisitos
+
+Cada clase declara de 0 a 4 prerrequisitos **pedagógicos** (lo que debe saberse antes, no la posición en la lista): un número para una clase anterior del mismo bloque o un ID `MET-BB-NNN` para una clase de un bloque anterior. El constructor rechaza prerrequisitos inexistentes, posteriores o repetidos.
+
 ## Componentes de una clase desarrollada
 
 | Componente | Mínimo exigido |

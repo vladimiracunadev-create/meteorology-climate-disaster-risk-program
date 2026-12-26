@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 1 · Severidad, rareza y lectura de la amenaza | inicial | 75 min | [MET-21-001](clase-001.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 1 · Severidad, rareza y lectura de la amenaza | inicial | 75 min | [MET-21-001](clase-001.md), [MET-11-060](../bloque-11/clase-060.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Severidad, rareza y lectura de la amenaza:** Fija el lenguaje para describir un extremo y los índices básicos, antes de estudiar la física de cada fenómeno.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[radar meteorológico](../../docs/glosarios/letra-r.md#radar-meteorológico)
 
 ---
 

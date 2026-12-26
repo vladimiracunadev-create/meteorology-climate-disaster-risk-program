@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
 
+## 📖 Términos del glosario
+
+[circulación](../../docs/glosarios/letra-c.md#circulación)
+
 ---
 
 <sub>[← MET-08-039](clase-039.md) · [Bloque 08: Dinámica atmosférica](README.md) · [Índice](../INDICE.md) · [MET-08-041 →](clase-041.md)</sub>

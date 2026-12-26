@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | avanzado | 90 min | [MET-12-025](clase-025.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | avanzado | 90 min | [MET-12-011](clase-011.md), [MET-12-013](clase-013.md), [MET-05-022](../bloque-05/clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Productos satelitales derivados:** Pasa de la imagen a las variables estimadas por algoritmos y a sus incertidumbres frente a la observación en superficie.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[máscara de nubes](../../docs/glosarios/letra-m.md#máscara-de-nubes)
 
 ## 📂 Material de la edición anterior
 

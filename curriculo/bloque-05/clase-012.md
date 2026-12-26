@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 2 · Formatos, unidades y tiempo en los datos | inicial | 60 min | [MET-05-011](clase-011.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 2 · Formatos, unidades y tiempo en los datos | inicial | 60 min | [MET-05-011](clase-011.md), [MET-05-008](clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 2 · Planificación y ordenamiento preventivo | intermedio | 90 min | [MET-26-013](clase-013.md) | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 2 · Planificación y ordenamiento preventivo | intermedio | 90 min | [MET-26-013](clase-013.md), [MET-25-011](../bloque-25/clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -9,7 +9,7 @@ Fuentes de verdad:
 Salidas (no se editan a mano):
     curriculo/bloque-XX/README.md, curriculo/bloque-XX/clase-NNN.md
     curriculo/INDICE.md, curriculo/catalogo.json, curriculo/catalogo.csv
-    docs/GLOSARIO.md, auditoria/MAPEO_950.md
+    docs/GLOSARIO*.md y docs/glosarios/** (vía glosarios.py), auditoria/MAPEO_950.md
 
 Uso:
     python herramientas/construir.py                 # valida y escribe todo
@@ -27,6 +27,9 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import glosarios  # noqa: E402
 
 BASE = Path(__file__).resolve().parents[1]
 DATOS = BASE / "datos"
@@ -87,6 +90,45 @@ def lista_req(e, donde, obj, campo, mn, mx=None):
     return v
 
 
+PRE_EXTERNO = re.compile(r"^MET-(\d{2})-(\d{3})$")
+_NS_PLAN = {}
+
+
+def ns_plan(b):
+    if b not in _NS_PLAN:
+        p = DATOS / "plan" / f"bloque-{b:02d}.json"
+        _NS_PLAN[b] = {c["n"] for c in cargar(p)["clases"]} if p.is_file() else set()
+    return _NS_PLAN[b]
+
+
+def validar_prerrequisitos(e, d, b, c, ns_bloque):
+    """Enteros: clases anteriores del mismo bloque. "MET-BB-NNN": clase de un bloque anterior."""
+    pres = c.get("prerrequisitos", [])
+    if len(pres) > 4:
+        e.add(d, "más de 4 prerrequisitos")
+    if len(set(map(str, pres))) != len(pres):
+        e.add(d, "prerrequisitos repetidos")
+    for p in pres:
+        if isinstance(p, int):
+            if p not in ns_bloque or p >= c["n"]:
+                e.add(d, f"prerrequisito {p} no existe o no es anterior")
+        else:
+            m = PRE_EXTERNO.match(str(p))
+            if not m or int(m.group(1)) >= b or int(m.group(2)) not in ns_plan(int(m.group(1))):
+                e.add(d, f"prerrequisito externo {p!r} inválido: debe ser MET-BB-NNN de un bloque anterior existente")
+
+
+def pre_id(b, p):
+    return mid(b, p) if isinstance(p, int) else p
+
+
+def pre_link(b, p):
+    if isinstance(p, int):
+        return f"[{mid(b, p)}](clase-{p:03d}.md)"
+    bb, nn = int(p[4:6]), int(p[7:10])
+    return f"[{p}](../bloque-{bb:02d}/clase-{nn:03d}.md)"
+
+
 def validar_clase(e, b, c, ns_bloque, bib, legado_bloque):
     d = f"bloque {b} clase {c.get('n')}"
     texto_req(e, d, c, "titulo")
@@ -99,9 +141,7 @@ def validar_clase(e, b, c, ns_bloque, bib, legado_bloque):
     for o in lista_req(e, d, c, "objetivos", 3, 6):
         if not isinstance(o, str) or palabras(o) < 4:
             e.add(d, "objetivo vacío o demasiado breve")
-    for p in c.get("prerrequisitos", []):
-        if p not in ns_bloque or p >= c["n"]:
-            e.add(d, f"prerrequisito {p} no existe o no es anterior")
+    validar_prerrequisitos(e, d, b, c, ns_bloque)
     for lg in c.get("legado", []):
         if lg not in legado_bloque:
             e.add(d, f"legado {lg} no está asignado a este bloque")
@@ -190,9 +230,7 @@ def validar_plan(e, b, c, ns_bloque, legado_bloque, nmods):
     for k in lista_req(e, d, c, "contenidos", 3, 6):
         if not isinstance(k, str) or palabras(k) < 2:
             e.add(d, "contenido vacío o de una sola palabra")
-    for p in c.get("prerrequisitos", []):
-        if p not in ns_bloque or p >= c["n"]:
-            e.add(d, f"prerrequisito {p} no existe o no es anterior")
+    validar_prerrequisitos(e, d, b, c, ns_bloque)
     for lg in c.get("legado", []):
         if lg not in legado_bloque:
             e.add(d, f"legado {lg} no está asignado a este bloque")
@@ -256,7 +294,7 @@ def render_clase(bl, etapa, modulo, c, total, bib, legado_tit):
     L = []
     L.append(f"# {mid(b, n)} · {c['titulo']}\n")
     L.append(f"<sub>{nav_clase(b, n, total, bl['titulo'])}</sub>\n")
-    pre = ", ".join(f"[{mid(b, p)}](clase-{p:03d}.md)" for p in c.get("prerrequisitos", [])) or "ninguno dentro del bloque"
+    pre = ", ".join(pre_link(b, p) for p in c.get("prerrequisitos", [])) or "ninguno"
     L.append("| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos |")
     L.append("|---|---|---|---|---|")
     L.append(f"| {EMOJI_ETAPA[etapa['id']]} {b:02d} · {bl['titulo']} | {modulo['n']} · {modulo['titulo']} | {c['nivel']} | {c['duracion_min']} min | {pre} |\n")
@@ -336,10 +374,10 @@ def render_clase(bl, etapa, modulo, c, total, bib, legado_tit):
     return "\n".join(L) + "\n"
 
 
-def render_ficha_plan(bl, etapa, modulo, c, total, legado_tit):
+def render_ficha_plan(bl, etapa, modulo, c, total, legado_tit, terminos=()):
     b, n = bl["n"], c["n"]
     L = [f"# {mid(b, n)} · {c['titulo']}\n", f"<sub>{nav_clase(b, n, total, bl['titulo'])}</sub>\n"]
-    pre = ", ".join(f"[{mid(b, p)}](clase-{p:03d}.md)" for p in c.get("prerrequisitos", [])) or "ninguno dentro del bloque"
+    pre = ", ".join(pre_link(b, p) for p in c.get("prerrequisitos", [])) or "ninguno"
     L.append("| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |")
     L.append("|---|---|---|---|---|---|")
     L.append(f"| {EMOJI_ETAPA[etapa['id']]} {b:02d} · {bl['titulo']} | {modulo['n']} · {modulo['titulo']} | {c['nivel']} | {c['duracion_min']} min | {pre} | 🗂️ planificada |\n")
@@ -350,6 +388,9 @@ def render_ficha_plan(bl, etapa, modulo, c, total, legado_tit):
     L += [f"- {x}" for x in c["contenidos"]]
     L.append(f"\n## 🧭 Lugar en el programa\n\n**Módulo {modulo['n']} · {modulo['titulo']}:** {modulo['descripcion']}\n")
     L.append(f"**Resultado de aprendizaje del bloque:** {bl['objetivo']}\n")
+    if terminos:
+        L.append("## 📖 Términos del glosario\n")
+        L.append(" · ".join(f"[{t}](../../docs/glosarios/letra-{glosarios.letra(t).lower()}.md#{glosarios.ancla(t)})" for t in sorted(terminos, key=glosarios.clave)) + "\n")
     if c.get("legado"):
         L.append("## 📂 Material de la edición anterior\n")
         L.append("Guías de estudio previas que cubren este tema (archivadas, consultables):\n")
@@ -446,7 +487,7 @@ def catalogo(programa, datos):
                 "modulo": c["modulo"], "modulo_titulo": mt[c["modulo"]], "clase": c["n"], "titulo": c["titulo"],
                 "nivel": c["nivel"], "duracion_min": c["duracion_min"],
                 "ruta": f"curriculo/bloque-{b:02d}/clase-{c['n']:03d}.md",
-                "prerrequisitos": [mid(b, p) for p in c.get("prerrequisitos", [])],
+                "prerrequisitos": [pre_id(b, p) for p in c.get("prerrequisitos", [])],
                 "estado": c["estado"], "contenidos": c.get("contenidos", []),
                 "conceptos": [k["termino"] for k in c.get("conceptos", [])],
                 "tiene_formula": bool(c.get("formula")), "ejercicios": len(c.get("ejercicios", [])),
@@ -463,40 +504,6 @@ def catalogo_csv(filas):
     for f in filas:
         w.writerow({k: (" | ".join(v) if isinstance(v, list) else v) for k, v in f.items()})
     return buf.getvalue()
-
-
-def render_glosario(datos):
-    entradas = {}
-    for k in cargar(DATOS / "glosario_base.json"):
-        entradas[norm(k["termino"])] = {"termino": k["termino"], "definicion": k["definicion"], "clases": []}
-    for b, (_, clases) in sorted(datos.items()):
-        for c in clases:
-            for k in c.get("conceptos", []):
-                clave = norm(k["termino"])
-                if clave not in entradas:
-                    entradas[clave] = {"termino": k["termino"], "definicion": k["definicion"], "clases": []}
-                entradas[clave]["clases"].append((b, c["n"]))
-    orden = sorted(entradas.values(), key=lambda x: norm(x["termino"]))
-    L = ["<div align=\"center\">\n", "# 📖 Glosario\n",
-         f"**{len(orden):,} términos** del glosario base y de las clases desarrolladas\n".replace(",", "."),
-         "[🏠 Inicio](../README.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md)\n", "</div>\n", "---\n",
-         "Definiciones didácticas. Para uso técnico consulta el *International Meteorological Vocabulary* (OMM-N.° 182) "
-         "y la terminología de la UNDRR. Se genera automáticamente: cada término enlaza a la primera clase que lo define y a las demás que lo usan.\n"]
-    letra = None
-    for x in orden:
-        ini = norm(x["termino"])[:1].upper() or "#"
-        if ini.isdigit():
-            ini = "0–9"
-        if ini != letra:
-            letra = ini
-            L.append(f"\n## {letra}\n")
-            L.append("| Término | Definición | Clases |")
-            L.append("|---|---|---|")
-        cl = ", ".join(f"[{mid(b, n)}](../curriculo/bloque-{b:02d}/clase-{n:03d}.md)" for b, n in x["clases"][:4]) or "—"
-        if len(x["clases"]) > 4:
-            cl += f" +{len(x['clases']) - 4}"
-        L.append(f"| **{md_escape_cell(x['termino'])}** | {md_escape_cell(x['definicion'])} | {cl} |")
-    return "\n".join(L) + "\n", len(orden)
 
 
 def render_mapeo(programa, datos):
@@ -640,6 +647,13 @@ def aplicar_marcadores(texto, bloques):
 def salidas(programa, bib, datos):
     out = {}
     legado_tit = {lg["id"]: lg["titulo"] for bl in programa["bloques"] for lg in bl["legado"]}
+    filas = catalogo(programa, datos)
+    glos, rel, _ = glosarios.render(programa, filas)
+    out.update(glos)
+    terminos_clase = {}
+    for termino, rs in rel.items():
+        for r in rs:
+            terminos_clase.setdefault(r["id"], []).append(termino)
     for b, (modulos, clases) in datos.items():
         bl = programa["bloques"][b - 1]
         et = etapa_de(programa, b)
@@ -650,12 +664,11 @@ def salidas(programa, bib, datos):
             if c["estado"] == "desarrollada":
                 out[ruta] = render_clase(bl, et, mods[c["modulo"]], c, len(clases), bib, legado_tit)
             else:
-                out[ruta] = render_ficha_plan(bl, et, mods[c["modulo"]], c, len(clases), legado_tit)
+                out[ruta] = render_ficha_plan(bl, et, mods[c["modulo"]], c, len(clases), legado_tit,
+                                              terminos_clase.get(mid(b, c["n"]), []))
     out["curriculo/INDICE.md"] = render_indice(programa, datos)
-    filas = catalogo(programa, datos)
     out["curriculo/catalogo.json"] = json.dumps(filas, ensure_ascii=False, indent=1) + "\n"
     out["curriculo/catalogo.csv"] = catalogo_csv(filas)
-    out["docs/GLOSARIO.md"], _ = render_glosario(datos)
     out["auditoria/MAPEO_950.md"] = render_mapeo(programa, datos)
     out["docs/PROGRAMA.md"] = render_programa(programa, datos)
     out["fuentes/BIBLIOGRAFIA.md"] = render_bibliografia(bib, datos)
@@ -669,6 +682,8 @@ def main(argv):
     solo = int(argv[argv.index("--bloque") + 1]) if "--bloque" in argv else None
     parcial = "--parcial" in argv
     e, datos = validar(programa, bib, solo, parcial)
+    if not solo:
+        e.extend(f"glosario: {x}" for x in glosarios.validar())
     if e:
         print(f"{len(e)} errores:")
         for x in e[:200]:

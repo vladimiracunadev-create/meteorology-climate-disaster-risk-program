@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 04 · Radiación y balance de energía | 6 · Ultravioleta, medición y energía solar | avanzado | 60 min | [MET-04-051](clase-051.md) | 🗂️ planificada |
+| 🔵 04 · Radiación y balance de energía | 6 · Ultravioleta, medición y energía solar | avanzado | 60 min | [MET-04-051](clase-051.md), [MET-04-013](clase-013.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

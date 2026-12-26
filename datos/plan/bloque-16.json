@@ -50,7 +50,7 @@
     "mejora de la habilidad por década",
     "centros operativos actuales"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-01-007"],
    "legado": []
   },
   {
@@ -65,9 +65,7 @@
     "acoplador de componentes",
     "archivos de entrada y salida"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1, "MET-05-013"],
    "legado": [
     "MET-12-21"
    ]
@@ -84,9 +82,7 @@
     "aproximación hidrostática",
     "variables pronósticas y diagnósticas"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": ["MET-08-010", "MET-08-014", "MET-03-013"],
    "legado": [
     "MET-12-01"
    ]
@@ -103,9 +99,7 @@
     "filtrado de ondas acústicas",
     "costo asociado"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3, "MET-08-011"],
    "legado": [
     "MET-12-22"
    ]
@@ -122,9 +116,7 @@
     "modelo barotrópico",
     "aproximaciones anelástica y de Boussinesq"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3, "MET-08-052", "MET-08-053"],
    "legado": []
   },
   {
@@ -139,9 +131,7 @@
     "ajuste geostrófico",
     "por qué un desbalance inicial genera ondas"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [5, "MET-08-020", "MET-08-054"],
    "legado": []
   },
   {
@@ -156,10 +146,7 @@
     "conservación de vorticidad",
     "diferencias con la evolución observada"
    ],
-   "prerrequisitos": [
-    2,
-    4
-   ],
+   "prerrequisitos": [6, "MET-08-043", "MET-05-022"],
    "legado": []
   },
   {
@@ -174,7 +161,7 @@
     "error de truncamiento",
     "mallas de Arakawa"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-02-050", 3],
    "legado": [
     "MET-12-02"
    ]
@@ -191,9 +178,7 @@
     "errores de fase",
     "métodos semilagrangianos"
    ],
-   "prerrequisitos": [
-    8
-   ],
+   "prerrequisitos": [8, "MET-02-052"],
    "legado": [
     "MET-12-26"
    ]
@@ -210,9 +195,7 @@
     "inestabilidad no lineal",
     "pérdida de gradientes intensos"
    ],
-   "prerrequisitos": [
-    9
-   ],
+   "prerrequisitos": [9, "MET-02-042"],
    "legado": [
     "MET-12-27"
    ]
@@ -229,9 +212,7 @@
     "fijadores de masa",
     "deriva en integraciones largas"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [9, "MET-02-055"],
    "legado": [
     "MET-12-28"
    ]
@@ -248,9 +229,7 @@
     "conservación de enstrofía de Arakawa",
     "verificación del cierre"
    ],
-   "prerrequisitos": [
-    11
-   ],
+   "prerrequisitos": [11, "MET-08-041"],
    "legado": [
     "MET-12-29"
    ]
@@ -267,9 +246,7 @@
     "formulación de volúmenes finitos",
     "escalabilidad en paralelo"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [11],
    "legado": []
   },
   {
@@ -284,7 +261,7 @@
     "icosaédrica y cubo-esfera",
     "proyecciones y anidamiento"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [8, "MET-02-016"],
    "legado": [
     "MET-12-03"
    ]
@@ -301,7 +278,7 @@
     "error del gradiente de presión",
     "pendientes andinas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-02-035", 3],
    "legado": [
     "MET-12-24"
    ]
@@ -318,9 +295,7 @@
     "distribución de niveles",
     "lectura de niveles de modelo"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15],
    "legado": [
     "MET-12-25"
    ]
@@ -337,9 +312,7 @@
     "arrastre orográfico subgrilla",
     "sesgo en valles chilenos"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [16, "MET-09-039"],
    "legado": [
     "MET-12-09"
    ]
@@ -356,9 +329,7 @@
     "pasos partidos para ondas rápidas",
     "filtro de Robert-Asselin"
    ],
-   "prerrequisitos": [
-    9
-   ],
+   "prerrequisitos": [9, "MET-02-051", "MET-02-053"],
    "legado": []
   },
   {
@@ -373,9 +344,7 @@
     "soluciones analíticas de referencia",
     "pruebas idealizadas estándar"
    ],
-   "prerrequisitos": [
-    9
-   ],
+   "prerrequisitos": [8, 18, "MET-02-023"],
    "legado": []
   },
   {
@@ -390,10 +359,7 @@
     "balance de masa",
     "datos sintéticos rotulados"
    ],
-   "prerrequisitos": [
-    16,
-    17
-   ],
+   "prerrequisitos": [11, 15, "MET-09-023"],
    "legado": []
   },
   {
@@ -408,7 +374,7 @@
     "vacíos en el Pacífico suroriental",
     "inicialización y spin-up"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [3, "MET-11-031"],
    "legado": [
     "MET-12-04"
    ]
@@ -425,9 +391,7 @@
     "covarianzas de error",
     "incremento de análisis"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21, "MET-05-035"],
    "legado": []
   },
   {
@@ -442,9 +406,7 @@
     "operador de observación",
     "control de calidad de entrada"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22, "MET-02-030", "MET-13-012"],
    "legado": [
     "MET-12-05"
    ]
@@ -461,9 +423,7 @@
     "minimización iterativa",
     "balance entre masa y viento"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [23, "MET-02-026"],
    "legado": [
     "MET-12-35"
    ]
@@ -480,9 +440,7 @@
     "formulación incremental",
     "uso en el IFS"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24, 2],
    "legado": [
     "MET-12-36"
    ]
@@ -499,9 +457,7 @@
     "implementación en Lorenz 96",
     "métodos híbridos"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [23, "MET-02-064"],
    "legado": [
     "MET-12-37"
    ]
@@ -518,9 +474,7 @@
     "canales afectados por nubes",
     "impacto en el hemisferio sur"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24, "MET-04-027", "MET-12-007"],
    "legado": [
     "MET-12-39"
    ]
@@ -537,9 +491,7 @@
     "resolución convectiva",
     "escasez de radares en Chile"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [24, "MET-12-040", "MET-12-038"],
    "legado": [
     "MET-12-38"
    ]
@@ -556,9 +508,7 @@
     "listas de rechazo",
     "diagnósticos de Desroziers"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [26],
    "legado": []
   },
   {
@@ -573,9 +523,7 @@
     "spin-up de precipitación",
     "arranque en frío y en caliente"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [6, 24, 29],
    "legado": []
   },
   {
@@ -590,10 +538,7 @@
     "relevancia de radiosondas chilenas",
     "informe de resultados"
    ],
-   "prerrequisitos": [
-    23,
-    28
-   ],
+   "prerrequisitos": [26, 30],
    "legado": []
   },
   {
@@ -608,7 +553,7 @@
     "parámetros ajustables",
     "consciencia de escala"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [2],
    "legado": []
   },
   {
@@ -623,9 +568,7 @@
     "interacción con nubes y aerosoles",
     "frecuencia de llamada"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32, "MET-04-028"],
    "legado": [
     "MET-12-32"
    ]
@@ -642,7 +585,7 @@
     "uso de suelo",
     "flujos de calor y humedad"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [32, "MET-04-044"],
    "legado": [
     "MET-12-08"
    ]
@@ -659,9 +602,7 @@
     "nieve en el suelo",
     "spin-up hidrológico"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [34, "MET-04-043"],
    "legado": [
     "MET-12-31"
    ]
@@ -678,9 +619,7 @@
     "YSU y MYNN",
     "sesgo en capa estable de valles"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32, "MET-09-012", "MET-09-013"],
    "legado": [
     "MET-12-30"
    ]
@@ -697,9 +636,7 @@
     "autoconversión de gotas a lluvia",
     "acoplamiento con radiación"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32, "MET-07-030"],
    "legado": [
     "MET-12-07"
    ]
@@ -716,9 +653,7 @@
     "esquemas Thompson y Morrison",
     "efecto en la cota de nieve"
    ],
-   "prerrequisitos": [
-    37
-   ],
+   "prerrequisitos": [37, "MET-07-023"],
    "legado": [
     "MET-12-33"
    ]
@@ -735,9 +670,7 @@
     "modelos que permiten convección",
     "doble conteo"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [32, "MET-03-050", "MET-07-052"],
    "legado": [
     "MET-12-34"
    ]
@@ -754,7 +687,7 @@
     "dominio y entrada de sistemas desde el Pacífico",
     "error heredado del modelo global"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [14, 3],
    "legado": [
     "MET-12-06"
    ]
@@ -771,9 +704,7 @@
     "rugosidad por oleaje",
     "efecto en la niebla costera"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [34, "MET-15-004", "MET-15-006"],
    "legado": [
     "MET-12-23"
    ]
@@ -790,9 +721,7 @@
     "superficies de hielo",
     "aerosoles prescritos e interactivos"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [34, "MET-09-050", "MET-06-042"],
    "legado": []
   },
   {
@@ -807,10 +736,7 @@
     "cota de nieve en la cordillera central",
     "cautela al generalizar un caso"
    ],
-   "prerrequisitos": [
-    39,
-    42
-   ],
+   "prerrequisitos": [38, 39, 40],
    "legado": []
   },
   {
@@ -825,7 +751,7 @@
     "exponente de Lyapunov",
     "experimento numérico reproducible"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-02-039", "MET-02-051"],
    "legado": [
     "MET-12-12"
    ]
@@ -842,9 +768,7 @@
     "dependencia del régimen",
     "resolución frente a predictibilidad"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [44, "MET-09-010"],
    "legado": [
     "MET-12-11"
    ]
@@ -861,7 +785,7 @@
     "detalle no equivale a exactitud",
     "fenómenos resolubles"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [14, 19],
    "legado": [
     "MET-12-10"
    ]
@@ -878,7 +802,7 @@
     "diferencias de núcleo y asimilación",
     "cambios de versión"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [2, 24],
    "legado": [
     "MET-12-13"
    ]
@@ -895,9 +819,7 @@
     "sistemas usados en Chile",
     "valor agregado y límites"
    ],
-   "prerrequisitos": [
-    47
-   ],
+   "prerrequisitos": [4, 40, 47],
    "legado": [
     "MET-12-14"
    ]
@@ -914,9 +836,7 @@
     "sistemas ENS y GEFS",
     "diagramas de espagueti"
    ],
-   "prerrequisitos": [
-    45
-   ],
+   "prerrequisitos": [44, 47, "MET-02-064"],
    "legado": [
     "MET-12-15"
    ]
@@ -933,9 +853,7 @@
     "ensamble de asimilaciones",
     "muestreo de la incertidumbre del análisis"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [49, "MET-02-031"],
    "legado": [
     "MET-12-40"
    ]
@@ -952,9 +870,7 @@
     "parámetros perturbados",
     "dispersión insuficiente"
    ],
-   "prerrequisitos": [
-    50
-   ],
+   "prerrequisitos": [49, 32],
    "legado": [
     "MET-12-41"
    ]
@@ -971,9 +887,7 @@
     "ensambles multimodelo",
     "límites del consenso"
    ],
-   "prerrequisitos": [
-    51
-   ],
+   "prerrequisitos": [51],
    "legado": [
     "MET-12-53"
    ]
@@ -990,9 +904,7 @@
     "deriva del acoplado",
     "uso desde el medio plazo al estacional"
    ],
-   "prerrequisitos": [
-    50
-   ],
+   "prerrequisitos": [2, "MET-15-017"],
    "legado": [
     "MET-12-42"
    ]
@@ -1009,10 +921,7 @@
     "corridas inconsistentes",
     "indicadores de confianza"
    ],
-   "prerrequisitos": [
-    45,
-    49
-   ],
+   "prerrequisitos": [49, "MET-14-032", "MET-14-055"],
    "legado": []
   },
   {
@@ -1027,10 +936,7 @@
     "escenarios y probabilidades",
     "qué decisión admite la dispersión"
    ],
-   "prerrequisitos": [
-    50,
-    53
-   ],
+   "prerrequisitos": [48, 50, "MET-14-056"],
    "legado": []
   },
   {
@@ -1045,7 +951,7 @@
     "discontinuidades por cambios de observación",
     "diferencia con una observación"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [25, 47],
    "legado": []
   },
   {
@@ -1060,9 +966,7 @@
     "lectura con cfgrib y xarray",
     "credenciales fuera del repositorio"
    ],
-   "prerrequisitos": [
-    56
-   ],
+   "prerrequisitos": [56, "MET-05-044", "MET-05-047"],
    "legado": [
     "MET-12-44"
    ]
@@ -1079,9 +983,7 @@
     "niveles verticales",
     "datos estáticos de terreno"
    ],
-   "prerrequisitos": [
-    56
-   ],
+   "prerrequisitos": [48, 57],
    "legado": []
   },
   {
@@ -1096,9 +998,7 @@
     "suma de verificación de entradas",
     "bitácora de corridas"
    ],
-   "prerrequisitos": [
-    58
-   ],
+   "prerrequisitos": [58, "MET-05-006"],
    "legado": [
     "MET-12-43"
    ]
@@ -1115,9 +1015,7 @@
     "series y mapas de diferencia",
     "error de representatividad"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [48, "MET-05-035", "MET-13-058"],
    "legado": [
     "MET-12-20"
    ]
@@ -1134,9 +1032,7 @@
     "consumo eléctrico y emisiones",
     "elegir la resolución suficiente"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [46, 60],
    "legado": [
     "MET-12-54"
    ]
@@ -1153,9 +1049,7 @@
     "aceleración con GPU",
     "cuellos de botella de entrada y salida"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13, 14],
    "legado": []
   },
   {
@@ -1170,9 +1064,7 @@
     "nube frente a clúster",
     "alternativas de bajo costo"
    ],
-   "prerrequisitos": [
-    62
-   ],
+   "prerrequisitos": [61, 62],
    "legado": []
   },
   {
@@ -1187,10 +1079,7 @@
     "cálculo de altura geopotencial",
     "errores bajo el suelo"
    ],
-   "prerrequisitos": [
-    16,
-    59
-   ],
+   "prerrequisitos": [16, "MET-05-033", "MET-03-019"],
    "legado": []
   },
   {
@@ -1205,9 +1094,7 @@
     "repositorio de scripts",
     "ficha de experimento"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59, "MET-05-033", "MET-05-049"],
    "legado": []
   },
   {
@@ -1222,10 +1109,7 @@
     "contraste con estaciones",
     "informe de límites y reproducibilidad"
    ],
-   "prerrequisitos": [
-    63,
-    64
-   ],
+   "prerrequisitos": [43, 60, 65],
    "legado": [
     "MET-12-55"
    ]

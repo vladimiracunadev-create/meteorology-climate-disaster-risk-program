@@ -1,0 +1,451 @@
+[
+ {
+  "termino": "amenaza",
+  "simple": "Un fenómeno o actividad que puede causar daño.",
+  "tecnica": "Proceso, fenómeno o actividad humana que puede ocasionar muertes, lesiones, daños a bienes, disrupción social o degradación ambiental, según la terminología de la UNDRR.",
+  "ingles": "hazard",
+  "confundir": "El riesgo combina la amenaza con exposición, vulnerabilidad y capacidad.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "amenaza en cascada",
+  "simple": "Un problema que desencadena otro, y este otro más, como fichas de dominó.",
+  "tecnica": "Secuencia en que un evento inicial provoca eventos secundarios cuyos impactos se propagan entre sistemas y pueden superar los del inicial.",
+  "ingles": "cascading hazard",
+  "confundir": "El evento compuesto combina impulsores que no necesariamente se causan unos a otros.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "marea astronómica",
+  "simple": "Subida y bajada regular del mar por la atracción de la Luna y el Sol.",
+  "tecnica": "Oscilación periódica del nivel del mar debida a las fuerzas gravitatorias, predecible a partir de constituyentes armónicos.",
+  "ingles": "astronomical tide",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "marea meteorológica",
+  "simple": "Subida o bajada del mar causada por el viento y la presión, sumada a la marea normal.",
+  "tecnica": "Diferencia entre el nivel observado y la marea astronómica, producida por forzamiento atmosférico como presión, viento y arrastre de agua.",
+  "ingles": "storm surge",
+  "confundir": "No es el tsunami, que se origina por desplazamientos bruscos del fondo o de masas de agua.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   24
+  ]
+ },
+ {
+  "termino": "barómetro invertido",
+  "simple": "El mar sube cuando baja la presión del aire, y baja cuando esta sube.",
+  "tecnica": "Respuesta isostática del océano a la presión atmosférica, de aproximadamente 1 cm de nivel por cada hectopascal de variación.",
+  "ingles": "inverse barometer effect",
+  "falso_amigo": false,
+  "bloques": [
+   15,
+   24
+  ]
+ },
+ {
+  "termino": "runup",
+  "simple": "La altura máxima a la que llega el agua de una ola al subir por la playa o el terreno.",
+  "tecnica": "Elevación vertical máxima alcanzada por el agua sobre un nivel de referencia, causada por oleaje o tsunami, incluyendo setup y oscilaciones.",
+  "ingles": "wave runup",
+  "simbolo": "R",
+  "unidad": "m",
+  "confundir": "La altura de ola en mar abierto no indica cuánto avanzará tierra adentro.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "rebase de oleaje",
+  "simple": "Agua de las olas que pasa por encima de una defensa o malecón.",
+  "tecnica": "Flujo de agua que supera la coronación de una estructura costera por acción del oleaje, expresado como caudal por metro lineal.",
+  "ingles": "wave overtopping",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "erosión costera",
+  "simple": "Pérdida de arena o terreno en la orilla del mar.",
+  "tecnica": "Retroceso de la línea de costa por un balance sedimentario negativo debido a oleaje, cambios del nivel relativo o intervención humana.",
+  "ingles": "coastal erosion",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "tsunami",
+  "simple": "Serie de olas muy largas provocadas por un sismo, derrumbe o erupción bajo o junto al mar.",
+  "tecnica": "Conjunto de ondas de gran longitud generadas por un desplazamiento brusco de agua, cuya velocidad en aguas profundas depende de la raíz de la profundidad.",
+  "ingles": "tsunami",
+  "confundir": "La marejada la genera el viento y tiene período mucho más corto.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "autoevacuación",
+  "simple": "Irse a zona segura sin esperar un aviso, al notar señales de peligro.",
+  "tecnica": "Evacuación iniciada por las personas ante señales naturales, como un sismo que dificulta mantenerse en pie en la costa, sin esperar una orden.",
+  "ingles": "self-evacuation",
+  "confundir": "No significa ignorar a la autoridad: es actuar de inmediato mientras llega la información oficial.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "boya DART",
+  "simple": "Boya en alta mar que detecta el paso de un tsunami midiendo la presión en el fondo.",
+  "tecnica": "Sistema de evaluación y reporte de tsunamis en océano profundo, con un sensor de presión en el fondo que transmite por una boya y satélite.",
+  "ingles": "DART buoy",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "erupción explosiva",
+  "simple": "Erupción violenta que lanza ceniza y rocas a gran altura.",
+  "tecnica": "Erupción en que la fragmentación del magma por expansión de gases produce tefra y columnas eruptivas, a diferencia de la emisión efusiva de lava.",
+  "ingles": "explosive eruption",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "índice de explosividad volcánica",
+  "simple": "Escala de 0 a 8 que indica el tamaño de una erupción.",
+  "tecnica": "Escala logarítmica basada principalmente en el volumen de material emitido y la altura de la columna eruptiva.",
+  "ingles": "Volcanic Explosivity Index",
+  "simbolo": "VEI",
+  "confundir": "No mide el daño causado ni la cantidad de azufre emitido.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "flujo piroclástico",
+  "simple": "Avalancha muy caliente de gases, ceniza y rocas que baja por un volcán a gran velocidad.",
+  "tecnica": "Corriente densa de piroclastos y gas a alta temperatura que desciende desde el colapso de una columna o domo, de efectos letales.",
+  "ingles": "pyroclastic flow",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "lahar",
+  "simple": "Mezcla de agua, barro y rocas volcánicas que baja por los valles de un volcán.",
+  "tecnica": "Flujo de detritos o hiperconcentrado de origen volcánico, generado por fusión de hielo, lluvias sobre depósitos o rotura de lagos.",
+  "ingles": "lahar",
+  "confundir": "La lava es roca fundida; el lahar es barro y detritos arrastrados por agua.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "ceniza volcánica",
+  "simple": "Fragmentos muy pequeños de roca y vidrio que lanza un volcán.",
+  "tecnica": "Tefra de tamaño inferior a 2 mm, transportada por el viento, que daña motores, techumbres, redes y cultivos y afecta la salud.",
+  "ingles": "volcanic ash",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   11,
+   12,
+   20,
+   24
+  ]
+ },
+ {
+  "termino": "alerta técnica volcánica",
+  "simple": "Semáforo que indica cuánta actividad muestra un volcán vigilado.",
+  "tecnica": "Nivel de cuatro colores que el SERNAGEOMIN asigna según la actividad del volcán, insumo para las decisiones de protección civil.",
+  "ingles": "volcanic technical alert level",
+  "confundir": "No es la alerta a la población, que declara el sistema de protección civil.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "riesgo sistémico",
+  "simple": "El peligro de que una falla se extienda y afecte el funcionamiento de todo un conjunto de sistemas.",
+  "tecnica": "Riesgo que emerge de las interdependencias de un sistema, donde perturbaciones se propagan, se amplifican y pueden provocar fallas generalizadas.",
+  "ingles": "systemic risk",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "punto de inflexión de un sistema",
+  "simple": "Umbral tras el cual un sistema cambia de forma brusca y difícil de revertir.",
+  "tecnica": "Nivel crítico de presión a partir del cual un sistema se reorganiza, con cambios abruptos o irreversibles.",
+  "ingles": "tipping point",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   24
+  ]
+ },
+ {
+  "termino": "infraestructura crítica",
+  "simple": "Instalaciones y redes sin las cuales la sociedad no puede funcionar, como agua o electricidad.",
+  "tecnica": "Estructuras, instalaciones, redes y activos que sustentan servicios esenciales y cuya interrupción tiene efectos graves sobre la población.",
+  "ingles": "critical infrastructure",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "interdependencia de redes",
+  "simple": "Cuando un servicio necesita a otro para funcionar, y viceversa.",
+  "tecnica": "Relación bidireccional entre infraestructuras, de tipo físico, cibernético, geográfico o lógico, por la que el estado de una influye en el de otra.",
+  "ingles": "infrastructure interdependency",
+  "confundir": "La dependencia simple es en un solo sentido.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "falla de causa común",
+  "simple": "Cuando una sola causa hace fallar a la vez varios componentes que se suponían independientes.",
+  "tecnica": "Falla simultánea de múltiples elementos por un origen compartido, como una inundación que afecta equipos principales y de respaldo.",
+  "ingles": "common-cause failure",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "autonomía de respaldo",
+  "simple": "Cuánto tiempo puede seguir funcionando algo sin suministro externo.",
+  "tecnica": "Duración durante la cual una instalación mantiene sus funciones con baterías, generadores, estanques o reservas propias, bajo una carga definida.",
+  "ingles": "backup autonomy",
+  "unidad": "h",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "accidente Natech",
+  "simple": "Accidente industrial provocado por un fenómeno natural, como un derrame tras un terremoto.",
+  "tecnica": "Suceso tecnológico con liberación de sustancias peligrosas, incendio o explosión desencadenado por una amenaza natural.",
+  "ingles": "Natech accident",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "índice de seguridad hospitalaria",
+  "simple": "Evaluación de si un hospital podrá seguir atendiendo tras un desastre.",
+  "tecnica": "Instrumento OPS/OMS que estima la probabilidad de que un establecimiento siga funcionando, evaluando componentes estructurales, no estructurales y de gestión.",
+  "ingles": "Hospital Safety Index",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "vulnerabilidad social",
+  "simple": "Las características de personas o grupos que las hacen sufrir más daño o recuperarse peor.",
+  "tecnica": "Condiciones sociales, económicas e institucionales que aumentan la susceptibilidad de personas, hogares o comunidades a los impactos de una amenaza.",
+  "ingles": "social vulnerability",
+  "confundir": "La exposición es estar en el lugar amenazado, no la susceptibilidad a sufrir daño.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "inocuidad alimentaria",
+  "simple": "Que los alimentos no hagan daño a quien los come.",
+  "tecnica": "Garantía de que un alimento no causará efectos adversos cuando se prepare o consuma según su uso previsto.",
+  "ingles": "food safety",
+  "confundir": "La seguridad alimentaria se refiere a tener acceso suficiente a alimentos.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "asentamiento informal",
+  "simple": "Conjunto de viviendas sin títulos ni servicios formales, muchas veces en lugares peligrosos.",
+  "tecnica": "Área habitada sin tenencia segura ni urbanización reglamentaria, con viviendas precarias y acceso limitado a servicios; en Chile, campamento.",
+  "ingles": "informal settlement",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "pertinencia cultural",
+  "simple": "Que las medidas respeten y se ajusten a la lengua y costumbres de cada pueblo.",
+  "tecnica": "Criterio de diseño de políticas y mensajes que incorpora cosmovisiones, lenguas, organización y prácticas de las comunidades destinatarias.",
+  "ingles": "cultural appropriateness",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "escenario de riesgo",
+  "simple": "Relato ordenado de lo que podría pasar, con supuestos claros, para prepararse.",
+  "tecnica": "Descripción plausible y coherente de una secuencia de eventos, condiciones y consecuencias, construida para analizar el riesgo y probar respuestas.",
+  "ingles": "risk scenario",
+  "confundir": "No es un pronóstico ni implica una probabilidad asignada.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "cadena de impacto",
+  "simple": "Diagrama que muestra cómo una amenaza se transforma en daños paso a paso.",
+  "tecnica": "Representación causal que enlaza amenaza, factores de exposición y vulnerabilidad con impactos intermedios y finales.",
+  "ingles": "impact chain",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "árbol de fallas",
+  "simple": "Diagrama que descompone un problema grave en las causas que pueden producirlo.",
+  "tecnica": "Modelo lógico deductivo que representa con compuertas Y y O las combinaciones de fallas básicas que conducen a un evento superior.",
+  "ingles": "fault tree",
+  "confundir": "El árbol de eventos parte de un suceso inicial y avanza hacia sus consecuencias.",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "conjunto mínimo de corte",
+  "simple": "El grupo más pequeño de fallas que basta para causar el problema principal.",
+  "tecnica": "Combinación irreducible de eventos básicos cuya ocurrencia simultánea produce el evento superior de un árbol de fallas.",
+  "ingles": "minimal cut set",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "análisis de modos y efectos de falla",
+  "simple": "Revisión ordenada de cómo puede fallar cada parte y qué consecuencias tendría.",
+  "tecnica": "Método inductivo que identifica modos de falla, sus efectos y causas, y los prioriza por severidad, ocurrencia y detección.",
+  "ingles": "failure modes and effects analysis",
+  "simbolo": "AMEF",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "grafo de interdependencia",
+  "simple": "Dibujo de puntos y flechas que muestra qué depende de qué.",
+  "tecnica": "Representación de un sistema como nodos y aristas dirigidas que describen dependencias, sobre la que se calculan medidas de centralidad y propagación.",
+  "ingles": "interdependency graph",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "centralidad de intermediación",
+  "simple": "Medida de cuántas rutas de una red pasan por un punto.",
+  "tecnica": "Fracción de caminos más cortos entre pares de nodos que atraviesan un nodo dado; identifica cuellos de botella.",
+  "ingles": "betweenness centrality",
+  "falso_amigo": false,
+  "bloques": [
+   24
+  ]
+ },
+ {
+  "termino": "curva de recuperación",
+  "simple": "Gráfico de cómo se restablece un servicio con el tiempo tras una interrupción.",
+  "tecnica": "Trayectoria temporal del nivel de funcionalidad de un sistema desde el impacto hasta su restablecimiento, base de métricas de resiliencia.",
+  "ingles": "recovery curve",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   26
+  ]
+ },
+ {
+  "termino": "red bayesiana",
+  "simple": "Diagrama de causas y efectos con probabilidades que se actualizan al recibir información.",
+  "tecnica": "Modelo gráfico acíclico dirigido que representa variables y sus dependencias condicionales y permite inferencia probabilística.",
+  "ingles": "Bayesian network",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   27
+  ]
+ },
+ {
+  "termino": "incertidumbre profunda",
+  "simple": "Cuando ni siquiera hay acuerdo sobre qué probabilidades usar.",
+  "tecnica": "Situación en que no se conocen o no se acuerdan el modelo del sistema, las probabilidades de los factores o el valor de los resultados.",
+  "ingles": "deep uncertainty",
+  "falso_amigo": false,
+  "bloques": [
+   19,
+   24
+  ]
+ },
+ {
+  "termino": "ejercicio de mesa",
+  "simple": "Simulación conversada donde se practica cómo decidir en una emergencia, sin mover recursos.",
+  "tecnica": "Ejercicio basado en discusión en que participantes analizan un escenario y sus inyecciones para probar planes, roles y coordinación.",
+  "ingles": "tabletop exercise",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ }
+]

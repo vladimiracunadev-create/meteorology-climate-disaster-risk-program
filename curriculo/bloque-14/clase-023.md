@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 2 · Ciclones extratropicales y estructura vertical | avanzado | 90 min | [MET-14-021](clase-021.md), [MET-14-022](clase-022.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 2 · Ciclones extratropicales y estructura vertical | avanzado | 90 min | [MET-14-020](clase-020.md), [MET-14-021](clase-021.md), [MET-12-018](../bloque-12/clase-018.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

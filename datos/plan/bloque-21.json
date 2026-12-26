@@ -50,7 +50,10 @@
     "Daño según exposición y vulnerabilidad",
     "Ejemplo del desierto frente al sur"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-041",
+    "MET-01-043"
+   ],
    "legado": [
     "MET-14-01"
    ]
@@ -68,7 +71,9 @@
     "Errores de interpretación"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-13-007",
+    "MET-13-046"
    ],
    "legado": []
   },
@@ -85,7 +90,8 @@
     "Dependencia estadística entre variables"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-13-051"
    ],
    "legado": [
     "MET-14-02"
@@ -103,7 +109,10 @@
     "Forzamiento orográfico y sinóptico",
     "Intensidad horaria frente a total diario"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-07-008",
+    "MET-07-056"
+   ],
    "legado": [
     "MET-14-03"
    ]
@@ -120,7 +129,9 @@
     "Prohibición de cruzar cauces",
     "Reporte responsable de avistamientos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-052"
+   ],
    "legado": []
   },
   {
@@ -136,7 +147,8 @@
     "Reportes ciudadanos verificados"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-11-060"
    ],
    "legado": []
   },
@@ -153,7 +165,8 @@
     "Avisos de muy corto plazo de la DMC"
    ],
    "prerrequisitos": [
-    6
+    6,
+    "MET-12-056"
    ],
    "legado": []
   },
@@ -171,7 +184,8 @@
    ],
    "prerrequisitos": [
     3,
-    4
+    4,
+    6
    ],
    "legado": []
   },
@@ -187,7 +201,10 @@
     "Mecanismos de disparo",
     "Inhibición convectiva"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-03-050",
+    "MET-03-051"
+   ],
    "legado": []
   },
   {
@@ -203,7 +220,8 @@
     "Limitaciones de un índice aislado"
    ],
    "prerrequisitos": [
-    9
+    9,
+    "MET-03-059"
    ],
    "legado": []
   },
@@ -220,7 +238,8 @@
     "Tormentas de masa de aire"
    ],
    "prerrequisitos": [
-    9
+    9,
+    "MET-07-034"
    ],
    "legado": []
   },
@@ -256,7 +275,9 @@
     "Piscina fría y regeneración"
    ],
    "prerrequisitos": [
-    12
+    11,
+    12,
+    "MET-08-066"
    ],
    "legado": [
     "MET-14-04"
@@ -275,7 +296,9 @@
     "Velocidad radial del radar Doppler"
    ],
    "prerrequisitos": [
-    13
+    13,
+    "MET-12-040",
+    "MET-14-043"
    ],
    "legado": [
     "MET-14-24"
@@ -294,7 +317,8 @@
     "Ciclo diurno sudamericano"
    ],
    "prerrequisitos": [
-    13
+    13,
+    "MET-14-045"
    ],
    "legado": [
     "MET-14-25"
@@ -313,7 +337,8 @@
     "Influencia a sotavento de los Andes"
    ],
    "prerrequisitos": [
-    15
+    15,
+    "MET-10-018"
    ],
    "legado": [
     "MET-14-26"
@@ -332,7 +357,8 @@
     "Racha extensa y persistente"
    ],
    "prerrequisitos": [
-    15
+    15,
+    "MET-12-040"
    ],
    "legado": [
     "MET-14-23"
@@ -351,7 +377,8 @@
     "Señales en radar y satélite"
    ],
    "prerrequisitos": [
-    15
+    15,
+    "MET-12-039"
    ],
    "legado": [
     "MET-14-27"
@@ -370,6 +397,8 @@
     "Contraste con lo observado"
    ],
    "prerrequisitos": [
+    10,
+    13,
     18
    ],
    "legado": []
@@ -386,7 +415,10 @@
     "Estructura tripolar",
     "Campo eléctrico y ruptura"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    9,
+    "MET-07-025"
+   ],
    "legado": []
   },
   {
@@ -422,7 +454,8 @@
     "Tormentas secas e incendios"
    ],
    "prerrequisitos": [
-    21
+    21,
+    "MET-12-053"
    ],
    "legado": [
     "MET-14-29"
@@ -474,7 +507,10 @@
     "Crecimiento húmedo y seco",
     "Capas concéntricas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    12,
+    "MET-07-026"
+   ],
    "legado": []
   },
   {
@@ -490,7 +526,8 @@
     "Altura del nivel de fusión"
    ],
    "prerrequisitos": [
-    25
+    25,
+    "MET-12-038"
    ],
    "legado": [
     "MET-14-06",
@@ -510,7 +547,8 @@
     "Peritaje agrícola"
    ],
    "prerrequisitos": [
-    26
+    26,
+    "MET-12-046"
    ],
    "legado": []
   },
@@ -526,7 +564,10 @@
     "Racha y viento medio",
     "Temporales del extremo austral"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-08-006",
+    "MET-14-004"
+   ],
    "legado": [
     "MET-14-07"
    ]
@@ -544,7 +585,9 @@
     "Riesgo para incendios y redes"
    ],
    "prerrequisitos": [
-    28
+    28,
+    "MET-09-042",
+    "MET-09-043"
    ],
    "legado": []
   },
@@ -561,7 +604,8 @@
     "Cizalladura para aeronaves"
    ],
    "prerrequisitos": [
-    28
+    11,
+    "MET-03-040"
    ],
    "legado": [
     "MET-14-22"
@@ -580,7 +624,8 @@
     "Temporal de viento de agosto 2024"
    ],
    "prerrequisitos": [
-    30
+    2,
+    29
    ],
    "legado": []
   },
@@ -597,6 +642,7 @@
     "Lecciones de vigilancia"
    ],
    "prerrequisitos": [
+    10,
     22,
     26
    ],
@@ -614,7 +660,9 @@
     "Peritaje de daños",
     "Tornados supercelulares y no supercelulares"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    14
+   ],
    "legado": [
     "MET-14-08"
    ]
@@ -632,6 +680,7 @@
     "Límites de la anticipación"
    ],
    "prerrequisitos": [
+    14,
     33
    ],
    "legado": [
@@ -651,6 +700,7 @@
     "Distinción con tolvaneras"
    ],
    "prerrequisitos": [
+    11,
     33
    ],
    "legado": [
@@ -707,6 +757,7 @@
     "Aviso de condiciones favorables"
    ],
    "prerrequisitos": [
+    5,
     37
    ],
    "legado": []
@@ -723,7 +774,10 @@
     "Frentes y cintas transportadoras",
     "Trayectorias en el Pacífico sur"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-08-062",
+    "MET-14-023"
+   ],
    "legado": [
     "MET-14-18"
    ]
@@ -741,7 +795,8 @@
     "Aviso desde autoridad marítima"
    ],
    "prerrequisitos": [
-    39
+    39,
+    "MET-15-011"
    ],
    "legado": []
   },
@@ -758,7 +813,8 @@
     "Viento y lluvia en el sur de Chile"
    ],
    "prerrequisitos": [
-    39
+    39,
+    "MET-14-020"
    ],
    "legado": []
   },
@@ -775,7 +831,8 @@
     "Temporales de junio de 2023"
    ],
    "prerrequisitos": [
-    39
+    39,
+    "MET-14-028"
    ],
    "legado": [
     "MET-14-17"
@@ -794,7 +851,8 @@
     "Casos en el Pacífico suroriental"
    ],
    "prerrequisitos": [
-    39
+    39,
+    "MET-14-022"
    ],
    "legado": [
     "MET-14-36"
@@ -813,7 +871,8 @@
     "Dificultad de pronóstico"
    ],
    "prerrequisitos": [
-    43
+    "MET-08-069",
+    "MET-14-032"
    ],
    "legado": []
   },
@@ -830,7 +889,8 @@
     "Rareza en el Pacífico suroriental"
    ],
    "prerrequisitos": [
-    43
+    43,
+    "MET-08-070"
    ],
    "legado": [
     "MET-14-37"
@@ -849,7 +909,8 @@
     "Incertidumbres del diagnóstico"
    ],
    "prerrequisitos": [
-    45
+    37,
+    39
    ],
    "legado": []
   },
@@ -865,7 +926,10 @@
     "Nevada en Santiago de julio 2017",
     "Nieve en zonas bajas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-07-048",
+    "MET-14-037"
+   ],
    "legado": []
   },
   {
@@ -881,7 +945,8 @@
     "Temporales históricos en Portillo"
    ],
    "prerrequisitos": [
-    47
+    47,
+    "MET-07-053"
    ],
    "legado": [
     "MET-14-10",
@@ -937,7 +1002,8 @@
     "Terreno de 30 a 45 grados"
    ],
    "prerrequisitos": [
-    48
+    48,
+    "MET-15-026"
    ],
    "legado": [
     "MET-14-39"
@@ -973,7 +1039,8 @@
     "Respuesta rápida de quebradas"
    ],
    "prerrequisitos": [
-    48
+    48,
+    "MET-15-033"
    ],
    "legado": [
     "MET-14-40"
@@ -991,7 +1058,9 @@
     "Altas frías posfrontales",
     "Impacto en personas sin vivienda"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-14-007"
+   ],
    "legado": [
     "MET-14-14"
    ]
@@ -1009,7 +1078,8 @@
     "Heladas históricas del valle central"
    ],
    "prerrequisitos": [
-    54
+    54,
+    "MET-04-009"
    ],
    "legado": [
     "MET-14-12"
@@ -1028,7 +1098,8 @@
     "Escarcha en caminos"
    ],
    "prerrequisitos": [
-    54
+    54,
+    "MET-07-049"
    ],
    "legado": [
     "MET-14-46"
@@ -1046,7 +1117,9 @@
     "Máximo de diciembre a marzo",
     "Modulación por ENOS"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-10-027"
+   ],
    "legado": [
     "MET-14-34"
    ]
@@ -1064,6 +1137,7 @@
     "Lluvias en zonas hiperáridas"
    ],
    "prerrequisitos": [
+    44,
     57
    ],
    "legado": []
@@ -1081,6 +1155,7 @@
     "Lluvias en Arica y Tarapacá"
    ],
    "prerrequisitos": [
+    9,
     57
    ],
    "legado": [
@@ -1099,7 +1174,10 @@
     "Haboobs por frentes de racha",
     "Humedad del suelo"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-09-010",
+    "MET-09-014"
+   ],
    "legado": [
     "MET-14-15"
    ]
@@ -1117,7 +1195,8 @@
     "Material particulado asociado"
    ],
    "prerrequisitos": [
-    60
+    60,
+    "MET-09-036"
    ],
    "legado": [
     "MET-14-47"
@@ -1136,7 +1215,10 @@
     "Conductas seguras recomendadas"
    ],
    "prerrequisitos": [
-    61
+    49,
+    51,
+    53,
+    58
    ],
    "legado": []
   },
@@ -1152,7 +1234,10 @@
     "Índice de tornado significativo",
     "Calibración fuera de Norteamérica"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    10,
+    "MET-14-044"
+   ],
    "legado": [
     "MET-14-21"
    ]
@@ -1170,7 +1255,8 @@
     "Verificación de la señal"
    ],
    "prerrequisitos": [
-    63
+    63,
+    "MET-16-049"
    ],
    "legado": []
   },
@@ -1187,7 +1273,8 @@
     "Fatiga de los receptores"
    ],
    "prerrequisitos": [
-    63
+    2,
+    "MET-17-014"
    ],
    "legado": [
     "MET-14-50"
@@ -1206,7 +1293,8 @@
     "Incertidumbre cartografiada"
    ],
    "prerrequisitos": [
-    63
+    2,
+    3
    ],
    "legado": [
     "MET-14-51"
@@ -1225,7 +1313,8 @@
     "Enlace con fuente oficial"
    ],
    "prerrequisitos": [
-    63
+    2,
+    5
    ],
    "legado": [
     "MET-14-20"
@@ -1244,6 +1333,7 @@
     "Campos y control de calidad"
    ],
    "prerrequisitos": [
+    6,
     67
    ],
    "legado": []
@@ -1261,6 +1351,7 @@
     "Publicación de datos abiertos"
    ],
    "prerrequisitos": [
+    65,
     66,
     68
    ],

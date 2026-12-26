@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 6 · Valor, impactos y comunicación | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 6 · Valor, impactos y comunicación | intermedio | 75 min | [MET-17-024](clase-024.md), [MET-14-060](../bloque-14/clase-060.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

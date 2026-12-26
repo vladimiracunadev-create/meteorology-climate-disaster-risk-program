@@ -1,0 +1,459 @@
+[
+ {
+  "termino": "severidad meteorológica",
+  "simple": "Cuán intenso es un fenómeno en sus propias medidas físicas, como viento o granizo.",
+  "tecnica": "Magnitud física de un fenómeno respecto de umbrales definidos; no equivale a su rareza climatológica ni al daño que produce, que dependen del lugar y de la exposición.",
+  "ingles": "meteorological severity",
+  "confundir": "El impacto depende además de exposición y vulnerabilidad; un fenómeno intenso en zona deshabitada puede no causar daños.",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "convección profunda",
+  "simple": "Ascenso vigoroso de aire cálido y húmedo que forma nubes que alcanzan gran altura.",
+  "tecnica": "Convección húmeda que se extiende por buena parte de la troposfera y produce cumulonimbos, con precipitación intensa y actividad eléctrica.",
+  "ingles": "deep convection",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "tormenta unicelular",
+  "simple": "Una tormenta sencilla y corta, formada por una sola columna de ascenso.",
+  "tecnica": "Tormenta compuesta por una única celda convectiva con fases de cúmulo, madurez y disipación, típica de ambientes con cizalladura débil y duración menor de una hora.",
+  "ingles": "single-cell storm",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "tormenta multicelular",
+  "simple": "Conjunto de celdas en distintas etapas que se van relevando y mantienen activa la tormenta.",
+  "tecnica": "Sistema de varias celdas convectivas en diferentes fases, donde las piscinas frías favorecen la generación de nuevas celdas y prolongan la vida del conjunto.",
+  "ingles": "multicell storm",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "supercelda",
+  "simple": "Una tormenta muy organizada con una corriente ascendente que gira.",
+  "tecnica": "Tormenta convectiva con un mesociclón persistente asociado a su corriente ascendente, favorecida por fuerte cizalladura, capaz de granizo grande, vientos dañinos y tornados.",
+  "ingles": "supercell",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "mesociclón",
+  "simple": "La rotación de varios kilómetros dentro de una tormenta intensa.",
+  "tecnica": "Vórtice de escala de 2 a 10 km con vorticidad vertical significativa en una tormenta convectiva, detectable como dipolo de velocidad radial en radar Doppler.",
+  "ingles": "mesocyclone",
+  "confundir": "El tornado es un vórtice mucho más pequeño que toca el suelo; el mesociclón está dentro de la nube.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "derecho",
+  "simple": "Una ola de vientos muy dañinos y en línea recta que recorre cientos de kilómetros junto a tormentas.",
+  "tecnica": "Tormenta de viento extensa y de larga duración asociada a una línea o sistema convectivo que se desplaza rápido, con rachas severas a lo largo de cientos de kilómetros.",
+  "ingles": "derecho",
+  "confundir": "El tornado daña una franja angosta con vientos rotatorios; el derecho, una franja ancha con vientos casi rectos.",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "entrenamiento de células",
+  "simple": "Tormentas que pasan una tras otra por el mismo lugar, como vagones de un tren.",
+  "tecnica": "Propagación sucesiva de celdas convectivas sobre una misma zona, que produce acumulados extremos aunque cada celda sea móvil.",
+  "ingles": "cell training",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "vectores de Corfidi",
+  "simple": "Método para estimar hacia dónde y con qué rapidez se desplazará un conjunto de tormentas.",
+  "tecnica": "Técnica que estima el movimiento de sistemas convectivos combinando la advección por el viento medio de la capa nubosa con la propagación asociada al chorro de capas bajas.",
+  "ingles": "Corfidi vectors",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "electrificación de la nube",
+  "simple": "El proceso por el que una tormenta separa cargas eléctricas en su interior.",
+  "tecnica": "Separación de cargas, principalmente por colisiones entre graupel y cristales de hielo en presencia de agua subfundida, y su redistribución por sedimentación y corrientes verticales.",
+  "ingles": "cloud electrification",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   21
+  ]
+ },
+ {
+  "termino": "descarga nube-tierra",
+  "simple": "El rayo que conecta la nube con el suelo.",
+  "tecnica": "Descarga eléctrica atmosférica entre una nube y la superficie, precedida por un líder y seguida de una o más descargas de retorno, con polaridad negativa o positiva.",
+  "ingles": "cloud-to-ground flash",
+  "confundir": "El relámpago intranube ocurre dentro de la nube y es el más frecuente.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "líder escalonado",
+  "simple": "El canal que el rayo va abriendo a saltos antes de que ocurra el destello principal.",
+  "tecnica": "Descarga precursora que avanza desde la nube en pasos discretos de decenas de metros, ionizando el aire hasta unirse con una descarga ascendente desde el suelo.",
+  "ingles": "stepped leader",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "densidad de descargas a tierra",
+  "simple": "Cuántos rayos caen en un kilómetro cuadrado en un año.",
+  "tecnica": "Número medio de descargas nube-tierra por unidad de área y tiempo, obtenido de redes de detección y usado en el diseño de protecciones.",
+  "ingles": "ground flash density",
+  "simbolo": "Ng",
+  "unidad": "km⁻²·año⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "tensión de paso",
+  "simple": "La diferencia de voltaje entre los pies cuando un rayo cae cerca y la corriente recorre el suelo.",
+  "tecnica": "Diferencia de potencial entre dos puntos del terreno separados por un paso, producida por la dispersión de la corriente de una descarga, capaz de circular por el cuerpo.",
+  "ingles": "step voltage",
+  "unidad": "V",
+  "confundir": "La tensión de contacto aparece al tocar un objeto energizado, no entre los dos pies.",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "región de eco débil acotado",
+  "simple": "Un hueco en el radar, rodeado de eco fuerte, que delata un ascenso muy violento.",
+  "tecnica": "Zona de baja reflectividad rodeada lateral y superiormente por ecos intensos, asociada a una corriente ascendente tan fuerte que las partículas no alcanzan a crecer en ella.",
+  "ingles": "bounded weak echo region",
+  "simbolo": "BWER",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "contenido de agua líquida integrado verticalmente",
+  "simple": "Estimación por radar de cuánta agua o hielo hay en la columna de una tormenta.",
+  "tecnica": "Integral vertical del contenido de agua líquida inferido de la reflectividad radar, usada como indicador de intensidad convectiva y posible granizo.",
+  "ingles": "vertically integrated liquid",
+  "simbolo": "VIL",
+  "unidad": "kg/m²",
+  "confundir": "El agua precipitable se refiere al vapor de la columna, no a las gotas.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "racha máxima",
+  "simple": "El golpe de viento más fuerte en un intervalo corto.",
+  "tecnica": "Máximo de la velocidad del viento promediada sobre unos 3 segundos dentro de un período de observación, según la práctica recomendada por la OMM.",
+  "ingles": "peak wind gust",
+  "unidad": "m/s",
+  "confundir": "El viento medio se promedia usualmente en 10 minutos y es menor que la racha.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   11,
+   21
+  ]
+ },
+ {
+  "termino": "tornado",
+  "simple": "Una columna de aire que gira violentamente y toca el suelo bajo una nube de tormenta.",
+  "tecnica": "Columna de aire en rotación violenta, en contacto con la superficie y con una nube convectiva, con o sin embudo visible.",
+  "ingles": "tornado",
+  "confundir": "La tromba marina es el fenómeno sobre agua; una tolvanera no cuelga de una nube.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   24
+  ]
+ },
+ {
+  "termino": "escala Fujita mejorada",
+  "simple": "Escala de EF0 a EF5 que clasifica tornados según los daños que dejan.",
+  "tecnica": "Escala que estima la velocidad de las rachas de un tornado a partir del grado de daño en indicadores definidos de construcciones y vegetación.",
+  "ingles": "Enhanced Fujita scale",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "tornadogénesis",
+  "simple": "El proceso por el que se forma un tornado.",
+  "tecnica": "Secuencia de procesos que concentra e intensifica la vorticidad cercana a la superficie hasta formar un vórtice tornádico; aún no se comprende por completo.",
+  "ingles": "tornadogenesis",
+  "confundir": "Detectar un mesociclón no implica que habrá tornado: muchas superceldas nunca lo producen.",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "tromba marina",
+  "simple": "Un remolino en forma de columna sobre el mar o un lago, unido a una nube.",
+  "tecnica": "Vórtice columnar sobre una superficie de agua conectado a una nube cumuliforme; puede ser de buen tiempo o tornádica según su origen.",
+  "ingles": "waterspout",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "nube embudo",
+  "simple": "Un cono de nube que cuelga de la tormenta y todavía no toca el suelo.",
+  "tecnica": "Nube en forma de cono asociada a una columna de aire en rotación que se extiende desde la base de una nube convectiva; se considera tornado si hay circulación en superficie.",
+  "ingles": "funnel cloud",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "remolino de polvo",
+  "simple": "Un torbellino que levanta tierra en días soleados, sin nube encima.",
+  "tecnica": "Vórtice pequeño de eje vertical generado por calentamiento intenso de la superficie y convergencia local, visible por el polvo, sin conexión con una nube.",
+  "ingles": "dust devil",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   21
+  ]
+ },
+ {
+  "termino": "sting jet",
+  "simple": "Un chorro estrecho de vientos muy fuertes que puede aparecer en ciertas borrascas intensas.",
+  "tecnica": "Corriente mesoescalar descendente que emerge de la nubosidad en la punta de la cabeza nubosa de algunos ciclones tipo Shapiro-Keyser y produce rachas extremas en superficie.",
+  "ingles": "sting jet",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "transporte integrado de vapor de agua",
+  "simple": "Cuánto vapor está moviendo la atmósfera en toda su altura sobre un lugar.",
+  "tecnica": "Magnitud de la integral vertical del flujo horizontal de humedad específica, usada para identificar y clasificar ríos atmosféricos.",
+  "ingles": "integrated water vapour transport",
+  "simbolo": "IVT",
+  "unidad": "kg/(m·s)",
+  "confundir": "El agua precipitable mide vapor almacenado, no cuánto se desplaza.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "ciclón subtropical",
+  "simple": "Un ciclón mixto, con rasgos de borrasca de latitudes medias y de ciclón tropical.",
+  "tecnica": "Sistema de baja presión no frontal o débilmente frontal con características híbridas, convección alejada del centro y núcleo cálido bajo con frío en altura.",
+  "ingles": "subtropical cyclone",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "razón nieve-agua",
+  "simple": "Cuántos centímetros de nieve equivalen a un centímetro de agua.",
+  "tecnica": "Cociente entre el espesor de nieve caída y la altura de agua que contiene; varía mucho con la temperatura y el viento, y el valor 10:1 es solo una aproximación.",
+  "ingles": "snow-to-liquid ratio",
+  "simbolo": "SLR",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   21
+  ]
+ },
+ {
+  "termino": "terremoto blanco",
+  "simple": "Nombre chileno para grandes nevazones que aíslan zonas y causan muchas pérdidas.",
+  "tecnica": "Denominación popular en Chile de emergencias por nevadas y frío extremos, como la de 1995 en el sur, con aislamiento de personas y gran mortandad de ganado.",
+  "ingles": "white earthquake",
+  "confundir": "No es un sismo; el nombre describe la magnitud del desastre por nieve.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   24
+  ]
+ },
+ {
+  "termino": "avalancha de placa",
+  "simple": "Desprendimiento de un bloque compacto de nieve que se rompe y desliza ladera abajo.",
+  "tecnica": "Avalancha originada por la fractura de una capa cohesionada de nieve sobre una capa débil, con línea de fractura nítida y gran capacidad destructiva.",
+  "ingles": "slab avalanche",
+  "confundir": "La avalancha de nieve suelta parte de un punto y se abre en forma de pera.",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "ola de frío",
+  "simple": "Varios días seguidos con temperaturas mucho más bajas de lo normal.",
+  "tecnica": "Episodio persistente de temperaturas anormalmente bajas respecto de la climatología local, definido por umbrales percentiles y una duración mínima.",
+  "ingles": "cold spell",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "helada negra",
+  "simple": "Helada con aire muy seco que daña las plantas sin formar escarcha blanca.",
+  "tecnica": "Enfriamiento bajo 0 °C sin depósito visible de hielo, por el bajo punto de rocío, con congelación de tejidos vegetales y ennegrecimiento posterior.",
+  "ingles": "black frost",
+  "confundir": "La helada blanca deja escarcha porque el aire alcanza la saturación respecto del hielo.",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "hielo negro",
+  "simple": "Capa fina y transparente de hielo sobre el camino, difícil de ver.",
+  "tecnica": "Delgada capa de hielo liso sobre pavimento, formada por congelación de agua líquida o gotas subfundidas, que deja ver el color de la superficie.",
+  "ingles": "black ice",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "tormenta de polvo",
+  "simple": "Viento que levanta grandes cantidades de polvo y reduce mucho la visibilidad.",
+  "tecnica": "Suspensión de partículas de suelo por viento intenso y turbulento que reduce la visibilidad horizontal a menos de 1 000 m.",
+  "ingles": "dust storm",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "haboob",
+  "simple": "Muro de polvo levantado por el viento frío que sale de una tormenta.",
+  "tecnica": "Tormenta de polvo generada por el frente de racha de una corriente descendente convectiva, con un borde delantero abrupto en forma de pared.",
+  "ingles": "haboob",
+  "falso_amigo": false,
+  "bloques": [
+   21
+  ]
+ },
+ {
+  "termino": "saltación",
+  "simple": "El avance a saltitos de los granos de arena empujados por el viento.",
+  "tecnica": "Modo de transporte en que partículas de tamaño arena se elevan brevemente, vuelven a impactar el suelo y desprenden otras, incluyendo polvo fino.",
+  "ingles": "saltation",
+  "falso_amigo": true,
+  "bloques": [
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "velocidad umbral de fricción",
+  "simple": "La fuerza mínima del viento sobre el suelo necesaria para empezar a mover sus granos.",
+  "tecnica": "Valor de la velocidad de fricción a partir del cual las fuerzas aerodinámicas superan las que mantienen las partículas en reposo, dependiente del tamaño, humedad y rugosidad.",
+  "ingles": "threshold friction velocity",
+  "simbolo": "u*t",
+  "unidad": "m/s",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   21
+  ]
+ },
+ {
+  "termino": "índice de pronóstico extremo",
+  "simple": "Un valor que avisa cuando el ensamble prevé algo muy distinto de lo habitual para la época.",
+  "tecnica": "Índice del ECMWF entre −1 y 1 que mide la diferencia entre la distribución del ensamble y la climatología del modelo; valores extremos señalan situaciones anómalas.",
+  "ingles": "extreme forecast index",
+  "simbolo": "EFI",
+  "confundir": "No es una probabilidad de ocurrencia ni indica por sí solo el impacto.",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   16,
+   21
+  ]
+ },
+ {
+  "termino": "catálogo de eventos severos",
+  "simple": "Lista ordenada de fenómenos dañinos ocurridos, con fecha, lugar y evidencia.",
+  "tecnica": "Base de datos de eventos con criterios de inclusión explícitos, campos normalizados y fuentes verificables, sujeta a sesgos de detección y reporte.",
+  "ingles": "severe event catalogue",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   26
+  ]
+ },
+ {
+  "termino": "piscina fría",
+  "simple": "Charco de aire frío que deja una tormenta bajo ella y que puede disparar otras.",
+  "tecnica": "Masa de aire denso enfriado por evaporación y fusión de la precipitación que se expande en superficie, cuyo borde es el frente de racha.",
+  "ingles": "cold pool",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21
+  ]
+ },
+ {
+  "termino": "tapa convectiva",
+  "simple": "Una tapa de aire estable que impide que las nubes crezcan hasta vencerla.",
+  "tecnica": "Capa cercana a la superficie, a menudo con inversión, donde la parcela ascendente es más fría que su entorno y requiere forzamiento para superar el nivel de convección libre.",
+  "ingles": "capping inversion",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   14,
+   21
+  ]
+ }
+]

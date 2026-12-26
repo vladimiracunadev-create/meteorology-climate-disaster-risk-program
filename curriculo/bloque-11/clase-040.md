@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | avanzado | 90 min | [MET-11-033](clase-033.md), [MET-11-035](clase-035.md), [MET-11-039](clase-039.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | avanzado | 90 min | [MET-11-031](clase-031.md), [MET-11-033](clase-033.md), [MET-11-039](clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Observación en altura y marina:** Sube desde la superficie con globos y perfiladores activos, y se extiende al océano donde las observaciones escasean.
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
+
+## 📖 Términos del glosario
+
+[ceilómetro](../../docs/glosarios/letra-c.md#ceilómetro) · [inversión térmica](../../docs/glosarios/letra-i.md#inversión-térmica) · [radiosonda](../../docs/glosarios/letra-r.md#radiosonda) · [vaguada costera](../../docs/glosarios/letra-v.md#vaguada-costera)
 
 ---
 

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[Protocolo de Montreal](../../docs/glosarios/letra-p.md#protocolo-de-montreal)
+
 ---
 
 <sub>[← MET-06-023](clase-023.md) · [Bloque 06: Composición, estructura y química atmosférica](README.md) · [Índice](../INDICE.md) · [MET-06-025 →](clase-025.md)</sub>

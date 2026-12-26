@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 3 · Crecimiento de gotas y cristales | intermedio | 90 min | [MET-07-023](clase-023.md), [MET-07-027](clase-027.md), [MET-07-030](clase-030.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 3 · Crecimiento de gotas y cristales | intermedio | 90 min | [MET-07-020](clase-020.md), [MET-07-021](clase-021.md), [MET-07-023](clase-023.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

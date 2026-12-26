@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 1 · Pregunta, literatura y diseño del estudio | inicial | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 1 · Pregunta, literatura y diseño del estudio | inicial | 75 min | [MET-27-001](clase-001.md), [MET-13-009](../bloque-13/clase-009.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

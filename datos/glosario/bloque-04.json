@@ -1,0 +1,529 @@
+[
+ {
+  "termino": "radiación electromagnética",
+  "simple": "Energía que viaja como ondas, incluso por el vacío, como la luz o el calor del Sol.",
+  "tecnica": "Propagación de energía mediante campos eléctricos y magnéticos oscilantes, caracterizada por su longitud de onda o frecuencia, que no requiere medio material.",
+  "ingles": "electromagnetic radiation",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "conducción térmica",
+  "simple": "Paso de calor por contacto, sin que la materia se traslade.",
+  "tecnica": "Transferencia de energía térmica por interacciones moleculares a lo largo de un gradiente de temperatura, sin desplazamiento macroscópico de materia.",
+  "ingles": "thermal conduction",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "irradiancia",
+  "simple": "La potencia de la radiación que llega a cada metro cuadrado.",
+  "tecnica": "Flujo radiante que incide sobre una superficie dividido por el área de esa superficie; potencia recibida por unidad de área.",
+  "ingles": "irradiance",
+  "simbolo": "E",
+  "unidad": "W m⁻²",
+  "confundir": "La irradiación es la energía acumulada en un periodo, expresada en joules o kilowatts hora por metro cuadrado.",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "radiancia",
+  "simple": "La radiación que viaja en una dirección determinada, como la que capta un sensor de satélite.",
+  "tecnica": "Flujo radiante por unidad de área proyectada y por unidad de ángulo sólido en una dirección dada.",
+  "ingles": "radiance",
+  "simbolo": "L",
+  "unidad": "W m⁻² sr⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "cuerpo negro",
+  "simple": "Objeto ideal que absorbe toda la radiación que recibe y emite lo máximo posible.",
+  "tecnica": "Cuerpo ideal que absorbe toda la radiación incidente y emite, en equilibrio térmico, con un espectro que depende solo de su temperatura según la ley de Planck.",
+  "ingles": "black body",
+  "confundir": "No tiene que verse negro: el Sol se comporta aproximadamente como un cuerpo negro y brilla intensamente.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12
+  ]
+ },
+ {
+  "termino": "ley de Wien",
+  "simple": "Mientras más caliente es un cuerpo, más corta es la onda en que más emite.",
+  "tecnica": "Ley que establece que la longitud de onda del máximo de emisión de un cuerpo negro es inversamente proporcional a su temperatura absoluta.",
+  "ingles": "Wien's displacement law",
+  "confundir": "Indica dónde está el máximo de emisión, no cuánta energía total emite el cuerpo.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "ley de Stefan-Boltzmann",
+  "simple": "Un cuerpo caliente emite muchísima más energía: crece con la cuarta potencia de su temperatura.",
+  "tecnica": "La emitancia total de un cuerpo negro es igual a σT⁴, con σ cercana a 5,67×10⁻⁸ W m⁻² K⁻⁴.",
+  "ingles": "Stefan-Boltzmann law",
+  "confundir": "Se refiere a la emisión total en todo el espectro, mientras Planck describe cada longitud de onda.",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "emisividad",
+  "simple": "Cuánto emite un objeto comparado con el emisor perfecto a su misma temperatura.",
+  "tecnica": "Cociente entre la emitancia de una superficie y la de un cuerpo negro a la misma temperatura; adimensional, entre 0 y 1.",
+  "ingles": "emissivity",
+  "simbolo": "ε",
+  "confundir": "No es la emitancia: la emisividad es una razón sin unidades y la emitancia es potencia por área.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "radiación de onda corta",
+  "simple": "La radiación que viene principalmente del Sol, incluida la luz visible.",
+  "tecnica": "Radiación de longitudes de onda entre aproximadamente 0,3 y 4 micrómetros, que concentra la energía solar.",
+  "ingles": "shortwave radiation",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "radiación de onda larga",
+  "simple": "El calor invisible que emiten la Tierra, las nubes y el aire.",
+  "tecnica": "Radiación infrarroja térmica de longitudes de onda mayores que unos 4 micrómetros, emitida por la superficie y la atmósfera.",
+  "ingles": "longwave radiation",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9,
+   10,
+   16
+  ]
+ },
+ {
+  "termino": "ventana atmosférica",
+  "simple": "Franja de colores invisibles por donde el calor de la superficie escapa casi sin ser absorbido.",
+  "tecnica": "Intervalo espectral, principalmente entre 8 y 12 micrómetros, en el que la atmósfera despejada absorbe poco la radiación infrarroja.",
+  "ingles": "atmospheric window",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "constante solar",
+  "simple": "La energía del Sol que llega al borde de la atmósfera a la distancia media de la Tierra.",
+  "tecnica": "Irradiancia solar total incidente sobre una superficie perpendicular a los rayos a una unidad astronómica; su valor es cercano a 1361 W m⁻².",
+  "ingles": "total solar irradiance",
+  "unidad": "W m⁻²",
+  "confundir": "Pese a su nombre varía ligeramente con el ciclo de actividad solar.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15
+  ]
+ },
+ {
+  "termino": "insolación",
+  "simple": "La cantidad de energía del Sol que recibe un lugar en un día u otro periodo.",
+  "tecnica": "En radiación, energía solar incidente por unidad de superficie horizontal en un periodo; en climatología puede designar también las horas de sol.",
+  "ingles": "insolation",
+  "unidad": "MJ m⁻²",
+  "confundir": "La heliofanía o duración de la insolación se mide en horas, no en energía.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   4,
+   15
+  ]
+ },
+ {
+  "termino": "albedo",
+  "simple": "La fracción de la luz del Sol que una superficie devuelve sin absorber.",
+  "tecnica": "Razón entre la radiación solar reflejada por una superficie o un planeta y la incidente; adimensional, entre 0 y 1.",
+  "ingles": "albedo",
+  "simbolo": "α",
+  "confundir": "No es la reflectividad de una sola longitud de onda; suele referirse al conjunto del espectro solar.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12,
+   15
+  ]
+ },
+ {
+  "termino": "ciclos de Milankovitch",
+  "simple": "Cambios muy lentos de la órbita y el eje de la Tierra que influyen en las glaciaciones.",
+  "tecnica": "Variaciones periódicas de excentricidad, oblicuidad y precesión que modifican la distribución estacional y latitudinal de la insolación en escalas de decenas a cientos de miles de años.",
+  "ingles": "Milankovitch cycles",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "dispersión de Rayleigh",
+  "simple": "Desvío de la luz por moléculas muy pequeñas; por eso el cielo se ve azul.",
+  "tecnica": "Dispersión de radiación por partículas mucho menores que la longitud de onda, con intensidad inversamente proporcional a la cuarta potencia de esta.",
+  "ingles": "Rayleigh scattering",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12
+  ]
+ },
+ {
+  "termino": "dispersión de Mie",
+  "simple": "Desvío de la luz por partículas de tamaño parecido a la longitud de onda, como humo o gotitas.",
+  "tecnica": "Solución de la dispersión electromagnética por partículas esféricas, relevante cuando su tamaño es comparable a la longitud de onda; dispersa preferentemente hacia delante.",
+  "ingles": "Mie scattering",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   16
+  ]
+ },
+ {
+  "termino": "ley de Beer-Lambert",
+  "simple": "La luz se debilita de forma exponencial mientras más materia atraviesa.",
+  "tecnica": "La radiancia monocromática directa disminuye exponencialmente con la profundidad óptica recorrida en el medio absorbente o dispersante.",
+  "ingles": "Beer-Lambert law",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "espesor óptico",
+  "simple": "Número que indica cuánto se opone una capa de aire al paso de la luz.",
+  "tecnica": "Integral del coeficiente de extinción a lo largo de un trayecto; adimensional, determina la transmitancia como exp(-τ).",
+  "ingles": "optical depth",
+  "simbolo": "τ",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12,
+   16
+  ]
+ },
+ {
+  "termino": "transmitancia",
+  "simple": "La parte de la radiación que logra atravesar una capa.",
+  "tecnica": "Cociente entre el flujo radiante transmitido por un medio y el incidente; adimensional, entre 0 y 1.",
+  "ingles": "transmittance",
+  "confundir": "No es lo mismo que espesor óptico: una disminuye cuando el otro aumenta, de forma exponencial.",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "radiación difusa",
+  "simple": "La luz del Sol que llega desde todo el cielo después de rebotar en aire, nubes o polvo.",
+  "tecnica": "Componente de la radiación solar que alcanza la superficie tras ser dispersada en la atmósfera, excluido el haz directo.",
+  "ingles": "diffuse radiation",
+  "unidad": "W m⁻²",
+  "confundir": "No es la radiación infrarroja emitida por el cielo; es radiación solar que fue dispersada.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   21
+  ]
+ },
+ {
+  "termino": "equilibrio radiativo",
+  "simple": "Estado en que se recibe tanta energía por radiación como la que se emite.",
+  "tecnica": "Condición en la que el flujo radiante neto es nulo o no diverge, de modo que la radiación por sí sola no cambia la temperatura.",
+  "ingles": "radiative equilibrium",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15
+  ]
+ },
+ {
+  "termino": "efecto invernadero",
+  "simple": "Calentamiento de la superficie porque ciertos gases y nubes retienen parte del calor que ella emite.",
+  "tecnica": "Aumento de la temperatura superficial debido a que gases y nubes absorben la radiación infrarroja y la reemiten, de modo que la emisión al espacio ocurre desde niveles más fríos.",
+  "ingles": "greenhouse effect",
+  "confundir": "No funciona como un invernadero de jardín, que calienta principalmente al impedir la convección.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "forzamiento radiativo",
+  "simple": "Cambio en el balance de energía del planeta provocado por un factor, como más CO2 o aerosoles.",
+  "tecnica": "Variación del flujo radiante neto en la tropopausa o tope de la atmósfera causada por un agente externo, con la temperatura de superficie sin ajustar; positivo implica calentamiento.",
+  "ingles": "radiative forcing",
+  "simbolo": "ΔF",
+  "unidad": "W m⁻²",
+  "confundir": "Una retroalimentación responde al cambio de temperatura; el forzamiento es la perturbación inicial.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "función de peso",
+  "simple": "Indica de qué altura viene la radiación que mide cada canal de un satélite.",
+  "tecnica": "Función que expresa la contribución relativa de cada nivel de la atmósfera a la radiancia saliente en una banda espectral.",
+  "ingles": "weighting function",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   16
+  ]
+ },
+ {
+  "termino": "retroalimentación radiativa",
+  "simple": "Efecto en cadena en que un calentamiento cambia algo que a su vez lo aumenta o lo frena.",
+  "tecnica": "Proceso por el cual un cambio de temperatura altera propiedades que modifican el balance radiativo, amplificando o amortiguando la perturbación inicial.",
+  "ingles": "radiative feedback",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15
+  ]
+ },
+ {
+  "termino": "balance de energía planetario",
+  "simple": "La cuenta entre la energía solar que entra y la que la Tierra devuelve al espacio.",
+  "tecnica": "Presupuesto en el tope de la atmósfera entre radiación solar absorbida y radiación infrarroja emitida; su desequilibrio indica ganancia o pérdida de calor.",
+  "ingles": "planetary energy budget",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15
+  ]
+ },
+ {
+  "termino": "radiación neta",
+  "simple": "Lo que queda de sumar la radiación que llega y restar la que se va de una superficie.",
+  "tecnica": "Diferencia entre los flujos radiantes descendentes y ascendentes, de onda corta y larga, en una superficie.",
+  "ingles": "net radiation",
+  "simbolo": "Rn",
+  "unidad": "W m⁻²",
+  "confundir": "No es la radiación solar recibida: también descuenta la reflejada y el intercambio de onda larga.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9,
+   10,
+   11,
+   15,
+   20
+  ]
+ },
+ {
+  "termino": "razón de Bowen",
+  "simple": "Compara cuánto calor calienta el aire con cuánto se usa en evaporar agua.",
+  "tecnica": "Cociente entre el flujo de calor sensible y el flujo de calor latente desde una superficie.",
+  "ingles": "Bowen ratio",
+  "simbolo": "β",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9
+  ]
+ },
+ {
+  "termino": "flujo de calor al suelo",
+  "simple": "El calor que entra o sale de la tierra bajo la superficie.",
+  "tecnica": "Flujo de energía por conducción entre la superficie y el subsuelo, componente del balance de energía superficial.",
+  "ingles": "ground heat flux",
+  "simbolo": "G",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   9
+  ]
+ },
+ {
+  "termino": "evapotranspiración de referencia",
+  "simple": "Cuánta agua perdería por evaporación y plantas un pasto bien regado con ese tiempo.",
+  "tecnica": "Tasa de evapotranspiración de una superficie de referencia de pasto corto bien abastecida de agua, calculada con el método FAO Penman-Monteith.",
+  "ingles": "reference evapotranspiration",
+  "simbolo": "ET₀",
+  "unidad": "mm día⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   15,
+   20,
+   23
+  ]
+ },
+ {
+  "termino": "índice ultravioleta",
+  "simple": "Número que indica cuán fuerte es la radiación que quema la piel; mientras más alto, más cuidado.",
+  "tecnica": "Índice adimensional estandarizado de la irradiancia ultravioleta ponderada según su capacidad de producir eritema, en una superficie horizontal.",
+  "ingles": "UV index",
+  "confundir": "No mide la temperatura ni el calor: puede ser alto en días frescos o en la montaña.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6
+  ]
+ },
+ {
+  "termino": "columna de ozono",
+  "simple": "Todo el ozono que hay sobre un lugar, desde el suelo hasta el espacio.",
+  "tecnica": "Cantidad total de ozono en una columna vertical de atmósfera, expresada en unidades Dobson; 100 UD equivalen a una capa de 1 mm en condiciones normales.",
+  "ingles": "total column ozone",
+  "unidad": "UD",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6
+  ]
+ },
+ {
+  "termino": "piranómetro",
+  "simple": "Instrumento que mide la radiación solar que llega desde todo el cielo.",
+  "tecnica": "Radiómetro que mide la irradiancia solar hemisférica recibida sobre una superficie plana, habitualmente horizontal, incluyendo las componentes directa y difusa.",
+  "ingles": "pyranometer",
+  "confundir": "El pirheliómetro mide solo la radiación directa, apuntando al Sol, y no la difusa.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   14
+  ]
+ },
+ {
+  "termino": "radiación solar directa",
+  "simple": "La luz que llega en línea recta desde el disco del Sol y hace sombra.",
+  "tecnica": "Irradiancia solar recibida desde el ángulo sólido del disco solar sobre un plano, habitualmente perpendicular a los rayos.",
+  "ingles": "direct solar radiation",
+  "simbolo": "DNI",
+  "unidad": "W m⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   21
+  ]
+ },
+ {
+  "termino": "año meteorológico típico",
+  "simple": "Un año armado con meses representativos para calcular cuánta energía o calor habrá normalmente.",
+  "tecnica": "Serie horaria de un año compuesta con meses seleccionados de un registro largo por su representatividad estadística, usada en diseño energético.",
+  "ingles": "typical meteorological year",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   21
+  ]
+ },
+ {
+  "termino": "claridad del cielo",
+  "simple": "Qué parte de la radiación que llega al borde de la atmósfera alcanza el suelo.",
+  "tecnica": "Índice de claridad: cociente entre la irradiancia global en superficie y la irradiancia sobre un plano horizontal fuera de la atmósfera en el mismo instante.",
+  "ingles": "clearness index",
+  "simbolo": "kt",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   21
+  ]
+ },
+ {
+  "termino": "ángulo sólido",
+  "simple": "La porción del espacio que se ve desde un punto, como el tamaño aparente de algo en el cielo.",
+  "tecnica": "Medida tridimensional de la abertura con vértice en un punto, igual al área interceptada en una esfera dividida por el radio al cuadrado; se expresa en estereorradianes.",
+  "ingles": "solid angle",
+  "simbolo": "Ω",
+  "unidad": "sr",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "ley de Planck",
+  "simple": "Fórmula que dice cuánta energía emite un cuerpo ideal en cada color según su temperatura.",
+  "tecnica": "Ley que describe la radiancia espectral de un cuerpo negro en equilibrio térmico en función de la longitud de onda o frecuencia y de la temperatura absoluta.",
+  "ingles": "Planck's law",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "ley de Kirchhoff",
+  "simple": "Un material que absorbe bien una radiación también la emite bien.",
+  "tecnica": "En equilibrio termodinámico local, la emisividad espectral de un cuerpo es igual a su absortividad para la misma longitud de onda y dirección.",
+  "ingles": "Kirchhoff's law of thermal radiation",
+  "confundir": "La igualdad vale para cada longitud de onda, no entre absorción solar y emisión infrarroja globales.",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "masa óptica relativa",
+  "simple": "Cuántas veces más aire atraviesa la luz del Sol cuando está bajo en el cielo que cuando está encima.",
+  "tecnica": "Razón entre la masa de aire atravesada por la radiación solar directa en su trayecto y la atravesada con el Sol en el cenit.",
+  "ingles": "relative optical air mass",
+  "simbolo": "m",
+  "falso_amigo": false,
+  "bloques": [
+   4
+  ]
+ },
+ {
+  "termino": "coeficiente de extinción",
+  "simple": "Indica cuánto se debilita la luz por cada metro que avanza en el aire.",
+  "tecnica": "Fracción de la radiación de un haz que se pierde por absorción y dispersión por unidad de longitud de trayecto en un medio.",
+  "ingles": "extinction coefficient",
+  "unidad": "m⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   16
+  ]
+ },
+ {
+  "termino": "ecuación de Penman-Monteith",
+  "simple": "Fórmula que calcula cuánta agua se evapora usando energía disponible, viento y sequedad del aire.",
+  "tecnica": "Ecuación que combina el balance de energía y el transporte aerodinámico, con resistencias de superficie y aire, para estimar el flujo de evapotranspiración.",
+  "ingles": "Penman-Monteith equation",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   23
+  ]
+ }
+]

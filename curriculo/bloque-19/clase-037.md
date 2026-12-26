@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 90 min | [MET-19-036](clase-036.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 4 · Extremos, detección y atribución | avanzado | 90 min | [MET-19-036](clase-036.md), [MET-13-044](../bloque-13/clase-044.md), [MET-13-048](../bloque-13/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Extremos, detección y atribución:** Separa asociación de causalidad y aplica métodos de atribución a extremos, una vez dominados los modelos y la estadística del cambio.
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
+
+## 📖 Términos del glosario
+
+[teoría de valores extremos](../../docs/glosarios/letra-t.md#teoría-de-valores-extremos)
 
 ---
 

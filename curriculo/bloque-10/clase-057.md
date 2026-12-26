@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 6 · Predictibilidad y pronóstico estacional | avanzado | 120 min | [MET-10-053](clase-053.md), [MET-10-055](clase-055.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 6 · Predictibilidad y pronóstico estacional | avanzado | 120 min | [MET-10-044](clase-044.md), [MET-10-055](clase-055.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

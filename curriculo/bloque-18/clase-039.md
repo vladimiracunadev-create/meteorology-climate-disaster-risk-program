@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 4 · Nowcasting y modelos globales de IA | avanzado | 60 min | [MET-18-023](clase-023.md), [MET-18-037](clase-037.md) | 🗂️ planificada |
+| 🟠 18 · Inteligencia artificial aplicada a la meteorología | 4 · Nowcasting y modelos globales de IA | avanzado | 60 min | [MET-18-037](clase-037.md), [MET-16-033](../bloque-16/clase-033.md), [MET-16-039](../bloque-16/clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

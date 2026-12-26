@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
 
+## 📖 Términos del glosario
+
+[puntaje de Brier](../../docs/glosarios/letra-p.md#puntaje-de-brier)
+
 ---
 
 <sub>[← MET-17-022](clase-022.md) · [Bloque 17: Verificación, postproceso y pronóstico probabilístico](README.md) · [Índice](../INDICE.md) · [MET-17-024 →](clase-024.md)</sub>

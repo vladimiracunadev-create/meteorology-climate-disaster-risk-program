@@ -50,7 +50,7 @@
     "códigos de dato faltante",
     "lectura de CSV con biblioteca estándar y pandas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-05-008", "MET-05-024"],
    "legado": []
   },
   {
@@ -65,9 +65,7 @@
     "manejo de fechas y zonas horarias",
     "semillas y rutas relativas"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": ["MET-05-007"],
    "legado": []
   },
   {
@@ -82,9 +80,7 @@
     "licencias Creative Commons",
     "cita de datos con fecha de descarga"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": ["MET-05-049", "MET-05-045"],
    "legado": [
     "MET-11-19"
    ]
@@ -101,9 +97,7 @@
     "asimetría de la precipitación diaria",
     "media circular del viento"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": ["MET-02-008", "MET-05-024"],
    "legado": [
     "MET-11-07"
    ]
@@ -120,9 +114,7 @@
     "punto de quiebre",
     "comparación con un error de digitación"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4],
    "legado": []
   },
   {
@@ -137,9 +129,7 @@
     "verificación con estaciones vecinas",
     "bitácora de decisiones"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [5, "MET-11-052"],
    "legado": [
     "MET-11-38"
    ]
@@ -156,9 +146,7 @@
     "percentiles 90, 95 y 99",
     "definiciones alternativas de cuantil"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4],
    "legado": []
   },
   {
@@ -173,9 +161,7 @@
     "paletas perceptualmente uniformes",
     "mapa con incertidumbre visible"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [7, "MET-05-029", "MET-05-038"],
    "legado": [
     "MET-11-18"
    ]
@@ -192,9 +178,7 @@
     "datos faltantes no aleatorios",
     "cobertura desigual entre valle y cordillera"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [4, "MET-11-005"],
    "legado": [
     "MET-11-12"
    ]
@@ -211,9 +195,7 @@
     "umbral mínimo de datos",
     "día pluviométrico de 08 a 08 horas"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1, 6],
    "legado": []
   },
   {
@@ -228,10 +210,7 @@
     "períodos con vacíos",
     "informe con limitaciones explícitas"
    ],
-   "prerrequisitos": [
-    2,
-    9
-   ],
+   "prerrequisitos": [8, 9, 10],
    "legado": []
   },
   {
@@ -246,7 +225,7 @@
     "teorema de Bayes y tasa base",
     "cadenas de Markov de dos estados"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [7, "MET-02-008"],
    "legado": []
   },
   {
@@ -261,9 +240,7 @@
     "temperatura y concentraciones",
     "gráfico cuantil-cuantil"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [12, "MET-02-012"],
    "legado": [
     "MET-11-09"
    ]
@@ -280,9 +257,7 @@
     "método de momentos y máxima verosimilitud",
     "índice de precipitación estandarizado"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": []
   },
   {
@@ -297,9 +272,7 @@
     "densidad de potencia eólica",
     "ajuste en sitios costeros"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [14],
    "legado": []
   },
   {
@@ -314,9 +287,7 @@
     "parámetros estimados de la misma muestra",
     "inspección de colas"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15, "MET-02-062"],
    "legado": []
   },
   {
@@ -331,9 +302,7 @@
     "interpretación correcta de la cobertura",
     "tamaño efectivo de muestra"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [13, 9],
    "legado": [
     "MET-11-13"
    ]
@@ -350,9 +319,7 @@
     "pruebas no paramétricas de Mann-Whitney",
     "significancia de campo y comparaciones múltiples"
    ],
-   "prerrequisitos": [
-    17
-   ],
+   "prerrequisitos": [17],
    "legado": []
   },
   {
@@ -367,9 +334,7 @@
     "semilla y reproducibilidad",
     "fallas con extremos y muestras cortas"
    ],
-   "prerrequisitos": [
-    17
-   ],
+   "prerrequisitos": [17],
    "legado": []
   },
   {
@@ -384,9 +349,7 @@
     "binomial negativa y sobredispersión",
     "heladas y días de lluvia intensa"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [12],
    "legado": []
   },
   {
@@ -401,9 +364,7 @@
     "rosa de vientos",
     "fecha media de la primera helada"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [4, "MET-02-013"],
    "legado": []
   },
   {
@@ -418,10 +379,7 @@
     "autocorrelación y urbanización como confusores",
     "conclusión sin sobreafirmar"
    ],
-   "prerrequisitos": [
-    19,
-    20
-   ],
+   "prerrequisitos": [17, 18],
    "legado": []
   },
   {
@@ -436,7 +394,7 @@
     "sensibilidad a extremos",
     "correlación espuria por estacionalidad"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [4, 6],
    "legado": []
   },
   {
@@ -451,9 +409,7 @@
     "mecanismo físico como evidencia",
     "causalidad de Granger y sus límites"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [23],
    "legado": [
     "MET-11-11"
    ]
@@ -470,9 +426,7 @@
     "heterocedasticidad y normalidad de residuos",
     "extrapolación fuera del rango"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [23, "MET-02-026"],
    "legado": [
     "MET-11-10"
    ]
@@ -489,9 +443,7 @@
     "R cuadrado ajustado",
     "gradiente de temperatura con altitud y latitud"
    ],
-   "prerrequisitos": [
-    25
-   ],
+   "prerrequisitos": [25, "MET-02-030"],
    "legado": []
   },
   {
@@ -506,9 +458,7 @@
     "anomalía estandarizada",
     "descomposición STL"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [10, "MET-02-058"],
    "legado": []
   },
   {
@@ -523,9 +473,7 @@
     "tamaño muestral efectivo",
     "persistencia de temperatura frente a lluvia"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [27, "MET-02-061"],
    "legado": []
   },
   {
@@ -540,9 +488,7 @@
     "prueba de Ljung-Box",
     "predicción con intervalos"
    ],
-   "prerrequisitos": [
-    28
-   ],
+   "prerrequisitos": [28, 25],
    "legado": []
   },
   {
@@ -557,9 +503,7 @@
     "corrección por autocorrelación",
     "sensibilidad al año inicial y final"
    ],
-   "prerrequisitos": [
-    28
-   ],
+   "prerrequisitos": [18, 28],
    "legado": []
   },
   {
@@ -574,9 +518,7 @@
     "análisis por ondículas",
     "señales de 2 a 7 años"
    ],
-   "prerrequisitos": [
-    28
-   ],
+   "prerrequisitos": [27, "MET-02-060"],
    "legado": []
   },
   {
@@ -591,9 +533,7 @@
     "terciles de lluvia según fase ENSO",
     "muestras pequeñas"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [18, 12],
    "legado": []
   },
   {
@@ -608,9 +548,7 @@
     "funciones de enlace",
     "interpretación de coeficientes"
    ],
-   "prerrequisitos": [
-    26
-   ],
+   "prerrequisitos": [25, 20, 14],
    "legado": []
   },
   {
@@ -625,10 +563,7 @@
     "efecto de la megasequía en la pendiente",
     "informe de supuestos"
    ],
-   "prerrequisitos": [
-    31,
-    33
-   ],
+   "prerrequisitos": [30, 27, 24],
    "legado": []
   },
   {
@@ -643,7 +578,7 @@
     "exigencia de completitud",
     "efecto del período elegido sobre las anomalías"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [10],
    "legado": [
     "MET-10-13"
    ]
@@ -660,9 +595,7 @@
     "índice estandarizado de precipitación y evapotranspiración",
     "cálculo reproducible"
    ],
-   "prerrequisitos": [
-    35
-   ],
+   "prerrequisitos": [35, 14, "MET-10-036"],
    "legado": []
   },
   {
@@ -677,7 +610,7 @@
     "suma acumulada CUSUM",
     "múltiples rupturas con penalización"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [28, 18],
    "legado": [
     "MET-11-39"
    ]
@@ -694,9 +627,7 @@
     "herramientas RHtests y Climatol",
     "conservación del dato original"
    ],
-   "prerrequisitos": [
-    37
-   ],
+   "prerrequisitos": [37, "MET-11-028"],
    "legado": [
     "MET-10-15"
    ]
@@ -713,9 +644,7 @@
     "marcado de valores estimados",
     "efecto sobre los extremos"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [25, 38],
    "legado": []
   },
   {
@@ -730,9 +659,7 @@
     "interpolar anomalías en vez de valores",
     "discrepancias en cordillera"
    ],
-   "prerrequisitos": [
-    35
-   ],
+   "prerrequisitos": [35, "MET-05-044", "MET-05-035"],
    "legado": []
   },
   {
@@ -747,9 +674,7 @@
     "análisis de sensibilidad",
     "presentar rangos en vez de un número"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [30, 38, 40],
    "legado": []
   },
   {
@@ -764,10 +689,7 @@
     "contraste con los metadatos",
     "cambio en la tendencia resultante"
    ],
-   "prerrequisitos": [
-    39,
-    40
-   ],
+   "prerrequisitos": [38, 39],
    "legado": []
   },
   {
@@ -782,7 +704,7 @@
     "declusterización de eventos",
     "longitud de registro necesaria"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [7, 6],
    "legado": [
     "MET-11-37",
     "MET-11-08"
@@ -800,9 +722,7 @@
     "colas Gumbel, Fréchet y Weibull",
     "máxima verosimilitud y momentos L"
    ],
-   "prerrequisitos": [
-    43
-   ],
+   "prerrequisitos": [43, 16],
    "legado": [
     "MET-11-40"
    ]
@@ -819,9 +739,7 @@
     "tasa de excedencia",
     "comparación con máximos anuales"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [43],
    "legado": [
     "MET-11-41"
    ]
@@ -838,9 +756,7 @@
     "error de lectura del evento centenario",
     "intervalos de confianza amplios"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [44, 45],
    "legado": [
     "MET-11-42"
    ]
@@ -857,9 +773,7 @@
     "ajuste de Bernard y Sherman",
     "Manual de Carreteras del MOP"
    ],
-   "prerrequisitos": [
-    46
-   ],
+   "prerrequisitos": [44, "MET-02-062"],
    "legado": []
   },
   {
@@ -874,9 +788,7 @@
     "períodos de retorno cambiantes",
     "parsimonia del modelo"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [46, 30],
    "legado": []
   },
   {
@@ -891,7 +803,7 @@
     "remuestreo por años completos",
     "intervalos de cuantiles extremos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [19, 28],
    "legado": [
     "MET-11-43"
    ]
@@ -908,9 +820,7 @@
     "momentos L regionales",
     "transferencia a sitios sin registro"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [44, 39],
    "legado": []
   },
   {
@@ -925,9 +835,7 @@
     "introducción a cópulas",
     "probabilidad conjunta frente a producto"
    ],
-   "prerrequisitos": [
-    45
-   ],
+   "prerrequisitos": [46, 32],
    "legado": []
   },
   {
@@ -942,9 +850,7 @@
     "efecto de la longitud de registro",
     "criterio de diseño prudente"
    ],
-   "prerrequisitos": [
-    46
-   ],
+   "prerrequisitos": [48, 47],
    "legado": []
   },
   {
@@ -959,10 +865,7 @@
     "incertidumbre de la cola",
     "comunicado sin falsa precisión"
    ],
-   "prerrequisitos": [
-    48,
-    49
-   ],
+   "prerrequisitos": [49, 46],
    "legado": []
   },
   {
@@ -977,7 +880,7 @@
     "meseta, rango y efecto pepita",
     "anisotropía impuesta por los Andes"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [23, "MET-05-035"],
    "legado": [
     "MET-11-44"
    ]
@@ -994,9 +897,7 @@
     "kriging con deriva por altitud",
     "varianza de estimación"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [54, 26],
    "legado": []
   },
   {
@@ -1011,9 +912,7 @@
     "varianza explicada y regla de North",
     "modos estadísticos frente a físicos"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [26, "MET-02-031", "MET-05-039"],
    "legado": []
   },
   {
@@ -1028,9 +927,7 @@
     "vacíos de cobertura",
     "error de la media areal"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [54, 9],
    "legado": [
     "MET-11-45"
    ]
@@ -1047,7 +944,7 @@
     "dejar un año fuera",
     "optimismo de la partición aleatoria"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [29, 33],
    "legado": []
   },
   {
@@ -1062,9 +959,7 @@
     "zona de exclusión",
     "generalización a lugares sin observación"
    ],
-   "prerrequisitos": [
-    58
-   ],
+   "prerrequisitos": [58, 54],
    "legado": [
     "MET-11-46"
    ]
@@ -1081,9 +976,7 @@
     "estandarización previa",
     "regiones de régimen pluviométrico"
    ],
-   "prerrequisitos": [
-    56
-   ],
+   "prerrequisitos": [27, 4],
    "legado": []
   },
   {
@@ -1098,7 +991,7 @@
     "reejecución independiente",
     "preregistro para evitar pesca de resultados"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [58, "MET-05-006"],
    "legado": []
   },
   {
@@ -1113,11 +1006,7 @@
     "mapa con incertidumbre",
     "script que regenera todo desde cero"
    ],
-   "prerrequisitos": [
-    56,
-    59,
-    60
-   ],
+   "prerrequisitos": [30, 40, 46, 61],
    "legado": [
     "MET-11-20"
    ]

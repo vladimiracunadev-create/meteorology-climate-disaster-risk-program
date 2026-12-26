@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 1 · Fundamentos de la verificación | intermedio | 90 min | [MET-17-008](clase-008.md), [MET-17-009](clase-009.md) | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 1 · Fundamentos de la verificación | intermedio | 90 min | [MET-17-004](clase-004.md), [MET-17-008](clase-008.md), [MET-17-010](clase-010.md), [MET-17-011](clase-011.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

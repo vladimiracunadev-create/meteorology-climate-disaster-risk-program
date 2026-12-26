@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 60 min | [MET-06-043](../bloque-06/clase-043.md), [MET-09-023](../bloque-09/clase-023.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Salud, industria, finanzas y montaña:** Completa los sectores donde la exposición humana y económica es central, y cierra integrando la comunicación sectorial.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[inversión térmica](../../docs/glosarios/letra-i.md#inversión-térmica)
 
 ---
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 5 · Vorticidad, circulación y vorticidad potencial | avanzado | 60 min | [MET-08-039](clase-039.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 5 · Vorticidad, circulación y vorticidad potencial | avanzado | 60 min | [MET-08-039](clase-039.md), [MET-08-014](clase-014.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Vorticidad, circulación y vorticidad potencial:** Presenta las cantidades rotacionales y conservadas que explican la evolución de los sistemas atmosféricos.
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
+
+## 📖 Términos del glosario
+
+[análisis de escala](../../docs/glosarios/letra-a.md#análisis-de-escala) · [vorticidad](../../docs/glosarios/letra-v.md#vorticidad)
 
 ---
 

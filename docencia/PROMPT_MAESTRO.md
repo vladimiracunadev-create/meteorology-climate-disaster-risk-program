@@ -15,7 +15,7 @@ Profundizar y revisar el programa **Meteorología, Clima y Riesgo de Desastres**
 ## Arquitectura que debes respetar
 
 1. Los datos son la fuente de verdad: `datos/programa.json` (bloques, alcance, clases heredadas), `datos/plan/bloque-XX.json` (módulos y fichas de plan de cada clase), `datos/clases/bloque-XX/*.json` (clases desarrolladas, con el mismo `n` de su ficha) y `datos/bibliografia.json` (únicas referencias citables).
-2. Todo lo de `curriculo/`, `docs/PROGRAMA.md`, `docs/GLOSARIO.md`, `fuentes/BIBLIOGRAFIA.md` y `auditoria/MAPEO_950.md` se genera con `python3 herramientas/construir.py`. No lo edites a mano.
+2. Todo lo de `curriculo/`, `docs/PROGRAMA.md`, `docs/GLOSARIO*.md`, `docs/glosarios/`, `fuentes/BIBLIOGRAFIA.md` y `auditoria/MAPEO_950.md` se genera con `python3 herramientas/construir.py`. No lo edites a mano.
 3. Los IDs `MET-BB-NNN` son estables una vez publicados. Si una clase se divide o se fusiona, deja trazabilidad en el campo `legado` o en el registro de cambios.
 4. La edición anterior de 950 clases está archivada en `auditoria/edicion_950_curriculo/`, con las 400 fichas originales verificadas por SHA-256. No la modifiques.
 

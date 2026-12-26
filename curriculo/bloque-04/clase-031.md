@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[forzamiento radiativo](../../docs/glosarios/letra-f.md#forzamiento-radiativo)
+
 ---
 
 <sub>[← MET-04-030](clase-030.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-032 →](clase-032.md)</sub>

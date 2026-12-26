@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 25 · Alerta temprana, comunicación y respuesta | 4 · Preparación de familias, escuelas y comunidades | intermedio | 45 min | [MET-25-058](clase-058.md) | 🗂️ planificada |
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 4 · Preparación de familias, escuelas y comunidades | intermedio | 45 min | [MET-25-058](clase-058.md), [MET-22-063](../bloque-22/clase-063.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

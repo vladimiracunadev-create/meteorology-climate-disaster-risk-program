@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
 
+## 📖 Términos del glosario
+
+[autoevacuación](../../docs/glosarios/letra-a.md#autoevacuación) · [tsunami](../../docs/glosarios/letra-t.md#tsunami)
+
 ---
 
 <sub>[← MET-24-009](clase-009.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-011 →](clase-011.md)</sub>

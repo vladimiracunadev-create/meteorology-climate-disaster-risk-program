@@ -14,6 +14,9 @@ La versión sigue siendo 0.1.0 hasta que se apruebe la planificación y la canti
 - Pie del README con estrellas, forks y seguidores.
 - Archivos AGENTS, INSTALL, DATA_LICENSES, ASSET_LICENSES, THIRD_PARTY_NOTICES, TRADEMARKS y LICENSING_AUDIT.
 
+- Glosarios profesionales generados desde `datos/glosario/`: simple, técnico, magnitudes y unidades, conceptos frente a frente, se suelen confundir, inglés–español con falsos amigos, siglas por ámbito, instituciones, diccionario por letra y por bloque, con enlace a las clases; figura `assets/glosarios.svg`.
+- Prerrequisitos entre bloques (`MET-BB-NNN`) y revisión pedagógica de los prerrequisitos de todas las clases.
+
 ### Cambiado
 - Orden pedagógico corregido: la programación pasa a la etapa 1, la radiación tiene bloque propio y se fusionaron los temas repetidos entre bloques.
 - Las 950 guías anteriores quedan archivadas en `auditoria/edicion_950_curriculo/` y cada una tiene un destino único, enlazado desde su clase nueva.

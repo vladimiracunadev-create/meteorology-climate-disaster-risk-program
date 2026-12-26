@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 4 · Primera ley y procesos del aire seco | intermedio | 60 min | [MET-03-026](clase-026.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 4 · Primera ley y procesos del aire seco | intermedio | 60 min | [MET-03-027](clase-027.md), [MET-03-010](clase-010.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

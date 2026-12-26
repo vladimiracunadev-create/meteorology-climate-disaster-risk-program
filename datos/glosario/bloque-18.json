@@ -1,0 +1,436 @@
+[
+ {
+  "termino": "inteligencia artificial",
+  "simple": "Programas que realizan tareas que normalmente requieren razonar o reconocer patrones.",
+  "tecnica": "Campo que desarrolla sistemas capaces de inferir, a partir de sus entradas, salidas como predicciones, contenidos o decisiones; incluye el aprendizaje automático.",
+  "ingles": "artificial intelligence",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "aprendizaje automático",
+  "simple": "Programas que aprenden patrones a partir de ejemplos en vez de seguir solo reglas escritas.",
+  "tecnica": "Conjunto de métodos que ajustan modelos a datos para mejorar el desempeño en una tarea sin programar explícitamente la regla de decisión.",
+  "ingles": "machine learning",
+  "confundir": "No es sinónimo de inteligencia artificial, que abarca también otros enfoques.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   18
+  ]
+ },
+ {
+  "termino": "aprendizaje supervisado",
+  "simple": "Aprender con ejemplos que ya traen la respuesta correcta.",
+  "tecnica": "Ajuste de una función que relaciona entradas con una variable objetivo conocida en los datos de entrenamiento, para regresión o clasificación.",
+  "ingles": "supervised learning",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "aprendizaje no supervisado",
+  "simple": "Buscar grupos o patrones en datos sin respuestas dadas.",
+  "tecnica": "Métodos que descubren estructura en datos sin variable objetivo, como agrupamiento o reducción de dimensionalidad.",
+  "ingles": "unsupervised learning",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "etiqueta",
+  "simple": "La respuesta correcta que acompaña a cada ejemplo de entrenamiento.",
+  "tecnica": "Valor de la variable objetivo asignado a un ejemplo según una definición explícita de evento, umbral y ventana temporal.",
+  "ingles": "label",
+  "confundir": "No es necesariamente la verdad: hereda los errores de observación y definición.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "conjunto de prueba",
+  "simple": "Datos guardados aparte para evaluar al final, sin haberlos usado antes.",
+  "tecnica": "Subconjunto independiente, no usado para ajustar ni seleccionar modelos, destinado a estimar una vez el desempeño final.",
+  "ingles": "test set",
+  "confundir": "El conjunto de validación, en cambio, sí se usa para elegir hiperparámetros.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "fuga de información",
+  "simple": "Cuando el modelo ve sin querer datos que no tendría en la vida real.",
+  "tecnica": "Uso, durante el entrenamiento o la evaluación, de información no disponible al momento de predecir o perteneciente a la prueba, que infla el desempeño.",
+  "ingles": "data leakage",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "sobreajuste",
+  "simple": "El modelo aprende de memoria los ejemplos y falla con casos nuevos.",
+  "tecnica": "Ajuste excesivo a particularidades y ruido de los datos de entrenamiento, con desempeño notablemente peor en datos independientes.",
+  "ingles": "overfitting",
+  "confundir": "No es falta de entrenamiento: el modelo se ajustó demasiado a sus ejemplos.",
+  "falso_amigo": false,
+  "bloques": [
+   13,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "línea base",
+  "simple": "Método sencillo que sirve de vara mínima para juzgar uno complejo.",
+  "tecnica": "Modelo o regla de referencia, como persistencia o climatología, evaluado con los mismos datos y métricas que el modelo propuesto.",
+  "ingles": "baseline",
+  "confundir": "No es el período climatológico de referencia usado para calcular anomalías.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18,
+   19,
+   25,
+   26,
+   27
+  ]
+ },
+ {
+  "termino": "ingeniería de características",
+  "simple": "Preparar y combinar datos para que el modelo aprenda mejor.",
+  "tecnica": "Construcción y transformación de variables predictoras a partir de datos originales usando conocimiento del problema.",
+  "ingles": "feature engineering",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "regularización",
+  "simple": "Freno que evita que el modelo se complique demasiado.",
+  "tecnica": "Penalización o restricción añadida al ajuste para limitar la complejidad y reducir la varianza, como ridge, lasso o la parada temprana.",
+  "ingles": "regularization",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   18
+  ]
+ },
+ {
+  "termino": "desbalance de clases",
+  "simple": "Cuando un tipo de caso es muchísimo más frecuente que otro.",
+  "tecnica": "Distribución muy desigual de las categorías de la variable objetivo, que afecta el entrenamiento y la interpretación de métricas.",
+  "ingles": "class imbalance",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "árbol de decisión",
+  "simple": "Modelo que decide haciendo preguntas en cadena sobre los datos.",
+  "tecnica": "Modelo que divide recursivamente el espacio de predictores mediante reglas y asigna una predicción a cada hoja.",
+  "ingles": "decision tree",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "bosque aleatorio",
+  "simple": "Muchos árboles de decisión distintos que votan o promedian.",
+  "tecnica": "Conjunto de árboles entrenados sobre muestras bootstrap con selección aleatoria de predictores en cada división, cuyas salidas se agregan.",
+  "ingles": "random forest",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "gradient boosting",
+  "simple": "Árboles que se suman uno tras otro, cada uno corrigiendo errores del anterior.",
+  "tecnica": "Método de ensamble que añade secuencialmente modelos débiles en la dirección que reduce una función de pérdida.",
+  "ingles": "gradient boosting",
+  "confundir": "En el bosque aleatorio los árboles se construyen de forma independiente, no sucesiva.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "hiperparámetro",
+  "simple": "Ajuste que se elige antes de entrenar y controla cómo aprende el modelo.",
+  "tecnica": "Parámetro de configuración no estimado directamente en el ajuste, como la profundidad o la tasa de aprendizaje, seleccionado mediante validación.",
+  "ingles": "hyperparameter",
+  "confundir": "No es un parámetro interno, como los pesos, que se aprende durante el entrenamiento.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "red neuronal artificial",
+  "simple": "Modelo formado por capas de unidades conectadas que aprenden pesos.",
+  "tecnica": "Función compuesta por capas de transformaciones lineales y activaciones no lineales, cuyos pesos se ajustan minimizando una pérdida.",
+  "ingles": "artificial neural network",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "función de pérdida",
+  "simple": "Número que mide cuánto se equivoca el modelo y que se intenta reducir.",
+  "tecnica": "Función que cuantifica la discrepancia entre la predicción y el objetivo, y cuyo valor el entrenamiento del modelo busca minimizar.",
+  "ingles": "loss function",
+  "confundir": "No siempre coincide con la métrica con que se evalúa el producto final.",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "retropropagación",
+  "simple": "Forma de repartir el error hacia atrás para saber cómo corregir cada peso.",
+  "tecnica": "Algoritmo que calcula el gradiente de la pérdida respecto de los pesos de una red aplicando la regla de la cadena desde la salida.",
+  "ingles": "backpropagation",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "embedding",
+  "simple": "Forma de representar categorías como listas de números que se aprenden.",
+  "tecnica": "Representación vectorial densa y aprendida de una variable categórica u objeto, en la que la cercanía refleja similitud útil para la tarea.",
+  "ingles": "embedding",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "red LSTM",
+  "simple": "Red que recuerda información a lo largo de una secuencia.",
+  "tecnica": "Red recurrente con estado de celda y compuertas que regulan la información conservada, diseñada para mitigar el desvanecimiento del gradiente.",
+  "ingles": "long short-term memory network",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "red neuronal convolucional",
+  "simple": "Red que recorre imágenes o series buscando patrones locales.",
+  "tecnica": "Red que aplica filtros compartidos sobre vecindades de los datos, aprovechando su estructura espacial o temporal.",
+  "ingles": "convolutional neural network",
+  "confundir": "No es la convolución atmosférica ni tiene relación con la convección.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "U-Net",
+  "simple": "Red que reduce una imagen y la vuelve a ampliar conservando detalles.",
+  "tecnica": "Arquitectura convolucional codificador-decodificador con conexiones de salto entre niveles de igual resolución, usada para predecir campos.",
+  "ingles": "U-Net",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "transformer",
+  "simple": "Red que aprende a fijarse en las partes más relevantes de los datos.",
+  "tecnica": "Arquitectura basada en mecanismos de atención que pondera las relaciones entre elementos de una secuencia o de parches de un campo.",
+  "ingles": "transformer",
+  "confundir": "No es el transformador eléctrico: es una arquitectura de red neuronal.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "red neuronal de grafos",
+  "simple": "Red que trabaja con puntos conectados, como estaciones irregulares.",
+  "tecnica": "Red que actualiza representaciones de nodos intercambiando mensajes a través de las aristas de un grafo.",
+  "ingles": "graph neural network",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "modelo generativo",
+  "simple": "Modelo que produce ejemplos nuevos y plausibles parecidos a los reales.",
+  "tecnica": "Modelo que aprende la distribución de los datos, posiblemente condicionada, y permite muestrear realizaciones, como los modelos de difusión.",
+  "ingles": "generative model",
+  "falso_amigo": false,
+  "bloques": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "modelo fundacional meteorológico",
+  "simple": "Modelo de inteligencia artificial grande, preentrenado, que puede adaptarse a varias tareas.",
+  "tecnica": "Modelo de gran escala preentrenado con extensos datos atmosféricos y adaptable a distintas tareas; la etiqueta no debe aplicarse sin más a todo emulador global de pronóstico.",
+  "ingles": "weather foundation model",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "emulador",
+  "simple": "Modelo rápido que imita a otro cálculo mucho más costoso.",
+  "tecnica": "Modelo estadístico o de aprendizaje entrenado para aproximar las salidas de una simulación o componente físico dentro del rango de entrenamiento.",
+  "ingles": "emulator",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   18
+  ]
+ },
+ {
+  "termino": "modelo híbrido",
+  "simple": "Combina ecuaciones físicas con partes aprendidas de datos.",
+  "tecnica": "Sistema que integra un modelo basado en leyes físicas con componentes de aprendizaje, como correcciones de residuos o parametrizaciones aprendidas.",
+  "ingles": "hybrid model",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   18
+  ]
+ },
+ {
+  "termino": "cuantil condicional",
+  "simple": "Valor que no se supera con cierta probabilidad, dadas las circunstancias actuales.",
+  "tecnica": "Cuantil de la distribución de la variable objetivo condicionada a los predictores, estimable con pérdida pinball o bosques cuantílicos.",
+  "ingles": "conditional quantile",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "predicción conformal",
+  "simple": "Método que añade a un pronóstico un intervalo con garantía de acierto bajo ciertos supuestos.",
+  "tecnica": "Procedimiento que usa errores de un conjunto de calibración para construir conjuntos o intervalos con cobertura marginal, supuesta la intercambiabilidad de los datos.",
+  "ingles": "conformal prediction",
+  "confundir": "No garantiza la cobertura en cada situación concreta ni bajo cambios de distribución.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "incertidumbre epistémica",
+  "simple": "Duda que viene de saber poco y que más datos podrían reducir.",
+  "tecnica": "Parte de la incertidumbre debida a conocimiento limitado sobre el modelo o sus parámetros, reducible en principio con más información.",
+  "ingles": "epistemic uncertainty",
+  "confundir": "La aleatoria se debe a la variabilidad intrínseca y no desaparece con más datos.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "incertidumbre aleatoria",
+  "simple": "Variación propia del fenómeno o la medición, que más datos no eliminan.",
+  "tecnica": "Parte de la incertidumbre asociada a la variabilidad intrínseca o al ruido de los datos, dadas las variables disponibles.",
+  "ingles": "aleatoric uncertainty",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "explicabilidad",
+  "simple": "Capacidad de entender por qué un modelo entregó un resultado.",
+  "tecnica": "Conjunto de técnicas que describen de forma comprensible el comportamiento de un modelo o una predicción concreta, con fidelidad limitada.",
+  "ingles": "explainability",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   25
+  ]
+ },
+ {
+  "termino": "valor SHAP",
+  "simple": "Número que reparte cuánto aportó cada variable a una predicción.",
+  "tecnica": "Atribución aditiva basada en los valores de Shapley que distribuye la diferencia entre una predicción y un valor base entre los predictores.",
+  "ingles": "SHAP value",
+  "confundir": "No demuestra causalidad: solo describe cómo usa las variables ese modelo.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "cambio de distribución",
+  "simple": "Cuando los datos nuevos ya no se parecen a los usados para entrenar.",
+  "tecnica": "Diferencia entre la distribución de entrenamiento y la de uso, en las entradas o en su relación con el objetivo, que puede degradar el desempeño.",
+  "ingles": "distribution shift",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "deriva del modelo",
+  "simple": "El modelo va empeorando con el tiempo porque el mundo o los datos cambian.",
+  "tecnica": "Degradación progresiva del desempeño de un modelo en operación por cambios en los datos o en la relación que aprendió.",
+  "ingles": "model drift",
+  "confundir": "No es la deriva instrumental, que afecta las lecturas de un sensor.",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "MLOps",
+  "simple": "Prácticas para poner en marcha y mantener modelos de forma ordenada.",
+  "tecnica": "Conjunto de prácticas de versionado, automatización, despliegue y monitoreo que gestionan el ciclo de vida de modelos de aprendizaje automático.",
+  "ingles": "machine learning operations",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ },
+ {
+  "termino": "ficha de modelo",
+  "simple": "Documento que explica para qué sirve un modelo y sus límites.",
+  "tecnica": "Documentación estructurada de un modelo que declara su uso previsto, datos de entrenamiento, métricas desagregadas, limitaciones conocidas y responsables.",
+  "ingles": "model card",
+  "falso_amigo": false,
+  "bloques": [
+   18,
+   27
+  ]
+ },
+ {
+  "termino": "alucinación de un modelo",
+  "simple": "Respuesta inventada por un programa que suena muy convincente.",
+  "tecnica": "Contenido generado que es falso o no está respaldado por las fuentes, presentado con apariencia de certeza.",
+  "ingles": "hallucination",
+  "falso_amigo": false,
+  "bloques": [
+   18
+  ]
+ }
+]

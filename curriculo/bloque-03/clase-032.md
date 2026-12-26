@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[temperatura potencial](../../docs/glosarios/letra-t.md#temperatura-potencial)
+
 ---
 
 <sub>[← MET-03-031](clase-031.md) · [Bloque 03: Física y termodinámica de la atmósfera](README.md) · [Índice](../INDICE.md) · [MET-03-033 →](clase-033.md)</sub>

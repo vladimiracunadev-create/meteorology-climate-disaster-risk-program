@@ -18,6 +18,9 @@ from collections import Counter
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import glosarios  # noqa: E402
+
 BASE = Path(__file__).resolve().parents[1]
 ASSETS = BASE / "assets"
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
@@ -102,8 +105,7 @@ def datos():
     rows = json.loads((BASE / "curriculo/catalogo.json").read_text(encoding="utf-8"))
     etapa_bloque = {b: e["id"] for e in programa["etapas"] for b in e["bloques"]}
     titulo = {b["n"]: b["titulo"] for b in programa["bloques"]}
-    glosario = (BASE / "docs/GLOSARIO.md").read_text(encoding="utf-8")
-    m = re.search(r"\*\*([\d.]+) términos\*\*", glosario)
+    terminos, siglas, pares = glosarios.cargar()
     minutos = 0
     for r in rows:
         minutos += r["duracion_min"]
@@ -118,7 +120,8 @@ def datos():
         contenidos=sum(len(r["contenidos"]) for r in rows),
         legado=sum(1 for r in rows if r["legado"]),
         horas=round(minutos / 60),
-        terminos=m.group(1) if m else "0",
+        terminos=miles(len(terminos)),
+        glos=dict(terminos=terminos, siglas=siglas, pares=pares),
         labs=len(list((BASE / "laboratorios").glob("L0*.md"))) + len(list((BASE / "laboratorios/avanzados").glob("LAB-*.md"))),
         amenazas=sorted(p.stem for p in (BASE / "emergencias").glob("*.md") if p.stem[0].islower() and not p.stem.startswith("00")),
         rutas=tabla_rutas(),
@@ -362,10 +365,57 @@ def amenazas(d):
     return svg(960, y + 30, "Guías por amenaza", "Amenazas con guía de preparación en el repositorio.", body)
 
 
+def figura_glosarios(d):
+    g = d["glos"]
+    ts = g["terminos"]
+    magn = sum(1 for x in ts if x.get("unidad") or x.get("simbolo"))
+    conf = sum(1 for x in ts if x.get("confundir"))
+    falsos = sum(1 for x in ts if x.get("falso_amigo"))
+    inst = sum(1 for x in g["siglas"] if x["ambito"] in ("institución chilena", "organismo internacional"))
+    tarjetas = [
+        ("Glosario simple", "lenguaje cotidiano", len(ts), "#38bdf8"),
+        ("Glosario técnico", "definición, inglés y clases", len(ts), "#34d399"),
+        ("Magnitudes y unidades", "símbolo y unidad SI", magn, "#a78bfa"),
+        ("Frente a frente", "pares que se confunden", len(g["pares"]), "#fb923c"),
+        ("Se suelen confundir", "con qué no confundir", conf, "#fbbf24"),
+        ("Inglés – español", f"{falsos} falsos amigos", len(ts), "#f472b6"),
+        ("Siglas", "instituciones, técnicas, códigos", len(g["siglas"]), "#38bdf8"),
+        ("Instituciones", "Chile y organismos", inst, "#34d399"),
+    ]
+    body = [t(40, 46, "Los glosarios del programa", 26, weight=700),
+            t(40, 74, f"{miles(len(ts))} términos con versión simple y técnica, enlazados a sus bloques y clases.", 15, MUTED)]
+    w, h = 205, 92
+    for i, (tit, sub, n, c) in enumerate(tarjetas):
+        x = 40 + (i % 4) * (w + 20)
+        y = 100 + (i // 4) * (h + 18)
+        body.append(f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='12' fill='#fff' fill-opacity='.07' stroke='{c}' stroke-width='2'/>")
+        body.append(t(x + 18, y + 40, miles(n), 28, c, 700))
+        body.append(t(x + 18, y + 64, tit, 15, INK, 700))
+        body.append(t(x + 18, y + 82, sub, 12, MUTED))
+    y0 = 100 + 2 * (h + 18) + 14
+    body.append(t(40, y0 + 4, "Términos por etapa", 15, INK, 700))
+    por_etapa = Counter()
+    for x in ts:
+        por_etapa[d["etapa_bloque"][min(x["bloques"])]] += 1
+    total = len(ts) or 1
+    acc = 40
+    anchos = {}
+    for e in d["etapas"]:
+        anchos[e["id"]] = round(880 * por_etapa[e["id"]] / total)
+    for e in d["etapas"]:
+        ww = anchos[e["id"]]
+        body.append(f"<rect x='{acc}' y='{y0 + 16}' width='{ww}' height='28' fill='{COLOR_ETAPA[e['id']]}'/>")
+        if ww > 50:
+            body.append(t(acc + ww // 2, y0 + 35, str(por_etapa[e["id"]]), 13, BG, 700, "middle"))
+        acc += ww
+    body.append(leyenda_etapas(d["etapas"], y0 + 70, 12))
+    return svg(960, y0 + 92, "Glosarios", "Familia de glosarios del programa y número de entradas.", body)
+
+
 FIGURAS = {
     "portada.svg": portada, "mapa-bloques.svg": mapa_bloques, "ciclo-clase.svg": ciclo_clase,
     "cadena-riesgo.svg": riesgo, "rutas.svg": rutas, "estado.svg": estado,
-    "arquitectura.svg": arquitectura, "amenazas.svg": amenazas,
+    "arquitectura.svg": arquitectura, "amenazas.svg": amenazas, "glosarios.svg": figura_glosarios,
 }
 
 

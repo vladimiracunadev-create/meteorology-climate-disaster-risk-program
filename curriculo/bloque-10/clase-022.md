@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 2 · Chorros, ondas y tormentas extratropicales | avanzado | 60 min | [MET-10-014](clase-014.md), [MET-10-015](clase-015.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 2 · Chorros, ondas y tormentas extratropicales | avanzado | 60 min | [MET-10-015](clase-015.md), [MET-08-048](../bloque-08/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

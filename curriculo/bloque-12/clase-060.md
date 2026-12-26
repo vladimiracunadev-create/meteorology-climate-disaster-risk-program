@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | avanzado | 75 min | [MET-12-058](clase-058.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 6 · Integración multisensor y nowcasting | avanzado | 75 min | [MET-12-028](clase-028.md), [MET-12-058](clase-058.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

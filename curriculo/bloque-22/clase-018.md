@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 2 · De la lluvia al hidrograma | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 2 · De la lluvia al hidrograma | intermedio | 90 min | [MET-13-044](../bloque-13/clase-044.md), [MET-13-046](../bloque-13/clase-046.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

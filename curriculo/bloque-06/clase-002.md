@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[homósfera](../../docs/glosarios/letra-h.md#homósfera)
+
 ---
 
 <sub>[← MET-06-001](clase-001.md) · [Bloque 06: Composición, estructura y química atmosférica](README.md) · [Índice](../INDICE.md) · [MET-06-003 →](clase-003.md)</sub>

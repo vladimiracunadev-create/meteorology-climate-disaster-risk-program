@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 6 · Valor, impactos y comunicación | avanzado | 180 min | [MET-17-047](clase-047.md), [MET-17-050](clase-050.md), [MET-17-051](clase-051.md) | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 6 · Valor, impactos y comunicación | avanzado | 180 min | [MET-17-036](clase-036.md), [MET-17-045](clase-045.md), [MET-17-049](clase-049.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Valor, impactos y comunicación:** Cierra conectando la calidad medida con la utilidad para decidir y con una comunicación de probabilidades que no exagere certezas.
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
+
+## 📖 Términos del glosario
+
+[línea base](../../docs/glosarios/letra-l.md#línea-base)
 
 ---
 

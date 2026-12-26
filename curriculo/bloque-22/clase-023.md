@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 3 · Medición, modelación y pronóstico | intermedio | 60 min | [MET-22-022](clase-022.md) | 🗂️ planificada |
+| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 3 · Medición, modelación y pronóstico | intermedio | 60 min | [MET-22-022](clase-022.md), [MET-11-026](../bloque-11/clase-026.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

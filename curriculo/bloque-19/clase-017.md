@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
 
+## 📖 Términos del glosario
+
+[humedad específica](../../docs/glosarios/letra-h.md#humedad-específica)
+
 ---
 
 <sub>[← MET-19-016](clase-016.md) · [Bloque 19: Clima y cambio climático](README.md) · [Índice](../INDICE.md) · [MET-19-018 →](clase-018.md)</sub>

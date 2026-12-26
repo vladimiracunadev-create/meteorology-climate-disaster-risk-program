@@ -50,7 +50,9 @@
     "Ríos cortos de fuerte pendiente",
     "Tiempos de residencia"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-019"
+   ],
    "legado": [
     "MET-15-01"
    ]
@@ -68,7 +70,8 @@
     "Balance Hídrico Nacional de la DGA"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-02-009"
    ],
    "legado": [
     "MET-15-02"
@@ -87,7 +90,8 @@
     "Quebradas secas activas"
    ],
    "prerrequisitos": [
-    1
+    1,
+    "MET-01-022"
    ],
    "legado": [
     "MET-15-03"
@@ -122,7 +126,10 @@
     "Sumideros y puentes falsos",
     "Error vertical y datum"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-01-020",
+    "MET-05-040"
+   ],
    "legado": [
     "MET-15-27"
    ]
@@ -179,7 +186,8 @@
    ],
    "prerrequisitos": [
     2,
-    5
+    4,
+    6
    ],
    "legado": []
   },
@@ -195,7 +203,10 @@
     "Hietograma de diseño",
     "Bloques alternos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-07-067",
+    "MET-13-055"
+   ],
    "legado": []
   },
   {
@@ -211,7 +222,8 @@
     "No estacionariedad"
    ],
    "prerrequisitos": [
-    9
+    9,
+    "MET-13-047"
    ],
    "legado": [
     "MET-15-05"
@@ -229,7 +241,10 @@
     "Exceso de infiltración y de saturación",
     "Impermeabilización urbana"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    2,
+    "MET-07-046"
+   ],
    "legado": [
     "MET-15-04"
    ]
@@ -283,6 +298,7 @@
     "Cuencas rápidas y lentas"
    ],
    "prerrequisitos": [
+    4,
     13
    ],
    "legado": [
@@ -340,7 +356,8 @@
     "Supuesto de lluvia uniforme"
    ],
    "prerrequisitos": [
-    15
+    4,
+    10
    ],
    "legado": [
     "MET-15-23"
@@ -358,7 +375,10 @@
     "Períodos de retorno de diseño",
     "Riesgo en la vida útil"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    "MET-13-044",
+    "MET-13-046"
+   ],
    "legado": []
   },
   {
@@ -375,7 +395,8 @@
    ],
    "prerrequisitos": [
     16,
-    17
+    17,
+    18
    ],
    "legado": []
   },
@@ -391,7 +412,9 @@
     "Aforo químico por dilución",
     "Riesgos al medir en crecida"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    2
+   ],
    "legado": [
     "MET-15-08"
    ]
@@ -447,7 +470,8 @@
     "Control de calidad"
    ],
    "prerrequisitos": [
-    22
+    22,
+    "MET-11-026"
    ],
    "legado": [
     "MET-15-31"
@@ -465,7 +489,10 @@
     "Índice KGE",
     "Problema de equifinalidad"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    2,
+    11
+   ],
    "legado": [
     "MET-15-17"
    ]
@@ -483,6 +510,7 @@
     "Lectura de resultados"
    ],
    "prerrequisitos": [
+    16,
     24
    ],
    "legado": [
@@ -502,7 +530,8 @@
     "Propagación del error de lluvia"
    ],
    "prerrequisitos": [
-    24
+    24,
+    "MET-16-037"
    ],
    "legado": [
     "MET-12-52"
@@ -521,7 +550,8 @@
     "Salidas útiles para decidir"
    ],
    "prerrequisitos": [
-    26
+    24,
+    "MET-01-050"
    ],
    "legado": [
     "MET-12-19"
@@ -539,7 +569,10 @@
     "Estabilidad numérica",
     "Atenuación y retardo"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    2,
+    16
+   ],
    "legado": [
     "MET-15-25"
    ]
@@ -556,7 +589,10 @@
     "Ecuaciones de Saint-Venant",
     "Curva de remanso"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    2,
+    "MET-02-040"
+   ],
    "legado": []
   },
   {
@@ -592,7 +628,8 @@
    ],
    "prerrequisitos": [
     26,
-    28
+    28,
+    "MET-16-049"
    ],
    "legado": [
     "MET-15-32"
@@ -611,6 +648,7 @@
     "Incertidumbre del caudal máximo"
    ],
    "prerrequisitos": [
+    25,
     31
    ],
    "legado": []
@@ -627,7 +665,10 @@
     "Guía de crecidas repentinas FFGS",
     "Ventana de anticipación"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    14,
+    "MET-21-004"
+   ],
    "legado": [
     "MET-15-10"
    ]
@@ -645,6 +686,7 @@
     "Quebradas de Taltal y Chañaral"
    ],
    "prerrequisitos": [
+    3,
     33
    ],
    "legado": [
@@ -663,7 +705,10 @@
     "Anegamiento sin río",
     "Mapas de acumulación"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    6,
+    11
+   ],
    "legado": [
     "MET-15-11"
    ]
@@ -681,6 +726,7 @@
     "Temporales de 2023 en el Maule"
    ],
    "prerrequisitos": [
+    29,
     35
    ],
    "legado": [
@@ -719,6 +765,7 @@
     "Ley 19.525"
    ],
    "prerrequisitos": [
+    10,
     35
    ],
    "legado": [
@@ -775,7 +822,9 @@
     "Laminación del peak",
     "Coordinación de descargas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    28
+   ],
    "legado": [
     "MET-15-33"
    ]
@@ -793,7 +842,8 @@
     "Falsa sensación de seguridad"
    ],
    "prerrequisitos": [
-    41
+    29,
+    36
    ],
    "legado": [
     "MET-15-48"
@@ -830,7 +880,10 @@
     "Colapso de terraplenes",
     "Puentes dañados en 2023"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    18,
+    29
+   ],
    "legado": [
     "MET-15-46"
    ]
@@ -866,7 +919,9 @@
     "Relaves y químicos",
     "Enfermedades de transmisión hídrica"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    36
+   ],
    "legado": [
     "MET-15-50"
    ]
@@ -884,7 +939,8 @@
     "Medidas estructurales y no estructurales"
    ],
    "prerrequisitos": [
-    44,
+    37,
+    38,
     45
    ],
    "legado": []
@@ -901,7 +957,10 @@
     "Isoterma cero alta en tormentas cálidas",
     "Aumento del área que escurre"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    4,
+    "MET-14-037"
+   ],
    "legado": []
   },
   {
@@ -917,7 +976,8 @@
     "Error al pronosticar el caudal"
    ],
    "prerrequisitos": [
-    48
+    48,
+    "MET-21-053"
    ],
    "legado": [
     "MET-15-44"
@@ -935,7 +995,10 @@
     "Velocidad e impacto",
     "Quebrada de Macul 1993"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    3,
+    "MET-21-004"
+   ],
    "legado": [
     "MET-15-14"
    ]
@@ -1009,7 +1072,9 @@
     "Presión de poros",
     "Rol del SERNAGEOMIN"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    12
+   ],
    "legado": [
     "MET-15-15"
    ]
@@ -1065,7 +1130,7 @@
     "Variabilidad entre norte y centro"
    ],
    "prerrequisitos": [
-    54,
+    50,
     55
    ],
    "legado": [
@@ -1104,6 +1169,8 @@
     "Informe con fuentes oficiales"
    ],
    "prerrequisitos": [
+    48,
+    53,
     58
    ],
    "legado": []
@@ -1120,7 +1187,10 @@
     "Visor de SENAPRED",
     "Lectura de límites"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    18,
+    30
+   ],
    "legado": [
     "MET-15-16"
    ]
@@ -1138,6 +1208,7 @@
     "Validación con huellas de crecida"
    ],
    "prerrequisitos": [
+    24,
     60
    ],
    "legado": [
@@ -1156,7 +1227,10 @@
     "No cruzar agua en movimiento",
     "Autoevacuación ante señales"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [
+    33,
+    "MET-01-045"
+   ],
    "legado": [
     "MET-15-19"
    ]
@@ -1193,7 +1267,8 @@
     "Factores comunes"
    ],
    "prerrequisitos": [
-    61
+    33,
+    50
    ],
    "legado": [
     "MET-15-52"
@@ -1212,7 +1287,8 @@
     "Cambios en exposición"
    ],
    "prerrequisitos": [
-    61
+    37,
+    "MET-21-042"
    ],
    "legado": [
     "MET-15-53"
@@ -1231,8 +1307,9 @@
     "Rótulo de datos sintéticos"
    ],
    "prerrequisitos": [
-    61,
-    64
+    16,
+    28,
+    61
    ],
    "legado": [
     "MET-15-54"
@@ -1251,8 +1328,9 @@
     "Evaluación del ejercicio"
    ],
    "prerrequisitos": [
-    63,
-    66
+    59,
+    61,
+    63
    ],
    "legado": [
     "MET-15-20"

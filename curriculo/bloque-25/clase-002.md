@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
 
+## 📖 Términos del glosario
+
+[Alertas Tempranas para Todos](../../docs/glosarios/letra-a.md#alertas-tempranas-para-todos)
+
 ---
 
 <sub>[← MET-25-001](clase-001.md) · [Bloque 25: Alerta temprana, comunicación y respuesta](README.md) · [Índice](../INDICE.md) · [MET-25-003 →](clase-003.md)</sub>

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 4 · Continuidad operacional y servicios esenciales | avanzado | 60 min | [MET-26-036](clase-036.md) | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 4 · Continuidad operacional y servicios esenciales | avanzado | 60 min | [MET-26-036](clase-036.md), [MET-24-047](../bloque-24/clase-047.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Continuidad operacional y servicios esenciales:** Asegura que las funciones críticas sigan operando durante y después del evento, institución por institución.
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
+
+## 📖 Términos del glosario
+
+[estándares Esfera](../../docs/glosarios/letra-e.md#estándares-esfera)
 
 ## 📂 Material de la edición anterior
 

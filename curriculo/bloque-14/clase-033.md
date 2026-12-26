@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 3 · Fenómenos sinópticos que afectan Chile | intermedio | 75 min | [MET-14-030](clase-030.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 3 · Fenómenos sinópticos que afectan Chile | intermedio | 75 min | [MET-14-030](clase-030.md), [MET-09-045](../bloque-09/clase-045.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Fenómenos sinópticos que afectan Chile:** Aplica el análisis a las configuraciones características del país, desde sistemas frontales y ríos atmosféricos hasta bajas segregadas y lluvias estivales.
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
+
+## 📖 Términos del glosario
+
+[dorsal](../../docs/glosarios/letra-d.md#dorsal) · [vaguada](../../docs/glosarios/letra-v.md#vaguada)
 
 ## 📂 Material de la edición anterior
 

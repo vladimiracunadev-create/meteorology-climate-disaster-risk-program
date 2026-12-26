@@ -1,0 +1,510 @@
+[
+ {
+  "termino": "vapor de agua",
+  "simple": "El agua en forma de gas, invisible, mezclada con el aire.",
+  "tecnica": "Fase gaseosa del agua, constituyente variable de la atmósfera, que participa en los intercambios de calor latente, la formación de nubes y la absorción de radiación.",
+  "ingles": "water vapour",
+  "confundir": "La nube visible o el vaho no son vapor, sino gotas líquidas o cristales de hielo.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   3,
+   4,
+   6,
+   7,
+   11,
+   12,
+   19
+  ]
+ },
+ {
+  "termino": "presión de vapor de saturación",
+  "simple": "La máxima presión que ejerce el vapor cuando hay equilibrio con agua o hielo, según la temperatura.",
+  "tecnica": "Presión parcial del vapor de agua en equilibrio con una superficie plana de agua líquida pura o de hielo a una temperatura dada.",
+  "ingles": "saturation vapour pressure",
+  "simbolo": "es",
+  "unidad": "hPa",
+  "confundir": "No depende de cuánto aire haya: depende esencialmente de la temperatura y de la fase.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7
+  ]
+ },
+ {
+  "termino": "humedad absoluta",
+  "simple": "Cuántos gramos de vapor hay en cada metro cúbico de aire.",
+  "tecnica": "Masa de vapor de agua contenida en la unidad de volumen de aire húmedo, es decir, la densidad del vapor.",
+  "ingles": "absolute humidity",
+  "unidad": "g m⁻³",
+  "confundir": "Cambia al comprimirse o expandirse el aire, a diferencia de la razón de mezcla.",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "humedad relativa",
+  "simple": "Qué tan cerca está el aire de saturarse, en porcentaje.",
+  "tecnica": "Cociente, expresado en porcentaje, entre la presión de vapor del aire y la de saturación a la misma temperatura.",
+  "ingles": "relative humidity",
+  "simbolo": "HR",
+  "unidad": "%",
+  "confundir": "No indica cuánta agua contiene el aire: puede variar solo porque cambia la temperatura.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   9,
+   23
+  ]
+ },
+ {
+  "termino": "punto de rocío",
+  "simple": "La temperatura a la que hay que enfriar el aire para que empiece a formarse rocío.",
+  "tecnica": "Temperatura a la que el aire húmedo, enfriado a presión y razón de mezcla constantes, alcanza la saturación respecto del agua.",
+  "ingles": "dew point",
+  "simbolo": "Td",
+  "unidad": "°C",
+  "confundir": "No es la temperatura mínima pronosticada, aunque en noches húmedas puede servir de referencia.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   3,
+   7,
+   11,
+   20
+  ]
+ },
+ {
+  "termino": "punto de escarcha",
+  "simple": "La temperatura a la que el aire enfriado empieza a formar hielo directamente.",
+  "tecnica": "Temperatura a la que el aire húmedo, enfriado a presión constante, alcanza la saturación respecto del hielo.",
+  "ingles": "frost point",
+  "unidad": "°C",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "déficit de presión de vapor",
+  "simple": "Cuánto le falta al aire para saturarse; indica su capacidad de secar plantas y combustibles.",
+  "tecnica": "Diferencia entre la presión de vapor de saturación a la temperatura del aire y la presión de vapor actual.",
+  "ingles": "vapour pressure deficit",
+  "unidad": "hPa",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   9,
+   23
+  ]
+ },
+ {
+  "termino": "agua precipitable",
+  "simple": "El agua que caería si se condensara todo el vapor que hay sobre un lugar.",
+  "tecnica": "Altura de agua líquida equivalente al vapor contenido en una columna vertical de atmósfera de sección unitaria.",
+  "ingles": "precipitable water",
+  "unidad": "mm",
+  "confundir": "No es la lluvia que caerá: una tormenta puede precipitar mucho más gracias al aporte horizontal de vapor.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   3,
+   6,
+   7,
+   8,
+   11,
+   14
+  ]
+ },
+ {
+  "termino": "evaporación",
+  "simple": "Paso del agua líquida a vapor, que consume calor.",
+  "tecnica": "Proceso por el cual moléculas de agua abandonan una superficie líquida y pasan a la fase gaseosa, absorbiendo calor latente.",
+  "ingles": "evaporation",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "transpiración",
+  "simple": "El agua que las plantas sueltan como vapor a través de sus hojas.",
+  "tecnica": "Proceso por el cual el agua absorbida por las raíces de la vegetación pasa a la atmósfera en forma de vapor, principalmente por los estomas.",
+  "ingles": "transpiration",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "sublimación",
+  "simple": "Paso directo del hielo o la nieve a vapor, sin derretirse.",
+  "tecnica": "Transición de fase de sólido a gas sin pasar por el estado líquido; el proceso inverso se denomina deposición.",
+  "ingles": "sublimation",
+  "confundir": "No es derretimiento seguido de evaporación: el hielo pasa a vapor sin formar líquido.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7
+  ]
+ },
+ {
+  "termino": "condensación",
+  "simple": "Paso del vapor de agua a gotas líquidas, que libera calor.",
+  "tecnica": "Cambio de fase del agua desde vapor a líquido, con liberación de calor latente, que en la atmósfera ocurre habitualmente sobre núcleos de condensación.",
+  "ingles": "condensation",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7
+  ]
+ },
+ {
+  "termino": "nucleación",
+  "simple": "Nacimiento de una gota o cristal diminuto a partir del vapor o del agua.",
+  "tecnica": "Formación inicial de una nueva fase termodinámica; es homogénea si ocurre sin sustrato y heterogénea si se apoya en una partícula o superficie.",
+  "ingles": "nucleation",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "curva de Köhler",
+  "simple": "Gráfico que muestra cuánta humedad necesita una partícula para convertirse en gota.",
+  "tecnica": "Relación entre la sobresaturación de equilibrio y el radio de una gota de solución, que combina el efecto de curvatura de Kelvin y el de soluto de Raoult.",
+  "ingles": "Köhler curve",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "sobresaturación",
+  "simple": "Aire con más vapor del que correspondería al equilibrio.",
+  "tecnica": "Exceso de la presión de vapor sobre la de saturación respecto de agua o hielo, expresado habitualmente en porcentaje.",
+  "ingles": "supersaturation",
+  "unidad": "%",
+  "confundir": "No significa que la humedad relativa llegue a valores enormes: en las nubes suele excederse muy poco.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "agua sobreenfriada",
+  "simple": "Agua líquida que sigue sin congelarse bajo cero grados.",
+  "tecnica": "Agua en fase líquida a temperatura inferior a 0 °C, estado metaestable que persiste en nubes hasta aproximadamente -40 °C.",
+  "ingles": "supercooled water",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7
+  ]
+ },
+ {
+  "termino": "núcleo de hielo",
+  "simple": "Partícula que ayuda a que el agua de una nube se congele.",
+  "tecnica": "Partícula de aerosol que induce la formación de hielo a temperaturas superiores a las de la congelación homogénea, por deposición, inmersión, condensación o contacto.",
+  "ingles": "ice nucleating particle",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "velocidad terminal",
+  "simple": "La velocidad máxima y constante que alcanza una gota al caer.",
+  "tecnica": "Velocidad de caída de un hidrometeoro cuando la resistencia del aire equilibra su peso menos el empuje.",
+  "ingles": "terminal velocity",
+  "unidad": "m s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "colisión y coalescencia",
+  "simple": "Crecimiento de las gotas al chocar entre sí y unirse.",
+  "tecnica": "Proceso de formación de precipitación por el cual las gotas de distinto tamaño colisionan por diferencia de velocidades de caída y se fusionan.",
+  "ingles": "collision-coalescence",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "proceso Bergeron-Findeisen",
+  "simple": "Los cristales de hielo crecen robando vapor a las gotas líquidas de la nube.",
+  "tecnica": "Crecimiento de cristales de hielo a expensas de gotas sobreenfriadas debido a que la presión de saturación sobre hielo es menor que sobre agua.",
+  "ingles": "Wegener-Bergeron-Findeisen process",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "graupel",
+  "simple": "Bolitas blandas de hielo formadas cuando gotas se congelan sobre un cristal.",
+  "tecnica": "Partícula de precipitación opaca y de baja densidad, de unos 2 a 5 mm, formada por el escarchado intenso de cristales de nieve.",
+  "ingles": "graupel",
+  "confundir": "El granizo es más denso, duro y grande, y crece en corrientes ascendentes intensas.",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "granizo",
+  "simple": "Trozos de hielo que caen de tormentas fuertes.",
+  "tecnica": "Precipitación en forma de partículas de hielo de 5 mm o más de diámetro, producida en nubes convectivas con intensas corrientes ascendentes.",
+  "ingles": "hail",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   20
+  ]
+ },
+ {
+  "termino": "distribución de Marshall-Palmer",
+  "simple": "Fórmula que dice cuántas gotas de cada tamaño suele haber en la lluvia.",
+  "tecnica": "Distribución exponencial del número de gotas de lluvia según su diámetro, con un parámetro de pendiente que depende de la intensidad.",
+  "ingles": "Marshall-Palmer distribution",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   16
+  ]
+ },
+ {
+  "termino": "parametrización de microfísica",
+  "simple": "Forma simplificada con que un modelo calcula nubes y lluvia sin seguir cada gota.",
+  "tecnica": "Representación en un modelo numérico de los procesos de formación y evolución de hidrometeoros mediante variables agregadas, como razones de mezcla y concentraciones.",
+  "ingles": "microphysics parameterization",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   19
+  ]
+ },
+ {
+  "termino": "nube",
+  "simple": "Conjunto visible de gotitas o cristales de hielo suspendidos en el aire.",
+  "tecnica": "Hidrometeoro constituido por partículas diminutas de agua líquida o hielo, o ambas, suspendidas en la atmósfera y que habitualmente no tocan el suelo.",
+  "ingles": "cloud",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "género de nubes",
+  "simple": "Cada una de las diez grandes familias en que se clasifican las nubes.",
+  "tecnica": "Categoría principal y mutuamente excluyente de la clasificación del Atlas Internacional de Nubes de la OMM: diez géneros, de cirrus a cumulonimbus.",
+  "ingles": "cloud genus",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "estratocúmulo",
+  "simple": "Capa de nubes bajas en bloques o rodillos, muy común frente a la costa chilena.",
+  "tecnica": "Género de nubes bajas en bancos o capas grises o blanquecinas compuestas de masas redondeadas o rollos, con extensas cubiertas sobre océanos subtropicales.",
+  "ingles": "stratocumulus",
+  "confundir": "No es un estrato liso: muestra bloques, rollos o elementos redondeados.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   9
+  ]
+ },
+ {
+  "termino": "cumulonimbo",
+  "simple": "Nube enorme de tormenta, con gran desarrollo vertical.",
+  "tecnica": "Nube densa y de gran extensión vertical, con parte superior a menudo en forma de yunque, asociada a chubascos, tormentas eléctricas y granizo.",
+  "ingles": "cumulonimbus",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   13,
+   20
+  ]
+ },
+ {
+  "termino": "nube lenticular",
+  "simple": "Nube con forma de lenteja que se queda quieta sobre o detrás de las montañas.",
+  "tecnica": "Nube en forma de lente, generalmente estacionaria, formada en las crestas de ondas orográficas, con condensación a barlovento y evaporación a sotavento de cada cresta.",
+  "ingles": "lenticular cloud",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   9
+  ]
+ },
+ {
+  "termino": "hidrometeoro",
+  "simple": "Cualquier forma de agua líquida o sólida presente en el aire o depositada desde él.",
+  "tecnica": "Meteoro constituido por partículas de agua líquida o sólida en caída, en suspensión, levantadas por el viento o depositadas sobre objetos.",
+  "ingles": "hydrometeor",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "niebla",
+  "simple": "Nube a ras de suelo que deja ver a menos de un kilómetro.",
+  "tecnica": "Suspensión de gotitas de agua en el aire que reduce la visibilidad horizontal en superficie a menos de 1 km.",
+  "ingles": "fog",
+  "confundir": "La neblina es más tenue: la visibilidad es de 1 km o más.",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "atrapaniebla",
+  "simple": "Malla que captura las gotas de la niebla para juntar agua.",
+  "tecnica": "Colector pasivo formado por una malla vertical expuesta al viento, donde las gotas de niebla impactan, coalescen y escurren hacia una canaleta.",
+  "ingles": "fog collector",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "llovizna",
+  "simple": "Lluvia de gotas muy finas que parecen flotar.",
+  "tecnica": "Precipitación uniforme de gotas de agua muy pequeñas, de diámetro inferior a 0,5 mm, procedente de nubes estratiformes.",
+  "ingles": "drizzle",
+  "confundir": "No es lluvia débil: se distingue por el tamaño muy pequeño de sus gotas.",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "cota de nieve",
+  "simple": "Altura sobre la cual la precipitación cae como nieve.",
+  "tecnica": "Altitud aproximada por encima de la cual la precipitación llega al suelo en forma sólida; suele situarse unos cientos de metros bajo la isoterma de 0 °C.",
+  "ingles": "snow line altitude",
+  "unidad": "m",
+  "confundir": "No coincide exactamente con la isoterma cero ni con la línea de nieve permanente.",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   7,
+   12,
+   14,
+   16,
+   21,
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "precipitación orográfica",
+  "simple": "Lluvia o nieve reforzada porque las montañas obligan al aire a subir.",
+  "tecnica": "Precipitación generada o intensificada por el ascenso forzado del aire sobre el relieve, con máximos habituales a barlovento y sombra de lluvia a sotavento.",
+  "ingles": "orographic precipitation",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   12
+  ]
+ },
+ {
+  "termino": "río atmosférico",
+  "simple": "Franja larga y angosta de aire muy cargado de vapor.",
+  "tecnica": "Corredor estrecho y transitorio de intenso transporte horizontal de vapor de agua, habitualmente asociado a un chorro de bajo nivel delante de un frente frío.",
+  "ingles": "atmospheric river",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   8,
+   12,
+   14,
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "siembra de nubes",
+  "simple": "Intento de aumentar la lluvia o nieve agregando partículas a las nubes.",
+  "tecnica": "Modificación artificial del tiempo mediante la introducción en nubes de agentes como yoduro de plata o sales para alterar sus procesos microfísicos.",
+  "ingles": "cloud seeding",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "pluviómetro",
+  "simple": "Instrumento que mide cuánta lluvia cae en un lugar.",
+  "tecnica": "Instrumento que recoge la precipitación en una abertura de área conocida y expresa la cantidad como altura de lámina de agua.",
+  "ingles": "rain gauge",
+  "unidad": "mm",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   14
+  ]
+ },
+ {
+  "termino": "equivalente en agua de la nieve",
+  "simple": "Cuánta agua quedaría si se derritiera la nieve acumulada.",
+  "tecnica": "Altura de la lámina de agua que resultaría de la fusión de un manto de nieve; producto de su espesor por la densidad relativa al agua.",
+  "ingles": "snow water equivalent",
+  "simbolo": "SWE",
+  "unidad": "mm",
+  "confundir": "No es la altura de la nieve, que suele ser varias veces mayor.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "intensidad de precipitación",
+  "simple": "Cuánto llueve o nieva por cada unidad de tiempo.",
+  "tecnica": "Cantidad de precipitación recogida por unidad de tiempo, usualmente expresada en milímetros por hora para un intervalo definido.",
+  "ingles": "precipitation intensity",
+  "unidad": "mm h⁻¹",
+  "confundir": "El acumulado es el total caído; el mismo total puede resultar de intensidades muy distintas.",
+  "falso_amigo": false,
+  "bloques": [
+   7
+  ]
+ },
+ {
+  "termino": "hietograma",
+  "simple": "Gráfico de barras que muestra cuánto llovió en cada intervalo de una tormenta.",
+  "tecnica": "Representación de la intensidad o lámina de precipitación en intervalos sucesivos de tiempo durante un evento.",
+  "ingles": "hyetograph",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "precipitación máxima probable",
+  "simple": "La mayor lluvia que se estima físicamente posible en un lugar y duración.",
+  "tecnica": "Mayor cantidad de precipitación meteorológicamente posible para una duración, área y época dadas, según la definición de la OMM; se usa en diseño de obras críticas.",
+  "ingles": "probable maximum precipitation",
+  "unidad": "mm",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   23
+  ]
+ }
+]

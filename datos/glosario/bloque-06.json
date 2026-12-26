@@ -1,0 +1,494 @@
+[
+ {
+  "termino": "atmósfera secundaria",
+  "simple": "El aire que se formó después, con gases que salieron del interior de la Tierra.",
+  "tecnica": "Atmósfera originada por desgasificación del interior planetario y aportes posteriores, que reemplazó o modificó a la envoltura primitiva y evolucionó con la vida.",
+  "ingles": "secondary atmosphere",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "Gran Oxidación",
+  "simple": "Época muy antigua en que el aire empezó a tener oxígeno.",
+  "tecnica": "Aumento sostenido del oxígeno atmosférico ocurrido hace unos 2.400 millones de años, atribuido a la fotosíntesis oxigénica.",
+  "ingles": "Great Oxidation Event",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "gas traza",
+  "simple": "Gas presente en cantidades muy pequeñas, pero que puede tener efectos importantes.",
+  "tecnica": "Constituyente atmosférico con una fracción molar muy baja, en conjunto menor al 1 % del aire seco, como CO2, metano u ozono.",
+  "ingles": "trace gas",
+  "confundir": "Que sea escaso no significa irrelevante: varios gases traza dominan efectos químicos y radiativos.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "homósfera",
+  "simple": "La parte baja de la atmósfera donde los gases principales están bien mezclados.",
+  "tecnica": "Capa hasta unos 80 a 100 km en que la mezcla turbulenta mantiene casi constante la proporción de los gases mayoritarios.",
+  "ingles": "homosphere",
+  "confundir": "En la heterósfera, situada encima, los gases se separan según su masa por difusión molecular.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "fracción molar",
+  "simple": "Cuántas moléculas de un gas hay por cada millón o mil millones de moléculas de aire.",
+  "tecnica": "Cociente entre la cantidad de sustancia de un componente y la cantidad total de la mezcla; en gases traza se expresa en ppm o ppb.",
+  "ingles": "mole fraction",
+  "unidad": "ppm, ppb",
+  "confundir": "Los microgramos por metro cúbico miden masa por volumen y dependen de temperatura y presión.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "tiempo de residencia",
+  "simple": "El tiempo que en promedio permanece una sustancia en el aire antes de irse.",
+  "tecnica": "Razón entre la cantidad de una sustancia en un reservorio y el flujo total de entrada o salida en estado estacionario.",
+  "ingles": "residence time",
+  "confundir": "No es el tiempo que tarda en desaparecer toda una emisión; es un promedio del reservorio.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7,
+   23
+  ]
+ },
+ {
+  "termino": "sumidero",
+  "simple": "Proceso o lugar que retira una sustancia de la atmósfera.",
+  "tecnica": "Todo proceso, actividad o reservorio que elimina de la atmósfera un gas, un aerosol o un precursor.",
+  "ingles": "sink",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "tropopausa",
+  "simple": "El límite entre la troposfera y la estratosfera, donde deja de bajar la temperatura.",
+  "tecnica": "Límite superior de la troposfera, definido por la OMM como el nivel más bajo en que el gradiente térmico cae a 2 K km⁻¹ o menos y se mantiene en los 2 km superiores.",
+  "ingles": "tropopause",
+  "confundir": "No es una superficie fija: su altura cambia con la latitud, la estación y la situación sinóptica.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   8
+  ]
+ },
+ {
+  "termino": "estratosfera",
+  "simple": "Capa sobre la troposfera donde la temperatura sube con la altura y está el ozono.",
+  "tecnica": "Capa atmosférica entre la tropopausa y la estratopausa, cerca de 50 km, caracterizada por temperatura constante o creciente con la altura debido a la absorción de ultravioleta por ozono.",
+  "ingles": "stratosphere",
+  "confundir": "No se enfría con la altura como la troposfera, por lo que la mezcla vertical es muy débil.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "mesosfera",
+  "simple": "Capa fría situada sobre la estratosfera, hasta unos 85 kilómetros.",
+  "tecnica": "Capa entre la estratopausa y la mesopausa en que la temperatura disminuye con la altura.",
+  "ingles": "mesosphere",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "termosfera",
+  "simple": "Capa muy alta y tenue donde la temperatura de las partículas es muy elevada.",
+  "tecnica": "Capa por encima de la mesopausa en que la temperatura aumenta fuertemente con la altura por absorción de radiación solar de muy alta energía.",
+  "ingles": "thermosphere",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "ionósfera",
+  "simple": "Región alta de la atmósfera con muchas partículas cargadas que reflejan ondas de radio.",
+  "tecnica": "Región de la atmósfera superior, desde unos 60 km, con densidad de electrones e iones suficiente para afectar la propagación de ondas de radio.",
+  "ingles": "ionosphere",
+  "confundir": "No es una capa térmica: se define por la ionización y se superpone con mesosfera y termosfera.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "circulación de Brewer-Dobson",
+  "simple": "Lento movimiento que lleva aire y ozono desde los trópicos hacia los polos en altura.",
+  "tecnica": "Circulación meridional de la estratosfera, con ascenso tropical y descenso en latitudes medias y altas, impulsada por ondas, que redistribuye ozono y otros gases.",
+  "ingles": "Brewer-Dobson circulation",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   8,
+   10
+  ]
+ },
+ {
+  "termino": "ciclo de Chapman",
+  "simple": "Las reacciones con luz solar que crean y destruyen el ozono usando solo oxígeno.",
+  "tecnica": "Mecanismo de reacciones de oxígeno molecular, atómico y ozono, iniciado por fotólisis, que explica en primera aproximación la existencia de la capa de ozono.",
+  "ingles": "Chapman cycle",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "destrucción catalítica",
+  "simple": "Proceso en que una sustancia destruye muchas moléculas de ozono sin gastarse.",
+  "tecnica": "Ciclo de reacciones en que un radical como cloro o bromo convierte ozono en oxígeno y se regenera, pudiendo repetirlo muchas veces.",
+  "ingles": "catalytic destruction",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "agujero de ozono",
+  "simple": "Fuerte disminución del ozono sobre la Antártica cada primavera austral.",
+  "tecnica": "Región de la estratosfera antártica en que la columna total de ozono cae por debajo de 220 unidades Dobson durante la primavera.",
+  "ingles": "ozone hole",
+  "confundir": "No es un hueco sin ozono, sino una zona con la columna muy adelgazada.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   10,
+   19
+  ]
+ },
+ {
+  "termino": "nubes estratosféricas polares",
+  "simple": "Nubes muy altas y frías de los polos que facilitan la destrucción del ozono.",
+  "tecnica": "Nubes que se forman en la estratosfera polar a temperaturas extremadamente bajas, cuyas superficies permiten reacciones heterogéneas que activan el cloro.",
+  "ingles": "polar stratospheric clouds",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "Protocolo de Montreal",
+  "simple": "Acuerdo internacional para dejar de usar sustancias que dañan la capa de ozono.",
+  "tecnica": "Tratado de 1987 bajo el Convenio de Viena que regula la producción y consumo de sustancias agotadoras del ozono; la Enmienda de Kigali de 2016 añadió los HFC.",
+  "ingles": "Montreal Protocol",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "radical hidroxilo",
+  "simple": "Molécula muy reactiva que limpia el aire al atacar muchos contaminantes.",
+  "tecnica": "Especie OH, producida principalmente por fotólisis del ozono y reacción con vapor de agua, que es el principal oxidante diurno de la troposfera.",
+  "ingles": "hydroxyl radical",
+  "confundir": "No es el ion hidróxido de las soluciones: es un radical neutro y muy reactivo.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "fotólisis",
+  "simple": "Rotura de una molécula por efecto de la luz.",
+  "tecnica": "Disociación de una molécula al absorber un fotón; su velocidad se expresa con el coeficiente J, que depende del flujo actínico.",
+  "ingles": "photolysis",
+  "simbolo": "J",
+  "unidad": "s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "ozono troposférico",
+  "simple": "Ozono cerca del suelo, que es un contaminante y daña pulmones y plantas.",
+  "tecnica": "Ozono presente en la troposfera, formado en parte por reacciones fotoquímicas entre óxidos de nitrógeno y compuestos orgánicos volátiles, además del transporte desde la estratosfera.",
+  "ingles": "tropospheric ozone",
+  "confundir": "El ozono estratosférico protege de la radiación ultravioleta; el troposférico es dañino al respirarlo.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "contaminante secundario",
+  "simple": "Contaminante que no sale directamente de una fuente, sino que se forma en el aire.",
+  "tecnica": "Sustancia producida en la atmósfera por reacciones químicas a partir de precursores emitidos, como el ozono o el sulfato.",
+  "ingles": "secondary pollutant",
+  "confundir": "Un contaminante primario se emite ya como tal, por ejemplo el hollín o el monóxido de carbono.",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "smog fotoquímico",
+  "simple": "Bruma contaminante que se forma con sol, calor y gases de vehículos e industrias.",
+  "tecnica": "Mezcla de ozono, otros oxidantes y aerosoles secundarios producida por reacciones fotoquímicas de óxidos de nitrógeno y compuestos orgánicos volátiles.",
+  "ingles": "photochemical smog",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "lluvia ácida",
+  "simple": "Lluvia más ácida de lo normal por contaminantes que se disuelven en el agua.",
+  "tecnica": "Deposición húmeda con pH inferior al natural, cercano a 5,6, debido principalmente a ácidos sulfúrico y nítrico.",
+  "ingles": "acid rain",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   24
+  ]
+ },
+ {
+  "termino": "compuesto orgánico volátil",
+  "simple": "Sustancia con carbono que se evapora fácilmente, como la de solventes o bencina.",
+  "tecnica": "Compuesto orgánico con presión de vapor suficiente para encontrarse en fase gaseosa en condiciones ambientales y participar en la química atmosférica.",
+  "ingles": "volatile organic compound",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "aerosol",
+  "simple": "Partículas sólidas o líquidas muy pequeñas que flotan en el aire.",
+  "tecnica": "Suspensión de partículas sólidas o líquidas en un gas, con tamaños desde nanómetros hasta decenas de micrómetros; en sentido común, las propias partículas.",
+  "ingles": "aerosol",
+  "confundir": "No se refiere solo al envase pulverizador, sino a cualquier suspensión de partículas en un gas.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "material particulado",
+  "simple": "Polvo y gotitas contaminantes del aire, clasificados según su tamaño.",
+  "tecnica": "Conjunto de partículas en suspensión; MP10 y MP2,5 designan la masa de las de diámetro aerodinámico menor o igual a 10 y 2,5 micrómetros.",
+  "ingles": "particulate matter",
+  "unidad": "µg m⁻³",
+  "confundir": "MP10 incluye a MP2,5, de modo que sus concentraciones no se deben sumar.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15,
+   21,
+   23
+  ]
+ },
+ {
+  "termino": "diámetro aerodinámico",
+  "simple": "El tamaño de una esfera de agua que caería igual de rápido que la partícula.",
+  "tecnica": "Diámetro de una esfera de densidad 1 g cm⁻³ con la misma velocidad de sedimentación que la partícula considerada.",
+  "ingles": "aerodynamic diameter",
+  "unidad": "µm",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "deposición seca",
+  "simple": "Caída o adherencia de contaminantes al suelo sin que intervenga la lluvia.",
+  "tecnica": "Transferencia de gases y partículas desde la atmósfera a las superficies por turbulencia, difusión, impacto y sedimentación, en ausencia de precipitación.",
+  "ingles": "dry deposition",
+  "confundir": "La deposición húmeda ocurre cuando nubes y precipitación capturan y arrastran las sustancias.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9
+  ]
+ },
+ {
+  "termino": "velocidad de sedimentación",
+  "simple": "La rapidez constante con que cae una partícula en aire quieto.",
+  "tecnica": "Velocidad terminal de una partícula cuando el arrastre viscoso equilibra su peso efectivo; en el régimen de Stokes crece con el cuadrado del diámetro.",
+  "ingles": "settling velocity",
+  "unidad": "m s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "núcleo de condensación de nubes",
+  "simple": "Partícula diminuta sobre la que el vapor forma una gota de nube.",
+  "tecnica": "Partícula de aerosol capaz de activarse como gota a las sobresaturaciones que se dan en la atmósfera.",
+  "ingles": "cloud condensation nucleus",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "episodio crítico de contaminación",
+  "simple": "Días en que el aire está tan contaminado que se toman medidas especiales.",
+  "tecnica": "En Chile, situación en que las concentraciones de un contaminante alcanzan niveles de alerta, preemergencia o emergencia definidos en la norma, activando restricciones.",
+  "ingles": "critical pollution episode",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "ciclo del carbono",
+  "simple": "El recorrido del carbono entre aire, océano, suelos, plantas y rocas.",
+  "tecnica": "Conjunto de reservorios de carbono y flujos entre atmósfera, océanos, biosfera terrestre y litosfera en distintas escalas de tiempo.",
+  "ingles": "carbon cycle",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   6,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "curva de Keeling",
+  "simple": "Registro de cómo ha subido el dióxido de carbono en el aire desde 1958.",
+  "tecnica": "Serie de concentración atmosférica de CO2 medida en Mauna Loa desde 1958, que muestra un aumento sostenido y una oscilación estacional.",
+  "ingles": "Keeling Curve",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "potencial de calentamiento global",
+  "simple": "Compara cuánto calienta un gas respecto del dióxido de carbono en cierto plazo.",
+  "tecnica": "Forzamiento radiativo integrado en un horizonte temporal por la emisión de un kilogramo de un gas, relativo al de un kilogramo de CO2.",
+  "ingles": "global warming potential",
+  "confundir": "Depende del horizonte elegido; el metano pesa mucho más a 20 años que a 100.",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "contaminantes climáticos de vida corta",
+  "simple": "Sustancias que calientan el clima pero duran poco en el aire, como el metano o el hollín.",
+  "tecnica": "Compuestos con influencia climática y tiempo de residencia relativamente breve, entre ellos carbono negro, metano, ozono troposférico y algunos HFC.",
+  "ingles": "short-lived climate pollutants",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "carbono negro",
+  "simple": "El hollín oscuro de la combustión, que absorbe luz y calienta.",
+  "tecnica": "Fracción carbonácea del aerosol, producida por combustión incompleta, que absorbe fuertemente la radiación visible y reduce el albedo al depositarse en nieve.",
+  "ingles": "black carbon",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "trayectoria retrospectiva",
+  "simple": "Camino calculado hacia atrás para saber de dónde venía el aire.",
+  "tecnica": "Reconstrucción del recorrido de una parcela de aire integrando hacia atrás en el tiempo los campos de viento analizados o previstos.",
+  "ingles": "back trajectory",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   9
+  ]
+ },
+ {
+  "termino": "inventario de emisiones",
+  "simple": "Lista de cuánto contamina cada fuente en una zona y periodo.",
+  "tecnica": "Estimación sistemática de las cantidades de contaminantes o gases liberados por fuentes y categorías definidas en un área y periodo.",
+  "ingles": "emission inventory",
+  "falso_amigo": false,
+  "bloques": [
+   6,
+   15
+  ]
+ },
+ {
+  "termino": "estratopausa",
+  "simple": "El límite entre la estratosfera y la mesosfera, a unos 50 kilómetros.",
+  "tecnica": "Nivel superior de la estratosfera, próximo a 50 km de altitud, donde la temperatura alcanza un máximo relativo antes de decrecer en la mesosfera.",
+  "ingles": "stratopause",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "microgramos por metro cúbico",
+  "simple": "Forma de medir cuánto pesa un contaminante en cada metro cúbico de aire.",
+  "tecnica": "Unidad de concentración en masa que expresa la masa de una sustancia contenida en un volumen de aire, dependiente de las condiciones de temperatura y presión.",
+  "ingles": "micrograms per cubic metre",
+  "unidad": "µg m⁻³",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "modos de tamaño de partículas",
+  "simple": "Grupos en que se concentran las partículas del aire según lo grandes que son.",
+  "tecnica": "Máximos de la distribución de tamaños del aerosol, habitualmente denominados de nucleación, Aitken, acumulación y grueso, asociados a distintos procesos de formación.",
+  "ingles": "particle size modes",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "aerosol orgánico secundario",
+  "simple": "Partículas que se forman en el aire a partir de gases orgánicos.",
+  "tecnica": "Materia particulada orgánica producida por oxidación de compuestos volátiles en la atmósfera y posterior reparto de los productos poco volátiles hacia la fase condensada.",
+  "ingles": "secondary organic aerosol",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ },
+ {
+  "termino": "levoglucosano",
+  "simple": "Sustancia que delata la presencia de humo de leña en el aire.",
+  "tecnica": "Anhidroazúcar producido en la pirólisis de la celulosa, usado como trazador de la combustión de biomasa en el análisis químico del material particulado.",
+  "ingles": "levoglucosan",
+  "falso_amigo": false,
+  "bloques": [
+   6
+  ]
+ }
+]

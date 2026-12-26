@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 2 · Sensores de superficie: aire, viento y precipitación | avanzado | 90 min | [MET-11-011](clase-011.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 2 · Sensores de superficie: aire, viento y precipitación | avanzado | 90 min | [MET-11-011](clase-011.md), [MET-11-006](clase-006.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Sensores de superficie: aire, viento y precipitación:** Recorre instrumento por instrumento el principio físico, sus sesgos y su verificación, comenzando por las variables más usadas.
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
+
+## 📖 Términos del glosario
+
+[calibración](../../docs/glosarios/letra-c.md#calibración)
 
 ## 📂 Material de la edición anterior
 

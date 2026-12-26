@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 2 · Peligro de incendio y fuego extremo | intermedio | 120 min | [MET-23-016](clase-016.md), [MET-23-017](clase-017.md) | 🗂️ planificada |
+| 🟡 23 · Incendios, sequía, calor extremo y calidad del aire | 2 · Peligro de incendio y fuego extremo | intermedio | 120 min | [MET-23-013](clase-013.md), [MET-23-017](clase-017.md), [MET-23-020](clase-020.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

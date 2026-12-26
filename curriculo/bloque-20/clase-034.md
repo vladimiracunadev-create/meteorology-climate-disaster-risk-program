@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 4 · Agrometeorología | intermedio | 90 min | [MET-20-033](clase-033.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 4 · Agrometeorología | intermedio | 90 min | [MET-20-033](clase-033.md), [MET-11-024](../bloque-11/clase-024.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Agrometeorología:** Relaciona clima y cultivo mediante índices cuantitativos, desde el desarrollo fenológico hasta el riego y la protección contra heladas.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[agua fácilmente aprovechable](../../docs/glosarios/letra-a.md#agua-fácilmente-aprovechable)
 
 ---
 

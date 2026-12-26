@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado.
 
+## 📖 Términos del glosario
+
+[revisión por pares](../../docs/glosarios/letra-r.md#revisión-por-pares)
+
 ---
 
 <sub>[← MET-27-043](clase-043.md) · [Bloque 27: Investigación y proyecto integrador](README.md) · [Índice](../INDICE.md) · [MET-27-045 →](clase-045.md)</sub>

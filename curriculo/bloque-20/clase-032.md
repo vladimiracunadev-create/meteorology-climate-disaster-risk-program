@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
 
+## 📖 Términos del glosario
+
+[fenología](../../docs/glosarios/letra-f.md#fenología)
+
 ---
 
 <sub>[← MET-20-031](clase-031.md) · [Bloque 20: Meteorología aplicada a sectores](README.md) · [Índice](../INDICE.md) · [MET-20-033 →](clase-033.md)</sub>

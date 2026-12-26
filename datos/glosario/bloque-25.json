@@ -1,0 +1,451 @@
+[
+ {
+  "termino": "Marco de Sendai",
+  "simple": "Acuerdo mundial de 2015 para reducir el riesgo de desastres hasta 2030.",
+  "tecnica": "Marco de las Naciones Unidas para la Reducción del Riesgo de Desastres 2015-2030, con cuatro prioridades de acción y siete metas globales, no vinculante.",
+  "ingles": "Sendai Framework",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "reducción del riesgo de desastres",
+  "simple": "Actuar antes para que haya menos daños cuando ocurra un fenómeno.",
+  "tecnica": "Aplicación de políticas y medidas para prevenir nuevo riesgo, reducir el existente y gestionar el residual, fortaleciendo la resiliencia.",
+  "ingles": "disaster risk reduction",
+  "confundir": "La respuesta a emergencias actúa durante el evento; la reducción del riesgo es un proceso continuo.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "sistema de alerta temprana",
+  "simple": "El conjunto que permite avisar a tiempo para que las personas actúen y se protejan.",
+  "tecnica": "Sistema integrado de conocimiento del riesgo, monitoreo y pronóstico, difusión y comunicación, y capacidad de respuesta.",
+  "ingles": "early warning system",
+  "confundir": "No es solo una sirena o un aviso: incluye conocimiento, comunicación y preparación.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "Alertas Tempranas para Todos",
+  "simple": "Iniciativa de Naciones Unidas para que toda persona esté cubierta por alertas antes de fines de 2027.",
+  "tecnica": "Iniciativa lanzada en 2022 para que la población mundial esté protegida por sistemas de alerta temprana multiamenaza, organizada en cuatro pilares con agencias líderes.",
+  "ingles": "Early Warnings for All",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "última milla",
+  "simple": "El tramo final: que el aviso llegue y sea útil para la persona en riesgo.",
+  "tecnica": "Etapa de un sistema de alerta en que el mensaje alcanza a la población expuesta, es comprendido y permite una acción protectora.",
+  "ingles": "last mile",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "SINAPRED",
+  "simple": "El sistema chileno que organiza a las instituciones para prevenir y responder a desastres.",
+  "tecnica": "Sistema Nacional de Prevención y Respuesta ante Desastres creado por la Ley 21.364, con instancias nacionales, regionales, provinciales y comunales.",
+  "ingles": "National Disaster Prevention and Response System",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "SENAPRED",
+  "simple": "El servicio chileno que coordina la prevención y la respuesta ante desastres y declara alertas.",
+  "tecnica": "Servicio Nacional de Prevención y Respuesta ante Desastres, sucesor de la ONEMI desde 2023, que asesora y coordina el sistema de protección civil.",
+  "ingles": "National Disaster Prevention and Response Service",
+  "confundir": "La DMC pronostica el tiempo; SENAPRED declara alertas de protección civil.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "protección civil",
+  "simple": "La organización encargada de resguardar a las personas ante emergencias.",
+  "tecnica": "Sistema de autoridades, servicios y organizaciones que planifican y ejecutan la protección de personas, bienes y ambiente ante emergencias.",
+  "ingles": "civil protection",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "matriz RACI",
+  "simple": "Tabla que dice quién hace, quién aprueba, a quién se consulta y a quién se informa.",
+  "tecnica": "Herramienta que asigna a cada actividad los roles de responsable, aprobador, consultado e informado para evitar vacíos y superposiciones.",
+  "ingles": "RACI matrix",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "plan de emergencia",
+  "simple": "Documento que dice qué hacer, quién y con qué recursos cuando ocurre una emergencia.",
+  "tecnica": "Instrumento que define roles, procedimientos, recursos y coordinación para responder a amenazas específicas o múltiples en un territorio o institución.",
+  "ingles": "emergency plan",
+  "confundir": "El plan de reducción del riesgo busca disminuirlo antes; el de emergencia organiza la respuesta.",
+  "falso_amigo": false,
+  "bloques": [
+   23,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "alerta temprana preventiva",
+  "simple": "Aviso de SENAPRED que pide vigilar de cerca una situación que podría empeorar.",
+  "tecnica": "Nivel inicial de alerta del sistema chileno, que implica reforzar la vigilancia y el monitoreo ante una amenaza de evolución posible.",
+  "ingles": "preventive early alert",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   22,
+   25
+  ]
+ },
+ {
+  "termino": "alerta roja",
+  "simple": "El nivel más alto de alerta, cuando se requiere movilizar todos los recursos necesarios.",
+  "tecnica": "Declaración del sistema de protección civil cuando una amenaza crece en extensión y severidad y exige la movilización de todos los recursos para actuar y controlar.",
+  "ingles": "red alert",
+  "confundir": "No todo aviso meteorológico implica alerta roja: son productos de organismos distintos.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   25
+  ]
+ },
+ {
+  "termino": "orden de evacuación",
+  "simple": "Instrucción de la autoridad para abandonar una zona amenazada.",
+  "tecnica": "Disposición de la autoridad competente que instruye a la población de un área definida a desplazarse a lugares seguros.",
+  "ingles": "evacuation order",
+  "confundir": "Un pronóstico adverso o un aviso meteorológico no constituyen por sí solos una orden de evacuar.",
+  "falso_amigo": false,
+  "bloques": [
+   22,
+   25
+  ]
+ },
+ {
+  "termino": "vigencia de una alerta",
+  "simple": "El período en que un aviso sigue siendo válido.",
+  "tecnica": "Intervalo entre la emisión o inicio de efecto de un mensaje de alerta y su actualización, cancelación o expiración.",
+  "ingles": "alert validity period",
+  "confundir": "La hora de emisión no es la de término: un mensaje antiguo puede seguir circulando ya cancelado.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "difusión celular",
+  "simple": "Envío de un mismo mensaje a todos los teléfonos conectados a ciertas antenas.",
+  "tecnica": "Tecnología que transmite un mensaje simultáneamente a los dispositivos en las celdas seleccionadas, sin congestionar la red como los mensajes individuales.",
+  "ingles": "cell broadcast",
+  "confundir": "El SMS masivo se envía número por número y puede demorar.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "protocolo de alerta común",
+  "simple": "Formato estándar de mensajes de alerta que distintos sistemas pueden leer.",
+  "tecnica": "Estándar CAP basado en XML que codifica evento, urgencia, severidad, certeza, área e instrucciones para difundir alertas por múltiples canales.",
+  "ingles": "Common Alerting Protocol",
+  "simbolo": "CAP",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "matriz de probabilidad e impacto",
+  "simple": "Cuadro que cruza lo probable que es algo con lo grave que sería.",
+  "tecnica": "Herramienta que asigna niveles de aviso combinando la probabilidad de un evento y la magnitud de sus impactos esperados.",
+  "ingles": "likelihood-impact matrix",
+  "falso_amigo": false,
+  "bloques": [
+   14,
+   21,
+   25
+  ]
+ },
+ {
+  "termino": "percepción del riesgo",
+  "simple": "Cómo las personas sienten y juzgan un peligro.",
+  "tecnica": "Juicio subjetivo sobre probabilidad y consecuencias de una amenaza, influido por experiencia, emociones, confianza y contexto social.",
+  "ingles": "risk perception",
+  "confundir": "El riesgo estimado técnicamente puede diferir mucho del que las personas sienten.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "sesgo de optimismo",
+  "simple": "Creer que a uno le va a ir mejor que a los demás ante un peligro.",
+  "tecnica": "Tendencia a subestimar la probabilidad de sufrir un evento negativo propio en comparación con otras personas.",
+  "ingles": "optimism bias",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "decisión de acción protectora",
+  "simple": "El camino mental desde recibir un aviso hasta decidir protegerse.",
+  "tecnica": "Proceso descrito por el modelo PADM en que señales, avisos y contexto generan percepciones de amenaza y de acciones, búsqueda de información y conducta.",
+  "ingles": "protective action decision",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "fatiga de alertas",
+  "simple": "Dejar de hacer caso a los avisos por recibir demasiados o fallidos.",
+  "tecnica": "Disminución de la atención y respuesta a alertas asociada a su frecuencia excesiva o baja pertinencia.",
+  "ingles": "alert fatigue",
+  "confundir": "No es cansancio físico ni prueba de desinterés: responde a avisos frecuentes o poco pertinentes.",
+  "falso_amigo": false,
+  "bloques": [
+   21,
+   25
+  ]
+ },
+ {
+  "termino": "mito del pánico",
+  "simple": "La creencia errónea de que la gente enloquece ante un aviso.",
+  "tecnica": "Supuesto de que la información sobre riesgos provoca conductas irracionales masivas; la investigación muestra que el pánico es infrecuente.",
+  "ingles": "panic myth",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "diseño universal",
+  "simple": "Crear cosas que sirvan desde el inicio a la mayor cantidad de personas posible.",
+  "tecnica": "Diseño de productos, entornos y servicios utilizables por todas las personas en la mayor medida posible sin necesidad de adaptación.",
+  "ingles": "universal design",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "lectura fácil",
+  "simple": "Forma de escribir con frases simples para que más personas entiendan.",
+  "tecnica": "Método de redacción y diseño con pautas de frases cortas, una idea por línea y apoyo visual, validado con lectores con dificultades de comprensión.",
+  "ingles": "easy-to-read",
+  "confundir": "El lenguaje claro se dirige al público general; la lectura fácil exige pautas y validación específicas.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "rumor",
+  "simple": "Información no confirmada que circula de persona en persona.",
+  "tecnica": "Afirmación no verificada que se propaga sobre todo en contextos de incertidumbre y ansiedad, y que puede ser verdadera o falsa.",
+  "ingles": "rumour",
+  "confundir": "La desinformación es contenido falso difundido con intención de engañar.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "Plan Familia Preparada",
+  "simple": "Guía chilena para que cada hogar acuerde qué hacer ante emergencias.",
+  "tecnica": "Formato promovido por SENAPRED para identificar riesgos del hogar, asignar roles, definir puntos de encuentro y contactos y preparar un kit.",
+  "ingles": "Family Preparedness Plan",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "kit de emergencia",
+  "simple": "Bolso o caja con lo básico para aguantar los primeros días de una emergencia.",
+  "tecnica": "Conjunto de agua, alimentos no perecibles, linterna, radio, botiquín, medicamentos y documentos, ajustado a las necesidades del hogar.",
+  "ingles": "emergency kit",
+  "confundir": "La mochila de evacuación es portátil; las reservas del hogar permiten permanecer varios días.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "punto de encuentro",
+  "simple": "Lugar acordado y seguro donde reunirse tras evacuar.",
+  "tecnica": "Sitio fuera de la zona de amenaza, definido de antemano, donde un grupo se reúne y verifica que todos estén a salvo.",
+  "ingles": "assembly point",
+  "confundir": "El albergue lo habilita la autoridad para alojar; el punto de encuentro solo sirve para reunirse.",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "Plan Integral de Seguridad Escolar",
+  "simple": "Plan de cada colegio chileno para prevenir riesgos y evacuar de forma ordenada.",
+  "tecnica": "Instrumento escolar PISE que diagnostica riesgos y capacidades y define protocolos de respuesta con participación de la comunidad educativa.",
+  "ingles": "Comprehensive School Safety Plan",
+  "simbolo": "PISE",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "persona electrodependiente",
+  "simple": "Quien necesita equipos eléctricos en casa para mantenerse con vida o salud.",
+  "tecnica": "Persona con prescripción de uso permanente de equipos médicos conectados a la red, inscrita en el registro de la Ley 21.304.",
+  "ingles": "electricity-dependent person",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "simulacro",
+  "simple": "Ensayo práctico de lo que se haría en una emergencia.",
+  "tecnica": "Ejercicio operativo que ejecuta acciones reales, como una evacuación, ante un escenario simulado para evaluar procedimientos y capacidades.",
+  "ingles": "drill",
+  "confundir": "El ejercicio de mesa se discute sin desplegar personas ni recursos.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "inyección de ejercicio",
+  "simple": "Noticia o problema que se entrega durante una simulación para forzar decisiones.",
+  "tecnica": "Mensaje o evento programado que se introduce en un ejercicio para activar acciones y evaluar la respuesta de los participantes.",
+  "ingles": "exercise inject",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25
+  ]
+ },
+ {
+  "termino": "revisión posterior a la acción",
+  "simple": "Análisis tras un evento o ejercicio para aprender sin buscar culpables.",
+  "tecnica": "Proceso estructurado que compara lo planificado con lo ocurrido, identifica causas de fortalezas y brechas y genera un plan de mejora.",
+  "ingles": "after-action review",
+  "simbolo": "AAR",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "bitácora de emergencia",
+  "simple": "Registro con hora de lo que se supo, se decidió y se hizo.",
+  "tecnica": "Registro cronológico de información recibida, decisiones, responsables y acciones durante una emergencia, para coordinación y evaluación.",
+  "ingles": "incident log",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "informe ALFA",
+  "simple": "Formulario chileno para reportar rápidamente lo que está pasando en una emergencia.",
+  "tecnica": "Primer informe estandarizado del sistema chileno de protección civil sobre un evento, con ubicación, afectación, recursos y necesidades.",
+  "ingles": "ALFA initial incident report",
+  "falso_amigo": false,
+  "bloques": [
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "gestión del riesgo de desastres",
+  "simple": "El conjunto de acciones antes, durante y después para manejar los desastres.",
+  "tecnica": "Aplicación de políticas y estrategias de reducción del riesgo, preparación, respuesta y recuperación de manera continua y coordinada entre actores.",
+  "ingles": "disaster risk management",
+  "confundir": "La reducción del riesgo es el objetivo preventivo; la gestión abarca todo el ciclo.",
+  "falso_amigo": false,
+  "bloques": [
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "termino": "vocería única",
+  "simple": "Que la información oficial de una emergencia salga de una fuente coordinada.",
+  "tecnica": "Práctica de designar portavoces y coordinar mensajes entre instituciones para evitar contradicciones durante una emergencia.",
+  "ingles": "single official voice",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "sello de tiempo de un mensaje",
+  "simple": "La fecha y hora que indican cuándo se emitió una información.",
+  "tecnica": "Marca de fecha, hora y zona horaria o UTC de emisión, inicio y expiración de un producto, necesaria para saber si sigue vigente.",
+  "ingles": "timestamp",
+  "falso_amigo": false,
+  "bloques": [
+   20,
+   25,
+   27
+  ]
+ },
+ {
+  "termino": "confirmación por segunda vía",
+  "simple": "Verificar un aviso en otro canal oficial antes de creerlo o compartirlo.",
+  "tecnica": "Comprobación de un mensaje en una fuente o canal independiente del que lo entregó, para detectar suplantaciones o versiones antiguas.",
+  "ingles": "second-channel confirmation",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ },
+ {
+  "termino": "tablero de situación",
+  "simple": "Pantalla que reúne la información clave de una emergencia en curso.",
+  "tecnica": "Visualización integrada de amenazas, afectaciones y recursos, con fuentes y hora de actualización, para una visión compartida de la situación.",
+  "ingles": "situation dashboard",
+  "falso_amigo": false,
+  "bloques": [
+   25
+  ]
+ }
+]

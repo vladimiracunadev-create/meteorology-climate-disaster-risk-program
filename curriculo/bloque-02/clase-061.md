@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-060](clase-060.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-059](clase-059.md), [MET-02-008](clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 7 · Señales, ajuste e incertidumbre:** Cierra con herramientas para extraer periodicidades, ajustar modelos, resolver problemas inversos y declarar la incertidumbre resultante.
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
+
+## 📖 Términos del glosario
+
+[autocorrelación](../../docs/glosarios/letra-a.md#autocorrelación)
 
 ## 📂 Material de la edición anterior
 

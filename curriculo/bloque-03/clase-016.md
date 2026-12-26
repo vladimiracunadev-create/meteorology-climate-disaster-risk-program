@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
 
+## 📖 Términos del glosario
+
+[temperatura virtual](../../docs/glosarios/letra-t.md#temperatura-virtual)
+
 ---
 
 <sub>[← MET-03-015](clase-015.md) · [Bloque 03: Física y termodinámica de la atmósfera](README.md) · [Índice](../INDICE.md) · [MET-03-017 →](clase-017.md)</sub>

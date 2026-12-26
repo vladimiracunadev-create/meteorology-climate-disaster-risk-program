@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | avanzado | 90 min | [MET-16-050](clase-050.md), [MET-16-053](clase-053.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 5 · Predictibilidad, ensambles y modelos operativos | avanzado | 90 min | [MET-16-048](clase-048.md), [MET-16-050](clase-050.md), [MET-14-056](../bloque-14/clase-056.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

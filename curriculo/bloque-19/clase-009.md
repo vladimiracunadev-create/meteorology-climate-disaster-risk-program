@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 75 min | [MET-19-008](clase-008.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 1 · Sistema climático, normales y señales observadas | inicial | 75 min | [MET-19-008](clase-008.md), [MET-06-050](../bloque-06/clase-050.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Sistema climático, normales y señales observadas:** Define qué es el clima estadísticamente y cómo se miden sus cambios, base indispensable antes de hablar de causas o proyecciones.
 
 **Resultado de aprendizaje del bloque:** Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.
+
+## 📖 Términos del glosario
+
+[ciclo del carbono](../../docs/glosarios/letra-c.md#ciclo-del-carbono) · [fracción atmosférica](../../docs/glosarios/letra-f.md#fracción-atmosférica) · [permafrost](../../docs/glosarios/letra-p.md#permafrost)
 
 ---
 

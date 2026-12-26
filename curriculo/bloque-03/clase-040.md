@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 5 · Agua, calor latente y segunda ley | intermedio | 60 min | [MET-03-039](clase-039.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 5 · Agua, calor latente y segunda ley | intermedio | 60 min | [MET-03-039](clase-039.md), [MET-03-015](clase-015.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Agua, calor latente y segunda ley:** Agrega los cambios de fase y la irreversibilidad, indispensables para entender la saturación y el aire que condensa.
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
+
+## 📖 Términos del glosario
+
+[cota de nieve](../../docs/glosarios/letra-c.md#cota-de-nieve) · [temperatura de bulbo húmedo](../../docs/glosarios/letra-t.md#temperatura-de-bulbo-húmedo)
 
 ## 📂 Material de la edición anterior
 

@@ -1,0 +1,460 @@
+[
+ {
+  "termino": "teledetección",
+  "simple": "Obtener información de algo sin tocarlo, por ejemplo desde un satélite o un radar.",
+  "tecnica": "Obtención de información sobre la atmósfera o la superficie a partir de radiación electromagnética emitida, reflejada o dispersada, medida a distancia por sensores activos o pasivos.",
+  "ingles": "remote sensing",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "sensor pasivo",
+  "simple": "Instrumento que solo recibe la energía que ya viene de la Tierra o del Sol.",
+  "tecnica": "Sensor que mide radiación natural emitida o reflejada por la superficie y la atmósfera sin emitir señal propia, como un radiómetro de imágenes.",
+  "ingles": "passive sensor",
+  "confundir": "No es sensor activo, como el radar, que emite su propia señal y mide el retorno.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "órbita geoestacionaria",
+  "simple": "Órbita muy alta donde el satélite gira junto con la Tierra y parece quieto sobre un punto.",
+  "tecnica": "Órbita circular ecuatorial a unos 35 786 km de altitud, con período igual al de rotación terrestre, que permite observar de forma continua el mismo disco.",
+  "ingles": "geostationary orbit",
+  "confundir": "No toda órbita geosíncrona es geoestacionaria: debe ser además ecuatorial y circular.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "órbita heliosincrónica",
+  "simple": "Órbita baja que pasa por cada lugar siempre a la misma hora solar.",
+  "tecnica": "Órbita casi polar cuyo plano precede al mismo ritmo que el movimiento aparente anual del Sol, de modo que el satélite cruza cada latitud a una hora solar local casi constante.",
+  "ingles": "sun-synchronous orbit",
+  "confundir": "Toda órbita heliosincrónica es casi polar, pero no toda órbita polar es heliosincrónica.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "ángulo cenital satelital",
+  "simple": "Inclinación con que el satélite mira un punto; aumenta hacia los bordes de la imagen.",
+  "tecnica": "Ángulo entre la vertical local en el punto observado y la dirección hacia el satélite; al aumentar, crece la trayectoria atmosférica y el área del píxel.",
+  "ingles": "satellite zenith angle",
+  "simbolo": "θ",
+  "unidad": "°",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "resolución radiométrica",
+  "simple": "Cuántos niveles distintos de intensidad puede distinguir un sensor.",
+  "tecnica": "Capacidad de un sensor para diferenciar variaciones de radiancia, determinada por el número de bits de cuantización y el ruido instrumental.",
+  "ingles": "radiometric resolution",
+  "confundir": "No es resolución espacial, que se refiere al tamaño del píxel en el terreno.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "función de respuesta espectral",
+  "simple": "Indica cuánto reacciona un sensor a cada color o longitud de onda dentro de su canal.",
+  "tecnica": "Sensibilidad relativa de un canal en función de la longitud de onda o número de onda, que define la radiancia efectivamente medida.",
+  "ingles": "spectral response function",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "canal visible",
+  "simple": "Imagen de satélite parecida a una foto, que solo sirve cuando hay luz de día.",
+  "tecnica": "Banda del espectro solar visible en la que el sensor mide reflectancia; muestra el espesor y textura de nubes, nieve y superficie durante las horas diurnas.",
+  "ingles": "visible channel",
+  "confundir": "No es una fotografía en colores reales: mide reflectancia en una banda estrecha.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "temperatura de brillo",
+  "simple": "Temperatura que tendría un objeto ideal para emitir la misma energía que mide el sensor.",
+  "tecnica": "Temperatura de un cuerpo negro que emitiría la radiancia observada a una longitud de onda dada, obtenida invirtiendo la función de Planck.",
+  "ingles": "brightness temperature",
+  "simbolo": "T_b",
+  "unidad": "K",
+  "confundir": "No es la temperatura real del objeto: depende de su emisividad y de la atmósfera intermedia.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "canal de vapor de agua",
+  "simple": "Imagen satelital que muestra la humedad en la parte media y alta de la atmósfera.",
+  "tecnica": "Banda infrarroja, entre unos 6 y 7,5 micrómetros, con fuerte absorción del vapor de agua, cuya señal procede sobre todo de la tropósfera media y alta.",
+  "ingles": "water vapour channel",
+  "confundir": "No muestra la humedad cercana al suelo ni es un mapa de lluvia.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "composición RGB",
+  "simple": "Imagen de colores que mezcla varias mediciones para resaltar un tipo de nube o masa de aire.",
+  "tecnica": "Imagen que asigna canales o diferencias de canales a las componentes roja, verde y azul, con rangos y correcciones gamma definidos, para discriminar características físicas.",
+  "ingles": "RGB composite",
+  "confundir": "Sus colores no son los reales; cada receta tiene una interpretación propia.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "paralaje",
+  "simple": "Desplazamiento aparente de una nube alta al mirarla de lado desde el satélite.",
+  "tecnica": "Error de posición horizontal que resulta de proyectar sobre la superficie un objeto elevado observado oblicuamente; crece con la altura y el ángulo cenital.",
+  "ingles": "parallax",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "tope sobrepasante",
+  "simple": "Bulto de nube que sobresale sobre la cima de una tormenta muy vigorosa.",
+  "tecnica": "Protuberancia convectiva que penetra por encima del nivel de equilibrio y del yunque, indicativa de corrientes ascendentes intensas.",
+  "ingles": "overshooting top",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "microondas pasivas",
+  "simple": "Medición de la energía de microondas que la Tierra y las nubes emiten naturalmente.",
+  "tecnica": "Radiometría en frecuencias de microondas, sensible a emisión y dispersión por hidrometeoros y vapor, que atraviesa buena parte de las nubes, desde satélites de órbita baja.",
+  "ingles": "passive microwave",
+  "confundir": "No es radar: solo recibe la energía natural, sin emitir pulsos.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "estimación satelital de precipitación",
+  "simple": "Cálculo de cuánta lluvia cayó a partir de lo que ven los satélites.",
+  "tecnica": "Precipitación inferida indirectamente de mediciones infrarrojas o de microondas, a veces ajustadas con pluviómetros, como en los productos IMERG, PERSIANN o CHIRPS.",
+  "ingles": "satellite precipitation estimate",
+  "confundir": "No es una medición directa de lluvia en el suelo y puede fallar en la cordillera.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   13
+  ]
+ },
+ {
+  "termino": "radar de apertura sintética",
+  "simple": "Radar en satélite que forma imágenes muy detalladas aun con nubes o de noche.",
+  "tecnica": "Radar de imágenes de vista lateral que combina ecos recibidos a lo largo de la trayectoria para sintetizar una antena larga y obtener alta resolución espacial.",
+  "ingles": "synthetic aperture radar",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   22
+  ]
+ },
+ {
+  "termino": "NDVI",
+  "simple": "Número que indica cuán verde y activa está la vegetación vista desde el espacio.",
+  "tecnica": "Índice de vegetación calculado como la diferencia entre las reflectancias en infrarrojo cercano y rojo dividida por su suma, con valores entre −1 y 1.",
+  "ingles": "normalized difference vegetation index",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   23
+  ]
+ },
+ {
+  "termino": "NDSI",
+  "simple": "Número que ayuda a distinguir la nieve en las imágenes de satélite.",
+  "tecnica": "Índice calculado como la diferencia entre reflectancias en el verde e infrarrojo de onda corta dividida por su suma, que separa nieve de la mayoría de las nubes.",
+  "ingles": "normalized difference snow index",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   15
+  ]
+ },
+ {
+  "termino": "radar meteorológico",
+  "simple": "Equipo que emite pulsos de radio y detecta la lluvia, nieve o granizo por sus ecos.",
+  "tecnica": "Sistema activo de microondas que mide la potencia y la fase de los ecos de hidrometeoros para estimar su posición, intensidad y velocidad radial.",
+  "ingles": "weather radar",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   14,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "PPI",
+  "simple": "Mapa circular que muestra lo que el radar ve girando con una inclinación fija.",
+  "tecnica": "Presentación de datos de un barrido azimutal a elevación constante; la altura del haz sobre el terreno aumenta con la distancia al radar.",
+  "ingles": "plan position indicator",
+  "confundir": "No es un corte horizontal a altura fija, como el CAPPI.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "reflectividad radar",
+  "simple": "Intensidad del eco del radar; en general, más fuerte cuando las gotas son grandes o abundantes.",
+  "tecnica": "Factor de reflectividad Z, proporcional a la suma de la sexta potencia de los diámetros por unidad de volumen en régimen de Rayleigh, expresado en escala logarítmica.",
+  "ingles": "radar reflectivity",
+  "simbolo": "Z",
+  "unidad": "dBZ",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "banda brillante",
+  "simple": "Franja de eco muy fuerte donde la nieve se está derritiendo y el radar la ve exagerada.",
+  "tecnica": "Aumento local de la reflectividad en la capa de fusión, causado por el recubrimiento acuoso de los copos, que puede provocar sobreestimación de la lluvia.",
+  "ingles": "bright band",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   12
+  ]
+ },
+ {
+  "termino": "relación Z-R",
+  "simple": "Fórmula que convierte la intensidad del eco de radar en intensidad de lluvia.",
+  "tecnica": "Relación empírica de la forma Z = a R^b entre el factor de reflectividad y la intensidad de precipitación, cuyos coeficientes dependen de la distribución de tamaños de gota.",
+  "ingles": "Z-R relationship",
+  "confundir": "No es una ley física única: sus coeficientes cambian según el tipo de lluvia.",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   12
+  ]
+ },
+ {
+  "termino": "velocidad radial",
+  "simple": "Parte del movimiento de la lluvia que se acerca o se aleja del radar.",
+  "tecnica": "Componente de la velocidad de los dispersores a lo largo del haz, deducida del cambio de fase entre pulsos por efecto Doppler.",
+  "ingles": "radial velocity",
+  "simbolo": "v_r",
+  "unidad": "m/s",
+  "confundir": "No es la velocidad total del viento: el movimiento perpendicular al haz no se detecta.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   16,
+   21
+  ]
+ },
+ {
+  "termino": "velocidad de Nyquist",
+  "simple": "Máxima velocidad que un radar Doppler puede medir sin confundirse.",
+  "tecnica": "Límite de velocidad radial no ambigua, igual a la longitud de onda por la frecuencia de repetición de pulsos dividida por cuatro; por encima ocurre plegamiento.",
+  "ingles": "Nyquist velocity",
+  "unidad": "m/s",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "polarización dual",
+  "simple": "Radar que envía ondas horizontales y verticales para adivinar la forma de lo que cae.",
+  "tecnica": "Técnica de radar que transmite y recibe en polarización horizontal y vertical para obtener variables que informan sobre forma, tamaño, fase y homogeneidad de los dispersores.",
+  "ingles": "dual polarization",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "reflectividad diferencial",
+  "simple": "Compara el eco horizontal con el vertical para saber si las gotas están achatadas.",
+  "tecnica": "Razón logarítmica entre los factores de reflectividad en polarización horizontal y vertical; es positiva en gotas grandes achatadas y cercana a cero en partículas casi esféricas o que giran.",
+  "ingles": "differential reflectivity",
+  "simbolo": "Z_DR",
+  "unidad": "dB",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "correlación copolar",
+  "simple": "Indica cuán parecidos son entre sí los objetos que el radar está viendo.",
+  "tecnica": "Coeficiente de correlación entre las señales copolares horizontal y vertical; valores cercanos a 1 indican dispersores homogéneos y valores bajos, mezclas o ecos no meteorológicos.",
+  "ingles": "copolar correlation coefficient",
+  "simbolo": "ρhv",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "fase diferencial específica",
+  "simple": "Mide cuánto se atrasa una onda respecto de la otra al atravesar la lluvia.",
+  "tecnica": "Derivada en distancia de la diferencia de fase de propagación entre polarizaciones; es casi insensible a la atenuación y a la calibración, útil para estimar lluvia intensa.",
+  "ingles": "specific differential phase",
+  "simbolo": "K_DP",
+  "unidad": "°/km",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "ecos de terreno",
+  "simple": "Señales falsas que el radar recibe de cerros, edificios u otros objetos fijos.",
+  "tecnica": "Ecos no deseados del suelo o de estructuras, frecuentes en lóbulos bajos y terreno montañoso, que se reducen con filtros Doppler y polarimétricos.",
+  "ingles": "ground clutter",
+  "confundir": "No son precipitación, aunque puedan mostrar reflectividades muy altas sobre los cerros.",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "bloqueo del haz",
+  "simple": "Cuando una montaña tapa parte del radar y este no ve bien lo que hay detrás.",
+  "tecnica": "Obstrucción parcial o total del haz radar por el relieve, que reduce la potencia recibida y crea sectores de sombra; se evalúa con modelos de elevación.",
+  "ingles": "beam blockage",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "atenuación del radar",
+  "simple": "Debilitamiento de la señal al atravesar lluvia intensa, que esconde lo que hay más lejos.",
+  "tecnica": "Pérdida de potencia por absorción y dispersión a lo largo del trayecto, relevante en bandas C y X, que causa subestimación de la reflectividad detrás de precipitación intensa.",
+  "ingles": "radar attenuation",
+  "falso_amigo": false,
+  "bloques": [
+   7,
+   12
+  ]
+ },
+ {
+  "termino": "detección de rayos",
+  "simple": "Redes y sensores que localizan relámpagos para seguir las tormentas.",
+  "tecnica": "Localización de descargas eléctricas mediante antenas terrestres de radiofrecuencia o sensores ópticos en satélite, con eficiencia de detección que varía según el sistema.",
+  "ingles": "lightning detection",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "nowcasting",
+  "simple": "Pronóstico de muy corto plazo, de minutos a pocas horas, basado en lo que se está viendo.",
+  "tecnica": "Predicción inmediata de las condiciones para las próximas horas, apoyada en observaciones recientes, extrapolación de radar y satélite, y modelos de alta resolución.",
+  "ingles": "nowcasting",
+  "confundir": "No es un aviso oficial: es un pronóstico de muy corto plazo.",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   14,
+   18
+  ]
+ },
+ {
+  "termino": "flujo óptico",
+  "simple": "Método que compara imágenes sucesivas para calcular hacia dónde se mueven las nubes o la lluvia.",
+  "tecnica": "Estimación del campo de desplazamiento aparente entre imágenes consecutivas, usada para advectar ecos en pronósticos de muy corto plazo.",
+  "ingles": "optical flow",
+  "falso_amigo": false,
+  "bloques": [
+   12,
+   18
+  ]
+ },
+ {
+  "termino": "mosaico radar",
+  "simple": "Imagen que une varios radares u otras fuentes en un solo mapa.",
+  "tecnica": "Composición de datos de varios radares o sensores sobre una malla común, con reglas de selección o ponderación según calidad, altura y tiempo.",
+  "ingles": "radar mosaic",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "latencia de un producto",
+  "simple": "Demora entre que algo se mide y que el dato llega a quien lo usa.",
+  "tecnica": "Intervalo entre el instante de observación y la disponibilidad del producto para el usuario, incluidas transmisión, procesamiento y difusión.",
+  "ingles": "data latency",
+  "confundir": "No es la frecuencia de actualización: un producto puede renovarse seguido y llegar atrasado.",
+  "falso_amigo": false,
+  "bloques": [
+   11,
+   12,
+   25
+  ]
+ },
+ {
+  "termino": "albedo de nube",
+  "simple": "Parte de la luz solar que una nube devuelve hacia el espacio.",
+  "tecnica": "Fracción de la radiación solar incidente reflejada por una nube, dependiente de su espesor óptico, del tamaño de sus gotas o cristales y del ángulo solar.",
+  "ingles": "cloud albedo",
+  "confundir": "No es la reflectancia medida por un canal, que depende además del ángulo de observación.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   12
+  ]
+ },
+ {
+  "termino": "máscara de nubes",
+  "simple": "Mapa que marca en cada punto de la imagen si hay nube o no.",
+  "tecnica": "Producto que clasifica cada píxel como despejado o nuboso, con distintos grados de confianza, mediante umbrales espectrales, pruebas de textura o algoritmos entrenados.",
+  "ingles": "cloud mask",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ },
+ {
+  "termino": "colocalización",
+  "simple": "Juntar mediciones de distintos instrumentos que corresponden al mismo lugar y momento.",
+  "tecnica": "Emparejamiento de observaciones de sensores diferentes según criterios de distancia, tiempo y geometría, necesario para compararlas o validar productos satelitales.",
+  "ingles": "collocation",
+  "falso_amigo": false,
+  "bloques": [
+   12
+  ]
+ }
+]

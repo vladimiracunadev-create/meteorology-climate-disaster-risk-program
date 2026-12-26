@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 4 · Brisas y circulaciones térmicas locales | intermedio | 60 min | [MET-09-032](clase-032.md) | 🗂️ planificada |
+| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 4 · Brisas y circulaciones térmicas locales | intermedio | 60 min | [MET-09-029](clase-029.md), [MET-09-031](clase-031.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

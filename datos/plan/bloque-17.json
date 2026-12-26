@@ -50,7 +50,7 @@
     "usuarios y decisiones",
     "guías de la OMM"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-14-067", "MET-01-004"],
    "legado": [
     "MET-12-18"
    ]
@@ -67,9 +67,7 @@
     "discriminación y agudeza",
     "distribución conjunta de Murphy"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1, "MET-13-012"],
    "legado": []
   },
   {
@@ -84,9 +82,7 @@
     "corrección por altitud",
     "control de calidad previo"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [2, "MET-05-035", "MET-11-052"],
    "legado": []
   },
   {
@@ -101,9 +97,7 @@
     "período independiente",
     "comparación justa"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2, "MET-13-028"],
    "legado": []
   },
   {
@@ -118,9 +112,7 @@
     "actualización móvil",
     "contaminación de la evaluación"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4, "MET-13-058"],
    "legado": [
     "MET-11-14"
    ]
@@ -137,9 +129,7 @@
     "descomposición del error cuadrático",
     "sensibilidad a valores grandes"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3, "MET-13-004"],
    "legado": [
     "MET-11-15"
    ]
@@ -156,9 +146,7 @@
     "promedios diarios y semanales",
     "mezcla de estaciones del año"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [6, 5],
    "legado": [
     "MET-12-46"
    ]
@@ -175,9 +163,7 @@
     "mapas de error",
     "causas plausibles"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [7, "MET-14-027"],
    "legado": [
     "MET-12-45"
    ]
@@ -194,9 +180,7 @@
     "sesgo invisible en el diagrama",
     "alternativas complementarias"
    ],
-   "prerrequisitos": [
-    7
-   ],
+   "prerrequisitos": [6, "MET-13-023"],
    "legado": [
     "MET-12-47"
    ]
@@ -213,9 +197,7 @@
     "pruebas unitarias de métricas",
     "manejo de datos faltantes"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [6, "MET-05-059"],
    "legado": []
   },
   {
@@ -230,9 +212,7 @@
     "puntaje SEEPS",
     "octas y categorías"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [6, "MET-13-021", "MET-13-014"],
    "legado": []
   },
   {
@@ -247,10 +227,7 @@
     "sesgo costa-interior",
     "informe con tamaño de muestra"
    ],
-   "prerrequisitos": [
-    8,
-    9
-   ],
+   "prerrequisitos": [4, 8, 10, 11],
    "legado": []
   },
   {
@@ -265,7 +242,7 @@
     "sesgo de frecuencia",
     "elección del umbral"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [2],
    "legado": [
     "MET-11-16"
    ]
@@ -282,9 +259,7 @@
     "diagrama de desempeño de Roebber",
     "compromiso entre ambas"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": []
   },
   {
@@ -299,9 +274,7 @@
     "dependencia de la tasa base",
     "equidad de un puntaje"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [14],
    "legado": []
   },
   {
@@ -316,9 +289,7 @@
     "incentivos del pronosticador",
     "conjunto de métricas"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15],
    "legado": []
   },
   {
@@ -333,9 +304,7 @@
     "Peirce skill score",
     "muestras mínimas"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15, "MET-13-043"],
    "legado": []
   },
   {
@@ -350,9 +319,7 @@
     "prueba de Diebold-Mariano",
     "dependencia espacial"
    ],
-   "prerrequisitos": [
-    17
-   ],
+   "prerrequisitos": [15, "MET-13-049"],
    "legado": []
   },
   {
@@ -367,9 +334,7 @@
     "categorías por terciles",
     "penalizar según distancia entre clases"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15],
    "legado": []
   },
   {
@@ -384,9 +349,7 @@
     "tasa base homogénea",
     "mezcla de muestras y paradoja de Simpson"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [15, "MET-13-007"],
    "legado": []
   },
   {
@@ -401,10 +364,7 @@
     "costo de falla frente a falsa alarma",
     "recomendación de umbral"
    ],
-   "prerrequisitos": [
-    16,
-    19
-   ],
+   "prerrequisitos": [18, 16],
    "legado": []
   },
   {
@@ -419,7 +379,7 @@
     "referencia climatológica",
     "cálculo manual"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [4, "MET-13-012"],
    "legado": [
     "MET-11-17"
    ]
@@ -436,9 +396,7 @@
     "efecto de agrupar en intervalos",
     "lectura conjunta"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22],
    "legado": []
   },
   {
@@ -453,9 +411,7 @@
     "histograma de uso",
     "barras de consistencia"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [23],
    "legado": [
     "MET-12-50"
    ]
@@ -472,9 +428,7 @@
     "insensibilidad al sesgo",
     "curva precisión-exhaustividad en eventos raros"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [14, 22],
    "legado": []
   },
   {
@@ -489,9 +443,7 @@
     "CRPS de un ensamble",
     "versión ponderada en colas"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22, "MET-02-021"],
    "legado": [
     "MET-12-49"
    ]
@@ -508,9 +460,7 @@
     "relación dispersión-error",
     "efecto del error de observación"
    ],
-   "prerrequisitos": [
-    26
-   ],
+   "prerrequisitos": [26, "MET-14-056", "MET-16-049"],
    "legado": [
     "MET-12-48"
    ]
@@ -527,9 +477,7 @@
     "elección de la referencia",
     "promedios engañosos de puntajes"
    ],
-   "prerrequisitos": [
-    26
-   ],
+   "prerrequisitos": [26],
    "legado": [
     "MET-12-51"
    ]
@@ -546,10 +494,7 @@
     "puntaje de energía multivariado",
     "cuándo difieren los rankings"
    ],
-   "prerrequisitos": [
-    22,
-    26
-   ],
+   "prerrequisitos": [26],
    "legado": []
   },
   {
@@ -564,10 +509,7 @@
     "diagrama de rango",
     "conclusión sobre subdispersión"
    ],
-   "prerrequisitos": [
-    26,
-    27
-   ],
+   "prerrequisitos": [24, 27],
    "legado": []
   },
   {
@@ -582,7 +524,7 @@
     "observación grillada",
     "familias de métodos"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [6, 14],
    "legado": []
   },
   {
@@ -597,9 +539,7 @@
     "umbral absoluto y percentil",
     "implementación en Python"
    ],
-   "prerrequisitos": [
-    31
-   ],
+   "prerrequisitos": [31, "MET-05-022"],
    "legado": []
   },
   {
@@ -614,9 +554,7 @@
     "emparejamiento de rasgos",
     "librería MET"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [31, "MET-05-022"],
    "legado": []
   },
   {
@@ -631,9 +569,7 @@
     "análisis no independiente del modelo",
     "incertidumbre de la referencia"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [3, "MET-12-033", "MET-13-040"],
    "legado": []
   },
   {
@@ -648,10 +584,7 @@
     "objetos por cuenca",
     "implicancia para crecidas"
    ],
-   "prerrequisitos": [
-    32,
-    34
-   ],
+   "prerrequisitos": [32, 33, "MET-14-039"],
    "legado": []
   },
   {
@@ -666,7 +599,7 @@
     "actualización móvil",
     "cambios de versión del modelo"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [3, "MET-13-025", "MET-16-047"],
    "legado": [
     "MET-12-16"
    ]
@@ -683,9 +616,7 @@
     "mapeo de cuantiles",
     "cuidado con los extremos"
    ],
-   "prerrequisitos": [
-    36
-   ],
+   "prerrequisitos": [36, 6, "MET-02-049"],
    "legado": []
   },
   {
@@ -700,9 +631,7 @@
     "supuesto de estacionariedad",
     "sesgos en precipitación andina"
    ],
-   "prerrequisitos": [
-    37
-   ],
+   "prerrequisitos": [36, "MET-13-040"],
    "legado": [
     "MET-12-17"
    ]
@@ -719,9 +648,7 @@
     "predictores del ensamble",
     "riesgo de sobreajuste"
    ],
-   "prerrequisitos": [
-    37
-   ],
+   "prerrequisitos": ["MET-13-033", 24],
    "legado": []
   },
   {
@@ -736,9 +663,7 @@
     "minimización del CRPS",
     "ventana de entrenamiento"
    ],
-   "prerrequisitos": [
-    39
-   ],
+   "prerrequisitos": [36, 26, "MET-16-049"],
    "legado": []
   },
   {
@@ -753,9 +678,7 @@
     "comparación con EMOS",
     "miembros intercambiables"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40, "MET-13-013"],
    "legado": []
   },
   {
@@ -770,9 +693,7 @@
     "predictores múltiples",
     "verificación por cuantil"
    ],
-   "prerrequisitos": [
-    39
-   ],
+   "prerrequisitos": [36, "MET-13-007"],
    "legado": []
   },
   {
@@ -787,9 +708,7 @@
     "acumulados en una cuenca",
     "trayectorias plausibles"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [40, "MET-13-051"],
    "legado": []
   },
   {
@@ -804,10 +723,7 @@
     "cambios en eventos de helada",
     "límite de transferencia a otro sitio"
    ],
-   "prerrequisitos": [
-    39,
-    41
-   ],
+   "prerrequisitos": [37, 5, 12],
    "legado": []
   },
   {
@@ -822,7 +738,7 @@
     "curva de valor relativo",
     "calidad no implica valor"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [14, 22],
    "legado": []
   },
   {
@@ -837,9 +753,7 @@
     "Reportes de daños como verdad de terreno",
     "Retroalimentación entre DMC y SENAPRED"
    ],
-   "prerrequisitos": [
-    45
-   ],
+   "prerrequisitos": [15, "MET-14-066"],
    "legado": []
   },
   {
@@ -854,9 +768,7 @@
     "paradoja de la acción preventiva",
     "evaluación cualitativa complementaria"
    ],
-   "prerrequisitos": [
-    46
-   ],
+   "prerrequisitos": [46],
    "legado": []
   },
   {
@@ -871,7 +783,7 @@
     "frecuencias naturales",
     "escalas verbales ambiguas"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": [24, "MET-14-060"],
    "legado": []
   },
   {
@@ -886,9 +798,7 @@
     "cambios documentados",
     "lenguaje sobre limitaciones"
    ],
-   "prerrequisitos": [
-    48
-   ],
+   "prerrequisitos": [18, 28],
    "legado": []
   },
   {
@@ -903,9 +813,7 @@
     "comparar centros con la misma verificación",
     "hemisferio sur frente a norte"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [9, "MET-16-047"],
    "legado": []
   },
   {
@@ -920,9 +828,7 @@
     "pruebas de comprensión con usuarios",
     "versión y hora de emisión"
    ],
-   "prerrequisitos": [
-    48
-   ],
+   "prerrequisitos": [48, "MET-05-038"],
    "legado": []
   },
   {
@@ -937,11 +843,7 @@
     "análisis de valor para un usuario",
     "informe reproducible"
    ],
-   "prerrequisitos": [
-    47,
-    50,
-    51
-   ],
+   "prerrequisitos": [36, 45, 49],
    "legado": []
   }
  ]

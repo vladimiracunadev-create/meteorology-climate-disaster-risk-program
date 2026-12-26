@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 4 · Observación en altura y marina | intermedio | 90 min | [MET-03-057](../bloque-03/clase-057.md), [MET-11-002](clase-002.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

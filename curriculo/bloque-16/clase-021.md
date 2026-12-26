@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 3 · Condiciones iniciales y asimilación de datos | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 3 · Condiciones iniciales y asimilación de datos | intermedio | 75 min | [MET-16-003](clase-003.md), [MET-11-031](../bloque-11/clase-031.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Condiciones iniciales y asimilación de datos:** Un buen modelo exige un buen estado inicial, construido combinando observaciones y pronóstico previo según sus errores respectivos.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[inicialización](../../docs/glosarios/letra-i.md#inicialización) · [spin-up](../../docs/glosarios/letra-s.md#spin-up)
 
 ## 📂 Material de la edición anterior
 

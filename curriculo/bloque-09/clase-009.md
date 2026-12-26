@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 1 · Estructura de la capa límite | intermedio | 90 min | [MET-09-003](clase-003.md), [MET-09-006](clase-006.md), [MET-09-008](clase-008.md) | 🗂️ planificada |
+| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 1 · Estructura de la capa límite | intermedio | 90 min | [MET-09-004](clase-004.md), [MET-09-006](clase-006.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

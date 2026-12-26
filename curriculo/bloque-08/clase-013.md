@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 2 · Ecuaciones del movimiento y de continuidad | intermedio | 60 min | [MET-08-012](clase-012.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 2 · Ecuaciones del movimiento y de continuidad | intermedio | 60 min | [MET-08-012](clase-012.md), [MET-03-030](../bloque-03/clase-030.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

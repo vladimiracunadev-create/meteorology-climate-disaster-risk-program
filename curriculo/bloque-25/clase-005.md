@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
 
+## 📖 Términos del glosario
+
+[protección civil](../../docs/glosarios/letra-p.md#protección-civil)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

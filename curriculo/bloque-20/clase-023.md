@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 3 · Mar, puertos y transporte terrestre | intermedio | 75 min | [MET-20-021](clase-021.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 3 · Mar, puertos y transporte terrestre | intermedio | 75 min | [MET-20-021](clase-021.md), [MET-09-029](../bloque-09/clase-029.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Mar, puertos y transporte terrestre:** Aborda la movilidad por mar y carretera, donde viento, oleaje, visibilidad y nieve determinan restricciones de operación.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[escala Beaufort](../../docs/glosarios/letra-e.md#escala-beaufort) · [surgencia costera](../../docs/glosarios/letra-s.md#surgencia-costera)
 
 ---
 

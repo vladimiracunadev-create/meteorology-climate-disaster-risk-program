@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 1 · Plataformas satelitales y física de la señal | inicial | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 1 · Plataformas satelitales y física de la señal | inicial | 60 min | [MET-04-002](../bloque-04/clase-002.md), [MET-04-018](../bloque-04/clase-018.md), [MET-11-001](../bloque-11/clase-001.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Plataformas satelitales y física de la señal:** Explica desde dónde y cómo mide un satélite, requisito para interpretar cualquier canal sin confundir radiancia con fenómeno.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[teledetección](../../docs/glosarios/letra-t.md#teledetección)
 
 ---
 

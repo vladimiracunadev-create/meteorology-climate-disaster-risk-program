@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 3 · Pronóstico probabilístico y conjuntos | avanzado | 90 min | [MET-17-022](clase-022.md) | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 3 · Pronóstico probabilístico y conjuntos | avanzado | 90 min | [MET-17-022](clase-022.md), [MET-02-021](../bloque-02/clase-021.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Pronóstico probabilístico y conjuntos:** Evalúa pronósticos expresados como probabilidades o ensambles, donde la honestidad de la incertidumbre es lo que se mide.
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
+
+## 📖 Términos del glosario
+
+[CRPS](../../docs/glosarios/letra-c.md#crps)
 
 ## 📂 Material de la edición anterior
 

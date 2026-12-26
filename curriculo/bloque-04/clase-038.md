@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 04 · Radiación y balance de energía | 5 · Balances de energía en superficie y planeta | avanzado | 60 min | [MET-04-014](clase-014.md) | 🗂️ planificada |
+| 🔵 04 · Radiación y balance de energía | 5 · Balances de energía en superficie y planeta | avanzado | 60 min | [MET-04-008](clase-008.md), [MET-01-028](../bloque-01/clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Balances de energía en superficie y planeta:** Integra los flujos en balances de superficie y globales, incluyendo calor sensible y latente, nubes y aerosoles.
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
+
+## 📖 Términos del glosario
+
+[radiación neta](../../docs/glosarios/letra-r.md#radiación-neta)
 
 ---
 

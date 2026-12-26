@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 5 · Climas locales y agua atmosférica | intermedio | 60 min | [MET-15-039](clase-039.md) | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 5 · Climas locales y agua atmosférica | intermedio | 60 min | [MET-15-052](clase-052.md), [MET-07-045](../bloque-07/clase-045.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

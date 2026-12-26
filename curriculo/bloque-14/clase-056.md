@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 6 · Pronóstico razonado, incertidumbre y comunicación | avanzado | 75 min | [MET-14-055](clase-055.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 6 · Pronóstico razonado, incertidumbre y comunicación | avanzado | 75 min | [MET-14-055](clase-055.md), [MET-13-007](../bloque-13/clase-007.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Pronóstico razonado, incertidumbre y comunicación:** Culmina con la construcción de un pronóstico verificable, expresado por escenarios y comunicado según la audiencia sin suplantar avisos oficiales.
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
+
+## 📖 Términos del glosario
+
+[climatología](../../docs/glosarios/letra-c.md#climatología) · [EFI](../../docs/glosarios/letra-e.md#efi) · [índice de pronóstico extremo](../../docs/glosarios/letra-i.md#índice-de-pronóstico-extremo)
 
 ## 📂 Material de la edición anterior
 

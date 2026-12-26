@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 01 · Tiempo, clima y sistema Tierra | 2 · La Tierra como sistema y sus escalas | inicial | 60 min | [MET-01-010](clase-010.md) | 🗂️ planificada |
+| 🔵 01 · Tiempo, clima y sistema Tierra | 2 · La Tierra como sistema y sus escalas | inicial | 60 min | [MET-01-002](clase-002.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · La Tierra como sistema y sus escalas:** Presenta los componentes del sistema Tierra, sus intercambios y las escalas en que ocurren los fenómenos, base para leer el territorio.
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
+
+## 📖 Términos del glosario
+
+[escala sinóptica](../../docs/glosarios/letra-e.md#escala-sinóptica) · [mesoescala](../../docs/glosarios/letra-m.md#mesoescala)
 
 ## 📂 Material de la edición anterior
 

@@ -71,9 +71,7 @@
     "Errores y trazas",
     "Conversión de lecturas de una estación"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1],
    "legado": []
   },
   {
@@ -88,9 +86,7 @@
     "Conjuntos para códigos",
     "Comprensiones de listas"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2],
    "legado": []
   },
   {
@@ -105,9 +101,7 @@
     "Cadenas de documentación",
     "Separación entre cálculo y lectura"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3],
    "legado": []
   },
   {
@@ -122,9 +116,7 @@
     "Bloqueo de dependencias",
     "Reinstalación en otra máquina"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4],
    "legado": [
     "MET-11-01",
     "MET-11-21"
@@ -142,9 +134,7 @@
     "Archivo gitignore",
     "Recuperar una versión anterior"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [5],
    "legado": []
   },
   {
@@ -159,9 +149,7 @@
     "Limpieza de salidas",
     "Paso de notebook a módulo"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [5],
    "legado": [
     "MET-11-23"
    ]
@@ -178,9 +166,7 @@
     "Separación de campos",
     "Manejo de excepciones de archivo"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [4],
    "legado": []
   },
   {
@@ -195,9 +181,7 @@
     "Módulo datetime",
     "Módulo statistics"
    ],
-   "prerrequisitos": [
-    8
-   ],
+   "prerrequisitos": [8],
    "legado": []
   },
   {
@@ -212,11 +196,7 @@
     "Entorno y commits registrados",
     "Datos sintéticos rotulados"
    ],
-   "prerrequisitos": [
-    4,
-    7,
-    9
-   ],
+   "prerrequisitos": [7, 9, 6],
    "legado": []
   },
   {
@@ -231,9 +211,7 @@
     "Elección según el uso",
     "Compresión y tamaño"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [2],
    "legado": [
     "MET-11-02"
    ]
@@ -250,9 +228,7 @@
     "Estructuras anidadas",
     "Esquema esperado y validación"
    ],
-   "prerrequisitos": [
-    11
-   ],
+   "prerrequisitos": [11, 8],
    "legado": []
   },
   {
@@ -267,9 +243,7 @@
     "Valores de relleno",
     "Inspección con ncdump"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [12],
    "legado": [
     "MET-11-03"
    ]
@@ -286,9 +260,7 @@
     "Lectura con cfgrib y ecCodes",
     "Rejillas reducidas"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": [
     "MET-11-24"
    ]
@@ -305,9 +277,7 @@
     "Decodificación con ecCodes",
     "Comparación con mensajes METAR"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [14],
    "legado": [
     "MET-11-25"
    ]
@@ -324,9 +294,7 @@
     "Elección del tamaño de fragmento",
     "Metadatos consolidados"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [13],
    "legado": [
     "MET-11-26"
    ]
@@ -343,9 +311,7 @@
     "Calendarios de modelos sin bisiestos",
     "Año hidrológico"
    ],
-   "prerrequisitos": [
-    13
-   ],
+   "prerrequisitos": [9],
    "legado": [
     "MET-11-05",
     "MET-11-29"
@@ -363,9 +329,7 @@
     "Detección de incompatibilidades",
     "Temperaturas absolutas y diferencias"
    ],
-   "prerrequisitos": [
-    17
-   ],
+   "prerrequisitos": [17, "MET-02-004"],
    "legado": [
     "MET-11-30"
    ]
@@ -382,9 +346,7 @@
     "Claves de un SYNOP",
     "Validación del decodificado"
    ],
-   "prerrequisitos": [
-    15
-   ],
+   "prerrequisitos": [15],
    "legado": []
   },
   {
@@ -399,9 +361,7 @@
     "Historial de cambios de instrumentos",
     "Diccionario de variables"
    ],
-   "prerrequisitos": [
-    18
-   ],
+   "prerrequisitos": [12, 18],
    "legado": []
   },
   {
@@ -416,11 +376,7 @@
     "Unidades y UTC comunes",
     "Informe de conversiones"
    ],
-   "prerrequisitos": [
-    14,
-    17,
-    20
-   ],
+   "prerrequisitos": [14, 20],
    "legado": []
   },
   {
@@ -435,9 +391,7 @@
     "Reglas de broadcasting",
     "Valores NaN y máscaras"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3],
    "legado": []
   },
   {
@@ -452,9 +406,7 @@
     "Uso de memoria",
     "Precisión float32 y float64"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22],
    "legado": [
     "MET-11-34"
    ]
@@ -471,9 +423,7 @@
     "Agrupaciones por estación",
     "Uniones de tablas"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22],
    "legado": []
   },
   {
@@ -488,9 +438,7 @@
     "Ciclo diario promedio",
     "Desfases y diferencias"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24, "MET-02-008"],
    "legado": [
     "MET-11-06"
    ]
@@ -507,9 +455,7 @@
     "Promedio del viento por componentes",
     "Umbral de datos mínimos"
    ],
-   "prerrequisitos": [
-    25
-   ],
+   "prerrequisitos": [25, 18],
    "legado": [
     "MET-11-31"
    ]
@@ -526,9 +472,7 @@
     "Imputación con marca",
     "Bitácora de cambios"
    ],
-   "prerrequisitos": [
-    25
-   ],
+   "prerrequisitos": [25],
    "legado": [
     "MET-11-04"
    ]
@@ -545,9 +489,7 @@
     "Banderas de calidad",
     "Comparación con estaciones vecinas"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [27],
    "legado": []
   },
   {
@@ -562,9 +504,7 @@
     "Barras de precipitación y líneas de temperatura",
     "Exportación reproducible"
    ],
-   "prerrequisitos": [
-    25
-   ],
+   "prerrequisitos": [25],
    "legado": []
   },
   {
@@ -579,9 +519,7 @@
     "Rosa de vientos",
     "Manejo de calmas"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [27, "MET-02-013"],
    "legado": []
   },
   {
@@ -596,11 +534,7 @@
     "Fracción de datos faltantes",
     "Informe reproducible con datos sintéticos"
    ],
-   "prerrequisitos": [
-    25,
-    28,
-    30
-   ],
+   "prerrequisitos": [26, 28, 30],
    "legado": []
   },
   {
@@ -615,9 +549,7 @@
     "Operaciones por dimensión",
     "Apertura de múltiples archivos"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [22, 13],
    "legado": [
     "MET-11-27"
    ]
@@ -634,9 +566,7 @@
     "Rejillas rotadas y curvilíneas",
     "Verificación de cumplimiento"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32],
    "legado": [
     "MET-11-28"
    ]
@@ -653,9 +583,7 @@
     "Transformación con pyproj",
     "Distorsión en un país alargado"
    ],
-   "prerrequisitos": [
-    33
-   ],
+   "prerrequisitos": [33, "MET-01-020"],
    "legado": [
     "MET-11-33"
    ]
@@ -672,9 +600,7 @@
     "Validación dejando una estación fuera",
     "Efecto de la topografía"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [34, "MET-02-049"],
    "legado": [
     "MET-11-32"
    ]
@@ -691,9 +617,7 @@
     "Máscaras de tierra y mar",
     "Extracción en puntos de estación"
    ],
-   "prerrequisitos": [
-    35
-   ],
+   "prerrequisitos": [35],
    "legado": []
   },
   {
@@ -708,9 +632,7 @@
     "Barbas de viento",
     "Fuentes cartográficas abiertas"
    ],
-   "prerrequisitos": [
-    34
-   ],
+   "prerrequisitos": [34, 29],
    "legado": []
   },
   {
@@ -725,9 +647,7 @@
     "Texto alternativo",
     "Comunicación de incertidumbre en gráficos"
    ],
-   "prerrequisitos": [
-    37
-   ],
+   "prerrequisitos": [37],
    "legado": []
   },
   {
@@ -742,9 +662,7 @@
     "Anomalía absoluta y porcentual",
     "Ponderación por área"
    ],
-   "prerrequisitos": [
-    36
-   ],
+   "prerrequisitos": [32, 26],
    "legado": []
   },
   {
@@ -759,9 +677,7 @@
     "Muestreo en puntos",
     "Corrección de temperatura por altura"
    ],
-   "prerrequisitos": [
-    36
-   ],
+   "prerrequisitos": [35, "MET-01-022"],
    "legado": []
   },
   {
@@ -776,9 +692,7 @@
     "Cuencas de la DGA",
     "Promedio zonal de un campo"
    ],
-   "prerrequisitos": [
-    39
-   ],
+   "prerrequisitos": [34, 39],
    "legado": []
   },
   {
@@ -793,11 +707,7 @@
     "Mapa accesible",
     "Comparación con puntos de estación"
    ],
-   "prerrequisitos": [
-    35,
-    38,
-    41
-   ],
+   "prerrequisitos": [35, 38, 41],
    "legado": []
   },
   {
@@ -812,9 +722,7 @@
     "Metadatos de emplazamiento",
     "Condiciones de uso"
    ],
-   "prerrequisitos": [
-    20
-   ],
+   "prerrequisitos": [20, "MET-01-036"],
    "legado": []
   },
   {
@@ -829,9 +737,7 @@
     "Volumen y colas de descarga",
     "Diferencia entre reanálisis y observación"
    ],
-   "prerrequisitos": [
-    43
-   ],
+   "prerrequisitos": [43, 14],
    "legado": []
   },
   {
@@ -846,9 +752,7 @@
     "Acceso y cita",
     "Comparación con fuentes originales"
    ],
-   "prerrequisitos": [
-    44
-   ],
+   "prerrequisitos": [43, 39],
    "legado": []
   },
   {
@@ -863,9 +767,7 @@
     "Sumas de verificación",
     "Caché local"
    ],
-   "prerrequisitos": [
-    43
-   ],
+   "prerrequisitos": [43],
    "legado": []
   },
   {
@@ -880,9 +782,7 @@
     "Rotación de claves expuestas",
     "Permisos mínimos"
    ],
-   "prerrequisitos": [
-    46
-   ],
+   "prerrequisitos": [46, 6],
    "legado": [
     "MET-11-47"
    ]
@@ -899,9 +799,7 @@
     "Archivos grandes y DVC",
     "Registro de actualizaciones"
    ],
-   "prerrequisitos": [
-    6
-   ],
+   "prerrequisitos": [6, 9],
    "legado": [
     "MET-11-22"
    ]
@@ -918,9 +816,7 @@
     "Identificadores persistentes",
     "Publicación en repositorios como Zenodo"
    ],
-   "prerrequisitos": [
-    48
-   ],
+   "prerrequisitos": [48],
    "legado": [
     "MET-11-48"
    ]
@@ -937,9 +833,7 @@
     "Selección por canal y hora",
     "Volumen de almacenamiento"
    ],
-   "prerrequisitos": [
-    47
-   ],
+   "prerrequisitos": [46, 16],
    "legado": []
   },
   {
@@ -954,11 +848,7 @@
     "Manifiesto de archivos",
     "Declaración de licencia"
    ],
-   "prerrequisitos": [
-    45,
-    48,
-    50
-   ],
+   "prerrequisitos": [45, 48, 50],
    "legado": []
   },
   {
@@ -973,9 +863,7 @@
     "Panel de diagnóstico",
     "Límites de memoria"
    ],
-   "prerrequisitos": [
-    32
-   ],
+   "prerrequisitos": [32, 23],
    "legado": [
     "MET-11-35"
    ]
@@ -992,9 +880,7 @@
     "Consultas con DuckDB o SQL",
     "Índices temporales"
    ],
-   "prerrequisitos": [
-    24
-   ],
+   "prerrequisitos": [24],
    "legado": []
   },
   {
@@ -1009,9 +895,7 @@
     "Manejo de fallas parciales",
     "Registro de eventos"
    ],
-   "prerrequisitos": [
-    52
-   ],
+   "prerrequisitos": [27, 8],
    "legado": [
     "MET-11-36"
    ]
@@ -1028,9 +912,7 @@
     "Alertas internas de fallo",
     "Monitoreo de frescura"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [54],
    "legado": []
   },
   {
@@ -1045,9 +927,7 @@
     "Costo de transferencia",
     "Estrategia de fragmentos"
    ],
-   "prerrequisitos": [
-    52
-   ],
+   "prerrequisitos": [16, 52],
    "legado": []
   },
   {
@@ -1062,9 +942,7 @@
     "Reejecución selectiva",
     "Parámetros externos"
    ],
-   "prerrequisitos": [
-    54
-   ],
+   "prerrequisitos": [54],
    "legado": []
   },
   {
@@ -1079,11 +957,7 @@
     "Salida Parquet particionada",
     "Reprocesamiento sin duplicados"
    ],
-   "prerrequisitos": [
-    54,
-    56,
-    57
-   ],
+   "prerrequisitos": [57, 53],
    "legado": []
   },
   {
@@ -1098,9 +972,7 @@
     "Casos límite",
     "Cobertura de código"
    ],
-   "prerrequisitos": [
-    4
-   ],
+   "prerrequisitos": [4],
    "legado": []
   },
   {
@@ -1115,9 +987,7 @@
     "Detección de cambios en la fuente",
     "Reporte automático"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59, 28],
    "legado": [
     "MET-11-49"
    ]
@@ -1134,9 +1004,7 @@
     "Perfilado de tiempo y memoria",
     "Mensajes de error útiles"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59],
    "legado": []
   },
   {
@@ -1151,9 +1019,7 @@
     "Ejecución de pruebas",
     "Formato y análisis estático"
    ],
-   "prerrequisitos": [
-    59
-   ],
+   "prerrequisitos": [59, 6],
    "legado": []
   },
   {
@@ -1168,9 +1034,7 @@
     "Versionado semántico",
     "Licencia y README"
    ],
-   "prerrequisitos": [
-    62
-   ],
+   "prerrequisitos": [62],
    "legado": []
   },
   {
@@ -1185,9 +1049,7 @@
     "Códigos de salida",
     "Ayuda al usuario"
    ],
-   "prerrequisitos": [
-    61
-   ],
+   "prerrequisitos": [9, 63],
    "legado": []
   },
   {
@@ -1202,9 +1064,7 @@
     "Solicitudes de cambio en Git",
     "Lista de revisión"
    ],
-   "prerrequisitos": [
-    63
-   ],
+   "prerrequisitos": [63],
    "legado": []
   },
   {
@@ -1219,11 +1079,7 @@
     "Instalación limpia",
     "Revisión entre pares"
    ],
-   "prerrequisitos": [
-    61,
-    63,
-    65
-   ],
+   "prerrequisitos": [61, 65],
    "legado": [
     "MET-11-50"
    ]

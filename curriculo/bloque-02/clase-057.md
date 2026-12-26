@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-024](clase-024.md) | 🗂️ planificada |
+| 🔵 02 · Matemáticas para las ciencias atmosféricas | 7 · Señales, ajuste e incertidumbre | avanzado | 60 min | [MET-02-024](clase-024.md), [MET-01-034](../bloque-01/clase-034.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 7 · Señales, ajuste e incertidumbre:** Cierra con herramientas para extraer periodicidades, ajustar modelos, resolver problemas inversos y declarar la incertidumbre resultante.
 
 **Resultado de aprendizaje del bloque:** Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.
+
+## 📖 Términos del glosario
+
+[método de Monte Carlo](../../docs/glosarios/letra-m.md#método-de-monte-carlo) · [punto de rocío](../../docs/glosarios/letra-p.md#punto-de-rocío)
 
 ## 📂 Material de la edición anterior
 

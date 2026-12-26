@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 08 · Dinámica atmosférica | 6 · Teoría cuasigeostrófica y ondas | avanzado | 60 min | [MET-08-051](clase-051.md) | 🗂️ planificada |
+| 🟢 08 · Dinámica atmosférica | 6 · Teoría cuasigeostrófica y ondas | avanzado | 60 min | [MET-08-052](clase-052.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Teoría cuasigeostrófica y ondas:** Simplifica las ecuaciones para explicar el movimiento vertical sinóptico y la propagación de ondas.
 
 **Resultado de aprendizaje del bloque:** Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.
+
+## 📖 Términos del glosario
+
+[velocidad de grupo](../../docs/glosarios/letra-v.md#velocidad-de-grupo)
 
 ---
 

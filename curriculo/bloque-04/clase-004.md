@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[ley de Wien](../../docs/glosarios/letra-l.md#ley-de-wien) · [onda corta](../../docs/glosarios/letra-o.md#onda-corta)
+
 ---
 
 <sub>[← MET-04-003](clase-003.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-005 →](clase-005.md)</sub>

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 3 · Adaptación y soluciones basadas en la naturaleza | intermedio | 120 min | [MET-26-027](clase-027.md), [MET-26-028](clase-028.md) | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 3 · Adaptación y soluciones basadas en la naturaleza | intermedio | 120 min | [MET-26-024](clase-024.md), [MET-26-026](clase-026.md), [MET-26-027](clase-027.md), [MET-26-029](clase-029.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 6 · Ciclos biogeoquímicos, efecto climático y transporte | avanzado | 60 min | [MET-06-051](clase-051.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 6 · Ciclos biogeoquímicos, efecto climático y transporte | avanzado | 60 min | [MET-06-050](clase-050.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

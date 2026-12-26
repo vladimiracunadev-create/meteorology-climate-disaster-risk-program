@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
 
+## 📖 Términos del glosario
+
+[anticiclón del Pacífico Sur](../../docs/glosarios/letra-a.md#anticiclón-del-pacífico-sur)
+
 ---
 
 <sub>[← MET-10-008](clase-008.md) · [Bloque 10: Circulación general y variabilidad climática](README.md) · [Índice](../INDICE.md) · [MET-10-010 →](clase-010.md)</sub>

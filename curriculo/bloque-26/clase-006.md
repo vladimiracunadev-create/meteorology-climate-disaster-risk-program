@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 1 · Diagnóstico territorial del riesgo | inicial | 120 min | [MET-26-005](clase-005.md) | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 1 · Diagnóstico territorial del riesgo | inicial | 120 min | [MET-26-005](clase-005.md), [MET-05-041](../bloque-05/clase-041.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

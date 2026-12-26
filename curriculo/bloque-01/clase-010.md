@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
 
+## 📖 Términos del glosario
+
+[atmósfera](../../docs/glosarios/letra-a.md#atmósfera) · [biosfera](../../docs/glosarios/letra-b.md#biosfera) · [criosfera](../../docs/glosarios/letra-c.md#criosfera) · [hidrosfera](../../docs/glosarios/letra-h.md#hidrosfera) · [litosfera](../../docs/glosarios/letra-l.md#litosfera)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

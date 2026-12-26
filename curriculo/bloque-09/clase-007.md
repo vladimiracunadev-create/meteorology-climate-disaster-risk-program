@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[lidar](../../docs/glosarios/letra-l.md#lidar)
+
 ---
 
 <sub>[← MET-09-006](clase-006.md) · [Bloque 09: Capa límite, turbulencia y meteorología local y de montaña](README.md) · [Índice](../INDICE.md) · [MET-09-008 →](clase-008.md)</sub>

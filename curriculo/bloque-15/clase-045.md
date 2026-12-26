@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 4 · Climas de Chile | intermedio | 60 min | [MET-15-036](clase-036.md) | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 4 · Climas de Chile | intermedio | 60 min | [MET-15-036](clase-036.md), [MET-03-031](../bloque-03/clase-031.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

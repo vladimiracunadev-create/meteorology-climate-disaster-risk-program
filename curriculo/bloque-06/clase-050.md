@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
 
+## 📖 Términos del glosario
+
+[ciclo del carbono](../../docs/glosarios/letra-c.md#ciclo-del-carbono) · [curva de Keeling](../../docs/glosarios/letra-c.md#curva-de-keeling)
+
 ---
 
 <sub>[← MET-06-049](clase-049.md) · [Bloque 06: Composición, estructura y química atmosférica](README.md) · [Índice](../INDICE.md) · [MET-06-051 →](clase-051.md)</sub>

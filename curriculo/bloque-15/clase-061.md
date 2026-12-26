@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 6 · Archivos paleoclimáticos y síntesis | avanzado | 180 min | [MET-15-058](clase-058.md) | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 6 · Archivos paleoclimáticos y síntesis | avanzado | 180 min | [MET-15-024](clase-024.md), [MET-15-033](clase-033.md), [MET-10-050](../bloque-10/clase-050.md), [MET-10-039](../bloque-10/clase-039.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

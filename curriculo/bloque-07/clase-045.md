@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[niebla](../../docs/glosarios/letra-n.md#niebla)
+
 ---
 
 <sub>[← MET-07-044](clase-044.md) · [Bloque 07: Humedad, nubes y precipitación](README.md) · [Índice](../INDICE.md) · [MET-07-046 →](clase-046.md)</sub>

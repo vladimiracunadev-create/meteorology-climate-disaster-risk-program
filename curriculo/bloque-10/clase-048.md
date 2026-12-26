@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 5 · Modos extratropicales y decadales | avanzado | 75 min | [MET-10-046](clase-046.md) | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 5 · Modos extratropicales y decadales | avanzado | 75 min | [MET-10-046](clase-046.md), [MET-10-047](clase-047.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

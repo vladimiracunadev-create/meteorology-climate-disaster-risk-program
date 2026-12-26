@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 5 · Valores extremos y períodos de retorno | avanzado | 90 min | [MET-13-045](clase-045.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 5 · Valores extremos y períodos de retorno | avanzado | 90 min | [MET-13-046](clase-046.md), [MET-13-032](clase-032.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Valores extremos y períodos de retorno:** Con la inferencia asentada, modela las colas de la distribución donde los datos escasean y las consecuencias pesan más.
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
+
+## 📖 Términos del glosario
+
+[ola de calor](../../docs/glosarios/letra-o.md#ola-de-calor)
 
 ---
 

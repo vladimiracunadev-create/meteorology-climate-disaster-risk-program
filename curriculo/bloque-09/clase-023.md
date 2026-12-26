@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[altura de mezcla](../../docs/glosarios/letra-a.md#altura-de-mezcla) · [ventilación](../../docs/glosarios/letra-v.md#ventilación)
+
 ---
 
 <sub>[← MET-09-022](clase-022.md) · [Bloque 09: Capa límite, turbulencia y meteorología local y de montaña](README.md) · [Índice](../INDICE.md) · [MET-09-024 →](clase-024.md)</sub>

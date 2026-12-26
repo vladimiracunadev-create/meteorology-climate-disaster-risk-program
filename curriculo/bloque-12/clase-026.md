@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | intermedio | 60 min | [MET-12-024](clase-024.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 3 · Productos satelitales derivados | intermedio | 60 min | [MET-12-024](clase-024.md), [MET-07-008](../bloque-07/clase-008.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

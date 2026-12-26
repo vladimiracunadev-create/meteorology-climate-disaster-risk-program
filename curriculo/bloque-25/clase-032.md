@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
 
+## 📖 Términos del glosario
+
+[fatiga de alertas](../../docs/glosarios/letra-f.md#fatiga-de-alertas) · [mito del pánico](../../docs/glosarios/letra-m.md#mito-del-pánico)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 6 · Ejecución reproducible, reanálisis y costos | intermedio | 75 min | [MET-16-016](clase-016.md), [MET-16-059](clase-059.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 6 · Ejecución reproducible, reanálisis y costos | intermedio | 75 min | [MET-16-016](clase-016.md), [MET-05-033](../bloque-05/clase-033.md), [MET-03-019](../bloque-03/clase-019.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Ejecución reproducible, reanálisis y costos:** Lleva lo aprendido a la práctica computacional con datos abiertos, configuración trazable y conciencia del gasto de recursos.
 
 **Resultado de aprendizaje del bloque:** Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.
+
+## 📖 Términos del glosario
+
+[altura geopotencial](../../docs/glosarios/letra-a.md#altura-geopotencial) · [WRF](../../docs/glosarios/letra-w.md#wrf)
 
 ---
 

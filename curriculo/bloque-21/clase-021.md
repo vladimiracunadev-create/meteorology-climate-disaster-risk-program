@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
 
+## 📖 Términos del glosario
+
+[líder escalonado](../../docs/glosarios/letra-l.md#líder-escalonado)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

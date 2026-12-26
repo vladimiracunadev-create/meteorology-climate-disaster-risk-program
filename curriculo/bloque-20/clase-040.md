@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 5 · Energía | avanzado | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 5 · Energía | avanzado | 90 min | [MET-09-014](../bloque-09/clase-014.md), [MET-13-015](../bloque-13/clase-015.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Energía:** Trata la generación y la demanda eléctrica, que dependen del recurso atmosférico y exigen estadística y pronóstico.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[curva de potencia](../../docs/glosarios/letra-c.md#curva-de-potencia) · [densidad de potencia del viento](../../docs/glosarios/letra-d.md#densidad-de-potencia-del-viento) · [distribución de Weibull](../../docs/glosarios/letra-d.md#distribución-de-weibull) · [límite de Betz](../../docs/glosarios/letra-l.md#límite-de-betz)
 
 ---
 

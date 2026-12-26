@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 19 · Clima y cambio climático | 5 · Chile que cambia: sequía, mar y hielo | avanzado | 120 min | [MET-19-051](clase-051.md) | 🗂️ planificada |
+| 🟠 19 · Clima y cambio climático | 5 · Chile que cambia: sequía, mar y hielo | avanzado | 120 min | [MET-19-003](clase-003.md), [MET-19-052](clase-052.md), [MET-19-054](clase-054.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

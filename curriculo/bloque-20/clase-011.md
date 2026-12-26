@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
 
+## 📖 Términos del glosario
+
+[punto de rocío](../../docs/glosarios/letra-p.md#punto-de-rocío) · [SPECI](../../docs/glosarios/letra-s.md#speci)
+
 ---
 
 <sub>[← MET-20-010](clase-010.md) · [Bloque 20: Meteorología aplicada a sectores](README.md) · [Índice](../INDICE.md) · [MET-20-012 →](clase-012.md)</sub>

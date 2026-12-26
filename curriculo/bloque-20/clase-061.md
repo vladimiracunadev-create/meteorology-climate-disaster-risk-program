@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 120 min | [MET-20-052](clase-052.md), [MET-20-060](clase-060.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 120 min | [MET-20-007](clase-007.md), [MET-20-008](clase-008.md), [MET-20-058](clase-058.md), [MET-20-060](clase-060.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

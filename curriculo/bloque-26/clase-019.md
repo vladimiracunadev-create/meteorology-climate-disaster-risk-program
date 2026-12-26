@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 2 · Planificación y ordenamiento preventivo | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟡 26 · Territorio, resiliencia, adaptación y recuperación | 2 · Planificación y ordenamiento preventivo | intermedio | 90 min | [MET-22-018](../bloque-22/clase-018.md), [MET-22-027](../bloque-22/clase-027.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Planificación y ordenamiento preventivo:** Usa el diagnóstico para decidir sobre suelo, vivienda e instrumentos de planificación que evitan crear nuevo riesgo.
 
 **Resultado de aprendizaje del bloque:** Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.
+
+## 📖 Términos del glosario
+
+[análisis costo-beneficio](../../docs/glosarios/letra-a.md#análisis-costo-beneficio) · [daño anual esperado](../../docs/glosarios/letra-d.md#daño-anual-esperado) · [tasa social de descuento](../../docs/glosarios/letra-t.md#tasa-social-de-descuento)
 
 ## 📂 Material de la edición anterior
 

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 13 · Estadística y análisis de datos meteorológicos | 6 · Campos espaciales y validación | avanzado | 75 min | [MET-13-054](clase-054.md) | 🗂️ planificada |
+| 🟣 13 · Estadística y análisis de datos meteorológicos | 6 · Campos espaciales y validación | avanzado | 75 min | [MET-13-054](clase-054.md), [MET-13-009](clase-009.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

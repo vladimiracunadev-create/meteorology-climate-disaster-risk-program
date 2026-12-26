@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
 
+## 📖 Términos del glosario
+
+[probabilidad de detección](../../docs/glosarios/letra-p.md#probabilidad-de-detección) · [razón de falsas alarmas](../../docs/glosarios/letra-r.md#razón-de-falsas-alarmas) · [tasa de falsa detección](../../docs/glosarios/letra-t.md#tasa-de-falsa-detección)
+
 ---
 
 <sub>[← MET-17-013](clase-013.md) · [Bloque 17: Verificación, postproceso y pronóstico probabilístico](README.md) · [Índice](../INDICE.md) · [MET-17-015 →](clase-015.md)</sub>

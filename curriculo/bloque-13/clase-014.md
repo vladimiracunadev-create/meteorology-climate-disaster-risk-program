@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.
 
+## 📖 Términos del glosario
+
+[distribución gamma](../../docs/glosarios/letra-d.md#distribución-gamma) · [índice de precipitación estandarizado](../../docs/glosarios/letra-i.md#índice-de-precipitación-estandarizado)
+
 ---
 
 <sub>[← MET-13-013](clase-013.md) · [Bloque 13: Estadística y análisis de datos meteorológicos](README.md) · [Índice](../INDICE.md) · [MET-13-015 →](clase-015.md)</sub>

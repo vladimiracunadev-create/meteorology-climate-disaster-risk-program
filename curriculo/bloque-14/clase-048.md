@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 5 · Nowcasting y síntesis de fuentes | intermedio | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 5 · Nowcasting y síntesis de fuentes | intermedio | 75 min | [MET-05-044](../bloque-05/clase-044.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Nowcasting y síntesis de fuentes:** Integra observación remota y modelos en plazos cortos, con prioridad en la coherencia entre fuentes y en el monitoreo continuo.
 
 **Resultado de aprendizaje del bloque:** Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.
+
+## 📖 Términos del glosario
+
+[guía numérica](../../docs/glosarios/letra-g.md#guía-numérica) · [persistencia](../../docs/glosarios/letra-p.md#persistencia)
 
 ## 📂 Material de la edición anterior
 

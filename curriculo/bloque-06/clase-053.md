@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 6 · Ciclos biogeoquímicos, efecto climático y transporte | avanzado | 60 min | [MET-06-050](clase-050.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 6 · Ciclos biogeoquímicos, efecto climático y transporte | avanzado | 60 min | [MET-06-050](clase-050.md), [MET-04-031](../bloque-04/clase-031.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Ciclos biogeoquímicos, efecto climático y transporte:** Conecta la química con los ciclos globales, los gases de efecto invernadero y el traslado de contaminantes.
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
+
+## 📖 Términos del glosario
+
+[efecto invernadero](../../docs/glosarios/letra-e.md#efecto-invernadero) · [potencial de calentamiento global](../../docs/glosarios/letra-p.md#potencial-de-calentamiento-global)
 
 ## 📂 Material de la edición anterior
 

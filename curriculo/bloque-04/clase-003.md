@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[cuerpo negro](../../docs/glosarios/letra-c.md#cuerpo-negro) · [emisividad](../../docs/glosarios/letra-e.md#emisividad) · [ley de Planck](../../docs/glosarios/letra-l.md#ley-de-planck)
+
 ---
 
 <sub>[← MET-04-002](clase-002.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-004 →](clase-004.md)</sub>

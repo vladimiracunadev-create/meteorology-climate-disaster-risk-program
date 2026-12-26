@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 3 · Radiación, suelo, nieve y errores instrumentales | intermedio | 75 min | [MET-11-023](clase-023.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 3 · Radiación, suelo, nieve y errores instrumentales | intermedio | 75 min | [MET-11-002](clase-002.md), [MET-05-028](../bloque-05/clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

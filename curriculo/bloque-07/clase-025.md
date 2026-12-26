@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 3 · Crecimiento de gotas y cristales | intermedio | 60 min | [MET-07-023](clase-023.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 3 · Crecimiento de gotas y cristales | intermedio | 60 min | [MET-07-021](clase-021.md), [MET-07-022](clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Crecimiento de gotas y cristales:** Describe los mecanismos que convierten partículas microscópicas en hidrometeoros capaces de precipitar.
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
+
+## 📖 Términos del glosario
+
+[graupel](../../docs/glosarios/letra-g.md#graupel)
 
 ## 📂 Material de la edición anterior
 

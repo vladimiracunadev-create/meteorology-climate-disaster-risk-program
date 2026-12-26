@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
 
+## 📖 Términos del glosario
+
+[dispersión de Mie](../../docs/glosarios/letra-d.md#dispersión-de-mie)
+
 ---
 
 <sub>[← MET-04-019](clase-019.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-021 →](clase-021.md)</sub>

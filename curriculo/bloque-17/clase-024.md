@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
 
+## 📖 Términos del glosario
+
+[agudeza](../../docs/glosarios/letra-a.md#agudeza)
+
 ## 📂 Material de la edición anterior
 
 Guías de estudio previas que cubren este tema (archivadas, consultables):

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 5 · Climas locales y agua atmosférica | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 5 · Climas locales y agua atmosférica | intermedio | 90 min | [MET-04-040](../bloque-04/clase-040.md), [MET-04-044](../bloque-04/clase-044.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Climas locales y agua atmosférica:** Baja la escala a ciudades, nieblas y demanda evaporativa, donde la superficie transforma de manera decisiva el clima regional.
 
 **Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
+
+## 📖 Términos del glosario
+
+[evapotranspiración de referencia](../../docs/glosarios/letra-e.md#evapotranspiración-de-referencia)
 
 ## 📂 Material de la edición anterior
 

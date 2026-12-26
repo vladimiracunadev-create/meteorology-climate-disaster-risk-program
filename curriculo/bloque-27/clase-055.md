@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🩷 27 · Investigación y proyecto integrador | 4 · Comunicación científica y productos responsables | avanzado | 120 min | [MET-27-044](clase-044.md), [MET-27-046](clase-046.md) | 🗂️ planificada |
+| 🩷 27 · Investigación y proyecto integrador | 4 · Comunicación científica y productos responsables | avanzado | 120 min | [MET-27-044](clase-044.md), [MET-27-048](clase-048.md), [MET-27-051](clase-051.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

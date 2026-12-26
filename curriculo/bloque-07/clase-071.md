@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 07 · Humedad, nubes y precipitación | 7 · Medición e intensidades peligrosas | avanzado | 120 min | [MET-07-064](clase-064.md), [MET-07-067](clase-067.md), [MET-07-070](clase-070.md) | 🗂️ planificada |
+| 🟢 07 · Humedad, nubes y precipitación | 7 · Medición e intensidades peligrosas | avanzado | 120 min | [MET-07-062](clase-062.md), [MET-07-064](clase-064.md), [MET-07-065](clase-065.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
 
+## 📖 Términos del glosario
+
+[índice de éxito crítico](../../docs/glosarios/letra-i.md#índice-de-éxito-crítico) · [tasa base](../../docs/glosarios/letra-t.md#tasa-base)
+
 ---
 
 <sub>[← MET-17-014](clase-014.md) · [Bloque 17: Verificación, postproceso y pronóstico probabilístico](README.md) · [Índice](../INDICE.md) · [MET-17-016 →](clase-016.md)</sub>

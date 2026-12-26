@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 6 · Calidad, códigos, metadatos y redes | intermedio | 90 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 6 · Calidad, códigos, metadatos y redes | intermedio | 90 min | [MET-11-026](clase-026.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 6 · Calidad, códigos, metadatos y redes:** Convierte las mediciones en datos confiables e intercambiables y sostiene la red en el tiempo mediante mantenimiento y gobernanza.
 
 **Resultado de aprendizaje del bloque:** Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.
+
+## 📖 Términos del glosario
+
+[control de calidad automático](../../docs/glosarios/letra-c.md#control-de-calidad-automático)
 
 ## 📂 Material de la edición anterior
 

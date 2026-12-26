@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 2 · Meteorología aeronáutica | intermedio | 75 min | [MET-20-012](clase-012.md) | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 2 · Meteorología aeronáutica | intermedio | 75 min | [MET-20-012](clase-012.md), [MET-14-017](../bloque-14/clase-017.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Meteorología aeronáutica:** Cubre códigos y peligros para el vuelo, un sector normado internacionalmente que ejercita la lectura rigurosa de mensajes.
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
+
+## 📖 Términos del glosario
+
+[SIGMET](../../docs/glosarios/letra-s.md#sigmet)
 
 ---
 

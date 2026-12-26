@@ -50,7 +50,7 @@
     "Radiación sin medio material",
     "Ejemplos a distintas horas del día"
    ],
-   "prerrequisitos": [],
+   "prerrequisitos": ["MET-03-002"],
    "legado": [
     "MET-03-10"
    ]
@@ -67,9 +67,7 @@
     "Ángulo sólido",
     "Unidades en vatios por metro cuadrado"
    ],
-   "prerrequisitos": [
-    1
-   ],
+   "prerrequisitos": [1],
    "legado": []
   },
   {
@@ -84,9 +82,7 @@
     "Emisión espectral y temperatura",
     "Emisividad de superficies reales"
    ],
-   "prerrequisitos": [
-    2
-   ],
+   "prerrequisitos": [2],
    "legado": []
   },
   {
@@ -101,9 +97,7 @@
     "Onda corta y onda larga",
     "Termografía infrarroja"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3],
    "legado": []
   },
   {
@@ -118,9 +112,7 @@
     "Enfriamiento de superficies en noches despejadas",
     "Sensibilidad a la temperatura"
    ],
-   "prerrequisitos": [
-    3
-   ],
+   "prerrequisitos": [3, "MET-02-021"],
    "legado": [
     "MET-03-32"
    ]
@@ -137,9 +129,7 @@
     "Selectividad espectral",
     "Cuerpo gris"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [5],
    "legado": []
   },
   {
@@ -154,9 +144,7 @@
     "Ventana atmosférica",
     "Fuentes y sumideros de energía"
    ],
-   "prerrequisitos": [
-    5
-   ],
+   "prerrequisitos": [4, 5],
    "legado": [
     "MET-03-11"
    ]
@@ -173,9 +161,7 @@
     "Efecto de la cubierta nubosa",
     "Temperatura radiativa del cielo"
    ],
-   "prerrequisitos": [
-    7
-   ],
+   "prerrequisitos": [7, 6],
    "legado": []
   },
   {
@@ -190,11 +176,7 @@
     "Papel de nubes y humedad",
     "Cálculo con temperaturas sintéticas"
    ],
-   "prerrequisitos": [
-    3,
-    6,
-    8
-   ],
+   "prerrequisitos": [6, 8],
    "legado": []
   },
   {
@@ -209,9 +191,7 @@
     "Variación orbital anual",
     "Ciclo solar de once años"
    ],
-   "prerrequisitos": [
-    7
-   ],
+   "prerrequisitos": [7, "MET-01-027"],
    "legado": []
   },
   {
@@ -226,9 +206,7 @@
     "Ángulo horario",
     "Masa óptica relativa"
    ],
-   "prerrequisitos": [
-    10
-   ],
+   "prerrequisitos": [10, "MET-02-015"],
    "legado": []
   },
   {
@@ -243,9 +221,7 @@
     "Contraste entre Arica y Magallanes",
     "Máximo de verano austral"
    ],
-   "prerrequisitos": [
-    11
-   ],
+   "prerrequisitos": [11],
    "legado": []
   },
   {
@@ -260,9 +236,7 @@
     "Efecto sobre nieve y combustibles",
     "Horizonte cordillerano"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [11],
    "legado": []
   },
   {
@@ -277,9 +251,7 @@
     "Albedo urbano",
     "Retroalimentación por pérdida de nieve"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [12],
    "legado": []
   },
   {
@@ -294,9 +266,7 @@
     "Cambio en la distribución de insolación",
     "Escalas de decenas de miles de años"
    ],
-   "prerrequisitos": [
-    11
-   ],
+   "prerrequisitos": [11, "MET-02-014"],
    "legado": []
   },
   {
@@ -311,9 +281,7 @@
     "Irradiancia horaria sin atmósfera",
     "Verificación con casos conocidos"
    ],
-   "prerrequisitos": [
-    12
-   ],
+   "prerrequisitos": [11],
    "legado": []
   },
   {
@@ -328,11 +296,7 @@
     "Consecuencias para el deshielo",
     "Límites de una estimación simple"
    ],
-   "prerrequisitos": [
-    12,
-    14,
-    16
-   ],
+   "prerrequisitos": [14, 16],
    "legado": []
   },
   {
@@ -347,9 +311,7 @@
     "Vapor de agua, CO2 y ozono",
     "Ensanchamiento por presión"
    ],
-   "prerrequisitos": [
-    7
-   ],
+   "prerrequisitos": [7],
    "legado": []
   },
   {
@@ -364,9 +326,7 @@
     "Polarización de la luz difusa",
     "Parámetro de tamaño"
    ],
-   "prerrequisitos": [
-    18
-   ],
+   "prerrequisitos": [18],
    "legado": []
   },
   {
@@ -381,9 +341,7 @@
     "Visibilidad reducida",
     "Humo de incendios sobre Santiago"
    ],
-   "prerrequisitos": [
-    19
-   ],
+   "prerrequisitos": [19],
    "legado": []
   },
   {
@@ -398,9 +356,7 @@
     "Trayectoria inclinada",
     "Gráfico de Langley"
    ],
-   "prerrequisitos": [
-    18
-   ],
+   "prerrequisitos": [18, "MET-02-011"],
    "legado": [
     "MET-03-33"
    ]
@@ -417,9 +373,7 @@
     "Capas de Chapman",
     "Aerosoles medidos con fotómetros solares"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21, "MET-03-018"],
    "legado": []
   },
   {
@@ -434,9 +388,7 @@
     "Modelos línea a línea y de bandas",
     "Lectura de un espectro solar"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21],
    "legado": [
     "MET-03-31"
    ]
@@ -453,9 +405,7 @@
     "Componente directa y difusa",
     "Error de un modelo simplificado"
    ],
-   "prerrequisitos": [
-    23
-   ],
+   "prerrequisitos": [19, 23],
    "legado": []
   },
   {
@@ -470,9 +420,7 @@
     "Dispersiones sucesivas",
     "Reflexión entre suelo nevado y nubes"
    ],
-   "prerrequisitos": [
-    21
-   ],
+   "prerrequisitos": [21, 20],
    "legado": []
   },
   {
@@ -487,11 +435,7 @@
     "Efecto sobre la temperatura diurna",
     "Datos sintéticos rotulados"
    ],
-   "prerrequisitos": [
-    20,
-    23,
-    25
-   ],
+   "prerrequisitos": [23, 25],
    "legado": []
   },
   {
@@ -506,9 +450,7 @@
     "Solución formal",
     "Peso de cada capa en la emisión"
    ],
-   "prerrequisitos": [
-    22
-   ],
+   "prerrequisitos": [6, 22],
    "legado": []
   },
   {
@@ -523,9 +465,7 @@
     "Condiciones de borde",
     "Perfil de equilibrio radiativo"
    ],
-   "prerrequisitos": [
-    27
-   ],
+   "prerrequisitos": [27, "MET-02-038"],
    "legado": [
     "MET-03-34"
    ]
@@ -542,9 +482,7 @@
     "Varias capas",
     "Temperatura de superficie resultante"
    ],
-   "prerrequisitos": [
-    28
-   ],
+   "prerrequisitos": [28],
    "legado": []
   },
   {
@@ -559,9 +497,7 @@
     "Por qué la analogía del invernadero falla",
     "Saturación de bandas y alas"
    ],
-   "prerrequisitos": [
-    29
-   ],
+   "prerrequisitos": [29, "MET-03-031"],
    "legado": [
     "MET-03-13"
    ]
@@ -578,9 +514,7 @@
     "Ajuste estratosférico",
     "Forzantes positivos y negativos"
    ],
-   "prerrequisitos": [
-    30
-   ],
+   "prerrequisitos": [30],
    "legado": []
   },
   {
@@ -595,9 +529,7 @@
     "Enfriamiento infrarrojo troposférico",
     "Equilibrio radiativo-convectivo"
    ],
-   "prerrequisitos": [
-    29
-   ],
+   "prerrequisitos": [28],
    "legado": []
   },
   {
@@ -612,9 +544,7 @@
     "Niveles sensibles por canal",
     "Puente hacia el sondeo satelital"
    ],
-   "prerrequisitos": [
-    29
-   ],
+   "prerrequisitos": [27],
    "legado": []
   },
   {
@@ -629,9 +559,7 @@
     "Albedo superficial",
     "Parámetro de sensibilidad"
    ],
-   "prerrequisitos": [
-    31
-   ],
+   "prerrequisitos": [31, "MET-03-039"],
    "legado": []
   },
   {
@@ -646,11 +574,7 @@
     "Simulación con el modelo de capas",
     "Razones de la astronomía en el norte"
    ],
-   "prerrequisitos": [
-    29,
-    32,
-    34
-   ],
+   "prerrequisitos": [29, 32, 8],
    "legado": []
   },
   {
@@ -665,9 +589,7 @@
     "Presupuesto global medio",
     "Desequilibrio energético medido"
    ],
-   "prerrequisitos": [
-    30
-   ],
+   "prerrequisitos": [10],
    "legado": [
     "MET-03-12"
    ]
@@ -684,9 +606,7 @@
     "Atmósfera y océano como transportadores",
     "Enlace con la circulación general"
    ],
-   "prerrequisitos": [
-    36
-   ],
+   "prerrequisitos": [36],
    "legado": []
   },
   {
@@ -701,9 +621,7 @@
     "Efecto de la nubosidad",
     "Desfase con la temperatura"
    ],
-   "prerrequisitos": [
-    14
-   ],
+   "prerrequisitos": [8, "MET-01-028"],
    "legado": []
   },
   {
@@ -718,9 +636,7 @@
     "Contraste entre desierto y campo regado",
     "Residuo por error de medición"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [38, "MET-03-034"],
    "legado": []
   },
   {
@@ -735,9 +651,7 @@
     "Evapotranspiración de referencia FAO",
     "Uso en riego en Chile"
    ],
-   "prerrequisitos": [
-    39
-   ],
+   "prerrequisitos": [39, "MET-03-039"],
    "legado": []
   },
   {
@@ -752,9 +666,7 @@
     "Nubes altas y bajas",
     "Estratocúmulos del Pacífico suroriental"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [38, 14],
    "legado": []
   },
   {
@@ -769,9 +681,7 @@
     "Efectos indirectos vía nubes",
     "Depósito de hollín sobre nieve andina"
    ],
-   "prerrequisitos": [
-    41
-   ],
+   "prerrequisitos": [41, 20],
    "legado": []
   },
   {
@@ -786,9 +696,7 @@
     "Inercia del océano costero",
     "Materiales urbanos"
    ],
-   "prerrequisitos": [
-    40
-   ],
+   "prerrequisitos": [39, "MET-02-042"],
    "legado": []
   },
   {
@@ -803,9 +711,7 @@
     "Diferencia de temperatura y humedad",
     "Incertidumbre frente a covarianza de torbellinos"
    ],
-   "prerrequisitos": [
-    41
-   ],
+   "prerrequisitos": [39],
    "legado": []
   },
   {
@@ -820,9 +726,7 @@
     "Estimación de albedo y radiación desde órbita",
     "Cierre global con sus errores"
    ],
-   "prerrequisitos": [
-    42
-   ],
+   "prerrequisitos": [36, 38],
    "legado": []
   },
   {
@@ -837,11 +741,7 @@
     "Energía disponible para fusión",
     "Comparación de día claro y nublado"
    ],
-   "prerrequisitos": [
-    39,
-    42,
-    45
-   ],
+   "prerrequisitos": [44, 14],
    "legado": []
   },
   {
@@ -856,9 +756,7 @@
     "Columna total en unidades Dobson",
     "Agujero antártico y Magallanes"
    ],
-   "prerrequisitos": [
-    18
-   ],
+   "prerrequisitos": [18],
    "legado": []
   },
   {
@@ -873,9 +771,7 @@
     "Aumento con la altitud",
     "Difusión de la DMC"
    ],
-   "prerrequisitos": [
-    47
-   ],
+   "prerrequisitos": [47],
    "legado": []
   },
   {
@@ -890,9 +786,7 @@
     "Clases ISO 9060",
     "Calibración, limpieza y nivelación"
    ],
-   "prerrequisitos": [
-    38
-   ],
+   "prerrequisitos": [38],
    "legado": []
   },
   {
@@ -907,9 +801,7 @@
     "Detección de sombras y suciedad",
     "Red de estaciones con radiación en Chile"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [49, 12],
    "legado": []
   },
   {
@@ -924,9 +816,7 @@
     "Fotovoltaica y concentración solar",
     "Pérdidas por polvo y camanchaca"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [49],
    "legado": []
   },
   {
@@ -941,9 +831,7 @@
     "Medidas de protección en faenas",
     "Ley 20.096 sobre capa de ozono"
    ],
-   "prerrequisitos": [
-    49
-   ],
+   "prerrequisitos": [47],
    "legado": []
   },
   {
@@ -958,9 +846,7 @@
     "Seguimiento solar",
     "Efecto de la temperatura en el panel"
    ],
-   "prerrequisitos": [
-    51
-   ],
+   "prerrequisitos": [51, 13],
    "legado": []
   },
   {
@@ -975,9 +861,7 @@
     "Año típico de referencia",
     "Percentiles de producción"
    ],
-   "prerrequisitos": [
-    51
-   ],
+   "prerrequisitos": [51, "MET-02-008"],
    "legado": []
   },
   {
@@ -992,11 +876,7 @@
     "Incertidumbre de la medición",
     "Recomendaciones según normativa laboral vigente"
    ],
-   "prerrequisitos": [
-    49,
-    52,
-    54
-   ],
+   "prerrequisitos": [48, 54],
    "legado": []
   }
  ]

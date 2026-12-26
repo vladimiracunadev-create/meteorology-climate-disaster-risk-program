@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 21 · Fenómenos extremos y tiempo severo | 2 · Convección organizada y sus productos | intermedio | 90 min | [MET-21-012](clase-012.md) | 🗂️ planificada |
+| 🟡 21 · Fenómenos extremos y tiempo severo | 2 · Convección organizada y sus productos | intermedio | 90 min | [MET-21-011](clase-011.md), [MET-21-012](clase-012.md), [MET-08-066](../bloque-08/clase-066.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Convección organizada y sus productos:** Recorre las tormentas desde la célula aislada hasta los sistemas organizados y sus peligros de granizo, viento y tornado.
 
 **Resultado de aprendizaje del bloque:** Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.
+
+## 📖 Términos del glosario
+
+[piscina fría](../../docs/glosarios/letra-p.md#piscina-fría)
 
 ## 📂 Material de la edición anterior
 

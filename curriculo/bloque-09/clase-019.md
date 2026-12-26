@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 2 · Turbulencia y flujos de superficie | avanzado | 90 min | [MET-09-013](clase-013.md), [MET-09-016](clase-016.md), [MET-09-018](clase-018.md) | 🗂️ planificada |
+| 🟢 09 · Capa límite, turbulencia y meteorología local y de montaña | 2 · Turbulencia y flujos de superficie | avanzado | 90 min | [MET-09-015](clase-015.md), [MET-09-016](clase-016.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

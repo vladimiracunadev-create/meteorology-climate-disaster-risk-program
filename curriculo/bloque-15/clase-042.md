@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 4 · Climas de Chile | intermedio | 75 min | [MET-15-041](clase-041.md) | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 4 · Climas de Chile | intermedio | 75 min | [MET-15-037](clase-037.md), [MET-10-017](../bloque-10/clase-017.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Climas de Chile:** Sintetiza océano, relieve y circulación para clasificar y explicar la diversidad climática desde Arica hasta la Antártica y las islas.
 
 **Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
+
+## 📖 Términos del glosario
+
+[climatología](../../docs/glosarios/letra-c.md#climatología)
 
 ## 📂 Material de la edición anterior
 

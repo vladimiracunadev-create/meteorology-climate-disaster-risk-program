@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[déficit de presión de vapor](../../docs/glosarios/letra-d.md#déficit-de-presión-de-vapor) · [presión de vapor](../../docs/glosarios/letra-p.md#presión-de-vapor)
+
 ---
 
 <sub>[← MET-07-006](clase-006.md) · [Bloque 07: Humedad, nubes y precipitación](README.md) · [Índice](../INDICE.md) · [MET-07-008 →](clase-008.md)</sub>

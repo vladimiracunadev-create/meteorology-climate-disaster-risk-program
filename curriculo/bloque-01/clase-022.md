@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.
 
+## 📖 Términos del glosario
+
+[temperatura](../../docs/glosarios/letra-t.md#temperatura)
+
 ---
 
 <sub>[← MET-01-021](clase-021.md) · [Bloque 01: Tiempo, clima y sistema Tierra](README.md) · [Índice](../INDICE.md) · [MET-01-023 →](clase-023.md)</sub>

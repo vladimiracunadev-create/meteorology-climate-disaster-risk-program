@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 15 · Océano, criosfera y climas de Chile | 3 · Criosfera andina y polar | intermedio | 60 min | [MET-15-026](clase-026.md) | 🗂️ planificada |
+| 🟣 15 · Océano, criosfera y climas de Chile | 3 · Criosfera andina y polar | intermedio | 60 min | [MET-15-026](clase-026.md), [MET-14-037](../bloque-14/clase-037.md), [MET-07-048](../bloque-07/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

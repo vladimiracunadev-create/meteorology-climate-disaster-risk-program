@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 2 · Métodos numéricos, mallas y coordenadas | avanzado | 120 min | [MET-16-016](clase-016.md), [MET-16-017](clase-017.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 2 · Métodos numéricos, mallas y coordenadas | avanzado | 120 min | [MET-16-011](clase-011.md), [MET-16-015](clase-015.md), [MET-09-023](../bloque-09/clase-023.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

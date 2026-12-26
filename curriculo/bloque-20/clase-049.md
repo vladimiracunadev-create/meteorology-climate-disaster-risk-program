@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟠 20 · Meteorología aplicada a sectores | 6 · Salud, industria, finanzas y montaña | avanzado | 60 min | [MET-04-047](../bloque-04/clase-047.md), [MET-04-048](../bloque-04/clase-048.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

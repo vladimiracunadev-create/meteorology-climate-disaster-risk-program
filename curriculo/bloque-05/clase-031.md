@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 05 · Programación científica y datos meteorológicos | 3 · Arreglos, tablas y series temporales | intermedio | 120 min | [MET-05-025](clase-025.md), [MET-05-028](clase-028.md), [MET-05-030](clase-030.md) | 🗂️ planificada |
+| 🔵 05 · Programación científica y datos meteorológicos | 3 · Arreglos, tablas y series temporales | intermedio | 120 min | [MET-05-026](clase-026.md), [MET-05-028](clase-028.md), [MET-05-030](clase-030.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

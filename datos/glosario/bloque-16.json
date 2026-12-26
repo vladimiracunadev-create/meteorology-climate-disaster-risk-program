@@ -1,0 +1,437 @@
+[
+ {
+  "termino": "modelo de circulación general",
+  "simple": "Programa que simula la atmósfera o el océano de todo el planeta.",
+  "tecnica": "Modelo numérico tridimensional que resuelve las ecuaciones de la atmósfera u océano a escala global, con representación de procesos subgrilla.",
+  "ingles": "general circulation model",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "núcleo dinámico",
+  "simple": "Parte del modelo que calcula el movimiento del aire.",
+  "tecnica": "Componente que resuelve numéricamente las ecuaciones de movimiento, continuidad y termodinámica en las escalas resueltas por la malla.",
+  "ingles": "dynamical core",
+  "confundir": "No incluye las parametrizaciones físicas, que representan los procesos no resueltos.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "variable pronóstica",
+  "simple": "Variable que el modelo calcula paso a paso hacia el futuro.",
+  "tecnica": "Variable cuya evolución se obtiene integrando en el tiempo una ecuación que contiene su derivada temporal, a partir de un valor inicial.",
+  "ingles": "prognostic variable",
+  "confundir": "La diagnóstica se calcula a partir de otras en el mismo instante, sin integrar.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "modelo no hidrostático",
+  "simple": "Modelo que calcula de forma completa las aceleraciones verticales del aire.",
+  "tecnica": "Modelo que conserva la aceleración vertical en la ecuación de movimiento, necesario cuando las escalas horizontales son comparables a las verticales.",
+  "ingles": "non-hydrostatic model",
+  "confundir": "No implica mayor exactitud por sí mismo cuando la malla es gruesa.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "paso de tiempo",
+  "simple": "Intervalo que el modelo avanza en cada cálculo.",
+  "tecnica": "Incremento discreto de tiempo de la integración numérica, limitado por la estabilidad y la precisión del esquema.",
+  "ingles": "time step",
+  "simbolo": "Δt",
+  "unidad": "s",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16
+  ]
+ },
+ {
+  "termino": "método semilagrangiano",
+  "simple": "Forma de calcular el transporte siguiendo de dónde viene cada porción de aire.",
+  "tecnica": "Esquema de advección que obtiene el valor en cada punto interpolando en el punto de partida de la trayectoria que llega a él, permitiendo pasos largos.",
+  "ingles": "semi-Lagrangian method",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "difusión numérica",
+  "simple": "Suavizado artificial que el cálculo introduce y que borra detalles.",
+  "tecnica": "Disipación no física originada por el esquema de discretización o añadida deliberadamente para controlar ruido de escalas cercanas a la malla.",
+  "ingles": "numerical diffusion",
+  "confundir": "No es la difusión física ni turbulenta que ocurre en la atmósfera real.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16
+  ]
+ },
+ {
+  "termino": "malla de Arakawa",
+  "simple": "Manera de repartir en la celda dónde se calcula cada variable.",
+  "tecnica": "Familia de disposiciones, A a E, de variables de viento y masa en una malla, con distintas propiedades para representar ondas y ajuste geostrófico.",
+  "ingles": "Arakawa grid",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "resolución espectral de un modelo",
+  "simple": "Detalle de un modelo que representa los campos con ondas sobre la esfera.",
+  "tecnica": "Número máximo de onda retenido en la expansión en armónicos esféricos, como en la notación T seguida del truncamiento.",
+  "ingles": "spectral resolution",
+  "confundir": "No es la resolución espectral de un sensor satelital, referida a sus bandas.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "coordenada sigma",
+  "simple": "Forma de medir la altura que sigue la forma del terreno.",
+  "tecnica": "Coordenada vertical definida como la presión normalizada por la presión de superficie, de modo que la superficie inferior coincide con el terreno.",
+  "ingles": "sigma coordinate",
+  "simbolo": "σ",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   16
+  ]
+ },
+ {
+  "termino": "coordenada híbrida",
+  "simple": "Niveles que siguen el terreno cerca del suelo y se vuelven planos en altura.",
+  "tecnica": "Coordenada vertical que combina sigma en niveles bajos con presión en niveles altos mediante coeficientes definidos por nivel.",
+  "ingles": "hybrid coordinate",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "orografía del modelo",
+  "simple": "El relieve simplificado que el modelo cree que existe.",
+  "tecnica": "Representación suavizada de la altura del terreno en la malla, que puede subestimar cumbres y valles, especialmente en los Andes.",
+  "ingles": "model orography",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "condición inicial",
+  "simple": "Estado de la atmósfera desde el cual el modelo empieza a calcular.",
+  "tecnica": "Conjunto de valores de las variables pronósticas en el instante inicial de la integración, obtenido normalmente del análisis.",
+  "ingles": "initial condition",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16
+  ]
+ },
+ {
+  "termino": "asimilación de datos",
+  "simple": "Proceso que mezcla observaciones con un pronóstico previo para conocer el estado actual.",
+  "tecnica": "Estimación del estado del sistema combinando observaciones con un campo de fondo del modelo, ponderados según sus errores y con restricciones dinámicas.",
+  "ingles": "data assimilation",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   16
+  ]
+ },
+ {
+  "termino": "análisis meteorológico numérico",
+  "simple": "La mejor estimación de cómo está la atmósfera en un momento, en forma de malla.",
+  "tecnica": "Campo tridimensional producido por la asimilación, que representa el estado estimado y sirve de condición inicial.",
+  "ingles": "numerical analysis field",
+  "confundir": "No es una observación: en zonas sin datos depende mucho del modelo.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "campo de fondo",
+  "simple": "Pronóstico corto anterior que sirve de punto de partida para incorporar observaciones.",
+  "tecnica": "Estimación a priori del estado, generalmente un pronóstico de corto plazo, que la asimilación corrige con las observaciones.",
+  "ingles": "background field",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "innovación",
+  "simple": "Diferencia entre lo que se observó y lo que el modelo esperaba.",
+  "tecnica": "Diferencia entre una observación y su equivalente calculado desde el campo de fondo mediante el operador de observación.",
+  "ingles": "innovation",
+  "confundir": "No significa novedad tecnológica: es un término estadístico de la asimilación.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "filtro de Kalman por conjuntos",
+  "simple": "Método que usa muchas simulaciones para saber cuánto confiar en el modelo al incorporar datos.",
+  "tecnica": "Método de asimilación que estima las covarianzas del error de fondo a partir de un conjunto de integraciones, con localización e inflación.",
+  "ingles": "ensemble Kalman filter",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "spin-up",
+  "simple": "Tiempo inicial en que el modelo se acomoda antes de dar resultados realistas.",
+  "tecnica": "Período de ajuste durante el cual las variables de un modelo alcanzan un equilibrio coherente, especialmente nubes, precipitación y humedad del suelo.",
+  "ingles": "spin-up",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "parametrización",
+  "simple": "Regla simplificada para representar procesos demasiado pequeños o complejos para calcularlos directamente.",
+  "tecnica": "Representación del efecto de procesos no resueltos sobre las variables resueltas mediante relaciones físicas o empíricas con parámetros.",
+  "ingles": "parameterization",
+  "confundir": "No es calibración: describe un proceso, mientras que calibrar ajusta sus parámetros.",
+  "falso_amigo": false,
+  "bloques": [
+   4,
+   7,
+   9,
+   16
+  ]
+ },
+ {
+  "termino": "convección explícita",
+  "simple": "Cuando el modelo tiene celdas tan finas que calcula las tormentas sin una regla aparte.",
+  "tecnica": "Representación de la convección profunda por la dinámica resuelta, sin esquema de parametrización, normalmente con mallas de pocos kilómetros o menos.",
+  "ingles": "explicit convection",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "zona gris",
+  "simple": "Tamaños de celda en que un proceso no está ni bien resuelto ni bien parametrizado.",
+  "tecnica": "Intervalo de resoluciones comparables al tamaño del proceso, en que los supuestos de la parametrización y de la representación explícita fallan.",
+  "ingles": "grey zone",
+  "falso_amigo": false,
+  "bloques": [
+   9,
+   16
+  ]
+ },
+ {
+  "termino": "condiciones de borde laterales",
+  "simple": "Información que entra por los costados de un modelo que cubre solo una región.",
+  "tecnica": "Valores que un modelo de área limitada recibe periódicamente en sus límites laterales desde un modelo de mayor dominio.",
+  "ingles": "lateral boundary conditions",
+  "confundir": "No son la condición inicial, que describe todo el dominio en el primer instante.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "anidamiento",
+  "simple": "Poner una zona de detalle fino dentro de un modelo más grueso.",
+  "tecnica": "Técnica en que un dominio de mayor resolución recibe condiciones de otro que lo contiene, con intercambio en uno o dos sentidos.",
+  "ingles": "nesting",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "caos determinista",
+  "simple": "Un sistema con reglas fijas en que diferencias minúsculas terminan cambiando todo.",
+  "tecnica": "Comportamiento de sistemas no lineales deterministas con dependencia sensible de las condiciones iniciales, que limita la predictibilidad.",
+  "ingles": "deterministic chaos",
+  "confundir": "No es azar: las mismas condiciones exactas producen la misma evolución.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   16
+  ]
+ },
+ {
+  "termino": "horizonte de predictibilidad",
+  "simple": "Plazo más allá del cual ya no se puede pronosticar el detalle diario.",
+  "tecnica": "Plazo en que el error de pronóstico alcanza el de una referencia climatológica; depende de la escala, el fenómeno y la situación.",
+  "ingles": "predictability limit",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "pronóstico por conjuntos",
+  "simple": "Muchas simulaciones algo distintas para ver qué resultados son posibles y probables.",
+  "tecnica": "Conjunto de integraciones con perturbaciones en condiciones iniciales, física o modelo, que muestrea la incertidumbre del pronóstico.",
+  "ingles": "ensemble forecast",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17,
+   21
+  ]
+ },
+ {
+  "termino": "dispersión del conjunto",
+  "simple": "Cuánto difieren entre sí las simulaciones de un conjunto.",
+  "tecnica": "Desviación de los miembros respecto de la media del conjunto, usada como indicador de incertidumbre cuando el sistema está bien calibrado.",
+  "ingles": "ensemble spread",
+  "confundir": "Poca dispersión no garantiza acierto: todos los miembros pueden equivocarse juntos.",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   17
+  ]
+ },
+ {
+  "termino": "resolución efectiva",
+  "simple": "Tamaño mínimo de los detalles que un modelo representa bien.",
+  "tecnica": "Menor escala representada con energía y estructura realistas, típicamente varias veces el espaciado de la malla.",
+  "ingles": "effective resolution",
+  "unidad": "km",
+  "confundir": "No es el espaciado de malla nominal que anuncia el modelo.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "WRF",
+  "simple": "Modelo regional abierto muy usado para pronóstico e investigación.",
+  "tecnica": "Sistema comunitario de modelado atmosférico de mesoescala, no hidrostático, con preprocesador WPS y múltiples opciones de parametrización.",
+  "ingles": "Weather Research and Forecasting model",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "descomposición de dominio",
+  "simple": "Repartir el mapa del modelo entre muchos procesadores.",
+  "tecnica": "Técnica de paralelización que divide la malla en subdominios asignados a distintos procesos, que intercambian datos de sus bordes.",
+  "ingles": "domain decomposition",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "malla",
+  "simple": "Red de puntos o celdas en que el modelo divide la atmósfera.",
+  "tecnica": "Conjunto discreto de puntos o volúmenes, horizontales y verticales, donde el modelo define y calcula sus variables.",
+  "ingles": "grid",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "condición CFL",
+  "simple": "Regla que impide avanzar demasiado tiempo de una vez para que el cálculo no explote.",
+  "tecnica": "Condición necesaria de estabilidad de esquemas explícitos: el dominio de dependencia numérico debe contener al físico, lo que limita el número de Courant.",
+  "ingles": "Courant-Friedrichs-Lewy condition",
+  "confundir": "No garantiza por sí sola que el resultado sea preciso ni estable en todo esquema.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "asimilación variacional",
+  "simple": "Buscar el estado que mejor concilia el pronóstico previo y las observaciones.",
+  "tecnica": "Asimilación que minimiza una función de costo que mide la distancia al campo de fondo y a las observaciones, en tres o cuatro dimensiones.",
+  "ingles": "variational data assimilation",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "modelo adjunto",
+  "simple": "Versión del modelo que calcula hacia atrás cuánto influye cada condición inicial en el resultado.",
+  "tecnica": "Operador transpuesto del modelo linealizado que propaga hacia atrás en el tiempo la sensibilidad de una función respecto del estado, usado en 4D-Var.",
+  "ingles": "adjoint model",
+  "confundir": "No es ejecutar el modelo al revés para recuperar el pasado.",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "covarianza de errores de fondo",
+  "simple": "Describe cuánto puede equivocarse el pronóstico previo y cómo se relacionan esos errores.",
+  "tecnica": "Matriz B que especifica varianzas y correlaciones de los errores del campo de fondo y determina cómo se distribuye la información de cada observación.",
+  "ingles": "background error covariance",
+  "simbolo": "B",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "perturbación estocástica de la física",
+  "simple": "Agregar variaciones al azar controladas a los cálculos físicos del modelo.",
+  "tecnica": "Método de ensambles que modifica las tendencias o parámetros de las parametrizaciones con patrones aleatorios correlacionados para representar incertidumbre del modelo.",
+  "ingles": "stochastically perturbed physics tendencies",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "modelo acoplado",
+  "simple": "Modelo en que atmósfera, océano y otros componentes se influyen mutuamente.",
+  "tecnica": "Sistema que integra conjuntamente componentes como atmósfera, océano, hielo marino, oleaje y superficie, con intercambio de flujos.",
+  "ingles": "coupled model",
+  "falso_amigo": false,
+  "bloques": [
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "orden de un esquema numérico",
+  "simple": "Indica qué tan rápido baja el error al usar celdas o pasos más finos.",
+  "tecnica": "Exponente con que el error de truncamiento tiende a cero al reducir el espaciado o el paso de tiempo de un esquema convergente.",
+  "ingles": "order of accuracy",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ },
+ {
+  "termino": "inicialización",
+  "simple": "Preparar el estado de partida para que el modelo no produzca ondas artificiales.",
+  "tecnica": "Ajuste de las condiciones iniciales o de sus incrementos para eliminar desbalances que generan oscilaciones espurias, mediante filtros digitales o actualización incremental.",
+  "ingles": "initialization",
+  "falso_amigo": false,
+  "bloques": [
+   16
+  ]
+ }
+]

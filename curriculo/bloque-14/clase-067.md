@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 14 · Meteorología sinóptica y de mesoescala | 6 · Pronóstico razonado, incertidumbre y comunicación | avanzado | 180 min | [MET-14-065](clase-065.md), [MET-14-066](clase-066.md) | 🗂️ planificada |
+| 🟣 14 · Meteorología sinóptica y de mesoescala | 6 · Pronóstico razonado, incertidumbre y comunicación | avanzado | 180 min | [MET-14-057](clase-057.md), [MET-14-058](clase-058.md), [MET-14-062](clase-062.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 11 · Instrumentos y redes de observación | 6 · Calidad, códigos, metadatos y redes | intermedio | 75 min | [MET-11-055](clase-055.md) | 🗂️ planificada |
+| 🟣 11 · Instrumentos y redes de observación | 6 · Calidad, códigos, metadatos y redes | intermedio | 75 min | [MET-11-021](clase-021.md), [MET-11-027](clase-027.md), [MET-11-055](clase-055.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

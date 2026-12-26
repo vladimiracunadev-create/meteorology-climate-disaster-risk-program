@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🔵 03 · Física y termodinámica de la atmósfera | 3 · Equilibrio hidrostático y estructura en altura | intermedio | 60 min | [MET-03-018](clase-018.md) | 🗂️ planificada |
+| 🔵 03 · Física y termodinámica de la atmósfera | 3 · Equilibrio hidrostático y estructura en altura | intermedio | 60 min | [MET-03-018](clase-018.md), [MET-02-022](../bloque-02/clase-022.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 3 · Equilibrio hidrostático y estructura en altura:** Combina fuerzas y estado para explicar cómo varían presión y densidad con la altitud y cómo se reducen presiones.
 
 **Resultado de aprendizaje del bloque:** Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.
+
+## 📖 Términos del glosario
+
+[cota de nieve](../../docs/glosarios/letra-c.md#cota-de-nieve) · [ecuación hipsométrica](../../docs/glosarios/letra-e.md#ecuación-hipsométrica) · [temperatura virtual](../../docs/glosarios/letra-t.md#temperatura-virtual)
 
 ---
 

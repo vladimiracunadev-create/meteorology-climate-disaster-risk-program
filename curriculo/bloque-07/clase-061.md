@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[pluviómetro](../../docs/glosarios/letra-p.md#pluviómetro)
+
 ---
 
 <sub>[← MET-07-060](clase-060.md) · [Bloque 07: Humedad, nubes y precipitación](README.md) · [Índice](../INDICE.md) · [MET-07-062 →](clase-062.md)</sub>

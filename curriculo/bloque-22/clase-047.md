@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 4 · Inundaciones, ciudad e infraestructura | avanzado | 120 min | [MET-22-044](clase-044.md), [MET-22-045](clase-045.md) | 🗂️ planificada |
+| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 4 · Inundaciones, ciudad e infraestructura | avanzado | 120 min | [MET-22-037](clase-037.md), [MET-22-038](clase-038.md), [MET-22-045](clase-045.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

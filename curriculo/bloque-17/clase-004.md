@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 1 · Fundamentos de la verificación | inicial | 60 min | [MET-17-002](clase-002.md) | 🗂️ planificada |
+| 🟠 17 · Verificación, postproceso y pronóstico probabilístico | 1 · Fundamentos de la verificación | inicial | 60 min | [MET-17-002](clase-002.md), [MET-13-028](../bloque-13/clase-028.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 1 · Fundamentos de la verificación:** Define para qué se verifica y cómo se preparan pares pronóstico-observación antes de calcular cualquier puntaje.
 
 **Resultado de aprendizaje del bloque:** Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.
+
+## 📖 Términos del glosario
+
+[persistencia](../../docs/glosarios/letra-p.md#persistencia)
 
 ---
 

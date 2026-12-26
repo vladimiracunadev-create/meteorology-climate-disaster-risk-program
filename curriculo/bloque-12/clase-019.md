@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟣 12 · Teledetección: satélites y radar | 2 · Lectura de canales e imágenes | avanzado | 60 min | [MET-12-016](clase-016.md) | 🗂️ planificada |
+| 🟣 12 · Teledetección: satélites y radar | 2 · Lectura de canales e imágenes | avanzado | 60 min | [MET-12-004](clase-004.md), [MET-12-013](clase-013.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 2 · Lectura de canales e imágenes:** Enseña a interpretar visible, infrarrojo, vapor de agua y composiciones RGB antes de aceptar productos automáticos derivados.
 
 **Resultado de aprendizaje del bloque:** Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.
+
+## 📖 Términos del glosario
+
+[colocalización](../../docs/glosarios/letra-c.md#colocalización) · [paralaje](../../docs/glosarios/letra-p.md#paralaje)
 
 ## 📂 Material de la edición anterior
 

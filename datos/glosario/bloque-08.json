@@ -1,0 +1,514 @@
+[
+ {
+  "termino": "fluido continuo",
+  "simple": "Tratar el aire como algo sin huecos, sin mirar cada molécula.",
+  "tecnica": "Aproximación que describe un fluido mediante campos continuos de propiedades promediadas sobre volúmenes pequeños, pero con muchas moléculas.",
+  "ingles": "continuum fluid",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "fuerza del gradiente de presión",
+  "simple": "El empuje del aire desde donde hay más presión hacia donde hay menos.",
+  "tecnica": "Fuerza por unidad de masa igual a menos el gradiente de presión dividido por la densidad, dirigida de las altas hacia las bajas presiones.",
+  "ingles": "pressure gradient force",
+  "unidad": "m s⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "fuerza de Coriolis",
+  "simple": "Desvío aparente del viento porque la Tierra gira; en el hemisferio sur lo tuerce a la izquierda.",
+  "tecnica": "Fuerza aparente en un sistema rotante, igual a -2Ω×v por unidad de masa, perpendicular a la velocidad relativa y que no realiza trabajo.",
+  "ingles": "Coriolis force",
+  "confundir": "No determina el giro del agua en un desagüe, donde su efecto es insignificante.",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "parámetro de Coriolis",
+  "simple": "Número que dice cuánto influye la rotación terrestre según la latitud.",
+  "tecnica": "Componente vertical del doble de la velocidad angular terrestre, f = 2Ω sen φ; negativa en el hemisferio sur y nula en el ecuador.",
+  "ingles": "Coriolis parameter",
+  "simbolo": "f",
+  "unidad": "s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "fuerza centrífuga",
+  "simple": "Empuje aparente hacia fuera que se siente al girar.",
+  "tecnica": "Fuerza aparente en un sistema rotante, dirigida radialmente desde el eje de rotación, que combinada con la gravitación define la gravedad efectiva.",
+  "ingles": "centrifugal force",
+  "confundir": "La fuerza centrípeta es la fuerza real hacia el centro que mantiene la trayectoria curva.",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "plano beta",
+  "simple": "Simplificación en que la influencia del giro terrestre cambia parejo de norte a sur.",
+  "tecnica": "Aproximación local en la que el parámetro de Coriolis se representa como f = f0 + βy, con β constante.",
+  "ingles": "beta plane",
+  "confundir": "El plano f mantiene constante el parámetro de Coriolis y no produce ondas de Rossby.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10
+  ]
+ },
+ {
+  "termino": "número de Rossby",
+  "simple": "Compara las aceleraciones del viento con el efecto de la rotación.",
+  "tecnica": "Cociente adimensional U/(fL) entre la aceleración relativa y la de Coriolis; valores pequeños indican régimen cercano al equilibrio geostrófico.",
+  "ingles": "Rossby number",
+  "simbolo": "Ro",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8
+  ]
+ },
+ {
+  "termino": "ecuación de continuidad",
+  "simple": "El aire no aparece ni desaparece: si se junta en un sitio, debe salir por otro o comprimirse.",
+  "tecnica": "Expresión de la conservación de la masa: la tasa de cambio de la densidad siguiendo el fluido es igual a menos la densidad por la divergencia de la velocidad.",
+  "ingles": "continuity equation",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   22
+  ]
+ },
+ {
+  "termino": "ecuaciones primitivas",
+  "simple": "El conjunto de ecuaciones que usan los modelos para calcular la atmósfera.",
+  "tecnica": "Sistema formado por las ecuaciones de momento horizontal, equilibrio hidrostático, continuidad, termodinámica y estado, usado en la mayoría de los modelos de gran escala.",
+  "ingles": "primitive equations",
+  "confundir": "Primitivas no significa antiguas o simples: conservan la mayor parte de la física a gran escala.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   16,
+   19
+  ]
+ },
+ {
+  "termino": "aproximación de Boussinesq",
+  "simple": "Simplificar ignorando cambios de densidad salvo cuando hacen flotar el aire.",
+  "tecnica": "Aproximación que considera constante la densidad excepto en el término de flotabilidad; válida para circulaciones someras.",
+  "ingles": "Boussinesq approximation",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "viento geostrófico",
+  "simple": "Viento teórico que resulta cuando se equilibran la presión y el giro de la Tierra; sigue las isobaras.",
+  "tecnica": "Viento horizontal sin fricción ni aceleración en que la fuerza de Coriolis equilibra la del gradiente de presión; en el hemisferio sur deja las altas presiones a la izquierda.",
+  "ingles": "geostrophic wind",
+  "simbolo": "Vg",
+  "unidad": "m s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "viento de gradiente",
+  "simple": "Viento equilibrado que además sigue una trayectoria curva.",
+  "tecnica": "Viento horizontal sin fricción, paralelo a las isohipsas, en que el gradiente de presión, Coriolis y la aceleración centrípeta se equilibran.",
+  "ingles": "gradient wind",
+  "confundir": "No es el gradiente de viento o cizalladura, sino un viento equilibrado en flujo curvo.",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "viento ciclostrófico",
+  "simple": "Viento de remolinos pequeños donde casi no importa la rotación terrestre.",
+  "tecnica": "Flujo curvo en que el gradiente de presión se equilibra con la aceleración centrípeta, despreciando Coriolis; aproxima tornados y trombas.",
+  "ingles": "cyclostrophic wind",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "viento ageostrófico",
+  "simple": "La parte del viento real que se aparta del viento geostrófico.",
+  "tecnica": "Diferencia vectorial entre el viento observado y el geostrófico; asociada a las aceleraciones, la fricción y la divergencia.",
+  "ingles": "ageostrophic wind",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "espiral de Ekman",
+  "simple": "Giro y aumento del viento con la altura en la capa cercana al suelo.",
+  "tecnica": "Solución teórica de la capa límite en que el equilibrio entre presión, Coriolis y fricción turbulenta hace rotar y crecer el viento con la altura.",
+  "ingles": "Ekman spiral",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "convergencia",
+  "simple": "Aire que llega a una zona desde distintos lados y se acumula.",
+  "tecnica": "Divergencia horizontal negativa del campo de viento; en niveles bajos suele acompañarse de movimiento ascendente.",
+  "ingles": "convergence",
+  "unidad": "s⁻¹",
+  "confundir": "La confluencia de líneas de corriente no implica necesariamente convergencia neta.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "advección de temperatura",
+  "simple": "Cambio de temperatura porque el viento trae aire más cálido o más frío.",
+  "tecnica": "Contribución del transporte horizontal a la tendencia local de temperatura, igual a -V·∇T; positiva si es cálida.",
+  "ingles": "temperature advection",
+  "unidad": "K s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "viento térmico",
+  "simple": "El cambio del viento con la altura causado por diferencias horizontales de temperatura.",
+  "tecnica": "Diferencia vectorial del viento geostrófico entre dos niveles, paralela a las isotermas medias de la capa y proporcional al gradiente horizontal de temperatura.",
+  "ingles": "thermal wind",
+  "unidad": "m s⁻¹",
+  "confundir": "No es un viento que sople realmente, sino la cizalladura vertical del viento geostrófico.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "baroclinicidad",
+  "simple": "Situación en que las superficies de igual presión y de igual densidad se cruzan, con contrastes de temperatura.",
+  "tecnica": "Estado de la atmósfera en que la densidad depende de la presión y la temperatura, de modo que las superficies isobáricas e isostéricas se intersecan.",
+  "ingles": "baroclinicity",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   12,
+   13
+  ]
+ },
+ {
+  "termino": "vorticidad",
+  "simple": "Medida del giro local del aire en torno a un eje.",
+  "tecnica": "Rotacional del vector velocidad; en meteorología se usa su componente vertical, relativa a la Tierra o absoluta al sumar el parámetro de Coriolis.",
+  "ingles": "vorticity",
+  "simbolo": "ζ",
+  "unidad": "s⁻¹",
+  "confundir": "Puede haber vorticidad sin trayectorias cerradas, solo por cizalle del viento.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "circulación",
+  "simple": "Cuánto empuja en total el viento a lo largo de un recorrido cerrado.",
+  "tecnica": "Integral de línea de la componente tangencial de la velocidad a lo largo de una curva cerrada.",
+  "ingles": "circulation",
+  "simbolo": "C",
+  "unidad": "m² s⁻¹",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "vorticidad potencial",
+  "simple": "Cantidad que combina el giro y la estabilidad del aire y que se conserva si no hay calor ni roce.",
+  "tecnica": "Producto del vector vorticidad absoluta por el gradiente de temperatura potencial dividido por la densidad; se conserva en flujo adiabático y sin fricción.",
+  "ingles": "potential vorticity",
+  "simbolo": "PV",
+  "unidad": "PVU",
+  "confundir": "No es lo mismo que la vorticidad: incluye además la estabilidad y se conserva en condiciones ideales.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "teoría cuasigeostrófica",
+  "simple": "Versión simplificada de la física del viento para entender borrascas y anticiclones grandes.",
+  "tecnica": "Aproximación para movimientos sinópticos de latitudes medias con número de Rossby pequeño, en que la advección se realiza con el viento geostrófico.",
+  "ingles": "quasi-geostrophic theory",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   12,
+   13
+  ]
+ },
+ {
+  "termino": "ecuación omega",
+  "simple": "Fórmula que permite estimar dónde sube y baja el aire a gran escala.",
+  "tecnica": "Ecuación diagnóstica cuasigeostrófica que relaciona la velocidad vertical en coordenadas de presión con la advección de vorticidad y de temperatura.",
+  "ingles": "omega equation",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "vector Q",
+  "simple": "Flecha calculada del viento y la temperatura que indica dónde se fuerza el ascenso.",
+  "tecnica": "Vector que describe la tasa de cambio del gradiente de temperatura potencial por el viento geostrófico; su convergencia implica forzamiento de ascenso.",
+  "ingles": "Q vector",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "onda de Rossby",
+  "simple": "Gran ondulación de los vientos del oeste, de miles de kilómetros.",
+  "tecnica": "Onda planetaria cuyo mecanismo restaurador es el gradiente meridional de vorticidad potencial; su fase se propaga hacia el oeste respecto del flujo medio.",
+  "ingles": "Rossby wave",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   12,
+   15
+  ]
+ },
+ {
+  "termino": "onda de gravedad",
+  "simple": "Oscilación del aire cuando la gravedad lo devuelve tras ser desplazado.",
+  "tecnica": "Onda en un fluido estratificado cuya fuerza restauradora es la flotabilidad; puede propagarse horizontal y verticalmente y transportar momento.",
+  "ingles": "gravity wave",
+  "confundir": "No es una onda gravitacional, fenómeno de la relatividad que deforma el espacio-tiempo.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   9
+  ]
+ },
+ {
+  "termino": "radio de deformación de Rossby",
+  "simple": "Tamaño a partir del cual la rotación terrestre pesa tanto como la flotabilidad.",
+  "tecnica": "Escala horizontal en que los efectos de la rotación son comparables a los de la estratificación; cociente entre la velocidad de las ondas de gravedad y f.",
+  "ingles": "Rossby radius of deformation",
+  "unidad": "m",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "onda de Kelvin",
+  "simple": "Onda que viaja pegada a una costa o al ecuador.",
+  "tecnica": "Onda afectada por la rotación que queda atrapada contra un límite lateral o el ecuador, sin velocidad perpendicular a él, decayendo exponencialmente al alejarse.",
+  "ingles": "Kelvin wave",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   15
+  ]
+ },
+ {
+  "termino": "velocidad de grupo",
+  "simple": "La rapidez con que viaja la energía de un conjunto de ondas.",
+  "tecnica": "Velocidad de propagación de la envolvente de un paquete de ondas, igual a la derivada de la frecuencia respecto del número de onda.",
+  "ingles": "group velocity",
+  "unidad": "m s⁻¹",
+  "confundir": "La velocidad de fase es la de las crestas individuales y puede tener sentido contrario.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10
+  ]
+ },
+ {
+  "termino": "diagrama Hovmöller",
+  "simple": "Gráfico que muestra cómo se mueve algo en el espacio a lo largo del tiempo.",
+  "tecnica": "Representación de un campo en función de una coordenada espacial y del tiempo, que permite identificar propagación de ondas y velocidades.",
+  "ingles": "Hovmöller diagram",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   15
+  ]
+ },
+ {
+  "termino": "inestabilidad baroclínica",
+  "simple": "Proceso por el que los contrastes de temperatura hacen crecer las borrascas de latitudes medias.",
+  "tecnica": "Inestabilidad de un flujo con cizalladura vertical en equilibrio térmico del viento, que convierte energía potencial disponible en perturbaciones de escala sinóptica.",
+  "ingles": "baroclinic instability",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   10,
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "ciclogénesis",
+  "simple": "Nacimiento o intensificación de un centro de baja presión con giro.",
+  "tecnica": "Formación o intensificación de una circulación ciclónica en la atmósfera, habitualmente acompañada por el descenso de la presión en su centro.",
+  "ingles": "cyclogenesis",
+  "confundir": "La ciclólisis es el proceso opuesto, de debilitamiento o desaparición del ciclón.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "frontogénesis",
+  "simple": "Proceso que hace más brusco el contraste de temperatura y forma un frente.",
+  "tecnica": "Intensificación del gradiente horizontal de temperatura potencial siguiendo el movimiento, por deformación, convergencia o calentamiento diferencial.",
+  "ingles": "frontogenesis",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "corriente en chorro",
+  "simple": "Faja angosta de vientos muy fuertes que corre en la altura.",
+  "tecnica": "Corriente intensa y estrecha, casi horizontal, en la alta troposfera o estratosfera, con fuerte cizalladura vertical y horizontal y máximos de velocidad.",
+  "ingles": "jet stream",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   12,
+   13,
+   21
+  ]
+ },
+ {
+  "termino": "baja segregada",
+  "simple": "Centro de aire frío en altura que se separa de la corriente principal y se mueve lento.",
+  "tecnica": "Depresión fría de la troposfera media y alta aislada del flujo de los oestes, con circulación ciclónica cerrada y vorticidad potencial elevada.",
+  "ingles": "cut-off low",
+  "confundir": "No es una baja polar ni un ciclón tropical; su núcleo es frío y nace de una vaguada.",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   12,
+   13,
+   16
+  ]
+ },
+ {
+  "termino": "ciclón tropical",
+  "simple": "Gran sistema de tormentas con núcleo cálido sobre mares calientes, como los huracanes.",
+  "tecnica": "Ciclón de escala sinóptica y núcleo cálido, sin frentes, formado sobre aguas tropicales o subtropicales, con convección organizada y circulación ciclónica definida.",
+  "ingles": "tropical cyclone",
+  "falso_amigo": false,
+  "bloques": [
+   3,
+   8,
+   20
+  ]
+ },
+ {
+  "termino": "ciclogénesis explosiva",
+  "simple": "Borrasca que se profundiza muy rápido en un día.",
+  "tecnica": "Descenso rápido de la presión central de un ciclón extratropical, de al menos 24 hPa en 24 horas normalizado a 60 grados de latitud según Sanders y Gyakum.",
+  "ingles": "explosive cyclogenesis",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "helicidad relativa a la tormenta",
+  "simple": "Medida de cuánto giro puede tomar el aire que entra a una tormenta.",
+  "tecnica": "Integral en una capa baja del producto escalar entre el viento relativo a la tormenta y la vorticidad horizontal; indica potencial de rotación en las corrientes ascendentes.",
+  "ingles": "storm-relative helicity",
+  "unidad": "m² s⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   8,
+   14,
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "aceleración centrípeta",
+  "simple": "La aceleración hacia el centro que permite seguir una curva.",
+  "tecnica": "Componente de la aceleración dirigida hacia el centro de curvatura de la trayectoria, con módulo igual al cuadrado de la rapidez dividido por el radio.",
+  "ingles": "centripetal acceleration",
+  "unidad": "m s⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "gravedad efectiva",
+  "simple": "La gravedad que sentimos, ya descontado el efecto del giro de la Tierra.",
+  "tecnica": "Suma vectorial de la gravitación y la fuerza centrífuga por unidad de masa; es perpendicular a las superficies geopotenciales.",
+  "ingles": "effective gravity",
+  "simbolo": "g",
+  "unidad": "m s⁻²",
+  "falso_amigo": false,
+  "bloques": [
+   8
+  ]
+ },
+ {
+  "termino": "oscilación inercial",
+  "simple": "Movimiento circular que sigue el aire cuando solo actúa el giro terrestre.",
+  "tecnica": "Movimiento de una parcela sometida únicamente a la fuerza de Coriolis, que describe círculos con periodo 2π dividido por el valor absoluto de f.",
+  "ingles": "inertial oscillation",
+  "falso_amigo": false,
+  "bloques": [
+   2,
+   8,
+   9
+  ]
+ }
+]

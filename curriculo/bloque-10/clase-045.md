@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 10 · Circulación general y variabilidad climática | 5 · Modos extratropicales y decadales | intermedio | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+| 🟢 10 · Circulación general y variabilidad climática | 5 · Modos extratropicales y decadales | intermedio | 60 min | [MET-10-038](clase-038.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 5 · Modos extratropicales y decadales:** Añade los modos que compiten o se combinan con ENSO, desde el Modo Anular del Sur hasta la variabilidad multidecadal.
 
 **Resultado de aprendizaje del bloque:** Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.
+
+## 📖 Términos del glosario
+
+[dipolo del océano Índico](../../docs/glosarios/letra-d.md#dipolo-del-océano-índico)
 
 ## 📂 Material de la edición anterior
 

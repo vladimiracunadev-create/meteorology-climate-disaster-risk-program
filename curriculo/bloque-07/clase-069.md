@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.
 
+## 📖 Términos del glosario
+
+[precipitación máxima probable](../../docs/glosarios/letra-p.md#precipitación-máxima-probable)
+
 ---
 
 <sub>[← MET-07-068](clase-068.md) · [Bloque 07: Humedad, nubes y precipitación](README.md) · [Índice](../INDICE.md) · [MET-07-070 →](clase-070.md)</sub>

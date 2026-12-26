@@ -1,0 +1,594 @@
+[
+ {
+  "termino": "meteorología",
+  "simple": "Ciencia que estudia el aire que nos rodea y lo que pasa en él: lluvia, viento, calor, frío y nubes.",
+  "tecnica": "Ciencia de la atmósfera y de sus fenómenos, que comprende el estudio físico, dinámico y químico de sus procesos, así como su observación y predicción.",
+  "ingles": "meteorology",
+  "confundir": "La climatología estudia el comportamiento estadístico de la atmósfera en periodos largos; la meteorología incluye además los procesos de horas y días.",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "tiempo atmosférico",
+  "simple": "Cómo está el aire en un lugar y momento determinados: si hace calor, llueve, hay viento o está nublado.",
+  "tecnica": "Estado de la atmósfera en un instante o periodo breve, definido por sus elementos meteorológicos: temperatura, presión, humedad, viento, nubosidad, precipitación y visibilidad.",
+  "ingles": "weather",
+  "confundir": "No es el clima: el tiempo cambia de una hora a otra, mientras el clima resume muchos años de estados atmosféricos.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   14
+  ]
+ },
+ {
+  "termino": "clima",
+  "simple": "El comportamiento habitual del tiempo en un lugar, observado durante muchos años, incluidos sus extremos y sus variaciones.",
+  "tecnica": "Síntesis de las condiciones meteorológicas de un lugar o región, caracterizada por estadísticas de largo plazo (medias, variabilidad y extremos) de sus elementos, usualmente en periodos de 30 años.",
+  "ingles": "climate",
+  "confundir": "Un día muy frío es tiempo y no clima; para hablar de clima se necesitan series de muchos años.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15
+  ]
+ },
+ {
+  "termino": "climatología",
+  "simple": "Ciencia que estudia cómo es el clima de los lugares, por qué es así y cómo cambia.",
+  "tecnica": "Disciplina que estudia las condiciones medias y la variabilidad de la atmósfera en periodos largos, sus causas, su distribución geográfica y sus cambios.",
+  "ingles": "climatology",
+  "confundir": "La meteorología se ocupa del estado y evolución de la atmósfera; la climatología resume su comportamiento en muchos años.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   14,
+   15
+  ]
+ },
+ {
+  "termino": "elemento meteorológico",
+  "simple": "Cada cosa del tiempo que se puede observar o medir, como la temperatura, la presión o el viento.",
+  "tecnica": "Variable o fenómeno atmosférico que caracteriza el estado del tiempo en un lugar e instante, como la temperatura, la presión, la humedad, el viento, las nubes o la precipitación.",
+  "ingles": "meteorological element",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "observación meteorológica",
+  "simple": "Anotar o medir cómo está el tiempo en un lugar y una hora concretos.",
+  "tecnica": "Evaluación o medición de uno o más elementos meteorológicos en un lugar y momento determinados, realizada según normas que permiten comparar los datos.",
+  "ingles": "weather observation",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   14
+  ]
+ },
+ {
+  "termino": "pronóstico meteorológico",
+  "simple": "Lo que se espera que haga el tiempo en un lugar durante las próximas horas o días.",
+  "tecnica": "Enunciado de las condiciones meteorológicas previstas para un periodo y una zona o porción de espacio aéreo determinados, elaborado a partir de observaciones, modelos y criterio experto.",
+  "ingles": "weather forecast",
+  "confundir": "No es una alerta: el pronóstico describe lo esperado y la alerta es una declaración de la autoridad para que se actúe.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "normal climatológica",
+  "simple": "El promedio de referencia de un lugar, calculado con treinta años de datos, para saber si algo fue más o menos de lo habitual.",
+  "tecnica": "Promedio de un elemento climático calculado para un periodo uniforme de tres decenios consecutivos, según las orientaciones de la Organización Meteorológica Mundial; la normal vigente de referencia es 1991-2020.",
+  "ingles": "climatological normal",
+  "confundir": "No es el valor más probable ni el ideal de un día concreto; es solo un promedio de referencia.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "mapa sinóptico",
+  "simple": "Mapa que muestra el tiempo observado en una zona muy grande a una misma hora.",
+  "tecnica": "Carta que representa el estado de la atmósfera sobre una región amplia en un instante, mediante observaciones simultáneas, isobaras, frentes y centros de presión.",
+  "ingles": "synoptic chart",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   13
+  ]
+ },
+ {
+  "termino": "frente polar",
+  "simple": "Límite entre el aire frío que viene de las zonas polares y el aire más templado de latitudes menores.",
+  "tecnica": "Zona frontal casi continua que separa las masas de aire polar y subtropical en latitudes medias; fue la base conceptual de la escuela noruega para explicar la formación de ciclones.",
+  "ingles": "polar front",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "predicción numérica del tiempo",
+  "simple": "Pronosticar calculando en computadores cómo evolucionará la atmósfera a partir de las leyes de la física.",
+  "tecnica": "Método de pronóstico que integra numéricamente las ecuaciones que gobiernan la atmósfera desde un estado inicial obtenido por asimilación de observaciones.",
+  "ingles": "numerical weather prediction",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   8,
+   19
+  ]
+ },
+ {
+  "termino": "sistema Tierra",
+  "simple": "El planeta visto como un conjunto de partes conectadas: aire, agua, hielo, rocas y seres vivos.",
+  "tecnica": "Conjunto formado por atmósfera, hidrosfera, criosfera, litosfera y biosfera, y los intercambios de energía, masa y momento que las acoplan en múltiples escalas de tiempo.",
+  "ingles": "Earth system",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15,
+   19
+  ]
+ },
+ {
+  "termino": "atmósfera",
+  "simple": "La capa de aire que envuelve a la Tierra y que se mantiene junto a ella por la gravedad.",
+  "tecnica": "Envoltura gaseosa que rodea la Tierra, compuesta principalmente por nitrógeno, oxígeno y argón, con vapor de agua y otros gases traza en proporción variable.",
+  "ingles": "atmosphere",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   6
+  ]
+ },
+ {
+  "termino": "hidrosfera",
+  "simple": "Toda el agua del planeta: océanos, ríos, lagos, aguas subterráneas y vapor del aire.",
+  "tecnica": "Componente del sistema Tierra que comprende el agua líquida superficial y subterránea de océanos, mares, ríos, lagos y acuíferos, y sus intercambios con las demás esferas.",
+  "ingles": "hydrosphere",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "criosfera",
+  "simple": "Todas las partes de la Tierra donde el agua está congelada: nieve, glaciares, hielo en el mar y suelos helados.",
+  "tecnica": "Componente del sistema Tierra formado por nieve, glaciares, mantos de hielo, hielo marino, lacustre y fluvial, y suelos permanentemente congelados.",
+  "ingles": "cryosphere",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15
+  ]
+ },
+ {
+  "termino": "biosfera",
+  "simple": "La parte del planeta donde hay vida y que intercambia gases, agua y energía con el aire.",
+  "tecnica": "Conjunto de los seres vivos y de los ecosistemas terrestres y acuáticos que participan en los intercambios de energía, agua y carbono del sistema Tierra.",
+  "ingles": "biosphere",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "litosfera",
+  "simple": "La capa sólida externa de la Tierra, con sus rocas, montañas y fondos marinos.",
+  "tecnica": "Capa rígida externa de la Tierra, formada por la corteza y la parte superior del manto; en ciencias del clima aporta el relieve, los suelos y las emisiones volcánicas.",
+  "ingles": "lithosphere",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "troposfera",
+  "simple": "La capa más baja de la atmósfera, donde vivimos y donde ocurre casi todo el tiempo atmosférico.",
+  "tecnica": "Capa inferior de la atmósfera, desde la superficie hasta la tropopausa, donde la temperatura en promedio disminuye con la altura y se concentra casi todo el vapor de agua.",
+  "ingles": "troposphere",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   6
+  ]
+ },
+ {
+  "termino": "ciclo hidrológico",
+  "simple": "El recorrido del agua que se evapora, forma nubes, cae como lluvia o nieve y vuelve al mar.",
+  "tecnica": "Sucesión de cambios de estado y transportes del agua entre atmósfera, océanos y continentes por evaporación, transpiración, condensación, precipitación, escorrentía e infiltración.",
+  "ingles": "hydrological cycle",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   7,
+   22,
+   23
+  ]
+ },
+ {
+  "termino": "glaciar",
+  "simple": "Gran masa de hielo formada por nieve compactada que se mueve lentamente bajo su propio peso.",
+  "tecnica": "Masa perenne de hielo y neviza originada en tierra por acumulación y compactación de nieve, con evidencia de flujo pasado o presente.",
+  "ingles": "glacier",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15
+  ]
+ },
+ {
+  "termino": "escala sinóptica",
+  "simple": "El tamaño de los sistemas grandes del tiempo, como los frentes, que abarcan miles de kilómetros y duran días.",
+  "tecnica": "Escala horizontal del orden de mil kilómetros o más y temporal de varios días, propia de ciclones, anticiclones y frentes de latitudes medias.",
+  "ingles": "synoptic scale",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   8,
+   13
+  ]
+ },
+ {
+  "termino": "mesoescala",
+  "simple": "El tamaño intermedio de fenómenos como brisas o grupos de tormentas, de decenas a cientos de kilómetros.",
+  "tecnica": "Escala horizontal aproximada de 2 a 2.000 kilómetros según Orlanski, que incluye brisas, vientos locales, líneas de tormentas y sistemas convectivos.",
+  "ingles": "mesoscale",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   9,
+   20
+  ]
+ },
+ {
+  "termino": "anticiclón del Pacífico Sur",
+  "simple": "Gran zona de alta presión sobre el océano frente a Chile, que suele bloquear las lluvias.",
+  "tecnica": "Centro subtropical semipermanente de alta presión en el Pacífico suroriental, asociado a subsidencia, estabilidad y vientos del sur frente a la costa chilena, con desplazamiento estacional en latitud.",
+  "ingles": "South Pacific anticyclone",
+  "confundir": "No es una masa de aire ni un temporal; es un centro de alta presión semipermanente que se desplaza con las estaciones.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   9,
+   10,
+   12,
+   21
+  ]
+ },
+ {
+  "termino": "coordenadas geográficas",
+  "simple": "Los dos números, latitud y longitud, que indican dónde está un punto en el planeta.",
+  "tecnica": "Sistema de referencia angular que localiza un punto sobre la Tierra mediante su latitud, respecto del ecuador, y su longitud, respecto del meridiano de origen.",
+  "ingles": "geographic coordinates",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5
+  ]
+ },
+ {
+  "termino": "datum geodésico",
+  "simple": "La referencia que fija desde dónde se miden las coordenadas; si se cambia, un mismo punto puede moverse en el mapa.",
+  "tecnica": "Conjunto de parámetros que define el elipsoide y su posición y orientación respecto de la Tierra, y sirve de origen a un sistema de coordenadas; en Chile se usa SIRGAS-Chile.",
+  "ingles": "geodetic datum",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5
+  ]
+ },
+ {
+  "termino": "curva de nivel",
+  "simple": "Línea de un mapa que une puntos que están a la misma altura sobre el mar.",
+  "tecnica": "Isolínea que une puntos de igual elevación respecto de un nivel de referencia; su separación indica la pendiente del terreno.",
+  "ingles": "contour line",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "camanchaca",
+  "simple": "Niebla o nube baja del norte de Chile que entra desde el mar y moja los cerros costeros.",
+  "tecnica": "Niebla costera del norte de Chile, generalmente nube estratocúmulo de la capa marina interceptada por el relieve, que transporta gotas pequeñas y casi no produce lluvia.",
+  "ingles": "camanchaca (coastal fog)",
+  "confundir": "No es lluvia ni llovizna intensa: son gotitas de nube suspendidas que se depositan al chocar con el relieve.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   7,
+   9
+  ]
+ },
+ {
+  "termino": "solsticio",
+  "simple": "El momento del año en que el Sol llega más al norte o más al sur y el día es el más largo o corto.",
+  "tecnica": "Cada uno de los dos instantes anuales en que la declinación solar alcanza su valor extremo, norte o sur; en Chile el de junio marca el inicio del invierno astronómico.",
+  "ingles": "solstice",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "equinoccio",
+  "simple": "El momento del año, en marzo y septiembre, en que el día y la noche duran casi lo mismo.",
+  "tecnica": "Instante en que el Sol cruza el ecuador celeste y su declinación es cero, por lo que la duración del día y de la noche es aproximadamente igual en todo el planeta.",
+  "ingles": "equinox",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "amplitud térmica",
+  "simple": "La diferencia entre la temperatura más alta y la más baja de un día o de un año.",
+  "tecnica": "Diferencia entre los valores máximo y mínimo de temperatura en un periodo, diario o anual; suele ser mayor en el interior continental y árido que en la costa.",
+  "ingles": "temperature range",
+  "confundir": "No es la temperatura media: dos lugares con igual promedio pueden tener diferencias muy distintas entre día y noche.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   4,
+   15,
+   27
+  ]
+ },
+ {
+  "termino": "tiempo universal coordinado",
+  "simple": "La hora de referencia mundial que se usa para que las observaciones de todos los países coincidan.",
+  "tecnica": "Escala de tiempo civil internacional basada en relojes atómicos y ajustada a la rotación terrestre, usada como referencia horaria en los datos meteorológicos.",
+  "ingles": "coordinated universal time",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5,
+   14
+  ]
+ },
+ {
+  "termino": "climograma",
+  "simple": "Gráfico que muestra mes a mes la temperatura y la lluvia típicas de un lugar.",
+  "tecnica": "Diagrama que representa conjuntamente los valores medios mensuales de temperatura y de precipitación de una localidad para caracterizar su régimen climático.",
+  "ingles": "climograph",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   15
+  ]
+ },
+ {
+  "termino": "hipótesis",
+  "simple": "Una explicación propuesta que se puede poner a prueba con observaciones.",
+  "tecnica": "Proposición explicativa provisional, formulada de modo que de ella se deriven predicciones contrastables con observaciones o experimentos capaces de refutarla.",
+  "ingles": "hypothesis",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "reproducibilidad",
+  "simple": "Que otra persona, con los mismos datos y pasos, llegue al mismo resultado.",
+  "tecnica": "Propiedad de un análisis cuyos resultados pueden obtenerse de nuevo a partir de los mismos datos, código y procedimientos documentados.",
+  "ingles": "reproducibility",
+  "confundir": "Replicar es obtener conclusiones coherentes con datos nuevos e independientes, no repetir el mismo cálculo.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   5
+  ]
+ },
+ {
+  "termino": "Sistema Internacional de Unidades",
+  "simple": "El conjunto de unidades acordado en todo el mundo, como el metro, el kilogramo y el segundo.",
+  "tecnica": "Sistema coherente de unidades adoptado por la Conferencia General de Pesas y Medidas, basado en siete unidades básicas y sus derivadas.",
+  "ingles": "International System of Units",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   2
+  ]
+ },
+ {
+  "termino": "exactitud",
+  "simple": "Qué tan cerca está una medida del valor verdadero.",
+  "tecnica": "Grado de concordancia entre un valor medido y el valor verdadero o de referencia del mensurando, según el vocabulario internacional de metrología.",
+  "ingles": "accuracy",
+  "confundir": "La precisión indica cuánto se parecen entre sí mediciones repetidas, aunque todas estén lejos del valor real.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   2,
+   14
+  ]
+ },
+ {
+  "termino": "incertidumbre de medida",
+  "simple": "El margen dentro del cual probablemente está el valor real de lo que se midió o pronosticó.",
+  "tecnica": "Parámetro no negativo que caracteriza la dispersión de los valores atribuibles a un mensurando a partir de la información utilizada.",
+  "ingles": "measurement uncertainty",
+  "confundir": "No es lo mismo que error: el error es la diferencia con el valor verdadero, normalmente desconocida.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   2,
+   14
+  ]
+ },
+ {
+  "termino": "probabilidad de precipitación",
+  "simple": "La posibilidad, en porcentaje, de que caiga lluvia o nieve en un lugar durante un periodo.",
+  "tecnica": "Probabilidad de que en un punto o zona definida se registre al menos una cantidad mínima de precipitación durante un periodo determinado.",
+  "ingles": "probability of precipitation",
+  "confundir": "Un 60 % no significa que lloverá el 60 % del tiempo ni en el 60 % del territorio.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   13,
+   19
+  ]
+ },
+ {
+  "termino": "desinformación",
+  "simple": "Información falsa o engañosa difundida a propósito para confundir a las personas.",
+  "tecnica": "Contenido falso o engañoso creado o difundido deliberadamente; en clima incluye gráficos manipulados, selección interesada de datos y atribuciones falsas a expertos.",
+  "ingles": "disinformation",
+  "confundir": "La información errónea se comparte sin intención de engañar; la desinformación es deliberada.",
+  "falso_amigo": false,
+  "bloques": [
+   1
+  ]
+ },
+ {
+  "termino": "peligro",
+  "simple": "Algo que puede causar daño, como un aluvión, un incendio o un temporal.",
+  "tecnica": "Proceso, fenómeno o actividad humana que puede ocasionar muertes, lesiones, daños materiales, trastornos sociales y económicos o daños ambientales.",
+  "ingles": "hazard",
+  "confundir": "El peligro es la fuente posible de daño; el riesgo considera además quién está expuesto y cuán vulnerable es.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   23,
+   27
+  ]
+ },
+ {
+  "termino": "exposición",
+  "simple": "Las personas, casas y bienes que se encuentran donde un peligro puede alcanzarlos.",
+  "tecnica": "Situación en que se encuentran las personas, infraestructuras, viviendas, capacidades de producción y otros activos situados en zonas propensas a amenazas.",
+  "ingles": "exposure",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   23,
+   27
+  ]
+ },
+ {
+  "termino": "vulnerabilidad",
+  "simple": "Qué tan fácil es que alguien o algo resulte dañado por un peligro, según sus condiciones.",
+  "tecnica": "Condiciones determinadas por factores físicos, sociales, económicos y ambientales que aumentan la susceptibilidad de una persona, comunidad o sistema a los efectos de las amenazas.",
+  "ingles": "vulnerability",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   23,
+   27
+  ]
+ },
+ {
+  "termino": "riesgo de desastres",
+  "simple": "La posibilidad de que haya daños y pérdidas al juntarse un peligro, gente expuesta y sus debilidades.",
+  "tecnica": "Posibilidad de muertes, lesiones o daños en un periodo determinado, establecida probabilísticamente en función de la amenaza, la exposición, la vulnerabilidad y la capacidad.",
+  "ingles": "disaster risk",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   23,
+   27
+  ]
+ },
+ {
+  "termino": "desastre",
+  "simple": "Una situación en que los daños superan lo que la comunidad puede manejar sola.",
+  "tecnica": "Interrupción grave del funcionamiento de una comunidad o sociedad por fenómenos peligrosos que interactúan con exposición y vulnerabilidad y causan pérdidas e impactos.",
+  "ingles": "disaster",
+  "confundir": "Un fenómeno natural intenso no es por sí solo un desastre si no daña a personas expuestas.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   23,
+   27
+  ]
+ },
+ {
+  "termino": "alerta",
+  "simple": "Declaración oficial para que las personas e instituciones se preparen o actúen ante un peligro.",
+  "tecnica": "En Chile, estado declarado por la autoridad de protección civil (verde temprana preventiva, amarilla o roja) según la evolución de una amenaza, que activa acciones de respuesta.",
+  "ingles": "alert",
+  "confundir": "Un aviso meteorológico informa de un fenómeno previsto; la alerta la declara el sistema de protección civil.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   27
+  ]
+ },
+ {
+  "termino": "alerta meteorológica",
+  "simple": "Aviso urgente de que se espera tiempo que puede causar daños importantes.",
+  "tecnica": "Producto de la Dirección Meteorológica de Chile que advierte la ocurrencia prevista o en curso de un fenómeno de intensidad capaz de generar riesgo, con zona y vigencia definidas.",
+  "ingles": "weather warning",
+  "confundir": "No equivale a la alerta de protección civil, que la declara SENAPRED y conlleva acciones de respuesta.",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   13,
+   27
+  ]
+ },
+ {
+  "termino": "Sistema de Alerta de Emergencia",
+  "simple": "Mensaje que llega a los teléfonos de una zona amenazada, con sonido especial.",
+  "tecnica": "Sistema chileno de difusión celular que envía mensajes de emergencia a los teléfonos compatibles ubicados en un área determinada, sin necesidad de inscripción.",
+  "ingles": "Emergency Alert System",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   25,
+   27
+  ]
+ },
+ {
+  "termino": "octa",
+  "simple": "Unidad para estimar cuánto cielo está tapado por nubes: cada una es un octavo.",
+  "tecnica": "Fracción igual a un octavo de la bóveda celeste, usada para informar la cantidad de nubes en las observaciones, de 0 a 8.",
+  "ingles": "okta",
+  "unidad": "octa",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   7,
+   14
+  ]
+ },
+ {
+  "termino": "escala Beaufort",
+  "simple": "Escala para estimar la fuerza del viento mirando sus efectos, de 0 a 12.",
+  "tecnica": "Escala empírica que relaciona la velocidad del viento medida a 10 metros con sus efectos observables en el mar y en tierra, graduada de fuerza 0 a 12.",
+  "ingles": "Beaufort wind scale",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   14,
+   20
+  ]
+ },
+ {
+  "termino": "ciencia ciudadana",
+  "simple": "Personas que no son científicas profesionales y ayudan a observar y registrar datos con un método común.",
+  "tecnica": "Participación voluntaria del público en la recolección o análisis de datos de investigación mediante protocolos definidos y con control de calidad.",
+  "ingles": "citizen science",
+  "falso_amigo": false,
+  "bloques": [
+   1,
+   11,
+   14,
+   26
+  ]
+ }
+]

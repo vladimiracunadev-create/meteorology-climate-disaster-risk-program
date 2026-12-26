@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.
 
+## 📖 Términos del glosario
+
+[ruteo meteorológico](../../docs/glosarios/letra-r.md#ruteo-meteorológico)
+
 ---
 
 <sub>[← MET-20-023](clase-023.md) · [Bloque 20: Meteorología aplicada a sectores](README.md) · [Índice](../INDICE.md) · [MET-20-025 →](clase-025.md)</sub>

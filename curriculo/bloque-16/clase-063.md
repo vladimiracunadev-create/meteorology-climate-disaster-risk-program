@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟠 16 · Predicción numérica del tiempo | 6 · Ejecución reproducible, reanálisis y costos | avanzado | 45 min | [MET-16-062](clase-062.md) | 🗂️ planificada |
+| 🟠 16 · Predicción numérica del tiempo | 6 · Ejecución reproducible, reanálisis y costos | avanzado | 45 min | [MET-16-061](clase-061.md), [MET-16-062](clase-062.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).

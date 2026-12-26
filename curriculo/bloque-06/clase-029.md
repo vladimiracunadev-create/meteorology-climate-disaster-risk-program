@@ -4,7 +4,7 @@
 
 | Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
 |---|---|---|---|---|---|
-| 🟢 06 · Composición, estructura y química atmosférica | 4 · Química troposférica y ozono superficial | intermedio | 60 min | [MET-06-028](clase-028.md) | 🗂️ planificada |
+| 🟢 06 · Composición, estructura y química atmosférica | 4 · Química troposférica y ozono superficial | intermedio | 60 min | [MET-06-028](clase-028.md), [MET-04-018](../bloque-04/clase-018.md) | 🗂️ planificada |
 
 > [!NOTE]
 > **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
@@ -21,6 +21,10 @@
 **Módulo 4 · Química troposférica y ozono superficial:** Introduce la capacidad oxidante y la fotoquímica que generan contaminantes secundarios cerca del suelo.
 
 **Resultado de aprendizaje del bloque:** Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.
+
+## 📖 Términos del glosario
+
+[radical hidroxilo](../../docs/glosarios/letra-r.md#radical-hidroxilo)
 
 ---
 

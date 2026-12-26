@@ -22,6 +22,10 @@
 
 **Resultado de aprendizaje del bloque:** Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.
 
+## 📖 Términos del glosario
+
+[corriente de Humboldt](../../docs/glosarios/letra-c.md#corriente-de-humboldt)
+
 ---
 
 <sub>[← MET-09-007](clase-007.md) · [Bloque 09: Capa límite, turbulencia y meteorología local y de montaña](README.md) · [Índice](../INDICE.md) · [MET-09-009 →](clase-009.md)</sub>
