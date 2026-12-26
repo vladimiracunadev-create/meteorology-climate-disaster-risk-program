@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Aplicar conservación de masa o energía a una parcela idealizada.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 03 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 03](../../curriculo/bloque-03/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

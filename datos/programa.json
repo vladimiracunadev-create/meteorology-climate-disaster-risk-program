@@ -1,0 +1,4282 @@
+{
+ "titulo": "Meteorología, Clima y Riesgo de Desastres",
+ "version": "0.2.0",
+ "etapas": [
+  {
+   "id": 1,
+   "nombre": "Bases científicas",
+   "bloques": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "La atmósfera física",
+   "bloques": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "Observar y analizar",
+   "bloques": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "Predecir y aplicar",
+   "bloques": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "Riesgo y protección",
+   "bloques": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "Investigación aplicada",
+   "bloques": [
+    27
+   ]
+  }
+ ],
+ "bloques": [
+  {
+   "n": 1,
+   "titulo": "Tiempo, clima y sistema Tierra",
+   "meta_clases": 55,
+   "objetivo": "Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social.",
+   "temas_obligatorios": "qué estudia la meteorología; tiempo versus clima; sistema Tierra (atmósfera, hidrosfera, criosfera, biosfera, litosfera); escalas espaciales y temporales; historia de la meteorología y sus escuelas; geografía física de Chile por macrozonas; coordenadas, mapas y elevación; estaciones del año y ciclo diario; método científico y reproducibilidad; unidades SI; fuentes confiables y desinformación climática; peligro, exposición, vulnerabilidad y riesgo (introducción); quién emite pronósticos y alertas en Chile; incertidumbre; observación segura del cielo y diario meteorológico; lectura de un boletín; ciencia ciudadana",
+   "fuera_de_alcance": "derivaciones matemáticas (bloque 2) y física detallada (bloques 3-4)",
+   "bloques_previos": [],
+   "legado": [
+    {
+     "id": "MET-01-01",
+     "titulo": "Qué estudia la meteorología"
+    },
+    {
+     "id": "MET-01-02",
+     "titulo": "Tiempo versus clima"
+    },
+    {
+     "id": "MET-01-03",
+     "titulo": "La Tierra como sistema"
+    },
+    {
+     "id": "MET-01-04",
+     "titulo": "Geografía física de Chile"
+    },
+    {
+     "id": "MET-01-05",
+     "titulo": "Escalas espacial y temporal"
+    },
+    {
+     "id": "MET-01-06",
+     "titulo": "Atmósfera, hidrosfera y criosfera"
+    },
+    {
+     "id": "MET-01-07",
+     "titulo": "Método científico y reproducibilidad"
+    },
+    {
+     "id": "MET-01-08",
+     "titulo": "Unidades del Sistema Internacional"
+    },
+    {
+     "id": "MET-01-09",
+     "titulo": "Lectura de mapas físicos"
+    },
+    {
+     "id": "MET-01-10",
+     "titulo": "Coordenadas y elevación"
+    },
+    {
+     "id": "MET-01-11",
+     "titulo": "Estaciones y ciclos anuales"
+    },
+    {
+     "id": "MET-01-12",
+     "titulo": "Fuentes confiables de información"
+    },
+    {
+     "id": "MET-01-13",
+     "titulo": "Diferencia entre peligro y riesgo"
+    },
+    {
+     "id": "MET-01-14",
+     "titulo": "Exposición y vulnerabilidad"
+    },
+    {
+     "id": "MET-01-15",
+     "titulo": "Fenómenos naturales y desastres"
+    },
+    {
+     "id": "MET-01-16",
+     "titulo": "Introducción a alertas oficiales"
+    },
+    {
+     "id": "MET-01-17",
+     "titulo": "Interpretación de incertidumbre"
+    },
+    {
+     "id": "MET-01-18",
+     "titulo": "Observación del cielo"
+    },
+    {
+     "id": "MET-01-19",
+     "titulo": "Diario meteorológico inicial"
+    },
+    {
+     "id": "MET-01-20",
+     "titulo": "Proyecto: mapa local de amenazas"
+    },
+    {
+     "id": "MET-01-21",
+     "titulo": "Historia del instrumental meteorológico"
+    },
+    {
+     "id": "MET-01-22",
+     "titulo": "Grandes escuelas de predicción del tiempo"
+    },
+    {
+     "id": "MET-01-23",
+     "titulo": "Escala planetaria y circulación local"
+    },
+    {
+     "id": "MET-01-24",
+     "titulo": "Ciclo diario del tiempo atmosférico"
+    },
+    {
+     "id": "MET-01-25",
+     "titulo": "Interpretación de pronósticos cotidianos"
+    },
+    {
+     "id": "MET-01-26",
+     "titulo": "Métodos de observación comunitaria segura"
+    },
+    {
+     "id": "MET-01-27",
+     "titulo": "Introducción a la meteorología ciudadana"
+    },
+    {
+     "id": "MET-01-28",
+     "titulo": "Lectura de un boletín de tiempo"
+    },
+    {
+     "id": "MET-01-29",
+     "titulo": "Alfabetización sobre desinformación climática"
+    },
+    {
+     "id": "MET-01-30",
+     "titulo": "Proyecto de glosario meteorológico ilustrado"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Matemáticas para las ciencias atmosféricas",
+   "meta_clases": 60,
+   "objetivo": "Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores.",
+   "temas_obligatorios": "proporciones y notación científica; órdenes de magnitud y análisis dimensional (Buckingham pi); logaritmos y escalas; trigonometría y dirección del viento; geometría esférica y distancias; funciones y gráficos; derivadas, derivada material y local; integrales y acumulados; series de Taylor y truncamiento; vectores, gradiente, divergencia, rotacional y circulación; coordenadas curvilíneas, presión como coordenada vertical; matrices y sistemas lineales; EDO y EDP clásicas (advección, difusión, ondas); diferencias finitas, estabilidad CFL, esquemas explícitos/implícitos, Runge-Kutta; interpolación; análisis de Fourier y espectral; autocorrelación; ajuste de curvas, optimización y problemas inversos; propagación de errores e incertidumbre",
+   "fuera_de_alcance": "estadística aplicada a datos (bloque 13) y modelos numéricos completos (bloque 16)",
+   "bloques_previos": [
+    1
+   ],
+   "legado": [
+    {
+     "id": "MET-02-01",
+     "titulo": "Álgebra y proporciones"
+    },
+    {
+     "id": "MET-02-02",
+     "titulo": "Potencias, notación científica y órdenes de magnitud"
+    },
+    {
+     "id": "MET-02-03",
+     "titulo": "Trigonometría para dirección del viento"
+    },
+    {
+     "id": "MET-02-04",
+     "titulo": "Funciones y gráficos"
+    },
+    {
+     "id": "MET-02-05",
+     "titulo": "Derivadas y tasas de cambio"
+    },
+    {
+     "id": "MET-02-06",
+     "titulo": "Integrales y acumulados"
+    },
+    {
+     "id": "MET-02-07",
+     "titulo": "Vectores y componentes"
+    },
+    {
+     "id": "MET-02-08",
+     "titulo": "Matrices y sistemas lineales"
+    },
+    {
+     "id": "MET-02-09",
+     "titulo": "Gradiente y divergencia"
+    },
+    {
+     "id": "MET-02-10",
+     "titulo": "Rotacional y circulación"
+    },
+    {
+     "id": "MET-02-11",
+     "titulo": "Ecuaciones diferenciales ordinarias"
+    },
+    {
+     "id": "MET-02-12",
+     "titulo": "Ecuaciones en derivadas parciales"
+    },
+    {
+     "id": "MET-02-13",
+     "titulo": "Aproximación numérica"
+    },
+    {
+     "id": "MET-02-14",
+     "titulo": "Diferencias finitas"
+    },
+    {
+     "id": "MET-02-15",
+     "titulo": "Interpolación y extrapolación"
+    },
+    {
+     "id": "MET-02-16",
+     "titulo": "Escalas logarítmicas"
+    },
+    {
+     "id": "MET-02-17",
+     "titulo": "Errores numéricos"
+    },
+    {
+     "id": "MET-02-18",
+     "titulo": "Incertidumbre de mediciones"
+    },
+    {
+     "id": "MET-02-19",
+     "titulo": "Optimización de parámetros"
+    },
+    {
+     "id": "MET-02-20",
+     "titulo": "Proyecto: modelo matemático simple"
+    },
+    {
+     "id": "MET-02-21",
+     "titulo": "Álgebra dimensional y teorema pi de Buckingham"
+    },
+    {
+     "id": "MET-02-22",
+     "titulo": "Conversión de unidades meteorológicas complejas"
+    },
+    {
+     "id": "MET-02-23",
+     "titulo": "Funciones trigonométricas sobre la esfera terrestre"
+    },
+    {
+     "id": "MET-02-24",
+     "titulo": "Geometría esférica para distancias y rumbos"
+    },
+    {
+     "id": "MET-02-25",
+     "titulo": "Cálculo vectorial en coordenadas curvilíneas"
+    },
+    {
+     "id": "MET-02-26",
+     "titulo": "Derivadas materiales y locales"
+    },
+    {
+     "id": "MET-02-27",
+     "titulo": "Operadores diferenciales en presión y altura"
+    },
+    {
+     "id": "MET-02-28",
+     "titulo": "Expansiones de Taylor y truncamiento"
+    },
+    {
+     "id": "MET-02-29",
+     "titulo": "Análisis espectral de series temporales"
+    },
+    {
+     "id": "MET-02-30",
+     "titulo": "Transformada discreta de Fourier"
+    },
+    {
+     "id": "MET-02-31",
+     "titulo": "Autocorrelación y memoria temporal"
+    },
+    {
+     "id": "MET-02-32",
+     "titulo": "Análisis de escalas y órdenes dominantes"
+    },
+    {
+     "id": "MET-02-33",
+     "titulo": "Métodos explícitos e implícitos"
+    },
+    {
+     "id": "MET-02-34",
+     "titulo": "Estabilidad numérica CFL"
+    },
+    {
+     "id": "MET-02-35",
+     "titulo": "Métodos de Runge-Kutta"
+    },
+    {
+     "id": "MET-02-36",
+     "titulo": "Ajuste de curvas no lineales"
+    },
+    {
+     "id": "MET-02-37",
+     "titulo": "Problemas inversos y regularización"
+    },
+    {
+     "id": "MET-02-38",
+     "titulo": "Proyecto de integración numérica de un modelo simple"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "Física y termodinámica de la atmósfera",
+   "meta_clases": 60,
+   "objetivo": "Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo.",
+   "temas_obligatorios": "magnitudes y leyes de Newton; trabajo, energía y potencia; presión y densidad; ley de los gases ideales y aire húmedo; temperatura virtual; ecuación hidrostática y ecuación hipsométrica; presión con la altitud y atmósfera estándar; primera ley y procesos adiabáticos; temperatura potencial y equivalente potencial; segunda ley y entropía; calor sensible y latente; cambios de fase y Clausius-Clapeyron; gradientes adiabáticos seco y húmedo; estabilidad estática, método de la parcela, CAPE y CIN; flotabilidad, frecuencia de Brunt-Väisälä; temperatura de bulbo húmedo; entalpía; diagramas termodinámicos (emagrama, Skew-T) y su lectura; número de Richardson; inversiones",
+   "fuera_de_alcance": "radiación (bloque 4); microfísica de nubes (bloque 7)",
+   "bloques_previos": [
+    1,
+    2
+   ],
+   "legado": [
+    {
+     "id": "MET-03-01",
+     "titulo": "Magnitudes físicas fundamentales"
+    },
+    {
+     "id": "MET-03-02",
+     "titulo": "Leyes de Newton"
+    },
+    {
+     "id": "MET-03-03",
+     "titulo": "Trabajo, potencia y energía"
+    },
+    {
+     "id": "MET-03-04",
+     "titulo": "Primera ley de la termodinámica"
+    },
+    {
+     "id": "MET-03-05",
+     "titulo": "Segunda ley y entropía"
+    },
+    {
+     "id": "MET-03-06",
+     "titulo": "Gases ideales"
+    },
+    {
+     "id": "MET-03-07",
+     "titulo": "Presión y densidad del aire"
+    },
+    {
+     "id": "MET-03-08",
+     "titulo": "Calor sensible y latente"
+    },
+    {
+     "id": "MET-03-09",
+     "titulo": "Capacidad calorífica"
+    },
+    {
+     "id": "MET-03-14",
+     "titulo": "Cambios de fase del agua"
+    },
+    {
+     "id": "MET-03-15",
+     "titulo": "Procesos adiabáticos"
+    },
+    {
+     "id": "MET-03-16",
+     "titulo": "Gradiente térmico vertical"
+    },
+    {
+     "id": "MET-03-17",
+     "titulo": "Estabilidad estática"
+    },
+    {
+     "id": "MET-03-18",
+     "titulo": "Flotabilidad y convección"
+    },
+    {
+     "id": "MET-03-19",
+     "titulo": "Conservación de momento"
+    },
+    {
+     "id": "MET-03-20",
+     "titulo": "Proyecto: perfiles termodinámicos"
+    },
+    {
+     "id": "MET-03-21",
+     "titulo": "Ecuación hidrostática derivada"
+    },
+    {
+     "id": "MET-03-22",
+     "titulo": "Trabajo de expansión de parcelas de aire"
+    },
+    {
+     "id": "MET-03-23",
+     "titulo": "Ecuación de estado del aire húmedo"
+    },
+    {
+     "id": "MET-03-24",
+     "titulo": "Temperatura virtual y densidad"
+    },
+    {
+     "id": "MET-03-25",
+     "titulo": "Entalpía y energía interna del aire húmedo"
+    },
+    {
+     "id": "MET-03-26",
+     "titulo": "Temperatura de bulbo húmedo"
+    },
+    {
+     "id": "MET-03-27",
+     "titulo": "Temperatura equivalente potencial"
+    },
+    {
+     "id": "MET-03-28",
+     "titulo": "Diagramas de fase del agua"
+    },
+    {
+     "id": "MET-03-29",
+     "titulo": "Ecuación de Clausius-Clapeyron"
+    },
+    {
+     "id": "MET-03-30",
+     "titulo": "Diagramas termodinámicos Skew-T"
+    },
+    {
+     "id": "MET-03-35",
+     "titulo": "Formación de inversiones por enfriamiento"
+    },
+    {
+     "id": "MET-03-36",
+     "titulo": "Número de Richardson y mezcla"
+    },
+    {
+     "id": "MET-03-37",
+     "titulo": "Eficiencia de procesos convectivos"
+    },
+    {
+     "id": "MET-03-38",
+     "titulo": "Proyecto de balance de energía y estabilidad"
+    },
+    {
+     "id": "MET-04-07",
+     "titulo": "Presión con la altitud"
+    },
+    {
+     "id": "MET-04-08",
+     "titulo": "Temperatura potencial"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "Radiación y balance de energía",
+   "meta_clases": 50,
+   "objetivo": "Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.",
+   "temas_obligatorios": "espectro electromagnético; cuerpo negro, Planck, Wien, Stefan-Boltzmann; constante solar, geometría Sol-Tierra, insolación y estaciones; albedo; absorción, emisión, dispersión (Rayleigh y Mie); Beer-Lambert y espesor óptico; transferencia radiativa de dos flujos; efecto invernadero físico y forzamiento radiativo; balance de energía de superficie y planetario; flujos de calor sensible y latente; radiación neta y ciclo diario; nubes y aerosoles en el balance; ozono y radiación UV, índice UV; medición de radiación; energía solar en el desierto de Atacama",
+   "fuera_de_alcance": "cambio climático global y escenarios (bloque 19)",
+   "bloques_previos": [
+    2,
+    3
+   ],
+   "legado": [
+    {
+     "id": "MET-03-10",
+     "titulo": "Conducción, convección y radiación"
+    },
+    {
+     "id": "MET-03-11",
+     "titulo": "Radiación solar y terrestre"
+    },
+    {
+     "id": "MET-03-12",
+     "titulo": "Balance de energía planetario"
+    },
+    {
+     "id": "MET-03-13",
+     "titulo": "Efecto invernadero físico"
+    },
+    {
+     "id": "MET-03-31",
+     "titulo": "Flujos radiativos espectrales"
+    },
+    {
+     "id": "MET-03-32",
+     "titulo": "Ley de Stefan-Boltzmann aplicada"
+    },
+    {
+     "id": "MET-03-33",
+     "titulo": "Ley de Beer-Lambert en la atmósfera"
+    },
+    {
+     "id": "MET-03-34",
+     "titulo": "Transferencia radiativa de dos flujos"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "Programación científica y datos meteorológicos",
+   "meta_clases": 60,
+   "objetivo": "Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos.",
+   "temas_obligatorios": "Python y entornos reproducibles con uv; control de versiones con Git; notebooks responsables; tipos y formatos (CSV, JSON, NetCDF, GRIB2, BUFR, Zarr); NumPy y vectorización; pandas para series temporales; fechas, zonas horarias y calendarios; unidades físicas; xarray y convenciones CF; rejillas, coordenadas y reproyección cartográfica; interpolación espacial y remuestreo; Dask y cálculo por lotes; ETL de estaciones; valores faltantes y limpieza; pruebas automáticas y calidad de datos; visualización responsable y accesible; mapas con Cartopy; procedencia, licencias y principios FAIR; descarga de datos abiertos (DMC, DGA, ERA5); gestión de secretos; empaquetado de un proyecto",
+   "fuera_de_alcance": "inferencia estadística (bloque 13) y aprendizaje automático (bloque 18)",
+   "bloques_previos": [
+    1,
+    2
+   ],
+   "legado": [
+    {
+     "id": "MET-11-01",
+     "titulo": "Python y uv para meteorología"
+    },
+    {
+     "id": "MET-11-02",
+     "titulo": "Tipos y formatos de datos"
+    },
+    {
+     "id": "MET-11-03",
+     "titulo": "CSV, JSON y NetCDF"
+    },
+    {
+     "id": "MET-11-04",
+     "titulo": "Limpieza y valores faltantes"
+    },
+    {
+     "id": "MET-11-05",
+     "titulo": "Unidades y fechas"
+    },
+    {
+     "id": "MET-11-06",
+     "titulo": "Series temporales"
+    },
+    {
+     "id": "MET-11-21",
+     "titulo": "Entornos reproducibles y bloqueo de dependencias"
+    },
+    {
+     "id": "MET-11-22",
+     "titulo": "Control de versiones de datos meteorológicos"
+    },
+    {
+     "id": "MET-11-23",
+     "titulo": "Buenas prácticas de notebooks científicos"
+    },
+    {
+     "id": "MET-11-24",
+     "titulo": "Lectura de archivos GRIB2"
+    },
+    {
+     "id": "MET-11-25",
+     "titulo": "Lectura de BUFR meteorológico"
+    },
+    {
+     "id": "MET-11-26",
+     "titulo": "Lectura de Zarr espacial"
+    },
+    {
+     "id": "MET-11-27",
+     "titulo": "Dataset xarray multidimensional"
+    },
+    {
+     "id": "MET-11-28",
+     "titulo": "Rejillas y coordenadas CF conventions"
+    },
+    {
+     "id": "MET-11-29",
+     "titulo": "Calendarios climáticos y zona horaria"
+    },
+    {
+     "id": "MET-11-30",
+     "titulo": "Unidades físicas con pint"
+    },
+    {
+     "id": "MET-11-31",
+     "titulo": "Remuestreo temporal conservativo"
+    },
+    {
+     "id": "MET-11-32",
+     "titulo": "Interpolación espacial y errores"
+    },
+    {
+     "id": "MET-11-33",
+     "titulo": "Reproyección cartográfica de datos"
+    },
+    {
+     "id": "MET-11-34",
+     "titulo": "Vectorización con NumPy"
+    },
+    {
+     "id": "MET-11-35",
+     "titulo": "Cálculo por lotes con Dask"
+    },
+    {
+     "id": "MET-11-36",
+     "titulo": "Pipeline ETL de estaciones"
+    },
+    {
+     "id": "MET-11-47",
+     "titulo": "Gestión de secretos y credenciales"
+    },
+    {
+     "id": "MET-11-48",
+     "titulo": "Publicación de conjuntos de datos FAIR"
+    },
+    {
+     "id": "MET-11-49",
+     "titulo": "Pruebas automáticas de calidad de datos"
+    },
+    {
+     "id": "MET-11-50",
+     "titulo": "Proyecto de paquete meteorológico Python"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "Composición, estructura y química atmosférica",
+   "meta_clases": 55,
+   "objetivo": "Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud.",
+   "temas_obligatorios": "origen y evolución de la atmósfera; gases mayoritarios y trazas; vapor de agua; capas (troposfera, estratosfera, mesosfera, termosfera) y tropopausa; perfiles verticales y sondeos; ozono estratosférico y agujero de ozono antártico; Protocolo de Montreal; química troposférica y fotoquímica; ozono superficial y smog; aerosoles: fuentes, tamaños, deposición; material particulado MP10 y MP2,5; episodios críticos en Santiago y ciudades del sur; lluvia ácida; ciclos del carbono, nitrógeno y azufre; gases de efecto invernadero y su vida media; transporte de contaminantes; atmósfera en alta montaña, desierto costero y Antártica",
+   "fuera_de_alcance": "capa límite y turbulencia (bloque 9); gestión de episodios de calidad del aire por calor e incendios (bloque 23)",
+   "bloques_previos": [
+    3,
+    4
+   ],
+   "legado": [
+    {
+     "id": "MET-04-01",
+     "titulo": "Origen y evolución de la atmósfera"
+    },
+    {
+     "id": "MET-04-02",
+     "titulo": "Gases principales y trazas"
+    },
+    {
+     "id": "MET-04-03",
+     "titulo": "Troposfera"
+    },
+    {
+     "id": "MET-04-04",
+     "titulo": "Estratosfera"
+    },
+    {
+     "id": "MET-04-05",
+     "titulo": "Mesosfera y termosfera"
+    },
+    {
+     "id": "MET-04-06",
+     "titulo": "Tropopausa y estratificación"
+    },
+    {
+     "id": "MET-04-09",
+     "titulo": "Ozono atmosférico"
+    },
+    {
+     "id": "MET-04-10",
+     "titulo": "Aerosoles"
+    },
+    {
+     "id": "MET-04-11",
+     "titulo": "Vapor de agua"
+    },
+    {
+     "id": "MET-04-12",
+     "titulo": "Partículas y calidad del aire"
+    },
+    {
+     "id": "MET-04-13",
+     "titulo": "Perfiles verticales"
+    },
+    {
+     "id": "MET-04-19",
+     "titulo": "Atmósfera en zonas altas"
+    },
+    {
+     "id": "MET-04-20",
+     "titulo": "Proyecto: sondeo atmosférico"
+    },
+    {
+     "id": "MET-04-21",
+     "titulo": "Composición química y ciclos de vida de gases trazas"
+    },
+    {
+     "id": "MET-04-22",
+     "titulo": "Reacciones fotoquímicas troposféricas"
+    },
+    {
+     "id": "MET-04-23",
+     "titulo": "Formación del ozono superficial"
+    },
+    {
+     "id": "MET-04-24",
+     "titulo": "Perfiles de gases de efecto invernadero"
+    },
+    {
+     "id": "MET-04-25",
+     "titulo": "Transporte vertical de contaminantes"
+    },
+    {
+     "id": "MET-04-26",
+     "titulo": "Aerodinámica de deposición de aerosoles"
+    },
+    {
+     "id": "MET-04-31",
+     "titulo": "Estructura vertical en la Antártica"
+    },
+    {
+     "id": "MET-04-32",
+     "titulo": "Perfil térmico en el desierto costero"
+    },
+    {
+     "id": "MET-04-33",
+     "titulo": "Química de la lluvia ácida"
+    },
+    {
+     "id": "MET-04-34",
+     "titulo": "Ensayos de perfiles atmosféricos comparados"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "titulo": "Humedad, nubes y precipitación",
+   "meta_clases": 65,
+   "objetivo": "Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas.",
+   "temas_obligatorios": "variables de humedad (presión de vapor, razón de mezcla, humedad absoluta y relativa, punto de rocío); evaporación y condensación; saturación y nucleación; núcleos de condensación y de hielo; crecimiento por difusión y colisión-coalescencia; proceso Bergeron-Findeisen; cristales de hielo, graupel y granizo; distribución de tamaños de gotas (Marshall-Palmer); clasificación de nubes (atlas OMM); nubes estratiformes, convectivas, orográficas y lenticulares; niebla de radiación y advección; camanchaca y atrapanieblas; lluvia, llovizna, chubascos, nieve, aguanieve, lluvia engelante; intensidad versus acumulación; precipitación orográfica en los Andes; eficiencia de precipitación; medición (pluviómetros, disdrómetros, subcaptura); equivalente en agua de la nieve; precipitación extrema",
+   "fuera_de_alcance": "radar y satélite (bloque 12); tormentas severas (bloque 21)",
+   "bloques_previos": [
+    3
+   ],
+   "legado": [
+    {
+     "id": "MET-04-17",
+     "titulo": "Humedad absoluta y relativa"
+    },
+    {
+     "id": "MET-05-01",
+     "titulo": "Evaporación y condensación"
+    },
+    {
+     "id": "MET-05-02",
+     "titulo": "Presión de vapor"
+    },
+    {
+     "id": "MET-05-03",
+     "titulo": "Punto de rocío"
+    },
+    {
+     "id": "MET-05-04",
+     "titulo": "Humedad relativa"
+    },
+    {
+     "id": "MET-05-05",
+     "titulo": "Saturación y nucleación"
+    },
+    {
+     "id": "MET-05-06",
+     "titulo": "Formación de gotas"
+    },
+    {
+     "id": "MET-05-07",
+     "titulo": "Microfísica de hielo"
+    },
+    {
+     "id": "MET-05-08",
+     "titulo": "Clasificación de nubes"
+    },
+    {
+     "id": "MET-05-09",
+     "titulo": "Nubes estratiformes"
+    },
+    {
+     "id": "MET-05-10",
+     "titulo": "Nubes convectivas"
+    },
+    {
+     "id": "MET-05-11",
+     "titulo": "Niebla y neblina"
+    },
+    {
+     "id": "MET-05-12",
+     "titulo": "Lluvia"
+    },
+    {
+     "id": "MET-05-13",
+     "titulo": "Llovizna y chubascos"
+    },
+    {
+     "id": "MET-05-14",
+     "titulo": "Nieve y aguanieve"
+    },
+    {
+     "id": "MET-05-15",
+     "titulo": "Granizo"
+    },
+    {
+     "id": "MET-05-16",
+     "titulo": "Intensidad versus acumulación"
+    },
+    {
+     "id": "MET-05-17",
+     "titulo": "Procesos orográficos"
+    },
+    {
+     "id": "MET-05-18",
+     "titulo": "Bandas de precipitación"
+    },
+    {
+     "id": "MET-05-19",
+     "titulo": "Identificación de precipitación extrema"
+    },
+    {
+     "id": "MET-05-20",
+     "titulo": "Proyecto: catálogo de nubes y lluvias"
+    },
+    {
+     "id": "MET-05-21",
+     "titulo": "Distribución de tamaños de gota"
+    },
+    {
+     "id": "MET-05-22",
+     "titulo": "Distribución Marshall-Palmer y su validez"
+    },
+    {
+     "id": "MET-05-23",
+     "titulo": "Colisiones y coalescencia de hidrometeoros"
+    },
+    {
+     "id": "MET-05-24",
+     "titulo": "Activación de núcleos de condensación"
+    },
+    {
+     "id": "MET-05-25",
+     "titulo": "Supersaturación y crecimiento difusivo"
+    },
+    {
+     "id": "MET-05-26",
+     "titulo": "Proceso Bergeron-Findeisen"
+    },
+    {
+     "id": "MET-05-27",
+     "titulo": "Formación de graupel"
+    },
+    {
+     "id": "MET-05-28",
+     "titulo": "Cristales de hielo y hábitos"
+    },
+    {
+     "id": "MET-05-29",
+     "titulo": "Precipitación convectiva y estratiforme comparada"
+    },
+    {
+     "id": "MET-05-30",
+     "titulo": "Nubes lenticulares y ondas orográficas"
+    },
+    {
+     "id": "MET-05-31",
+     "titulo": "Nubes noctilucentes y clasificación"
+    },
+    {
+     "id": "MET-05-32",
+     "titulo": "Niebla de advección costera"
+    },
+    {
+     "id": "MET-05-33",
+     "titulo": "Niebla de radiación e inversión"
+    },
+    {
+     "id": "MET-05-34",
+     "titulo": "Camanchaca: formación y observación"
+    },
+    {
+     "id": "MET-05-35",
+     "titulo": "Lluvia engelante y hielo superficial"
+    },
+    {
+     "id": "MET-05-36",
+     "titulo": "Sublimación de nieve y hielo"
+    },
+    {
+     "id": "MET-05-37",
+     "titulo": "Estimación de equivalente de agua en nieve"
+    },
+    {
+     "id": "MET-05-38",
+     "titulo": "Medición de gotas con disdrómetros"
+    },
+    {
+     "id": "MET-05-39",
+     "titulo": "Eficiencia de precipitación de un sistema"
+    },
+    {
+     "id": "MET-05-40",
+     "titulo": "Corrección de subcaptura de pluviómetros"
+    },
+    {
+     "id": "MET-05-41",
+     "titulo": "Validación de catálogos nubosos"
+    },
+    {
+     "id": "MET-05-42",
+     "titulo": "Proyecto de microfísica con datos sintéticos"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "Dinámica atmosférica",
+   "meta_clases": 65,
+   "objetivo": "Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas.",
+   "temas_obligatorios": "fuerzas aparentes y reales; sistema de referencia en rotación; gradiente de presión; Coriolis; ecuaciones del movimiento y análisis de escala; viento geostrófico, de gradiente, ciclostrófico e inercial; fricción y viento ageostrófico; ecuación de continuidad; convergencia y divergencia; movimiento vertical; viento térmico y baroclinicidad; advección de temperatura y vorticidad; vorticidad relativa, planetaria y absoluta; circulación y teorema de Kelvin; vorticidad potencial de Ertel y su conservación; teoría cuasigeostrófica y ecuación omega; ondas de Rossby, de gravedad e inercio-gravedad; inestabilidad baroclínica y barotrópica; ciclogénesis y frontogénesis dinámica; aproximaciones de Boussinesq y anelástica; transporte isentrópico; intercambio estratosfera-troposfera",
+   "fuera_de_alcance": "circulación general y oscilaciones (bloque 10); análisis sinóptico operativo (bloque 14)",
+   "bloques_previos": [
+    2,
+    3
+   ],
+   "legado": [
+    {
+     "id": "MET-06-01",
+     "titulo": "Fuerzas atmosféricas"
+    },
+    {
+     "id": "MET-06-02",
+     "titulo": "Gradiente horizontal de presión"
+    },
+    {
+     "id": "MET-06-03",
+     "titulo": "Fuerza de Coriolis"
+    },
+    {
+     "id": "MET-06-04",
+     "titulo": "Viento geostrófico"
+    },
+    {
+     "id": "MET-06-05",
+     "titulo": "Viento de gradiente"
+    },
+    {
+     "id": "MET-06-06",
+     "titulo": "Fricción superficial"
+    },
+    {
+     "id": "MET-06-07",
+     "titulo": "Rachas y ráfagas"
+    },
+    {
+     "id": "MET-06-08",
+     "titulo": "Convergencia y divergencia"
+    },
+    {
+     "id": "MET-06-09",
+     "titulo": "Vorticidad"
+    },
+    {
+     "id": "MET-06-16",
+     "titulo": "Ondas atmosféricas"
+    },
+    {
+     "id": "MET-06-18",
+     "titulo": "Transporte de humedad"
+    },
+    {
+     "id": "MET-06-19",
+     "titulo": "Dinámica de sistemas intensos"
+    },
+    {
+     "id": "MET-06-20",
+     "titulo": "Proyecto: rosas de viento"
+    },
+    {
+     "id": "MET-06-21",
+     "titulo": "Balance de fuerzas en coordenadas rotantes"
+    },
+    {
+     "id": "MET-06-22",
+     "titulo": "Derivación de ecuaciones del movimiento"
+    },
+    {
+     "id": "MET-06-23",
+     "titulo": "Ecuación de continuidad del aire"
+    },
+    {
+     "id": "MET-06-24",
+     "titulo": "Aproximación anelástica"
+    },
+    {
+     "id": "MET-06-25",
+     "titulo": "Ecuación omega y movimiento vertical"
+    },
+    {
+     "id": "MET-06-26",
+     "titulo": "Vorticidad potencial de Ertel"
+    },
+    {
+     "id": "MET-06-27",
+     "titulo": "Conservación de vorticidad potencial"
+    },
+    {
+     "id": "MET-06-28",
+     "titulo": "Balance térmico del viento"
+    },
+    {
+     "id": "MET-06-29",
+     "titulo": "Viento térmico y baroclinicidad"
+    },
+    {
+     "id": "MET-06-30",
+     "titulo": "Teoría cuasigeostrófica"
+    },
+    {
+     "id": "MET-06-31",
+     "titulo": "Advección de temperatura"
+    },
+    {
+     "id": "MET-06-32",
+     "titulo": "Advección de vorticidad"
+    },
+    {
+     "id": "MET-06-33",
+     "titulo": "Frentes como zonas de deformación"
+    },
+    {
+     "id": "MET-06-34",
+     "titulo": "Teoría de ondas de Rossby"
+    },
+    {
+     "id": "MET-06-35",
+     "titulo": "Ondas de gravedad internas"
+    },
+    {
+     "id": "MET-06-38",
+     "titulo": "Cizalladura vertical y convección"
+    },
+    {
+     "id": "MET-06-41",
+     "titulo": "Transporte isentrópico"
+    },
+    {
+     "id": "MET-06-42",
+     "titulo": "Intercambio estratósfera-troposfera"
+    },
+    {
+     "id": "MET-06-43",
+     "titulo": "Mecanismos de ciclogénesis"
+    },
+    {
+     "id": "MET-06-45",
+     "titulo": "Proyecto de diagnóstico dinámico con reanálisis"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "Capa límite, turbulencia y meteorología local y de montaña",
+   "meta_clases": 55,
+   "objetivo": "Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile.",
+   "temas_obligatorios": "capa límite planetaria: estructura diurna, capa superficial, capa de mezcla, capa estable nocturna; turbulencia, flujos turbulentos y teoría de semejanza de Monin-Obukhov; perfil logarítmico del viento; altura de mezcla y su estimación; inversiones de subsidencia y radiación; capa de inversión costera chilena y estratocúmulos; brisas mar-tierra y valle-montaña; vientos catabáticos y anabáticos; efecto foehn, puelche, raco y terral; ondas de montaña, rotores y nubes lenticulares; flujos de bloqueo y barrera andina; jets costeros y de bajo nivel; vaguadas costeras; meteorología urbana e isla de calor; dispersión de contaminantes en valles; rachas y turbulencia mecánica",
+   "fuera_de_alcance": "química de contaminantes (bloque 6)",
+   "bloques_previos": [
+    3,
+    8
+   ],
+   "legado": [
+    {
+     "id": "MET-04-14",
+     "titulo": "Capas límite planetarias"
+    },
+    {
+     "id": "MET-04-15",
+     "titulo": "Inversiones térmicas"
+    },
+    {
+     "id": "MET-04-16",
+     "titulo": "Mezcla turbulenta"
+    },
+    {
+     "id": "MET-04-18",
+     "titulo": "Variación diurna"
+    },
+    {
+     "id": "MET-04-27",
+     "titulo": "Estructura detallada de la capa superficial"
+    },
+    {
+     "id": "MET-04-28",
+     "titulo": "Altura de mezcla y métodos de estimación"
+    },
+    {
+     "id": "MET-04-29",
+     "titulo": "Capa límite estable nocturna"
+    },
+    {
+     "id": "MET-04-30",
+     "titulo": "Capa límite convectiva diurna"
+    },
+    {
+     "id": "MET-04-35",
+     "titulo": "Proyecto de diagnóstico de inversión urbana"
+    },
+    {
+     "id": "MET-06-13",
+     "titulo": "Brisas marinas y terrestres"
+    },
+    {
+     "id": "MET-06-14",
+     "titulo": "Vientos valle-montaña"
+    },
+    {
+     "id": "MET-06-15",
+     "titulo": "Circulación local costera"
+    },
+    {
+     "id": "MET-06-17",
+     "titulo": "Turbulencia y cizalladura"
+    },
+    {
+     "id": "MET-06-44",
+     "titulo": "Balance de momento en montaña"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "titulo": "Circulación general y variabilidad climática",
+   "meta_clases": 55,
+   "objetivo": "Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile.",
+   "temas_obligatorios": "balance de energía y transporte meridional; celdas de Hadley, Ferrel y polar; zona de convergencia intertropical; anticiclones subtropicales y el anticiclón del Pacífico Sur; corrientes en chorro subtropical y polar; tormentas de latitudes medias como transporte; circulación de Walker; El Niño-Oscilación del Sur (dinámica, índices ONI y SOI, teleconexiones con Chile); Modo Anular del Sur (oscilación antártica); Oscilación Decadal del Pacífico; Dipolo del Índico; Oscilación Madden-Julian; monzón sudamericano y alta de Bolivia; bloqueos; variabilidad interanual y multidecadal; predictibilidad estacional; pronósticos estacionales y su comunicación",
+   "fuera_de_alcance": "cambio climático antropogénico (bloque 19); océano físico (bloque 15)",
+   "bloques_previos": [
+    4,
+    8
+   ],
+   "legado": [
+    {
+     "id": "MET-06-10",
+     "titulo": "Circulación general"
+    },
+    {
+     "id": "MET-06-11",
+     "titulo": "Celdas de Hadley y Ferrel"
+    },
+    {
+     "id": "MET-06-12",
+     "titulo": "Corrientes en chorro"
+    },
+    {
+     "id": "MET-06-36",
+     "titulo": "Circulación de Walker"
+    },
+    {
+     "id": "MET-06-37",
+     "titulo": "Oscilación Madden-Julian"
+    },
+    {
+     "id": "MET-06-39",
+     "titulo": "Jets de bajo nivel en Sudamérica"
+    },
+    {
+     "id": "MET-06-40",
+     "titulo": "Bloqueos atmosféricos persistentes"
+    },
+    {
+     "id": "MET-10-05",
+     "titulo": "El Niño y La Niña"
+    },
+    {
+     "id": "MET-10-06",
+     "titulo": "Oscilación del Sur"
+    },
+    {
+     "id": "MET-10-07",
+     "titulo": "Oscilación antártica"
+    },
+    {
+     "id": "MET-10-12",
+     "titulo": "Variabilidad interanual"
+    },
+    {
+     "id": "MET-10-26",
+     "titulo": "Índices ONI y sus limitaciones"
+    },
+    {
+     "id": "MET-10-27",
+     "titulo": "Teleconexiones de ENSO con Chile"
+    },
+    {
+     "id": "MET-10-28",
+     "titulo": "Dipolo del océano Índico"
+    },
+    {
+     "id": "MET-10-29",
+     "titulo": "Oscilación decadal del Pacífico"
+    },
+    {
+     "id": "MET-10-30",
+     "titulo": "Variabilidad multidecadal"
+    },
+    {
+     "id": "MET-10-31",
+     "titulo": "Monzón sudamericano"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "titulo": "Instrumentos y redes de observación",
+   "meta_clases": 60,
+   "objetivo": "Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos.",
+   "temas_obligatorios": "diseño y emplazamiento de una estación; normas OMM (Guía OMM-N° 8) y representatividad; termómetros y abrigos; barómetros; higrómetros; anemómetros y veletas; pluviómetros (balancín, pesada) y precipitación sólida; radiómetros; sensores de suelo y nieve; radiosondas; perfiladores, lidar y ceilómetros; GNSS y vapor precipitable; boyas y observación marina; estaciones automáticas; adquisición con microcontroladores, telemetría (LoRaWAN, MQTT) y energía solar; calibración, trazabilidad e incertidumbre; errores y sesgos instrumentales, deriva; muestreo y resolución; control de calidad automático; códigos SYNOP, METAR, BUFR; WIGOS y metadatos; mantenimiento, redundancia y continuidad; redes chilenas (DMC, DGA, INIA, redes ciudadanas)",
+   "fuera_de_alcance": "teledetección (bloque 12)",
+   "bloques_previos": [
+    3,
+    5
+   ],
+   "legado": [
+    {
+     "id": "MET-07-01",
+     "titulo": "Diseño de una estación"
+    },
+    {
+     "id": "MET-07-02",
+     "titulo": "Termómetros y abrigo meteorológico"
+    },
+    {
+     "id": "MET-07-03",
+     "titulo": "Barómetros"
+    },
+    {
+     "id": "MET-07-04",
+     "titulo": "Higrómetros"
+    },
+    {
+     "id": "MET-07-05",
+     "titulo": "Anemómetros y veletas"
+    },
+    {
+     "id": "MET-07-06",
+     "titulo": "Pluviómetros"
+    },
+    {
+     "id": "MET-07-07",
+     "titulo": "Radiómetros"
+    },
+    {
+     "id": "MET-07-08",
+     "titulo": "Sensores de suelo"
+    },
+    {
+     "id": "MET-07-09",
+     "titulo": "Radiosondas"
+    },
+    {
+     "id": "MET-07-10",
+     "titulo": "Boyas oceanográficas"
+    },
+    {
+     "id": "MET-07-11",
+     "titulo": "Metadatos de estación"
+    },
+    {
+     "id": "MET-07-12",
+     "titulo": "Calibración y trazabilidad"
+    },
+    {
+     "id": "MET-07-13",
+     "titulo": "Errores y sesgos instrumentales"
+    },
+    {
+     "id": "MET-07-14",
+     "titulo": "Frecuencia y resolución de muestreo"
+    },
+    {
+     "id": "MET-07-15",
+     "titulo": "Control de calidad automático"
+    },
+    {
+     "id": "MET-07-16",
+     "titulo": "Registros SYNOP y METAR"
+    },
+    {
+     "id": "MET-07-17",
+     "titulo": "Estaciones automáticas"
+    },
+    {
+     "id": "MET-07-18",
+     "titulo": "Telemetría y alimentación eléctrica"
+    },
+    {
+     "id": "MET-07-19",
+     "titulo": "Mantenimiento y continuidad"
+    },
+    {
+     "id": "MET-07-20",
+     "titulo": "Proyecto: red de sensores didáctica"
+    },
+    {
+     "id": "MET-07-21",
+     "titulo": "Exposición adecuada de instrumentos"
+    },
+    {
+     "id": "MET-07-22",
+     "titulo": "Normativa de emplazamiento y representatividad"
+    },
+    {
+     "id": "MET-07-23",
+     "titulo": "Radiación y sesgo térmico del sensor"
+    },
+    {
+     "id": "MET-07-24",
+     "titulo": "Calibración multipunto de termómetros"
+    },
+    {
+     "id": "MET-07-25",
+     "titulo": "Criterios metrológicos de incertidumbre"
+    },
+    {
+     "id": "MET-07-26",
+     "titulo": "Calibración de anemómetros en túnel de viento"
+    },
+    {
+     "id": "MET-07-27",
+     "titulo": "Medición de precipitación sólida"
+    },
+    {
+     "id": "MET-07-28",
+     "titulo": "Pluviómetros de pesada y basculantes"
+    },
+    {
+     "id": "MET-07-29",
+     "titulo": "Lidar de aerosoles y nubes"
+    },
+    {
+     "id": "MET-07-30",
+     "titulo": "Ceilómetros y altura de nube"
+    },
+    {
+     "id": "MET-07-31",
+     "titulo": "Perfiladores de viento"
+    },
+    {
+     "id": "MET-07-32",
+     "titulo": "Radar de viento en altura"
+    },
+    {
+     "id": "MET-07-33",
+     "titulo": "Sistemas GNSS para vapor precipitable"
+    },
+    {
+     "id": "MET-07-34",
+     "titulo": "Microcontroladores para adquisición"
+    },
+    {
+     "id": "MET-07-35",
+     "titulo": "Comunicación LoRaWAN de sensores"
+    },
+    {
+     "id": "MET-07-36",
+     "titulo": "Protocolos MQTT de telemetría"
+    },
+    {
+     "id": "MET-07-37",
+     "titulo": "Arquitectura energética solar de una estación"
+    },
+    {
+     "id": "MET-07-38",
+     "titulo": "Protección contra sobretensiones"
+    },
+    {
+     "id": "MET-07-39",
+     "titulo": "Redundancia y tolerancia a fallos"
+    },
+    {
+     "id": "MET-07-40",
+     "titulo": "Procesamiento de SYNOP en código abierto"
+    },
+    {
+     "id": "MET-07-41",
+     "titulo": "Identificadores WIGOS de estación"
+    },
+    {
+     "id": "MET-07-42",
+     "titulo": "Metadatos observacionales y trazabilidad"
+    },
+    {
+     "id": "MET-07-43",
+     "titulo": "Auditoría de deriva instrumental"
+    },
+    {
+     "id": "MET-07-44",
+     "titulo": "Programa anual de mantenimiento preventivo"
+    },
+    {
+     "id": "MET-07-45",
+     "titulo": "Proyecto de despliegue instrumentado seguro"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "titulo": "Teledetección: satélites y radar",
+   "meta_clases": 60,
+   "objetivo": "Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada.",
+   "temas_obligatorios": "órbitas geoestacionarias y polares; resoluciones espacial, temporal, espectral y radiométrica; canales visible, infrarrojo y vapor de agua; temperatura de brillo y emisividad; satélites GOES-East (GOES-19) y GOES-West (GOES-18) y GOES-East sobre Sudamérica; composiciones RGB (masas de aire, convección, ceniza, polvo, niebla); paralaje; productos derivados (vientos, vapor integrado, precipitación, incendios, humo); microondas pasivas; radar de apertura sintética; radar meteorológico: principios, ecuación del radar, reflectividad y relación Z-R; Doppler; polarización dual (ZDR, correlación copolar); ecos no meteorológicos, bloqueo del haz y atenuación; mosaicos multisensor; seguimiento de celdas; nowcasting por extrapolación; latencia; detección de rayos; limitaciones y falsos positivos",
+   "fuera_de_alcance": "asimilación de datos (bloque 16)",
+   "bloques_previos": [
+    4,
+    7,
+    11
+   ],
+   "legado": [
+    {
+     "id": "MET-08-01",
+     "titulo": "Órbitas geoestacionarias"
+    },
+    {
+     "id": "MET-08-02",
+     "titulo": "Órbitas polares"
+    },
+    {
+     "id": "MET-08-03",
+     "titulo": "Radiación visible"
+    },
+    {
+     "id": "MET-08-04",
+     "titulo": "Infrarrojo térmico"
+    },
+    {
+     "id": "MET-08-05",
+     "titulo": "Canales de vapor de agua"
+    },
+    {
+     "id": "MET-08-06",
+     "titulo": "Interpretación de nubosidad"
+    },
+    {
+     "id": "MET-08-07",
+     "titulo": "Satélites GOES"
+    },
+    {
+     "id": "MET-08-08",
+     "titulo": "Productos de precipitación satelital"
+    },
+    {
+     "id": "MET-08-09",
+     "titulo": "Radar meteorológico"
+    },
+    {
+     "id": "MET-08-10",
+     "titulo": "Reflectividad radar"
+    },
+    {
+     "id": "MET-08-11",
+     "titulo": "Velocidad Doppler"
+    },
+    {
+     "id": "MET-08-12",
+     "titulo": "Eco no meteorológico"
+    },
+    {
+     "id": "MET-08-13",
+     "titulo": "Sesgos de radar"
+    },
+    {
+     "id": "MET-08-14",
+     "titulo": "Composición multifuente"
+    },
+    {
+     "id": "MET-08-15",
+     "titulo": "Detección de convección"
+    },
+    {
+     "id": "MET-08-16",
+     "titulo": "Estimación de precipitación"
+    },
+    {
+     "id": "MET-08-17",
+     "titulo": "Detección de humo y aerosoles"
+    },
+    {
+     "id": "MET-08-18",
+     "titulo": "Interpretación de imágenes multitemporales"
+    },
+    {
+     "id": "MET-08-19",
+     "titulo": "Limitaciones y falsos positivos"
+    },
+    {
+     "id": "MET-08-20",
+     "titulo": "Proyecto: análisis de un evento histórico"
+    },
+    {
+     "id": "MET-08-21",
+     "titulo": "Órbitas y geometría del barrido satelital"
+    },
+    {
+     "id": "MET-08-22",
+     "titulo": "Resolución espacial temporal espectral radiométrica"
+    },
+    {
+     "id": "MET-08-23",
+     "titulo": "Funciones de respuesta de sensores"
+    },
+    {
+     "id": "MET-08-24",
+     "titulo": "Calibración radiométrica y geo-referenciación"
+    },
+    {
+     "id": "MET-08-25",
+     "titulo": "Temperatura de brillo y emisividad"
+    },
+    {
+     "id": "MET-08-26",
+     "titulo": "Composición RGB de masas de aire"
+    },
+    {
+     "id": "MET-08-27",
+     "titulo": "Composición RGB de convección severa"
+    },
+    {
+     "id": "MET-08-28",
+     "titulo": "Detección de topes nubosos fríos"
+    },
+    {
+     "id": "MET-08-29",
+     "titulo": "Parallax en nubes elevadas"
+    },
+    {
+     "id": "MET-08-30",
+     "titulo": "Estimación satelital de vapor integrado"
+    },
+    {
+     "id": "MET-08-31",
+     "titulo": "Sensores microondas pasivos"
+    },
+    {
+     "id": "MET-08-32",
+     "titulo": "Radar de apertura sintética y aplicaciones"
+    },
+    {
+     "id": "MET-08-33",
+     "titulo": "Productos de viento atmosférico satelital"
+    },
+    {
+     "id": "MET-08-34",
+     "titulo": "Segmentación de nubosidad con imágenes"
+    },
+    {
+     "id": "MET-08-35",
+     "titulo": "Seguimiento de células convectivas"
+    },
+    {
+     "id": "MET-08-36",
+     "titulo": "Radar dual polarización"
+    },
+    {
+     "id": "MET-08-37",
+     "titulo": "Coeficiente diferencial de reflectividad"
+    },
+    {
+     "id": "MET-08-38",
+     "titulo": "Correlación copolar en granizo"
+    },
+    {
+     "id": "MET-08-39",
+     "titulo": "Corrección de atenuación radar"
+    },
+    {
+     "id": "MET-08-40",
+     "titulo": "Bloqueo del haz y orografía"
+    },
+    {
+     "id": "MET-08-41",
+     "titulo": "Mosaicos radar-satélite"
+    },
+    {
+     "id": "MET-08-42",
+     "titulo": "Predicción inmediata por extrapolación"
+    },
+    {
+     "id": "MET-08-43",
+     "titulo": "Latencia de productos y decisiones"
+    },
+    {
+     "id": "MET-08-44",
+     "titulo": "Proyecto de comparación de sensores"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "titulo": "Estadística y análisis de datos meteorológicos",
+   "meta_clases": 60,
+   "objetivo": "Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos.",
+   "temas_obligatorios": "estadística descriptiva y robusta; distribuciones (normal, gamma, Weibull, log-normal); cuantiles; muestreo y sesgos; intervalos de confianza y pruebas de hipótesis; correlación versus causalidad; regresión lineal y múltiple; series temporales: tendencia, estacionalidad, autocorrelación, ARIMA; detección de cambios estructurales; homogeneización de series; teoría de valores extremos (GEV, POT, GPD); períodos de retorno y su comunicación; curvas intensidad-duración-frecuencia; bootstrap (incluido por bloques); análisis de componentes principales (EOF); estadística espacial y kriging; validación cruzada temporal y espacial; normales climatológicas; anomalías e índices",
+   "fuera_de_alcance": "verificación de pronósticos (bloque 17)",
+   "bloques_previos": [
+    2,
+    5
+   ],
+   "legado": [
+    {
+     "id": "MET-10-13",
+     "titulo": "Normal climatológica"
+    },
+    {
+     "id": "MET-10-15",
+     "titulo": "Homogeneización de series"
+    },
+    {
+     "id": "MET-11-07",
+     "titulo": "Estadística descriptiva"
+    },
+    {
+     "id": "MET-11-08",
+     "titulo": "Cuantiles y extremos"
+    },
+    {
+     "id": "MET-11-09",
+     "titulo": "Distribuciones de probabilidad"
+    },
+    {
+     "id": "MET-11-10",
+     "titulo": "Regresión lineal"
+    },
+    {
+     "id": "MET-11-11",
+     "titulo": "Correlación y causalidad"
+    },
+    {
+     "id": "MET-11-12",
+     "titulo": "Muestreo y sesgos"
+    },
+    {
+     "id": "MET-11-13",
+     "titulo": "Intervalos de confianza"
+    },
+    {
+     "id": "MET-11-18",
+     "titulo": "Visualización responsable"
+    },
+    {
+     "id": "MET-11-19",
+     "titulo": "Procedencia y licencias de datos"
+    },
+    {
+     "id": "MET-11-20",
+     "titulo": "Proyecto: tablero reproducible"
+    },
+    {
+     "id": "MET-11-37",
+     "titulo": "Análisis exploratorio de extremos"
+    },
+    {
+     "id": "MET-11-38",
+     "titulo": "Valores atípicos y reglas de calidad"
+    },
+    {
+     "id": "MET-11-39",
+     "titulo": "Detección de cambios estructurales"
+    },
+    {
+     "id": "MET-11-40",
+     "titulo": "Teoría de valores extremos GEV"
+    },
+    {
+     "id": "MET-11-41",
+     "titulo": "Peaks-over-threshold y GPD"
+    },
+    {
+     "id": "MET-11-42",
+     "titulo": "Períodos de retorno y comunicación responsable"
+    },
+    {
+     "id": "MET-11-43",
+     "titulo": "Bootstrap bloqueado para series"
+    },
+    {
+     "id": "MET-11-44",
+     "titulo": "Series con autocorrelación espacial"
+    },
+    {
+     "id": "MET-11-45",
+     "titulo": "Muestreo espacial estratificado"
+    },
+    {
+     "id": "MET-11-46",
+     "titulo": "Validación cruzada espacial"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "titulo": "Meteorología sinóptica y de mesoescala",
+   "meta_clases": 65,
+   "objetivo": "Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable.",
+   "temas_obligatorios": "mapas de superficie e isobaras; presión reducida a nivel del mar; centros de alta y baja; masas de aire; frentes fríos, cálidos y ocluidos; modelo noruego y modelo de Shapiro-Keyser; ciclogénesis; cartas de 850, 500 y 250 hPa; espesor; vaguadas y dorsales; bajas segregadas; ríos atmosféricos; sistemas frontales que afectan Chile; anticiclón subtropical y bloqueo; vaguadas costeras; invierno altiplánico; sondeos y análisis termodinámico aplicado; hodógrafos, cizalladura y helicidad; parámetros de convección; sistemas convectivos de mesoescala; nowcasting; síntesis multisensor; pronóstico por analogía y por escenarios; consenso de modelos; briefing meteorológico; boletines y comunicación de incertidumbre",
+   "fuera_de_alcance": "física de la convección severa (bloque 21)",
+   "bloques_previos": [
+    8,
+    9,
+    12
+   ],
+   "legado": [
+    {
+     "id": "MET-09-01",
+     "titulo": "Mapas de superficie"
+    },
+    {
+     "id": "MET-09-02",
+     "titulo": "Isobaras y presión reducida"
+    },
+    {
+     "id": "MET-09-03",
+     "titulo": "Centros de alta y baja presión"
+    },
+    {
+     "id": "MET-09-04",
+     "titulo": "Masas de aire"
+    },
+    {
+     "id": "MET-09-05",
+     "titulo": "Frentes fríos"
+    },
+    {
+     "id": "MET-09-06",
+     "titulo": "Frentes cálidos"
+    },
+    {
+     "id": "MET-09-07",
+     "titulo": "Frentes ocluidos"
+    },
+    {
+     "id": "MET-09-08",
+     "titulo": "Ciclogénesis"
+    },
+    {
+     "id": "MET-09-09",
+     "titulo": "Anticiclones y bloqueos"
+    },
+    {
+     "id": "MET-09-10",
+     "titulo": "Sistemas frontales chilenos"
+    },
+    {
+     "id": "MET-09-11",
+     "titulo": "Ríos atmosféricos"
+    },
+    {
+     "id": "MET-09-12",
+     "titulo": "Vaguadas costeras"
+    },
+    {
+     "id": "MET-09-13",
+     "titulo": "Ondas y perturbaciones"
+    },
+    {
+     "id": "MET-09-14",
+     "titulo": "Análisis de espesor"
+    },
+    {
+     "id": "MET-09-15",
+     "titulo": "Cartas de altura"
+    },
+    {
+     "id": "MET-09-16",
+     "titulo": "Sondeos y diagramas termodinámicos"
+    },
+    {
+     "id": "MET-09-17",
+     "titulo": "Pronóstico por analogía"
+    },
+    {
+     "id": "MET-09-18",
+     "titulo": "Pronóstico de corto plazo"
+    },
+    {
+     "id": "MET-09-19",
+     "titulo": "Interpretación de alertas meteorológicas"
+    },
+    {
+     "id": "MET-09-20",
+     "titulo": "Proyecto: informe sinóptico diario"
+    },
+    {
+     "id": "MET-09-21",
+     "titulo": "Diagnóstico de circulación a 850 hPa"
+    },
+    {
+     "id": "MET-09-22",
+     "titulo": "Diagnóstico de circulación a 500 hPa"
+    },
+    {
+     "id": "MET-09-23",
+     "titulo": "Diagnóstico de chorro a 250 hPa"
+    },
+    {
+     "id": "MET-09-24",
+     "titulo": "Mapas de humedad precipitable"
+    },
+    {
+     "id": "MET-09-25",
+     "titulo": "Diagramas hodógrafos"
+    },
+    {
+     "id": "MET-09-26",
+     "titulo": "CAPE y CIN en pronósticos"
+    },
+    {
+     "id": "MET-09-27",
+     "titulo": "Cizalladura y helicidad"
+    },
+    {
+     "id": "MET-09-28",
+     "titulo": "Parámetros de convección severa"
+    },
+    {
+     "id": "MET-09-29",
+     "titulo": "Ciclo de vida de ciclones frontales"
+    },
+    {
+     "id": "MET-09-30",
+     "titulo": "Estructuras de oclusión cálida y fría"
+    },
+    {
+     "id": "MET-09-31",
+     "titulo": "Estudio de vaguadas en altura"
+    },
+    {
+     "id": "MET-09-32",
+     "titulo": "Anticiclón subtropical del Pacífico"
+    },
+    {
+     "id": "MET-09-33",
+     "titulo": "Zona de convergencia intertropical"
+    },
+    {
+     "id": "MET-09-34",
+     "titulo": "Oscilaciones intraseasonales en pronóstico"
+    },
+    {
+     "id": "MET-09-35",
+     "titulo": "Advección de aire polar"
+    },
+    {
+     "id": "MET-09-36",
+     "titulo": "Nowcasting de precipitación urbana"
+    },
+    {
+     "id": "MET-09-37",
+     "titulo": "Pronóstico a muy corto plazo por radar"
+    },
+    {
+     "id": "MET-09-38",
+     "titulo": "Síntesis multisensor para mesa de análisis"
+    },
+    {
+     "id": "MET-09-39",
+     "titulo": "Interpretación de EFI en extremos"
+    },
+    {
+     "id": "MET-09-40",
+     "titulo": "Pronósticos por escenarios meteorológicos"
+    },
+    {
+     "id": "MET-09-41",
+     "titulo": "Detección de fallos de pronóstico"
+    },
+    {
+     "id": "MET-09-42",
+     "titulo": "Matrices de consenso entre modelos"
+    },
+    {
+     "id": "MET-09-43",
+     "titulo": "Comunicación de incertidumbre sinóptica"
+    },
+    {
+     "id": "MET-09-44",
+     "titulo": "Boletines para audiencias no técnicas"
+    },
+    {
+     "id": "MET-09-45",
+     "titulo": "Estudio histórico de un río atmosférico"
+    },
+    {
+     "id": "MET-09-46",
+     "titulo": "Simulacro de briefing meteorológico"
+    },
+    {
+     "id": "MET-09-47",
+     "titulo": "Proyecto de pronóstico con verificación posterior"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "titulo": "Océano, criosfera y climas de Chile",
+   "meta_clases": 60,
+   "objetivo": "Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.",
+   "temas_obligatorios": "circulación oceánica y corrientes; corriente de Humboldt y surgencia costera; temperatura superficial del mar; termoclina y capa de mezcla; balance de calor oceánico; ondas Kelvin y Rossby oceánicas; intercambio océano-atmósfera; oleaje y marea (fundamentos); hielo marino; criosfera: nieve, glaciares, permafrost; balance de masa glaciar; Campos de Hielo Patagónicos; climas de Chile: desértico costero, altiplánico, mediterráneo, templado lluvioso, patagónico, polar e insular (Rapa Nui, Juan Fernández); clasificación de Köppen; climatología de la niebla costera; climatología urbana; evaporación potencial; paleoclimatología (anillos de árboles, núcleos de hielo)",
+   "fuera_de_alcance": "ENSO y oscilaciones (bloque 10); marejadas y tsunamis como amenaza (bloque 24)",
+   "bloques_previos": [
+    4,
+    10
+   ],
+   "legado": [
+    {
+     "id": "MET-10-01",
+     "titulo": "Circulación oceánica"
+    },
+    {
+     "id": "MET-10-02",
+     "titulo": "Corriente de Humboldt"
+    },
+    {
+     "id": "MET-10-03",
+     "titulo": "Temperatura superficial del mar"
+    },
+    {
+     "id": "MET-10-04",
+     "titulo": "Intercambio océano-atmósfera"
+    },
+    {
+     "id": "MET-10-08",
+     "titulo": "Clima mediterráneo de Chile central"
+    },
+    {
+     "id": "MET-10-09",
+     "titulo": "Clima desértico y altiplánico"
+    },
+    {
+     "id": "MET-10-10",
+     "titulo": "Clima austral y polar"
+    },
+    {
+     "id": "MET-10-11",
+     "titulo": "Criosfera, nieve y glaciares"
+    },
+    {
+     "id": "MET-10-21",
+     "titulo": "Balance de calor oceánico superficial"
+    },
+    {
+     "id": "MET-10-22",
+     "titulo": "Mezcla vertical y termoclina"
+    },
+    {
+     "id": "MET-10-23",
+     "titulo": "Surgencia costera y surgencia ecuatorial"
+    },
+    {
+     "id": "MET-10-24",
+     "titulo": "Ondas Kelvin oceánicas"
+    },
+    {
+     "id": "MET-10-25",
+     "titulo": "Ondas Rossby oceánicas"
+    },
+    {
+     "id": "MET-10-32",
+     "titulo": "Acoplamiento hielo-mar-atmósfera"
+    },
+    {
+     "id": "MET-10-33",
+     "titulo": "Ciclones y flujos de calor latente oceánico"
+    },
+    {
+     "id": "MET-10-34",
+     "titulo": "Climatología urbana e isla de calor"
+    },
+    {
+     "id": "MET-10-35",
+     "titulo": "Climatología de niebla costera"
+    },
+    {
+     "id": "MET-10-36",
+     "titulo": "Estimación de evaporación potencial"
+    },
+    {
+     "id": "MET-10-37",
+     "titulo": "Balance de masa glaciar"
+    },
+    {
+     "id": "MET-10-44",
+     "titulo": "Climatología regional de la Patagonia"
+    },
+    {
+     "id": "MET-10-45",
+     "titulo": "Proyecto de comparación de teleconexiones"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "titulo": "Predicción numérica del tiempo",
+   "meta_clases": 65,
+   "objetivo": "Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites.",
+   "temas_obligatorios": "ecuaciones primitivas; hidrostático versus no hidrostático; discretización, mallas y coordenadas verticales (sigma, híbridas); esquemas de advección, difusión numérica y conservación; métodos espectrales y volúmenes finitos; condiciones iniciales y de contorno; asimilación de datos: análisis objetivo, 3D-Var, 4D-Var, filtro de Kalman por conjuntos, radiancias y radar; parametrizaciones (radiación, capa límite, superficie, microfísica, convección); representación del relieve; resolución y convección explícita; caos y predictibilidad (Lorenz); ensambles y perturbaciones; modelos globales (IFS, GFS, ICON) y regionales (WRF); modelos acoplados; reanálisis (ERA5); configuración reproducible de WRF; costo computacional y huella energética",
+   "fuera_de_alcance": "verificación y postproceso (bloque 17); modelos de IA (bloque 18)",
+   "bloques_previos": [
+    2,
+    5,
+    8
+   ],
+   "legado": [
+    {
+     "id": "MET-12-01",
+     "titulo": "Ecuaciones primitivas"
+    },
+    {
+     "id": "MET-12-02",
+     "titulo": "Discretización de la atmósfera"
+    },
+    {
+     "id": "MET-12-03",
+     "titulo": "Mallas globales y regionales"
+    },
+    {
+     "id": "MET-12-04",
+     "titulo": "Condiciones iniciales"
+    },
+    {
+     "id": "MET-12-05",
+     "titulo": "Asimilación de datos"
+    },
+    {
+     "id": "MET-12-06",
+     "titulo": "Condiciones de contorno"
+    },
+    {
+     "id": "MET-12-07",
+     "titulo": "Parametrización de nubes"
+    },
+    {
+     "id": "MET-12-08",
+     "titulo": "Parametrización de superficie"
+    },
+    {
+     "id": "MET-12-09",
+     "titulo": "Representación del relieve"
+    },
+    {
+     "id": "MET-12-10",
+     "titulo": "Resolución espacial"
+    },
+    {
+     "id": "MET-12-11",
+     "titulo": "Horizonte de predictibilidad"
+    },
+    {
+     "id": "MET-12-12",
+     "titulo": "Caos atmosférico"
+    },
+    {
+     "id": "MET-12-13",
+     "titulo": "Modelos globales"
+    },
+    {
+     "id": "MET-12-14",
+     "titulo": "Modelos regionales"
+    },
+    {
+     "id": "MET-12-15",
+     "titulo": "Ensembles meteorológicos"
+    },
+    {
+     "id": "MET-12-20",
+     "titulo": "Proyecto: comparación modelo-observación"
+    },
+    {
+     "id": "MET-12-21",
+     "titulo": "Estructura interna de un modelo de circulación"
+    },
+    {
+     "id": "MET-12-22",
+     "titulo": "Modelos hidrostáticos versus no hidrostáticos"
+    },
+    {
+     "id": "MET-12-23",
+     "titulo": "Condiciones de superficie marina variables"
+    },
+    {
+     "id": "MET-12-24",
+     "titulo": "Superficies de coordenadas sigma"
+    },
+    {
+     "id": "MET-12-25",
+     "titulo": "Coordenadas híbridas de presión"
+    },
+    {
+     "id": "MET-12-26",
+     "titulo": "Esquema numérico de advección"
+    },
+    {
+     "id": "MET-12-27",
+     "titulo": "Difusión artificial y estabilidad"
+    },
+    {
+     "id": "MET-12-28",
+     "titulo": "Conservación de masa en discretización"
+    },
+    {
+     "id": "MET-12-29",
+     "titulo": "Conservación de energía numérica"
+    },
+    {
+     "id": "MET-12-30",
+     "titulo": "Capa límite turbulenta parametrizada"
+    },
+    {
+     "id": "MET-12-31",
+     "titulo": "Interacción suelo-atmósfera"
+    },
+    {
+     "id": "MET-12-32",
+     "titulo": "Parametrización de radiación"
+    },
+    {
+     "id": "MET-12-33",
+     "titulo": "Esquemas de microfísica comparados"
+    },
+    {
+     "id": "MET-12-34",
+     "titulo": "Convección submalla versus explícita"
+    },
+    {
+     "id": "MET-12-35",
+     "titulo": "Asimilación 3D-Var"
+    },
+    {
+     "id": "MET-12-36",
+     "titulo": "Asimilación 4D-Var"
+    },
+    {
+     "id": "MET-12-37",
+     "titulo": "Filtro de Kalman por conjuntos"
+    },
+    {
+     "id": "MET-12-38",
+     "titulo": "Observaciones de radar en asimilación"
+    },
+    {
+     "id": "MET-12-39",
+     "titulo": "Asimilación satelital de radiancias"
+    },
+    {
+     "id": "MET-12-40",
+     "titulo": "Perturbación de condiciones iniciales"
+    },
+    {
+     "id": "MET-12-41",
+     "titulo": "Perturbación de física en ensambles"
+    },
+    {
+     "id": "MET-12-42",
+     "titulo": "Modelos acoplados océano-atmósfera"
+    },
+    {
+     "id": "MET-12-43",
+     "titulo": "Configuración reproducible de WRF"
+    },
+    {
+     "id": "MET-12-44",
+     "titulo": "Descarga de reanálisis ERA5"
+    },
+    {
+     "id": "MET-12-53",
+     "titulo": "Incertidumbre estructural y paramétrica"
+    },
+    {
+     "id": "MET-12-54",
+     "titulo": "Costos computacionales y huella energética"
+    },
+    {
+     "id": "MET-12-55",
+     "titulo": "Proyecto de hindcast regional documentado"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "titulo": "Verificación, postproceso y pronóstico probabilístico",
+   "meta_clases": 50,
+   "objetivo": "Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta.",
+   "temas_obligatorios": "por qué verificar; atributos de calidad (sesgo, exactitud, discriminación, confiabilidad, resolución); error absoluto y cuadrático; matriz de contingencia y puntajes (POD, FAR, CSI, ETS); puntaje de Brier y su descomposición; diagramas de confiabilidad; ROC; CRPS; diagramas de rango; skill scores frente a climatología y persistencia; diagramas de Taylor; verificación espacial (FSS, objetos); verificación de eventos raros; postproceso estadístico (MOS, regresión, EMOS, BMA); corrección de sesgos y reducción de escala; valor económico del pronóstico (costo-pérdida); pronóstico basado en impactos; comunicación de probabilidades",
+   "fuera_de_alcance": "IA (bloque 18)",
+   "bloques_previos": [
+    13,
+    16
+   ],
+   "legado": [
+    {
+     "id": "MET-11-14",
+     "titulo": "Validación temporal"
+    },
+    {
+     "id": "MET-11-15",
+     "titulo": "Error absoluto y cuadrático"
+    },
+    {
+     "id": "MET-11-16",
+     "titulo": "Matriz de contingencia"
+    },
+    {
+     "id": "MET-11-17",
+     "titulo": "Brier score y probabilidades"
+    },
+    {
+     "id": "MET-12-16",
+     "titulo": "Postprocesamiento estadístico"
+    },
+    {
+     "id": "MET-12-17",
+     "titulo": "Downscaling y sesgos"
+    },
+    {
+     "id": "MET-12-18",
+     "titulo": "Verificación de pronósticos"
+    },
+    {
+     "id": "MET-12-45",
+     "titulo": "Análisis de sesgo sistemático por región"
+    },
+    {
+     "id": "MET-12-46",
+     "titulo": "Verificación por escala temporal"
+    },
+    {
+     "id": "MET-12-47",
+     "titulo": "Diagramas de Taylor y sus límites"
+    },
+    {
+     "id": "MET-12-48",
+     "titulo": "Diagramas de rango para conjuntos"
+    },
+    {
+     "id": "MET-12-49",
+     "titulo": "CRPS y pronóstico probabilístico"
+    },
+    {
+     "id": "MET-12-50",
+     "titulo": "Diagramas de confiabilidad"
+    },
+    {
+     "id": "MET-12-51",
+     "titulo": "Skill scores frente a climatología"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "titulo": "Inteligencia artificial aplicada a la meteorología",
+   "meta_clases": 60,
+   "objetivo": "Construir y evaluar modelos de aprendizaje automático con comparación justa frente a líneas base y modelos físicos.",
+   "temas_obligatorios": "fundamentos de aprendizaje automático; datos, etiquetas y separación cronológica; fuga temporal y espacial; líneas base (persistencia, climatología); ingeniería de características; regresión regularizada; árboles, bosques y gradient boosting; clasificación de eventos y desbalance; redes neuronales; CNN y U-Net para precipitación; LSTM y redes temporales; transformers; redes de grafos y modelos fundacionales (GraphCast, Pangu, FourCastNet, AIFS); nowcasting con flujo óptico y aprendizaje profundo; modelos híbridos físico-estadísticos; predicción probabilística, cuantiles y predicción conformal; calibración; explicabilidad (SHAP) y sus límites; evaluación fuera de distribución y deriva; datos sintéticos; MLOps; gobernanza, sesgos territoriales y aprobación humana",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    5,
+    13,
+    16,
+    17
+   ],
+   "legado": [
+    {
+     "id": "MET-13-01",
+     "titulo": "Fundamentos de aprendizaje automático"
+    },
+    {
+     "id": "MET-13-02",
+     "titulo": "Datos de entrenamiento y etiquetas"
+    },
+    {
+     "id": "MET-13-03",
+     "titulo": "Separación cronológica de datos"
+    },
+    {
+     "id": "MET-13-04",
+     "titulo": "Ingeniería de características"
+    },
+    {
+     "id": "MET-13-05",
+     "titulo": "Modelos de regresión"
+    },
+    {
+     "id": "MET-13-06",
+     "titulo": "Clasificación de eventos"
+    },
+    {
+     "id": "MET-13-07",
+     "titulo": "Árboles y ensamblados"
+    },
+    {
+     "id": "MET-13-08",
+     "titulo": "Redes neuronales básicas"
+    },
+    {
+     "id": "MET-13-09",
+     "titulo": "Modelos de series temporales"
+    },
+    {
+     "id": "MET-13-10",
+     "titulo": "Aprendizaje profundo espacial"
+    },
+    {
+     "id": "MET-13-11",
+     "titulo": "Predicción probabilística"
+    },
+    {
+     "id": "MET-13-12",
+     "titulo": "Calibración"
+    },
+    {
+     "id": "MET-13-13",
+     "titulo": "Métricas de eventos raros"
+    },
+    {
+     "id": "MET-13-14",
+     "titulo": "Desbalance de clases"
+    },
+    {
+     "id": "MET-13-15",
+     "titulo": "Explicabilidad y sensibilidad"
+    },
+    {
+     "id": "MET-13-16",
+     "titulo": "Cambio de distribución"
+    },
+    {
+     "id": "MET-13-17",
+     "titulo": "Integración de modelos físicos e IA"
+    },
+    {
+     "id": "MET-13-18",
+     "titulo": "Gobernanza, sesgos y auditoría"
+    },
+    {
+     "id": "MET-13-19",
+     "titulo": "IA asistente con aprobación humana"
+    },
+    {
+     "id": "MET-13-20",
+     "titulo": "Proyecto: pronóstico experimental reproducible"
+    },
+    {
+     "id": "MET-13-21",
+     "titulo": "Persistencia y climatología como líneas base IA"
+    },
+    {
+     "id": "MET-13-22",
+     "titulo": "Riesgo de fuga temporal en ventanas"
+    },
+    {
+     "id": "MET-13-23",
+     "titulo": "Separación por evento y por estación"
+    },
+    {
+     "id": "MET-13-24",
+     "titulo": "Dependencia espacial entre estaciones"
+    },
+    {
+     "id": "MET-13-25",
+     "titulo": "Imputación entrenada solo con datos históricos"
+    },
+    {
+     "id": "MET-13-26",
+     "titulo": "Ajuste de hiperparámetros sin contaminación"
+    },
+    {
+     "id": "MET-13-27",
+     "titulo": "Ingeniería de rasgos geográficos"
+    },
+    {
+     "id": "MET-13-28",
+     "titulo": "Embeddings de variables meteorológicas"
+    },
+    {
+     "id": "MET-13-29",
+     "titulo": "Gradient boosting para temperatura"
+    },
+    {
+     "id": "MET-13-30",
+     "titulo": "Bosques aleatorios para lluvia"
+    },
+    {
+     "id": "MET-13-31",
+     "titulo": "Cuantiles condicionales con árboles"
+    },
+    {
+     "id": "MET-13-32",
+     "titulo": "Redes LSTM para estaciones"
+    },
+    {
+     "id": "MET-13-33",
+     "titulo": "Redes temporales convolucionales"
+    },
+    {
+     "id": "MET-13-34",
+     "titulo": "Transformers para tiempo atmosférico"
+    },
+    {
+     "id": "MET-13-35",
+     "titulo": "Redes convolucionales de precipitación"
+    },
+    {
+     "id": "MET-13-36",
+     "titulo": "Modelos de grafos para sensores"
+    },
+    {
+     "id": "MET-13-37",
+     "titulo": "Pronósticos de trayectoria de tormentas"
+    },
+    {
+     "id": "MET-13-38",
+     "titulo": "Nowcasting con flujo óptico"
+    },
+    {
+     "id": "MET-13-39",
+     "titulo": "Modelos fundacionales meteorológicos"
+    },
+    {
+     "id": "MET-13-40",
+     "titulo": "Diferencia entre IA y modelos dinámicos"
+    },
+    {
+     "id": "MET-13-41",
+     "titulo": "Predicciones híbridas físico-estadísticas"
+    },
+    {
+     "id": "MET-13-42",
+     "titulo": "Evaluación out-of-distribution"
+    },
+    {
+     "id": "MET-13-43",
+     "titulo": "Incertidumbre epistémica y aleatoria"
+    },
+    {
+     "id": "MET-13-44",
+     "titulo": "Conformal prediction temporal"
+    },
+    {
+     "id": "MET-13-45",
+     "titulo": "Evaluación de intervalos predictivos"
+    },
+    {
+     "id": "MET-13-46",
+     "titulo": "SHAP y límites de interpretabilidad"
+    },
+    {
+     "id": "MET-13-47",
+     "titulo": "Auditoría de sesgos territoriales"
+    },
+    {
+     "id": "MET-13-48",
+     "titulo": "Datos sintéticos para escenarios raros"
+    },
+    {
+     "id": "MET-13-49",
+     "titulo": "Detección de deriva y retraining controlado"
+    },
+    {
+     "id": "MET-13-50",
+     "titulo": "MLOps de modelos meteorológicos"
+    },
+    {
+     "id": "MET-13-51",
+     "titulo": "Seguridad de modelos de predicción"
+    },
+    {
+     "id": "MET-13-52",
+     "titulo": "Explicaciones para usuarios no técnicos"
+    },
+    {
+     "id": "MET-13-53",
+     "titulo": "Proyecto de comparación justa entre IA y NWP"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "titulo": "Clima y cambio climático",
+   "meta_clases": 60,
+   "objetivo": "Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución.",
+   "temas_obligatorios": "normales climatológicas, anomalías y tendencias; sistema climático y retroalimentaciones; sensibilidad climática; forzamientos naturales y antropogénicos; registro instrumental y paleoclima; IPCC AR6 y cómo leerlo; escenarios SSP y RCP; modelos climáticos y CMIP6; incertidumbre de proyecciones; reducción de escala estadística y dinámica; detección y atribución; atribución de eventos extremos; cambios en extremos (calor, lluvia, sequía); megasequía de Chile central; aumento del nivel del mar; retroceso glaciar andino; cambio climático en Chile por macrozona; mitigación y Acuerdo de París; Ley Marco de Cambio Climático de Chile; adaptación; comunicación y desinformación climática",
+   "fuera_de_alcance": "adaptación territorial detallada (bloque 26)",
+   "bloques_previos": [
+    10,
+    13,
+    15
+   ],
+   "legado": [
+    {
+     "id": "MET-10-14",
+     "titulo": "Anomalías climáticas"
+    },
+    {
+     "id": "MET-10-16",
+     "titulo": "Tendencias climáticas"
+    },
+    {
+     "id": "MET-10-17",
+     "titulo": "Atribución versus asociación"
+    },
+    {
+     "id": "MET-10-18",
+     "titulo": "Cambio climático y extremos"
+    },
+    {
+     "id": "MET-10-19",
+     "titulo": "Escenarios climáticos"
+    },
+    {
+     "id": "MET-10-20",
+     "titulo": "Proyecto: atlas climático regional"
+    },
+    {
+     "id": "MET-10-38",
+     "titulo": "Anillos de árboles y paleoclimatología"
+    },
+    {
+     "id": "MET-10-39",
+     "titulo": "Núcleos de hielo como registro"
+    },
+    {
+     "id": "MET-10-40",
+     "titulo": "Detección y atribución climática"
+    },
+    {
+     "id": "MET-10-41",
+     "titulo": "Reducción de escala estadística climática"
+    },
+    {
+     "id": "MET-10-42",
+     "titulo": "Reducción de escala dinámica climática"
+    },
+    {
+     "id": "MET-10-43",
+     "titulo": "Incertidumbre de proyecciones futuras"
+    },
+    {
+     "id": "MET-14-19",
+     "titulo": "Atribución de eventos extremos"
+    },
+    {
+     "id": "MET-14-49",
+     "titulo": "Atribución rápida de un extremo"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "titulo": "Meteorología aplicada a sectores",
+   "meta_clases": 60,
+   "objetivo": "Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras.",
+   "temas_obligatorios": "meteorología aeronáutica (METAR, TAF, SIGMET, engelamiento, turbulencia, cizalladura, ceniza); meteorología marítima (oleaje, viento, avisos a navegantes, puertos); agrometeorología (heladas, grados-día, evapotranspiración, riego, fenología, INIA); energía (recurso eólico, solar en Atacama, hidroelectricidad, demanda); salud (calor, frío, UV, polen, calidad del aire); transporte terrestre y vialidad invernal; minería en altura; construcción e ingeniería (cargas de viento y nieve); turismo y montaña; seguros y finanzas; servicios climáticos; comunicación sectorial",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    14,
+    16,
+    17
+   ],
+   "legado": [
+    {
+     "id": "MET-20-59",
+     "titulo": "Proyecto de agrometeorología aplicada"
+    },
+    {
+     "id": "MET-20-60",
+     "titulo": "Proyecto de energía eólica y solar"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "titulo": "Fenómenos extremos y tiempo severo",
+   "meta_clases": 65,
+   "objetivo": "Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse.",
+   "temas_obligatorios": "severidad, rareza e impacto; tormentas convectivas: ciclo de vida, unicelulares, multicelulares, superceldas, mesociclones; sistemas convectivos de mesoescala y líneas de turbonada; derechos; rayos: electrificación, tipos de descarga, densidad, seguridad; granizo y su formación; vientos destructivos, reventones y microbursts; tornados y trombas marinas (incluidos los de Chile 2019); nevadas intensas, ventiscas, avalanchas; heladas y olas de frío; lluvia sobre nieve; tormentas altoandinas y de verano; ciclones extratropicales intensos; ríos atmosféricos extremos; ciclones subtropicales y tropicales; tormentas de polvo; índices de severidad; climatología de eventos severos en Chile",
+   "fuera_de_alcance": "calor extremo e incendios (bloque 23); hidrología de crecidas (bloque 22)",
+   "bloques_previos": [
+    7,
+    14
+   ],
+   "legado": [
+    {
+     "id": "MET-14-01",
+     "titulo": "Conceptos de severidad y rareza"
+    },
+    {
+     "id": "MET-14-02",
+     "titulo": "Riesgo compuesto"
+    },
+    {
+     "id": "MET-14-03",
+     "titulo": "Precipitación intensa"
+    },
+    {
+     "id": "MET-14-04",
+     "titulo": "Tormentas convectivas"
+    },
+    {
+     "id": "MET-14-05",
+     "titulo": "Rayos y truenos"
+    },
+    {
+     "id": "MET-14-06",
+     "titulo": "Granizo severo"
+    },
+    {
+     "id": "MET-14-07",
+     "titulo": "Vientos destructivos"
+    },
+    {
+     "id": "MET-14-08",
+     "titulo": "Tornados"
+    },
+    {
+     "id": "MET-14-09",
+     "titulo": "Trombas marinas"
+    },
+    {
+     "id": "MET-14-10",
+     "titulo": "Nieve intensa"
+    },
+    {
+     "id": "MET-14-11",
+     "titulo": "Ventiscas y congelamiento"
+    },
+    {
+     "id": "MET-14-12",
+     "titulo": "Heladas extremas"
+    },
+    {
+     "id": "MET-14-14",
+     "titulo": "Olas de frío"
+    },
+    {
+     "id": "MET-14-15",
+     "titulo": "Tormentas de polvo"
+    },
+    {
+     "id": "MET-14-17",
+     "titulo": "Ríos atmosféricos extremos"
+    },
+    {
+     "id": "MET-14-18",
+     "titulo": "Ciclones extratropicales"
+    },
+    {
+     "id": "MET-14-20",
+     "titulo": "Proyecto: fichas de amenazas"
+    },
+    {
+     "id": "MET-14-21",
+     "titulo": "Índices compuestos de severidad extrema"
+    },
+    {
+     "id": "MET-14-22",
+     "titulo": "Vientos descendentes y microburst"
+    },
+    {
+     "id": "MET-14-23",
+     "titulo": "Derechos meteorológicos y líneas de turbonada"
+    },
+    {
+     "id": "MET-14-24",
+     "titulo": "Superceldas y mesociclones"
+    },
+    {
+     "id": "MET-14-25",
+     "titulo": "Sistemas convectivos de mesoescala"
+    },
+    {
+     "id": "MET-14-26",
+     "titulo": "Complejos convectivos nocturnos"
+    },
+    {
+     "id": "MET-14-27",
+     "titulo": "Entrenamiento de células y lluvias persistentes"
+    },
+    {
+     "id": "MET-14-28",
+     "titulo": "Descargas nube-tierra y nube-nube"
+    },
+    {
+     "id": "MET-14-29",
+     "titulo": "Densidad de rayos e indicadores"
+    },
+    {
+     "id": "MET-14-30",
+     "titulo": "Granizo y estructura vertical tormentosa"
+    },
+    {
+     "id": "MET-14-31",
+     "titulo": "Corrientes ascendentes intensas"
+    },
+    {
+     "id": "MET-14-32",
+     "titulo": "Tornadogénesis y sus incertidumbres"
+    },
+    {
+     "id": "MET-14-33",
+     "titulo": "Climatología de tornados en Chile"
+    },
+    {
+     "id": "MET-14-34",
+     "titulo": "Meteorología del invierno altiplánico"
+    },
+    {
+     "id": "MET-14-35",
+     "titulo": "Tormentas altoandinas de verano"
+    },
+    {
+     "id": "MET-14-36",
+     "titulo": "Ciclones subtropicales atípicos"
+    },
+    {
+     "id": "MET-14-37",
+     "titulo": "Ciclones tropicales y expansión de alcance"
+    },
+    {
+     "id": "MET-14-38",
+     "titulo": "Acumulación extrema de nieve en cordillera"
+    },
+    {
+     "id": "MET-14-39",
+     "titulo": "Ventisqueros y avalanchas como riesgo asociado"
+    },
+    {
+     "id": "MET-14-40",
+     "titulo": "Lluvia cálida sobre nieve"
+    },
+    {
+     "id": "MET-14-46",
+     "titulo": "Frío extremo y congelación de superficies"
+    },
+    {
+     "id": "MET-14-47",
+     "titulo": "Tormentas de arena y polvo árido"
+    },
+    {
+     "id": "MET-14-50",
+     "titulo": "Riesgo de falsos positivos en extremos"
+    },
+    {
+     "id": "MET-14-51",
+     "titulo": "Mapas multivariados de amenaza extrema"
+    },
+    {
+     "id": "MET-14-52",
+     "titulo": "Proyecto de catálogo regional de eventos severos"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "titulo": "Hidrometeorología: crecidas, aluviones y remociones en masa",
+   "meta_clases": 65,
+   "objetivo": "Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.",
+   "temas_obligatorios": "ciclo hidrológico y balance hídrico; cuencas, subcuencas y quebradas; delimitación con modelos de elevación; infiltración y escorrentía; humedad antecedente; hidrograma, flujo base e hidrograma unitario; método racional y límites; modelos lluvia-escorrentía (HEC-HMS); tránsito de crecidas (Muskingum); hidráulica de cauces (HEC-RAS conceptual); aforos y curvas de descarga; red DGA; crecidas repentinas; inundación pluvial, fluvial y urbana; drenaje urbano sostenible; aluviones y flujos de detritos; remoción en masa y umbrales de lluvia; isoterma cero y área aportante; abanicos aluviales y sedimentos; embalses; puentes y alcantarillas; mapas de inundabilidad; pronóstico hidrológico por conjuntos; eventos históricos (Atacama 2015, Antofagasta 1991, Chile central)",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    7,
+    13,
+    21
+   ],
+   "legado": [
+    {
+     "id": "MET-12-19",
+     "titulo": "Modelos de impacto hidrológico"
+    },
+    {
+     "id": "MET-12-52",
+     "titulo": "Modelado hidrológico con forzantes meteorológicas"
+    },
+    {
+     "id": "MET-15-01",
+     "titulo": "Ciclo hidrológico en cuencas"
+    },
+    {
+     "id": "MET-15-02",
+     "titulo": "Balance hídrico"
+    },
+    {
+     "id": "MET-15-03",
+     "titulo": "Cuenca, subcuenca y quebrada"
+    },
+    {
+     "id": "MET-15-04",
+     "titulo": "Infiltración y escorrentía"
+    },
+    {
+     "id": "MET-15-05",
+     "titulo": "Intensidad-duración-frecuencia"
+    },
+    {
+     "id": "MET-15-06",
+     "titulo": "Humedad antecedente del suelo"
+    },
+    {
+     "id": "MET-15-07",
+     "titulo": "Respuesta hidrológica"
+    },
+    {
+     "id": "MET-15-08",
+     "titulo": "Aforos y caudales"
+    },
+    {
+     "id": "MET-15-09",
+     "titulo": "Estaciones DGA"
+    },
+    {
+     "id": "MET-15-10",
+     "titulo": "Crecidas repentinas"
+    },
+    {
+     "id": "MET-15-11",
+     "titulo": "Inundación pluvial"
+    },
+    {
+     "id": "MET-15-12",
+     "titulo": "Inundación fluvial"
+    },
+    {
+     "id": "MET-15-13",
+     "titulo": "Desbordes urbanos"
+    },
+    {
+     "id": "MET-15-14",
+     "titulo": "Aluviones y flujos de detritos"
+    },
+    {
+     "id": "MET-15-15",
+     "titulo": "Remoción en masa y pendientes"
+    },
+    {
+     "id": "MET-15-16",
+     "titulo": "Mapas de inundabilidad"
+    },
+    {
+     "id": "MET-15-17",
+     "titulo": "Modelación de cuencas"
+    },
+    {
+     "id": "MET-15-18",
+     "titulo": "Umbrales y limitaciones"
+    },
+    {
+     "id": "MET-15-19",
+     "titulo": "Evacuación según autoridad"
+    },
+    {
+     "id": "MET-15-20",
+     "titulo": "Proyecto: simulacro inundación-aluvión"
+    },
+    {
+     "id": "MET-15-21",
+     "titulo": "Separación de flujo base y escorrentía"
+    },
+    {
+     "id": "MET-15-22",
+     "titulo": "Hidrogramas unitarios"
+    },
+    {
+     "id": "MET-15-23",
+     "titulo": "Método racional y límites de aplicación"
+    },
+    {
+     "id": "MET-15-24",
+     "titulo": "Modelación lluvia-escorrentía con HEC-HMS"
+    },
+    {
+     "id": "MET-15-25",
+     "titulo": "Enrutamiento Muskingum"
+    },
+    {
+     "id": "MET-15-26",
+     "titulo": "Modelación hidráulica conceptual con HEC-RAS"
+    },
+    {
+     "id": "MET-15-27",
+     "titulo": "Modelo de elevación digital y errores"
+    },
+    {
+     "id": "MET-15-28",
+     "titulo": "Delimitación automatizada de cuencas"
+    },
+    {
+     "id": "MET-15-29",
+     "titulo": "Red hidrológica y conectividad"
+    },
+    {
+     "id": "MET-15-30",
+     "titulo": "Curvas de gasto y cambios de sección"
+    },
+    {
+     "id": "MET-15-31",
+     "titulo": "Sesgos de sensores de nivel"
+    },
+    {
+     "id": "MET-15-32",
+     "titulo": "Pronóstico de crecidas por conjuntos"
+    },
+    {
+     "id": "MET-15-33",
+     "titulo": "Gestión de embalses y vertederos"
+    },
+    {
+     "id": "MET-15-34",
+     "titulo": "Fallas de drenaje pluvial"
+    },
+    {
+     "id": "MET-15-35",
+     "titulo": "Infraestructura verde y soluciones basadas en naturaleza"
+    },
+    {
+     "id": "MET-15-36",
+     "titulo": "Sistemas de drenaje urbano sostenible"
+    },
+    {
+     "id": "MET-15-37",
+     "titulo": "Inundación repentina en quebradas"
+    },
+    {
+     "id": "MET-15-38",
+     "titulo": "Flujos hiperconcentrados y detritos"
+    },
+    {
+     "id": "MET-15-39",
+     "titulo": "Sedimentos y granulometría"
+    },
+    {
+     "id": "MET-15-40",
+     "titulo": "Geomorfología de abanicos aluviales"
+    },
+    {
+     "id": "MET-15-41",
+     "titulo": "Umbrales de lluvia académicos versus oficiales"
+    },
+    {
+     "id": "MET-15-42",
+     "titulo": "Deslizamientos activados por precipitación"
+    },
+    {
+     "id": "MET-15-43",
+     "titulo": "Caída de rocas tras ciclos de lluvia"
+    },
+    {
+     "id": "MET-15-44",
+     "titulo": "Lluvia sobre nieve y crecidas"
+    },
+    {
+     "id": "MET-15-45",
+     "titulo": "Taponamiento de cauces por material flotante"
+    },
+    {
+     "id": "MET-15-46",
+     "titulo": "Puentes, alcantarillas y vulnerabilidad"
+    },
+    {
+     "id": "MET-15-47",
+     "titulo": "Modelación de inundación con incertidumbre"
+    },
+    {
+     "id": "MET-15-48",
+     "titulo": "Integridad de diques y defensas fluviales"
+    },
+    {
+     "id": "MET-15-49",
+     "titulo": "Consecuencias aguas abajo de fallas hidráulicas"
+    },
+    {
+     "id": "MET-15-50",
+     "titulo": "Contaminación de agua en inundaciones"
+    },
+    {
+     "id": "MET-15-51",
+     "titulo": "Seguridad al volver tras una inundación"
+    },
+    {
+     "id": "MET-15-52",
+     "titulo": "Revisión de eventos históricos del norte de Chile"
+    },
+    {
+     "id": "MET-15-53",
+     "titulo": "Revisión de eventos históricos de Chile central"
+    },
+    {
+     "id": "MET-15-54",
+     "titulo": "Proyecto de simulación de cuenca sintética"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "titulo": "Incendios, sequía, calor extremo y calidad del aire",
+   "meta_clases": 60,
+   "objetivo": "Explicar cómo el tiempo y el clima condicionan incendios, sequías, olas de calor y humo, y cómo se reduce la exposición.",
+   "temas_obligatorios": "triángulo y comportamiento del fuego; combustibles y su humedad; viento, pendiente y propagación; índices de peligro (FWI canadiense); fuego de copa; piroconvección y pirocumulonimbos; vientos foehn y megaincendios (2017, 2023, Valparaíso 2024); interfaz urbano-forestal; humo: transporte, dispersión, salud; MP2,5 y normas; refugios de aire limpio; sequía meteorológica, agrícola, hidrológica y socioeconómica; SPI y SPEI; evapotranspiración; megasequía; agua potable y suministro; olas de calor: definición, mecanismos, mortalidad; calor húmedo, bulbo húmedo, WBGT; isla de calor y desigualdad; trabajadores expuestos; planes de enfriamiento; comunicación de riesgo de incendio y calor",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    6,
+    9,
+    19,
+    21
+   ],
+   "legado": [
+    {
+     "id": "MET-14-13",
+     "titulo": "Olas de calor"
+    },
+    {
+     "id": "MET-14-41",
+     "titulo": "Incendios con piroconvección"
+    },
+    {
+     "id": "MET-14-42",
+     "titulo": "Incendios y nubes pyrocumulonimbus"
+    },
+    {
+     "id": "MET-14-43",
+     "titulo": "Eventos de calor húmedo"
+    },
+    {
+     "id": "MET-14-44",
+     "titulo": "Temperatura de bulbo húmedo en salud"
+    },
+    {
+     "id": "MET-14-45",
+     "titulo": "Índices WBGT y restricciones"
+    },
+    {
+     "id": "MET-16-01",
+     "titulo": "Tiempo meteorológico y comportamiento del fuego"
+    },
+    {
+     "id": "MET-16-02",
+     "titulo": "Combustibles vegetales"
+    },
+    {
+     "id": "MET-16-03",
+     "titulo": "Humedad de combustibles"
+    },
+    {
+     "id": "MET-16-04",
+     "titulo": "Viento y propagación"
+    },
+    {
+     "id": "MET-16-05",
+     "titulo": "Topografía y fuego"
+    },
+    {
+     "id": "MET-16-06",
+     "titulo": "Índices de peligro de incendio"
+    },
+    {
+     "id": "MET-16-07",
+     "titulo": "Ignición humana y natural"
+    },
+    {
+     "id": "MET-16-08",
+     "titulo": "Sequía meteorológica"
+    },
+    {
+     "id": "MET-16-09",
+     "titulo": "Sequía agrícola e hidrológica"
+    },
+    {
+     "id": "MET-16-10",
+     "titulo": "Evapotranspiración"
+    },
+    {
+     "id": "MET-16-11",
+     "titulo": "Estrés hídrico"
+    },
+    {
+     "id": "MET-16-12",
+     "titulo": "Olas de calor y salud"
+    },
+    {
+     "id": "MET-16-13",
+     "titulo": "Humedad y sensación térmica"
+    },
+    {
+     "id": "MET-16-14",
+     "titulo": "Efectos del humo"
+    },
+    {
+     "id": "MET-16-15",
+     "titulo": "Calidad del aire y partículas"
+    },
+    {
+     "id": "MET-16-16",
+     "titulo": "Exposición de comunidades"
+    },
+    {
+     "id": "MET-16-17",
+     "titulo": "Interfaz urbano-rural"
+    },
+    {
+     "id": "MET-16-18",
+     "titulo": "Planes de evacuación"
+    },
+    {
+     "id": "MET-16-19",
+     "titulo": "Comunicación de riesgo de incendio"
+    },
+    {
+     "id": "MET-16-20",
+     "titulo": "Proyecto: plan preventivo territorial"
+    },
+    {
+     "id": "MET-16-21",
+     "titulo": "Triángulo del fuego y condiciones atmosféricas"
+    },
+    {
+     "id": "MET-16-22",
+     "titulo": "Índice canadiense FWI explicado"
+    },
+    {
+     "id": "MET-16-23",
+     "titulo": "Índices de sequía SPI y SPEI"
+    },
+    {
+     "id": "MET-16-24",
+     "titulo": "Duración de la temporada seca"
+    },
+    {
+     "id": "MET-16-25",
+     "titulo": "Fenología vegetal y riesgo de ignición"
+    },
+    {
+     "id": "MET-16-26",
+     "titulo": "Humedad fina de combustible muerto"
+    },
+    {
+     "id": "MET-16-27",
+     "titulo": "Fuego de copa y transición"
+    },
+    {
+     "id": "MET-16-28",
+     "titulo": "Vientos foehn y episodios de incendios"
+    },
+    {
+     "id": "MET-16-29",
+     "titulo": "Humo como aerosol atmosférico"
+    },
+    {
+     "id": "MET-16-30",
+     "titulo": "Transporte regional de humo"
+    },
+    {
+     "id": "MET-16-31",
+     "titulo": "Dispersión lagrangiana de humo"
+    },
+    {
+     "id": "MET-16-32",
+     "titulo": "Calidad del aire y norma de exposición"
+    },
+    {
+     "id": "MET-16-33",
+     "titulo": "Diseño de refugios de aire limpio"
+    },
+    {
+     "id": "MET-16-34",
+     "titulo": "Plan de enfriamiento para comunidad"
+    },
+    {
+     "id": "MET-16-35",
+     "titulo": "Isla de calor y desigualdad térmica"
+    },
+    {
+     "id": "MET-16-36",
+     "titulo": "Enfermedades por calor y alerta sanitaria"
+    },
+    {
+     "id": "MET-16-37",
+     "titulo": "Riesgos térmicos para trabajadores"
+    },
+    {
+     "id": "MET-16-38",
+     "titulo": "Sequía y suministro de agua urbana"
+    },
+    {
+     "id": "MET-16-39",
+     "titulo": "Sequía y derechos de agua: marco general"
+    },
+    {
+     "id": "MET-16-40",
+     "titulo": "Manejo preventivo del paisaje"
+    },
+    {
+     "id": "MET-16-41",
+     "titulo": "Protección de viviendas en interfaz"
+    },
+    {
+     "id": "MET-16-42",
+     "titulo": "Retorno seguro tras incendios"
+    },
+    {
+     "id": "MET-16-43",
+     "titulo": "Pronóstico de riesgo de incendio con límites"
+    },
+    {
+     "id": "MET-16-44",
+     "titulo": "Ejercicios de refugio frente a humo"
+    },
+    {
+     "id": "MET-16-45",
+     "titulo": "Caso forestal de Chile central"
+    },
+    {
+     "id": "MET-16-46",
+     "titulo": "Proyecto de análisis calor-humo-sequía"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "titulo": "Amenazas costeras, geofísicas y cadenas multiamenaza",
+   "meta_clases": 60,
+   "objetivo": "Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.",
+   "temas_obligatorios": "marejadas y oleaje extremo; marea meteorológica y nivel del mar; erosión costera; tsunami como amenaza geofísica (señales naturales, evacuación, rol del SHOA); sismo y tsunami no se pronostican con modelos meteorológicos; volcanes: tipos de erupción, columna eruptiva, dispersión de ceniza y viento, lahares; rol de SERNAGEOMIN; ceniza y aviación; riesgo sistémico; amenazas simultáneas y compuestas; efectos en cascada; infraestructura crítica e interdependencias (agua, energía, telecomunicaciones, transporte, salud); Natech; árboles de falla y FMEA; grafos de interdependencia; aislamiento territorial; seguridad hídrica y alimentaria; grupos en mayor vulnerabilidad; escenarios encadenados",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    15,
+    21,
+    22
+   ],
+   "legado": [
+    {
+     "id": "MET-14-16",
+     "titulo": "Marejadas y oleaje"
+    },
+    {
+     "id": "MET-14-48",
+     "titulo": "Efectos de aerosoles volcánicos"
+    },
+    {
+     "id": "MET-17-01",
+     "titulo": "Amenazas naturales versus desastres"
+    },
+    {
+     "id": "MET-17-02",
+     "titulo": "Amenazas simultáneas"
+    },
+    {
+     "id": "MET-17-03",
+     "titulo": "Lluvia y deslizamiento"
+    },
+    {
+     "id": "MET-17-04",
+     "titulo": "Lluvia y cortes de energía"
+    },
+    {
+     "id": "MET-17-05",
+     "titulo": "Tormenta y falla de telecomunicaciones"
+    },
+    {
+     "id": "MET-17-06",
+     "titulo": "Vientos y daños en techumbres"
+    },
+    {
+     "id": "MET-17-07",
+     "titulo": "Sequía y fuego"
+    },
+    {
+     "id": "MET-17-08",
+     "titulo": "Calor y vulnerabilidad sanitaria"
+    },
+    {
+     "id": "MET-17-09",
+     "titulo": "Incendio y contaminación atmosférica"
+    },
+    {
+     "id": "MET-17-10",
+     "titulo": "Nieve y aislamiento territorial"
+    },
+    {
+     "id": "MET-17-11",
+     "titulo": "Costas, marejadas e inundación"
+    },
+    {
+     "id": "MET-17-12",
+     "titulo": "Sismo y tsunami como amenaza geofísica"
+    },
+    {
+     "id": "MET-17-13",
+     "titulo": "Volcán y dispersión de ceniza"
+    },
+    {
+     "id": "MET-17-14",
+     "titulo": "Infraestructura crítica"
+    },
+    {
+     "id": "MET-17-15",
+     "titulo": "Hospitales y servicios esenciales"
+    },
+    {
+     "id": "MET-17-16",
+     "titulo": "Transporte, puertos y aeropuertos"
+    },
+    {
+     "id": "MET-17-17",
+     "titulo": "Seguridad alimentaria y agua"
+    },
+    {
+     "id": "MET-17-18",
+     "titulo": "Vulnerabilidad social"
+    },
+    {
+     "id": "MET-17-19",
+     "titulo": "Análisis de escenarios"
+    },
+    {
+     "id": "MET-17-20",
+     "titulo": "Proyecto: matriz de riesgos encadenados"
+    },
+    {
+     "id": "MET-17-21",
+     "titulo": "Concepto de riesgo sistémico"
+    },
+    {
+     "id": "MET-17-22",
+     "titulo": "Escenarios de falla en cascada"
+    },
+    {
+     "id": "MET-17-23",
+     "titulo": "Redes interdependientes de infraestructura"
+    },
+    {
+     "id": "MET-17-24",
+     "titulo": "Dependencia agua-energía"
+    },
+    {
+     "id": "MET-17-25",
+     "titulo": "Dependencia energía-telecomunicaciones"
+    },
+    {
+     "id": "MET-17-26",
+     "titulo": "Dependencia transporte-salud"
+    },
+    {
+     "id": "MET-17-27",
+     "titulo": "Riesgos simultáneos en hospitales"
+    },
+    {
+     "id": "MET-17-28",
+     "titulo": "Aluvión y transporte de sustancias peligrosas"
+    },
+    {
+     "id": "MET-17-29",
+     "titulo": "Natech: accidentes tecnológicos por amenazas naturales"
+    },
+    {
+     "id": "MET-17-30",
+     "titulo": "Falla de suministro de combustible"
+    },
+    {
+     "id": "MET-17-31",
+     "titulo": "Corte prolongado de internet"
+    },
+    {
+     "id": "MET-17-32",
+     "titulo": "Aislamiento de territorios rurales"
+    },
+    {
+     "id": "MET-17-33",
+     "titulo": "Evacuación con accesos bloqueados"
+    },
+    {
+     "id": "MET-17-34",
+     "titulo": "Evacuación con movilidad reducida"
+    },
+    {
+     "id": "MET-17-35",
+     "titulo": "Seguridad del agua tras cortes eléctricos"
+    },
+    {
+     "id": "MET-17-36",
+     "titulo": "Seguridad alimentaria después de temporales"
+    },
+    {
+     "id": "MET-17-37",
+     "titulo": "Migración temporal por eventos extremos"
+    },
+    {
+     "id": "MET-17-38",
+     "titulo": "Riesgo sobre comunidades indígenas"
+    },
+    {
+     "id": "MET-17-39",
+     "titulo": "Riesgo en asentamientos informales"
+    },
+    {
+     "id": "MET-17-40",
+     "titulo": "Riesgo para personas sin vivienda"
+    },
+    {
+     "id": "MET-17-41",
+     "titulo": "Riesgo de fauna y animales de compañía"
+    },
+    {
+     "id": "MET-17-42",
+     "titulo": "Escenarios de apagón e inundación"
+    },
+    {
+     "id": "MET-17-43",
+     "titulo": "Cascada de viento y falla de torres"
+    },
+    {
+     "id": "MET-17-44",
+     "titulo": "Cascada de cenizas y afectación aeronáutica"
+    },
+    {
+     "id": "MET-17-45",
+     "titulo": "Riesgo compuesto sequía-calor-incendio"
+    },
+    {
+     "id": "MET-17-46",
+     "titulo": "Riesgo compuesto lluvia-marea-crecida"
+    },
+    {
+     "id": "MET-17-47",
+     "titulo": "Análisis de árboles de falla"
+    },
+    {
+     "id": "MET-17-48",
+     "titulo": "Análisis de modos y efectos FMEA"
+    },
+    {
+     "id": "MET-17-49",
+     "titulo": "Análisis de interdependencias con grafos"
+    },
+    {
+     "id": "MET-17-50",
+     "titulo": "Simulación de interrupciones prolongadas"
+    },
+    {
+     "id": "MET-17-51",
+     "titulo": "Evaluación probabilística de escenarios"
+    },
+    {
+     "id": "MET-17-52",
+     "titulo": "Ejercicio de mesa multiactor"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "titulo": "Alerta temprana, comunicación y respuesta",
+   "meta_clases": 65,
+   "objetivo": "Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.",
+   "temas_obligatorios": "Marco de Sendai; Alertas Tempranas para Todos y sus cuatro pilares; Ley 21.364 y SINAPRED; roles de SENAPRED, DMC, DGA, SHOA, DIRECTEMAR, SERNAGEOMIN, CONAF, MINSAL; avisos, alertas y alarmas meteorológicas versus alertas de protección civil; orden de evacuación; Sistema de Alerta de Emergencia (SAE) y protocolo CAP; ciclo de vida de una alerta; pronóstico basado en impactos; mensajes claros y accionables; psicología del riesgo y percepción; comunicación accesible (lectura fácil, discapacidad, multilingüismo, pueblos originarios); rumores y desinformación; canales alternativos y radio; Plan Familia Preparada y kit de emergencia; planes escolares, laborales y comunitarios; personas electrodependientes, movilidad reducida, animales; simulacros y ejercicios de mesa; evaluación posterior; ética del aviso",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    14,
+    17,
+    21
+   ],
+   "legado": [
+    {
+     "id": "MET-18-01",
+     "titulo": "Marco SENAPRED y SINAPRED"
+    },
+    {
+     "id": "MET-18-02",
+     "titulo": "Rol de MeteoChile"
+    },
+    {
+     "id": "MET-18-03",
+     "titulo": "Rol de DGA"
+    },
+    {
+     "id": "MET-18-04",
+     "titulo": "Rol de SHOA y DIRECTEMAR"
+    },
+    {
+     "id": "MET-18-05",
+     "titulo": "Rol de SERNAGEOMIN"
+    },
+    {
+     "id": "MET-18-06",
+     "titulo": "Observación y monitoreo multiamenaza"
+    },
+    {
+     "id": "MET-18-07",
+     "titulo": "Avisos y alertamientos oficiales"
+    },
+    {
+     "id": "MET-18-08",
+     "titulo": "Diferenciar pronóstico y orden de evacuación"
+    },
+    {
+     "id": "MET-18-09",
+     "titulo": "Sistema de Alerta de Emergencia SAE"
+    },
+    {
+     "id": "MET-18-10",
+     "titulo": "Fuentes, sellos de tiempo y actualización"
+    },
+    {
+     "id": "MET-18-11",
+     "titulo": "Comunicación accesible"
+    },
+    {
+     "id": "MET-18-12",
+     "titulo": "Mensajes claros y accionables"
+    },
+    {
+     "id": "MET-18-13",
+     "titulo": "Prevención antes del evento"
+    },
+    {
+     "id": "MET-18-14",
+     "titulo": "Conducta durante el evento"
+    },
+    {
+     "id": "MET-18-15",
+     "titulo": "Recuperación después del evento"
+    },
+    {
+     "id": "MET-18-16",
+     "titulo": "Kit de emergencia familiar"
+    },
+    {
+     "id": "MET-18-17",
+     "titulo": "Plan Familia Preparada"
+    },
+    {
+     "id": "MET-18-18",
+     "titulo": "Simulacros y aprendizaje"
+    },
+    {
+     "id": "MET-18-19",
+     "titulo": "Ética del aviso y control de rumores"
+    },
+    {
+     "id": "MET-18-20",
+     "titulo": "Proyecto: tablero educativo de información oficial"
+    },
+    {
+     "id": "MET-18-21",
+     "titulo": "Gobernanza de alertas y competencias institucionales"
+    },
+    {
+     "id": "MET-18-22",
+     "titulo": "Marco Sendai para reducción de riesgos"
+    },
+    {
+     "id": "MET-18-23",
+     "titulo": "Ley 21.364 y SINAPRED"
+    },
+    {
+     "id": "MET-18-24",
+     "titulo": "Planes regionales y comunales de emergencia"
+    },
+    {
+     "id": "MET-18-25",
+     "titulo": "Sistemas de alerta temprana centrados en personas"
+    },
+    {
+     "id": "MET-18-26",
+     "titulo": "Pilar uno: conocimiento de riesgo"
+    },
+    {
+     "id": "MET-18-27",
+     "titulo": "Pilar dos: monitoreo y pronóstico"
+    },
+    {
+     "id": "MET-18-28",
+     "titulo": "Pilar tres: difusión y comunicación"
+    },
+    {
+     "id": "MET-18-29",
+     "titulo": "Pilar cuatro: preparación y respuesta"
+    },
+    {
+     "id": "MET-18-30",
+     "titulo": "Alertamiento meteorológico versus alerta de protección civil"
+    },
+    {
+     "id": "MET-18-31",
+     "titulo": "Ciclo de vida y caducidad de una alerta"
+    },
+    {
+     "id": "MET-18-32",
+     "titulo": "Auditoría de mensaje oficial recibido"
+    },
+    {
+     "id": "MET-18-33",
+     "titulo": "Introducción al protocolo CAP"
+    },
+    {
+     "id": "MET-18-34",
+     "titulo": "Canales alternativos si falla el móvil"
+    },
+    {
+     "id": "MET-18-35",
+     "titulo": "Radio y respaldo de comunicaciones"
+    },
+    {
+     "id": "MET-18-36",
+     "titulo": "Comunicar sin generar pánico"
+    },
+    {
+     "id": "MET-18-37",
+     "titulo": "Diseño de mensajes en lectura fácil"
+    },
+    {
+     "id": "MET-18-38",
+     "titulo": "Diseño inclusivo de alertas para discapacidad auditiva"
+    },
+    {
+     "id": "MET-18-39",
+     "titulo": "Diseño inclusivo para discapacidad visual"
+    },
+    {
+     "id": "MET-18-40",
+     "titulo": "Multilingüismo y pertinencia cultural"
+    },
+    {
+     "id": "MET-18-41",
+     "titulo": "Verificación de identidad de autoridades"
+    },
+    {
+     "id": "MET-18-42",
+     "titulo": "Manejo de rumores y desinformación"
+    },
+    {
+     "id": "MET-18-43",
+     "titulo": "Ética de pronósticos de impacto"
+    },
+    {
+     "id": "MET-18-44",
+     "titulo": "Matriz de responsabilidades RACI"
+    },
+    {
+     "id": "MET-18-45",
+     "titulo": "Activación de planes escolares"
+    },
+    {
+     "id": "MET-18-46",
+     "titulo": "Protocolos familiares con niños"
+    },
+    {
+     "id": "MET-18-47",
+     "titulo": "Protección de personas electrodependientes"
+    },
+    {
+     "id": "MET-18-48",
+     "titulo": "Plan familiar con animales de compañía"
+    },
+    {
+     "id": "MET-18-49",
+     "titulo": "Simulacro de evacuación con movilidad reducida"
+    },
+    {
+     "id": "MET-18-50",
+     "titulo": "Simulacro de confinamiento por humo"
+    },
+    {
+     "id": "MET-18-51",
+     "titulo": "Simulacro ante interrupción de comunicaciones"
+    },
+    {
+     "id": "MET-18-52",
+     "titulo": "Kit de emergencia para 72 horas y ajustes"
+    },
+    {
+     "id": "MET-18-53",
+     "titulo": "Puntos de encuentro y verificación local"
+    },
+    {
+     "id": "MET-18-54",
+     "titulo": "Retorno seguro y autorización"
+    },
+    {
+     "id": "MET-18-55",
+     "titulo": "Coordinación con juntas vecinales"
+    },
+    {
+     "id": "MET-18-56",
+     "titulo": "Registro de decisiones en la emergencia"
+    },
+    {
+     "id": "MET-18-57",
+     "titulo": "Evaluación posterior al ejercicio"
+    },
+    {
+     "id": "MET-18-58",
+     "titulo": "Indicadores de preparación comunitaria"
+    },
+    {
+     "id": "MET-18-59",
+     "titulo": "Simulacro de gabinete lluvia-aluvión"
+    },
+    {
+     "id": "MET-18-60",
+     "titulo": "Proyecto de simulación de mesa interinstitucional"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "titulo": "Territorio, resiliencia, adaptación y recuperación",
+   "meta_clases": 60,
+   "objetivo": "Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión.",
+   "temas_obligatorios": "enfoque territorial del riesgo; diagnóstico participativo; cartografía de amenaza, exposición y vulnerabilidad con SIG (QGIS); índices de vulnerabilidad social; uso de suelo y ordenamiento territorial preventivo; planes comunales y regionales de reducción del riesgo; infraestructura verde y soluciones basadas en la naturaleza; adaptación urbana al calor; análisis costo-beneficio y multicriterio; continuidad operacional (escuelas, hospitales, empresas, agua potable rural, energía, telecomunicaciones, cadenas de frío); evaluación de daños y necesidades; pérdidas y daños; seguros y financiamiento; reconstrucción con enfoque de riesgo (build back better); salud mental y apoyo psicosocial; patrimonio cultural; datos abiertos; justicia climática; indicadores de resiliencia y evaluación de políticas; aprendizajes de desastres chilenos",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "legado": [
+    {
+     "id": "MET-19-01",
+     "titulo": "Enfoque territorial del riesgo"
+    },
+    {
+     "id": "MET-19-02",
+     "titulo": "Cartografía y GIS"
+    },
+    {
+     "id": "MET-19-03",
+     "titulo": "Uso de suelo y exposición"
+    },
+    {
+     "id": "MET-19-04",
+     "titulo": "Infraestructura verde y drenaje"
+    },
+    {
+     "id": "MET-19-05",
+     "titulo": "Planes municipales"
+    },
+    {
+     "id": "MET-19-06",
+     "titulo": "Continuidad operacional"
+    },
+    {
+     "id": "MET-19-07",
+     "titulo": "Planes para establecimientos educativos"
+    },
+    {
+     "id": "MET-19-08",
+     "titulo": "Planes de hospitales y salud"
+    },
+    {
+     "id": "MET-19-09",
+     "titulo": "Planes para microempresas"
+    },
+    {
+     "id": "MET-19-10",
+     "titulo": "Planes para comunidades rurales"
+    },
+    {
+     "id": "MET-19-11",
+     "titulo": "Accesibilidad e inclusión"
+    },
+    {
+     "id": "MET-19-12",
+     "titulo": "Protección de animales"
+    },
+    {
+     "id": "MET-19-13",
+     "titulo": "Salud mental y apoyo comunitario"
+    },
+    {
+     "id": "MET-19-14",
+     "titulo": "Agua potable y saneamiento"
+    },
+    {
+     "id": "MET-19-15",
+     "titulo": "Restablecimiento de energía"
+    },
+    {
+     "id": "MET-19-16",
+     "titulo": "Evaluación de daños y necesidades"
+    },
+    {
+     "id": "MET-19-17",
+     "titulo": "Documentación de incidencias"
+    },
+    {
+     "id": "MET-19-18",
+     "titulo": "Comunicación posdesastre"
+    },
+    {
+     "id": "MET-19-19",
+     "titulo": "Indicadores de resiliencia"
+    },
+    {
+     "id": "MET-19-20",
+     "titulo": "Proyecto: plan comunal educativo"
+    },
+    {
+     "id": "MET-19-21",
+     "titulo": "Diagnóstico territorial participativo"
+    },
+    {
+     "id": "MET-19-22",
+     "titulo": "Peligro, exposición y vulnerabilidad cartografiados"
+    },
+    {
+     "id": "MET-19-23",
+     "titulo": "Capas de riesgo en QGIS"
+    },
+    {
+     "id": "MET-19-24",
+     "titulo": "Actualización de mapas territoriales"
+    },
+    {
+     "id": "MET-19-25",
+     "titulo": "Catastro de infraestructura esencial"
+    },
+    {
+     "id": "MET-19-26",
+     "titulo": "Inventario de activos comunitarios"
+    },
+    {
+     "id": "MET-19-27",
+     "titulo": "Indicadores sociales de vulnerabilidad"
+    },
+    {
+     "id": "MET-19-28",
+     "titulo": "Vulnerabilidad urbana al calor"
+    },
+    {
+     "id": "MET-19-29",
+     "titulo": "Planes de sombra y corredores verdes"
+    },
+    {
+     "id": "MET-19-30",
+     "titulo": "Análisis costo-beneficio de adaptación"
+    },
+    {
+     "id": "MET-19-31",
+     "titulo": "Análisis multicriterio territorial"
+    },
+    {
+     "id": "MET-19-32",
+     "titulo": "Incentivos de protección de viviendas"
+    },
+    {
+     "id": "MET-19-33",
+     "titulo": "Ordenamiento territorial preventivo"
+    },
+    {
+     "id": "MET-19-34",
+     "titulo": "Sistemas de drenaje natural"
+    },
+    {
+     "id": "MET-19-35",
+     "titulo": "Criterios de mantención preventiva de cauces"
+    },
+    {
+     "id": "MET-19-36",
+     "titulo": "Obras de contención y supervisión experta"
+    },
+    {
+     "id": "MET-19-37",
+     "titulo": "Seguros y financiamiento de recuperación"
+    },
+    {
+     "id": "MET-19-38",
+     "titulo": "Pérdidas y daños: registro responsable"
+    },
+    {
+     "id": "MET-19-39",
+     "titulo": "Protección de patrimonio cultural"
+    },
+    {
+     "id": "MET-19-40",
+     "titulo": "Plan de continuidad de agua potable rural"
+    },
+    {
+     "id": "MET-19-41",
+     "titulo": "Continuidad de cadenas de frío farmacéuticas"
+    },
+    {
+     "id": "MET-19-42",
+     "titulo": "Resiliencia de redes eléctricas"
+    },
+    {
+     "id": "MET-19-43",
+     "titulo": "Resiliencia de telecomunicaciones"
+    },
+    {
+     "id": "MET-19-44",
+     "titulo": "Planes de contingencia logística"
+    },
+    {
+     "id": "MET-19-45",
+     "titulo": "Reconstrucción con enfoque de riesgo"
+    },
+    {
+     "id": "MET-19-46",
+     "titulo": "Evaluación de impacto ambiental de adaptación"
+    },
+    {
+     "id": "MET-19-47",
+     "titulo": "Ciencia ciudadana y participación"
+    },
+    {
+     "id": "MET-19-48",
+     "titulo": "Justicia climática e inclusión"
+    },
+    {
+     "id": "MET-19-49",
+     "titulo": "Datos abiertos para resiliencia"
+    },
+    {
+     "id": "MET-19-50",
+     "titulo": "Indicadores de evaluación de política pública"
+    },
+    {
+     "id": "MET-19-51",
+     "titulo": "Auditoría de un plan municipal"
+    },
+    {
+     "id": "MET-19-52",
+     "titulo": "Aprendizajes posteriores a inundaciones"
+    },
+    {
+     "id": "MET-19-53",
+     "titulo": "Aprendizajes posteriores a incendios"
+    },
+    {
+     "id": "MET-19-54",
+     "titulo": "Estrategias comunitarias de autocuidado"
+    },
+    {
+     "id": "MET-19-55",
+     "titulo": "Proyecto de plan de adaptación barrial"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "titulo": "Investigación y proyecto integrador",
+   "meta_clases": 60,
+   "objetivo": "Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado.",
+   "temas_obligatorios": "pregunta científica y mapa causal; revisión sistemática de literatura; hipótesis falsables y registro previo; ética de datos y privacidad; selección del caso territorial; plan de análisis; diccionario de datos; reanálisis y estaciones; repositorio reproducible, versionado y pruebas; incertidumbre observacional y propagación de error; línea base ingenua; modelo estadístico y opcional de IA; validación por bloques temporales y espaciales; eventos raros; gráficos y mapas accesibles; redacción científica y estructura IMRyD; revisión por pares; licencias y citación de datos; tableros didácticos con etiqueta de simulación y política de no emisión de alertas; proyectos guiados (norte, centro, Patagonia, costa-interior, agrometeorología, energía, lluvia extrema, comunicación accesible); defensa oral y auditoría externa",
+   "fuera_de_alcance": "",
+   "bloques_previos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "legado": [
+    {
+     "id": "MET-20-01",
+     "titulo": "Formulación de una pregunta científica"
+    },
+    {
+     "id": "MET-20-02",
+     "titulo": "Revisión sistemática de fuentes"
+    },
+    {
+     "id": "MET-20-03",
+     "titulo": "Hipótesis falsables"
+    },
+    {
+     "id": "MET-20-04",
+     "titulo": "Diseño reproducible"
+    },
+    {
+     "id": "MET-20-05",
+     "titulo": "Ética de datos y privacidad"
+    },
+    {
+     "id": "MET-20-06",
+     "titulo": "Selección territorial de un caso"
+    },
+    {
+     "id": "MET-20-07",
+     "titulo": "Descarga y curaduría de datos"
+    },
+    {
+     "id": "MET-20-08",
+     "titulo": "Línea base de pronóstico"
+    },
+    {
+     "id": "MET-20-09",
+     "titulo": "Modelo estadístico"
+    },
+    {
+     "id": "MET-20-10",
+     "titulo": "Modelo IA opcional"
+    },
+    {
+     "id": "MET-20-11",
+     "titulo": "Evaluación fuera de muestra"
+    },
+    {
+     "id": "MET-20-12",
+     "titulo": "Evaluación de eventos raros"
+    },
+    {
+     "id": "MET-20-13",
+     "titulo": "Calibración de probabilidades"
+    },
+    {
+     "id": "MET-20-14",
+     "titulo": "Estimación de incertidumbre"
+    },
+    {
+     "id": "MET-20-15",
+     "titulo": "Interpretabilidad"
+    },
+    {
+     "id": "MET-20-16",
+     "titulo": "Mapa de riesgos y vulnerabilidad"
+    },
+    {
+     "id": "MET-20-17",
+     "titulo": "Guía de respuesta oficial por amenaza"
+    },
+    {
+     "id": "MET-20-18",
+     "titulo": "Prototipo informativo con trazabilidad"
+    },
+    {
+     "id": "MET-20-19",
+     "titulo": "Informe y defensa técnica"
+    },
+    {
+     "id": "MET-20-20",
+     "titulo": "Proyecto final: observatorio didáctico"
+    },
+    {
+     "id": "MET-20-21",
+     "titulo": "Planteamiento del problema y mapa causal"
+    },
+    {
+     "id": "MET-20-22",
+     "titulo": "Marco conceptual y revisión bibliográfica"
+    },
+    {
+     "id": "MET-20-23",
+     "titulo": "Registro previo de hipótesis"
+    },
+    {
+     "id": "MET-20-24",
+     "titulo": "Plan de análisis estadístico"
+    },
+    {
+     "id": "MET-20-25",
+     "titulo": "Registro de datos y diccionario de variables"
+    },
+    {
+     "id": "MET-20-26",
+     "titulo": "Selección de reanálisis y estaciones"
+    },
+    {
+     "id": "MET-20-27",
+     "titulo": "Ética de extracción de datos públicos"
+    },
+    {
+     "id": "MET-20-28",
+     "titulo": "Reproducibilidad del entorno con uv"
+    },
+    {
+     "id": "MET-20-29",
+     "titulo": "Estructura de repositorio de investigación"
+    },
+    {
+     "id": "MET-20-30",
+     "titulo": "Control de cambios y versionamiento"
+    },
+    {
+     "id": "MET-20-31",
+     "titulo": "Pruebas unitarias de ecuaciones"
+    },
+    {
+     "id": "MET-20-32",
+     "titulo": "Pruebas de integridad de fuentes"
+    },
+    {
+     "id": "MET-20-33",
+     "titulo": "Evaluación de incertidumbre observacional"
+    },
+    {
+     "id": "MET-20-34",
+     "titulo": "Propagación de error en modelos"
+    },
+    {
+     "id": "MET-20-35",
+     "titulo": "Comparación con modelo ingenuo"
+    },
+    {
+     "id": "MET-20-36",
+     "titulo": "Experimento fuera de muestra"
+    },
+    {
+     "id": "MET-20-37",
+     "titulo": "Validación por bloqueo temporal"
+    },
+    {
+     "id": "MET-20-38",
+     "titulo": "Validación por bloqueo espacial"
+    },
+    {
+     "id": "MET-20-39",
+     "titulo": "Prueba de robustez bajo eventos raros"
+    },
+    {
+     "id": "MET-20-40",
+     "titulo": "Gráficos científicos accesibles"
+    },
+    {
+     "id": "MET-20-41",
+     "titulo": "Comunicación visual con mapas"
+    },
+    {
+     "id": "MET-20-42",
+     "titulo": "Preparación de documentación metodológica"
+    },
+    {
+     "id": "MET-20-43",
+     "titulo": "Licencias abiertas y citación de datos"
+    },
+    {
+     "id": "MET-20-44",
+     "titulo": "Publicación de datos anonimizados"
+    },
+    {
+     "id": "MET-20-45",
+     "titulo": "Gestión de secretos y permisos"
+    },
+    {
+     "id": "MET-20-46",
+     "titulo": "Integración continua del laboratorio"
+    },
+    {
+     "id": "MET-20-47",
+     "titulo": "Reportes automáticos no operacionales"
+    },
+    {
+     "id": "MET-20-48",
+     "titulo": "Tablero para visualización de observaciones"
+    },
+    {
+     "id": "MET-20-49",
+     "titulo": "Tablero para pronóstico didáctico"
+    },
+    {
+     "id": "MET-20-50",
+     "titulo": "Etiquetas de simulación visibles"
+    },
+    {
+     "id": "MET-20-51",
+     "titulo": "Diseño responsable de interfaces de riesgo"
+    },
+    {
+     "id": "MET-20-52",
+     "titulo": "Política de no emisión de alertas"
+    },
+    {
+     "id": "MET-20-53",
+     "titulo": "Registro de fuentes y timestamps"
+    },
+    {
+     "id": "MET-20-54",
+     "titulo": "Plan de contingencia de plataforma"
+    },
+    {
+     "id": "MET-20-55",
+     "titulo": "Proyecto observatorio para el norte de Chile"
+    },
+    {
+     "id": "MET-20-56",
+     "titulo": "Proyecto observatorio para Chile central"
+    },
+    {
+     "id": "MET-20-57",
+     "titulo": "Proyecto observatorio para la Patagonia"
+    },
+    {
+     "id": "MET-20-58",
+     "titulo": "Proyecto comparativo costa-interior"
+    },
+    {
+     "id": "MET-20-61",
+     "titulo": "Proyecto de pronóstico de lluvia extrema"
+    },
+    {
+     "id": "MET-20-62",
+     "titulo": "Proyecto de comunicación de riesgo accesible"
+    },
+    {
+     "id": "MET-20-63",
+     "titulo": "Defensa oral con preguntas críticas"
+    },
+    {
+     "id": "MET-20-64",
+     "titulo": "Auditoría externa y plan de mejora"
+    }
+   ]
+  }
+ ]
+}

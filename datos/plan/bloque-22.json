@@ -1,0 +1,1262 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Cuenca, balance hídrico y terreno",
+   "descripcion": "Presenta la cuenca como unidad de análisis y sus datos de terreno, sin los cuales no se puede modelar ninguna crecida.",
+   "proyecto": "Delimitación de una cuenca chilena con sus parámetros morfométricos y balance hídrico anual."
+  },
+  {
+   "n": 2,
+   "titulo": "De la lluvia al hidrograma",
+   "descripcion": "Explica cómo la lluvia se infiltra o escurre y cómo se calcula la respuesta de la cuenca, paso central de la hidrología.",
+   "proyecto": "Cálculo de hietograma efectivo e hidrograma de diseño para una cuenca pequeña."
+  },
+  {
+   "n": 3,
+   "titulo": "Medición, modelación y pronóstico",
+   "descripcion": "Con la teoría establecida, introduce aforos, modelos de simulación, tránsito de crecidas y pronóstico con incertidumbre.",
+   "proyecto": "Modelo lluvia-escorrentía calibrado y validado con datos sintéticos rotulados."
+  },
+  {
+   "n": 4,
+   "titulo": "Inundaciones, ciudad e infraestructura",
+   "descripcion": "Clasifica las inundaciones y analiza cómo obras, drenaje y embalses modifican el riesgo, incluidas sus fallas.",
+   "proyecto": "Diagnóstico de inundabilidad de un barrio con puntos críticos y propuesta de drenaje sostenible."
+  },
+  {
+   "n": 5,
+   "titulo": "Aluviones, remociones en masa y sedimentos",
+   "descripcion": "Trata los flujos con sólidos y las laderas, donde la lluvia se combina con geología, sedimento y altura de la isoterma cero.",
+   "proyecto": "Análisis de susceptibilidad de una quebrada con área aportante, depósitos y umbrales citados."
+  },
+  {
+   "n": 6,
+   "titulo": "Mapas, incertidumbre, respuesta e historia",
+   "descripcion": "Reúne todo en mapas, conductas seguras, revisión de desastres pasados y ejercicios integradores de cuenca.",
+   "proyecto": "Simulación de cuenca sintética con mapa de inundación, incertidumbre y ejercicio de evacuación."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Ciclo hidrológico a escala de cuenca",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Entradas y salidas de agua",
+    "Régimen nival, pluvial y mixto",
+    "Ríos cortos de fuerte pendiente",
+    "Tiempos de residencia"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-01"
+   ]
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Balance hídrico y sus términos",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ecuación de continuidad",
+    "Cambio de almacenamiento",
+    "Coeficiente de escorrentía anual",
+    "Balance Hídrico Nacional de la DGA"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-15-02"
+   ]
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Cuencas, subcuencas y quebradas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Divisoria de aguas",
+    "Cuencas exorreicas y endorreicas",
+    "Inventario de cuencas BNA",
+    "Quebradas secas activas"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-15-03"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Parámetros morfométricos",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Área y pendiente media",
+    "Curva hipsométrica",
+    "Densidad de drenaje",
+    "Tiempo de concentración de Kirpich y California"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Modelos de elevación y sus errores",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "SRTM, ALOS y Copernicus",
+    "LiDAR y resolución",
+    "Sumideros y puentes falsos",
+    "Error vertical y datum"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-27"
+   ]
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Delimitación automática de cuencas en SIG",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Relleno de depresiones",
+    "Dirección de flujo D8",
+    "Acumulación y punto de salida",
+    "Herramientas de QGIS y GRASS"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-15-28"
+   ]
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Red de drenaje y conectividad",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Órdenes de Strahler",
+    "Confluencias y propagación",
+    "Desconexión por obras",
+    "Cauces intermitentes"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-15-29"
+   ]
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Caso integrador: la cuenca del río Maipo en datos",
+   "nivel": "inicial",
+   "duracion_min": 120,
+   "contenidos": [
+    "Delimitación con modelo de elevación",
+    "Régimen de caudales",
+    "Zonas nivales y urbanas",
+    "Ficha morfométrica"
+   ],
+   "prerrequisitos": [
+    2,
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 2,
+   "titulo": "Lluvia media areal y hietograma",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Polígonos de Thiessen",
+    "Isoyetas y gradiente altitudinal",
+    "Hietograma de diseño",
+    "Bloques alternos"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 2,
+   "titulo": "Curvas intensidad-duración-frecuencia para diseño hidrológico",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Ajuste de Gumbel",
+    "Coeficientes de duración de Varas y Sánchez",
+    "Manual de Carreteras",
+    "No estacionariedad"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": [
+    "MET-15-05"
+   ]
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Infiltración y generación de escorrentía",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Modelo de Horton",
+    "Modelo de Green-Ampt",
+    "Exceso de infiltración y de saturación",
+    "Impermeabilización urbana"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-04"
+   ]
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Humedad antecedente del suelo",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Índice de precipitación antecedente",
+    "Condiciones AMC I a III",
+    "Primera lluvia frente a sucesivas",
+    "Humedad satelital SMAP"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": [
+    "MET-15-06"
+   ]
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Método del número de curva",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Grupos hidrológicos de suelo",
+    "Retención potencial",
+    "Abstracción inicial",
+    "Sensibilidad al valor elegido"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": []
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Respuesta hidrológica de una cuenca",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Tiempo al peak y retardo",
+    "Forma de la cuenca",
+    "Flujo superficial y subsuperficial",
+    "Cuencas rápidas y lentas"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-15-07"
+   ]
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Flujo base y escorrentía directa",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Curva de recesión",
+    "Separación por línea recta",
+    "Filtro digital de Lyne-Hollick",
+    "Aporte subterráneo"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": [
+    "MET-15-21"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Hidrograma unitario",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Principios de linealidad y superposición",
+    "Convolución discreta",
+    "Hidrograma sintético SCS",
+    "Fórmulas de Linsley para Chile"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": [
+    "MET-15-22"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Método racional y sus límites",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ecuación Q igual CIA",
+    "Intensidad al tiempo de concentración",
+    "Áreas máximas aceptables",
+    "Supuesto de lluvia uniforme"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-15-23"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Análisis de frecuencia de crecidas",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Serie de máximos anuales",
+    "Log-Pearson III y Gumbel",
+    "Períodos de retorno de diseño",
+    "Riesgo en la vida útil"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Caso integrador: crecida de diseño para una quebrada sin aforo",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Comparación de métodos",
+    "Sensibilidad a parámetros",
+    "Rango de caudales",
+    "Declaración de supuestos"
+   ],
+   "prerrequisitos": [
+    16,
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 3,
+   "titulo": "Aforos y medición de caudales",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Molinete hidrométrico",
+    "Perfilador acústico ADCP",
+    "Aforo químico por dilución",
+    "Riesgos al medir en crecida"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-08"
+   ]
+  },
+  {
+   "n": 21,
+   "modulo": 3,
+   "titulo": "Curvas de descarga y cambios de sección",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Relación altura-caudal",
+    "Extrapolación en crecidas",
+    "Lechos móviles",
+    "Histéresis de la curva"
+   ],
+   "prerrequisitos": [
+    20
+   ],
+   "legado": [
+    "MET-15-30"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Red hidrométrica de la DGA",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Estaciones fluviométricas y meteorológicas",
+    "Banco Nacional de Aguas",
+    "Transmisión satelital",
+    "Umbrales de estación"
+   ],
+   "prerrequisitos": [
+    20
+   ],
+   "legado": [
+    "MET-15-09"
+   ]
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Sensores de nivel y sus sesgos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Radar, ultrasonido y presión",
+    "Sedimentación del sensor",
+    "Deriva y datos congelados",
+    "Control de calidad"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": [
+    "MET-15-31"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Estructura y calibración de modelos hidrológicos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Modelos agregados y distribuidos",
+    "Eficiencia de Nash-Sutcliffe",
+    "Índice KGE",
+    "Problema de equifinalidad"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-17"
+   ]
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Simulación lluvia-escorrentía con HEC-HMS",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Componentes de cuenca",
+    "Métodos de pérdida y transformación",
+    "Calibración de un evento",
+    "Lectura de resultados"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-15-24"
+   ]
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Forzantes meteorológicas para modelos hidrológicos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Precipitación de modelos numéricos",
+    "Temperatura y cota de nieve",
+    "Productos CR2MET",
+    "Propagación del error de lluvia"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-12-52"
+   ]
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Del caudal al impacto",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Modelos encadenados amenaza-daño",
+    "Curvas profundidad-daño",
+    "Exposición de edificaciones",
+    "Salidas útiles para decidir"
+   ],
+   "prerrequisitos": [
+    26
+   ],
+   "legado": [
+    "MET-12-19"
+   ]
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Tránsito de crecidas por Muskingum",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Almacenamiento en cuña y prisma",
+    "Parámetros K y X",
+    "Estabilidad numérica",
+    "Atenuación y retardo"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-25"
+   ]
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Hidráulica de cauces abiertos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Ecuación de Manning",
+    "Número de Froude",
+    "Ecuaciones de Saint-Venant",
+    "Curva de remanso"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Modelación hidráulica con HEC-RAS a nivel conceptual",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Secciones transversales",
+    "Régimen permanente y no permanente",
+    "Modelos bidimensionales",
+    "Condiciones de borde"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": [
+    "MET-15-26"
+   ]
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Pronóstico de crecidas por conjuntos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Ensambles meteorológicos",
+    "Probabilidad de superar umbral",
+    "Sistema GloFAS",
+    "Actualización con observaciones"
+   ],
+   "prerrequisitos": [
+    26,
+    28
+   ],
+   "legado": [
+    "MET-15-32"
+   ]
+  },
+  {
+   "n": 32,
+   "modulo": 3,
+   "titulo": "Caso integrador: modelar una crecida en una cuenca de Chile central",
+   "nivel": "intermedio",
+   "duracion_min": 150,
+   "contenidos": [
+    "Calibración con un evento",
+    "Validación independiente",
+    "Forzantes por conjuntos",
+    "Incertidumbre del caudal máximo"
+   ],
+   "prerrequisitos": [
+    31
+   ],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Crecidas repentinas",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Tiempos de respuesta de horas",
+    "Lluvia intensa en cuencas áridas",
+    "Guía de crecidas repentinas FFGS",
+    "Ventana de anticipación"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-10"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Quebradas que se activan de golpe",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cauces secos urbanizados",
+    "Señales de agua turbia y ruido",
+    "Ocupación del lecho",
+    "Quebradas de Taltal y Chañaral"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-15-37"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Inundación pluvial",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Lluvia superior al drenaje",
+    "Depresiones topográficas",
+    "Anegamiento sin río",
+    "Mapas de acumulación"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-11"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Inundación fluvial",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Llanura de inundación",
+    "Desborde y ruptura",
+    "Avulsión del río Mataquito",
+    "Temporales de 2023 en el Maule"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": [
+    "MET-15-12"
+   ]
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Desbordes urbanos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Canales y acequias",
+    "Zanjón de la Aguada",
+    "Río Mapocho en abril 2016",
+    "Escorrentía en calles"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": [
+    "MET-15-13"
+   ]
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Fallas del drenaje de aguas lluvias",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Planes maestros de aguas lluvias",
+    "Sumideros obstruidos",
+    "Capacidad superada",
+    "Ley 19.525"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": [
+    "MET-15-34"
+   ]
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Drenaje urbano sostenible",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Zanjas de infiltración",
+    "Pavimentos permeables",
+    "Guía técnica del MINVU",
+    "Retención en origen"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": [
+    "MET-15-36"
+   ]
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Soluciones basadas en la naturaleza para crecidas",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Parques inundables",
+    "Parque La Aguada",
+    "Restauración de riberas y humedales",
+    "Límites ante eventos extremos"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": [
+    "MET-15-35"
+   ]
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Embalses y vertederos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Volumen de control de crecidas",
+    "Curvas de operación",
+    "Laminación del peak",
+    "Coordinación de descargas"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-33"
+   ]
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Diques y defensas fluviales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Sobrepaso y erosión interna",
+    "Socavación del pie",
+    "Mantención de enrocados",
+    "Falsa sensación de seguridad"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": [
+    "MET-15-48"
+   ]
+  },
+  {
+   "n": 43,
+   "modulo": 4,
+   "titulo": "Fallas hidráulicas y efectos aguas abajo",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Rotura de presa",
+    "Onda de crecida súbita",
+    "Mapas de afectación",
+    "Vaciamiento de lagos glaciares"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": [
+    "MET-15-49"
+   ]
+  },
+  {
+   "n": 44,
+   "modulo": 4,
+   "titulo": "Puentes, alcantarillas y su vulnerabilidad",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Socavación de pilas",
+    "Capacidad hidráulica insuficiente",
+    "Colapso de terraplenes",
+    "Puentes dañados en 2023"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-46"
+   ]
+  },
+  {
+   "n": 45,
+   "modulo": 4,
+   "titulo": "Obstrucción de cauces por material flotante",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Madera y residuos",
+    "Remanso repentino",
+    "Efecto presa y rotura",
+    "Gestión preventiva"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": [
+    "MET-15-45"
+   ]
+  },
+  {
+   "n": 46,
+   "modulo": 4,
+   "titulo": "Contaminación del agua en inundaciones",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Aguas servidas rebalsadas",
+    "Turbiedad y cortes de agua potable",
+    "Relaves y químicos",
+    "Enfermedades de transmisión hídrica"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-50"
+   ]
+  },
+  {
+   "n": 47,
+   "modulo": 4,
+   "titulo": "Caso integrador: inundación urbana de una ciudad chilena",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Santiago en abril de 2016",
+    "Cadena lluvia, cauce y corte de agua",
+    "Puntos críticos",
+    "Medidas estructurales y no estructurales"
+   ],
+   "prerrequisitos": [
+    44,
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Isoterma cero y área aportante",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Cota de nieve y fracción líquida",
+    "Curva hipsométrica",
+    "Isoterma cero alta en tormentas cálidas",
+    "Aumento del área que escurre"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Lluvia sobre nieve y crecidas",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Deshielo por calor latente",
+    "Método grado-día",
+    "Régimen mixto andino",
+    "Error al pronosticar el caudal"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-15-44"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Aluviones y flujos de detritos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Mecanismos de inicio",
+    "Frente de bloques",
+    "Velocidad e impacto",
+    "Quebrada de Macul 1993"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-14"
+   ]
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Flujos hiperconcentrados",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Concentración volumétrica de sedimentos",
+    "Reología no newtoniana",
+    "Diferencias con crecida de agua",
+    "Huellas en depósitos"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-15-38"
+   ]
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Sedimentos y granulometría",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Curva granulométrica",
+    "Transporte de fondo y suspensión",
+    "Diagrama de Hjulström",
+    "Aporte de laderas quemadas"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": [
+    "MET-15-39"
+   ]
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Abanicos aluviales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ápice y canales distributarios",
+    "Avulsión de canales",
+    "Depósitos antiguos como evidencia",
+    "Ciudades sobre abanicos"
+   ],
+   "prerrequisitos": [
+    52
+   ],
+   "legado": [
+    "MET-15-40"
+   ]
+  },
+  {
+   "n": 54,
+   "modulo": 5,
+   "titulo": "Remociones en masa y pendientes",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Clasificación de Varnes",
+    "Factor de seguridad de la ladera",
+    "Presión de poros",
+    "Rol del SERNAGEOMIN"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-15"
+   ]
+  },
+  {
+   "n": 55,
+   "modulo": 5,
+   "titulo": "Deslizamientos gatillados por lluvia",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Intensidad y duración críticas",
+    "Saturación progresiva",
+    "Suelos volcánicos del sur",
+    "Villa Santa Lucía 2017"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": [
+    "MET-15-42"
+   ]
+  },
+  {
+   "n": 56,
+   "modulo": 5,
+   "titulo": "Caída de rocas después de lluvias",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Meteorización y fracturas",
+    "Ciclos de hielo y deshielo",
+    "Cajón del Maipo y rutas costeras",
+    "Mallas y barreras"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": [
+    "MET-15-43"
+   ]
+  },
+  {
+   "n": 57,
+   "modulo": 5,
+   "titulo": "Umbrales de lluvia y sus límites",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Curvas de Caine",
+    "Calibración con inventarios",
+    "Aciertos y falsas alarmas",
+    "Variabilidad entre norte y centro"
+   ],
+   "prerrequisitos": [
+    54,
+    55
+   ],
+   "legado": [
+    "MET-15-18"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 5,
+   "titulo": "Umbrales académicos frente a criterios oficiales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Estudio publicado y protocolo",
+    "Minutas técnicas del SERNAGEOMIN",
+    "Riesgo de difundir umbrales propios",
+    "Cita responsable"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": [
+    "MET-15-41"
+   ]
+  },
+  {
+   "n": 59,
+   "modulo": 5,
+   "titulo": "Caso integrador: susceptibilidad de una quebrada cordillerana",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Área aportante según isoterma",
+    "Depósitos de eventos previos",
+    "Exposición aguas abajo",
+    "Informe con fuentes oficiales"
+   ],
+   "prerrequisitos": [
+    58
+   ],
+   "legado": []
+  },
+  {
+   "n": 60,
+   "modulo": 6,
+   "titulo": "Mapas de inundabilidad",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Profundidad, velocidad y período de retorno",
+    "Zonas de riesgo en planes reguladores",
+    "Visor de SENAPRED",
+    "Lectura de límites"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-16"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 6,
+   "titulo": "Modelación de inundación con incertidumbre",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Rugosidad y topografía",
+    "Método GLUE",
+    "Mapas probabilísticos",
+    "Validación con huellas de crecida"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": [
+    "MET-15-47"
+   ]
+  },
+  {
+   "n": 62,
+   "modulo": 6,
+   "titulo": "Evacuación según la autoridad",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Orden de SENAPRED",
+    "Vías y zonas seguras hacia altura",
+    "No cruzar agua en movimiento",
+    "Autoevacuación ante señales"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-15-19"
+   ]
+  },
+  {
+   "n": 63,
+   "modulo": 6,
+   "titulo": "Retorno seguro tras una inundación",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Electricidad y gas",
+    "Agua y alimentos contaminados",
+    "Estabilidad de la vivienda",
+    "Autorización de regreso"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": [
+    "MET-15-51"
+   ]
+  },
+  {
+   "n": 64,
+   "modulo": 6,
+   "titulo": "Desastres hidrometeorológicos del norte de Chile",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Aluviones de Antofagasta 1991",
+    "Atacama marzo de 2015",
+    "Río Copiapó y Chañaral",
+    "Factores comunes"
+   ],
+   "prerrequisitos": [
+    61
+   ],
+   "legado": [
+    "MET-15-52"
+   ]
+  },
+  {
+   "n": 65,
+   "modulo": 6,
+   "titulo": "Desastres hidrometeorológicos de Chile central",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Temporales de 1982 y 1986",
+    "Crecidas de 2006",
+    "Junio y agosto de 2023",
+    "Cambios en exposición"
+   ],
+   "prerrequisitos": [
+    61
+   ],
+   "legado": [
+    "MET-15-53"
+   ]
+  },
+  {
+   "n": 66,
+   "modulo": 6,
+   "titulo": "Cuenca sintética de principio a fin",
+   "nivel": "avanzado",
+   "duracion_min": 150,
+   "contenidos": [
+    "Lluvia y pérdidas simuladas",
+    "Hidrograma y tránsito",
+    "Análisis de sensibilidad",
+    "Rótulo de datos sintéticos"
+   ],
+   "prerrequisitos": [
+    61,
+    64
+   ],
+   "legado": [
+    "MET-15-54"
+   ]
+  },
+  {
+   "n": 67,
+   "modulo": 6,
+   "titulo": "Caso integrador: simulacro de inundación y aluvión",
+   "nivel": "avanzado",
+   "duracion_min": 150,
+   "contenidos": [
+    "Guion con inyecciones de información",
+    "Roles institucionales",
+    "Decisiones con datos incompletos",
+    "Evaluación del ejercicio"
+   ],
+   "prerrequisitos": [
+    63,
+    66
+   ],
+   "legado": [
+    "MET-15-20"
+   ]
+  }
+ ]
+}

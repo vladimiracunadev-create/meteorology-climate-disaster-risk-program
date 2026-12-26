@@ -2,9 +2,9 @@
 
 # ❓ Preguntas frecuentes
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques**
+**Meteorología, Clima y Riesgo de Desastres · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Currículo](../CURRICULO.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 No. Consulta a la [Dirección Meteorológica de Chile](https://www.meteochile.gob.cl/) para pronósticos y a [SENAPRED](https://www.senapred.cl/) para alertas y evacuaciones. Ante señales naturales de tsunami, evacúa sin esperar mensaje.
 
-### ¿Completar las 950 clases me da un título?
+### ¿Completar el programa me da un título?
 
 No. Es un programa de estudio no acreditado. La correspondencia con las competencias de la OMM es orientativa.
 
@@ -36,7 +36,7 @@ No. Son **sintéticos**, creados para enseñar. No representan ninguna comuna ni
 
 ### ¿Por qué no se pueden editar las 400 clases originales?
 
-Porque son la línea base auditada. El CI verifica su huella SHA-256; las mejoras se agregan en archivos nuevos como `AMPLIACION_950.md`.
+Porque son la línea base auditada. Están archivadas en `auditoria/edicion_950_curriculo/` y el CI verifica su huella SHA-256; el programa nuevo las enlaza desde la clase que hereda cada tema.
 
 ### ¿Puedo usar el material en mis clases?
 

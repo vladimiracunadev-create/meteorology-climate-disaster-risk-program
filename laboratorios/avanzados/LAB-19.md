@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Diagnosticar exposición y alternativas territoriales.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 19 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 26](../../curriculo/bloque-26/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

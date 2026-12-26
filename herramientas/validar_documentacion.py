@@ -17,7 +17,8 @@ ENLACE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 IGNORAR = ("http://", "https://", "mailto:", "#")
 EXCLUIR = {".git", ".venv", "node_modules"}
 # Instantánea histórica conservada sin cambios: sus enlaces apuntan a la estructura antigua.
-HISTORICO = BASE / "auditoria" / "linea_base_400"
+HISTORICOS = [BASE / "auditoria" / "linea_base_400", BASE / "auditoria" / "edicion_950_curriculo"]
+HISTORICO_ARCHIVOS = {BASE / "auditoria" / "edicion_950_CURRICULO.md"}
 
 
 def archivos(patron):
@@ -30,7 +31,7 @@ def main() -> int:
     errores = []
     n_md = n_links = 0
     for md in archivos("*.md"):
-        if HISTORICO in md.parents:
+        if md in HISTORICO_ARCHIVOS or any(h in md.parents for h in HISTORICOS):
             continue
         n_md += 1
         texto = md.read_text(encoding="utf-8")

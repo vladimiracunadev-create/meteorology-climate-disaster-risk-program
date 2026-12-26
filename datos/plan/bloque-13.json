@@ -1,0 +1,1126 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Describir y preparar datos meteorológicos",
+   "descripcion": "Todo análisis comienza conociendo el origen, la calidad y la forma de los datos antes de calcular cualquier estadístico.",
+   "proyecto": "Cuaderno exploratorio reproducible de una serie diaria con procedencia, calidad y descripción robusta documentadas."
+  },
+  {
+   "n": 2,
+   "titulo": "Probabilidad e inferencia",
+   "descripcion": "Introduce modelos de probabilidad y el razonamiento inferencial necesario para afirmar algo más allá de la muestra observada.",
+   "proyecto": "Informe de ajuste de distribuciones e intervalos de confianza para dos variables de una estación chilena."
+  },
+  {
+   "n": 3,
+   "titulo": "Relaciones y series temporales",
+   "descripcion": "Pasa de una variable a las relaciones entre varias y a la dependencia en el tiempo que invalida muchos supuestos simples.",
+   "proyecto": "Modelo de regresión y de serie temporal con diagnóstico de residuos y explicación de lo que no demuestra."
+  },
+  {
+   "n": 4,
+   "titulo": "Climatologías, cambios y homogeneidad",
+   "descripcion": "Antes de interpretar tendencias o extremos se construyen referencias climatológicas confiables y se depuran los cambios artificiales de la serie.",
+   "proyecto": "Serie homogeneizada y sus normales e índices, con informe de rupturas detectadas y su justificación en metadatos."
+  },
+  {
+   "n": 5,
+   "titulo": "Valores extremos y períodos de retorno",
+   "descripcion": "Con la inferencia asentada, modela las colas de la distribución donde los datos escasean y las consecuencias pesan más.",
+   "proyecto": "Curvas de retorno e intensidad-duración-frecuencia de una estación con intervalos y mensaje para no especialistas."
+  },
+  {
+   "n": 6,
+   "titulo": "Campos espaciales y validación",
+   "descripcion": "Extiende los métodos a redes y mallas, donde la dependencia espacial condiciona el muestreo, la interpolación y la validación.",
+   "proyecto": "Tablero reproducible con un campo interpolado, sus modos principales y una validación cruzada honesta."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Anatomía de una serie meteorológica y sus metadatos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "variables instantáneas y acumuladas",
+    "hora UTC y día pluviométrico",
+    "códigos de dato faltante",
+    "lectura de CSV con biblioteca estándar y pandas"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Entorno reproducible de análisis en Python",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "cuaderno frente a script",
+    "entornos virtuales y versiones",
+    "manejo de fechas y zonas horarias",
+    "semillas y rutas relativas"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Procedencia y licencias de datos climáticos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Dirección Meteorológica de Chile y DGA",
+    "Explorador Climático del CR2",
+    "licencias Creative Commons",
+    "cita de datos con fecha de descarga"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-11-19"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Estadística descriptiva de variables meteorológicas",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "media, mediana y moda",
+    "desviación estándar y rango intercuartílico",
+    "asimetría de la precipitación diaria",
+    "media circular del viento"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-11-07"
+   ]
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Estadística robusta frente a datos contaminados",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "media recortada y winsorizada",
+    "desviación absoluta mediana",
+    "punto de quiebre",
+    "comparación con un error de digitación"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Valores atípicos y reglas de calidad antes del análisis",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "extremo real frente a error",
+    "pruebas de rango e interquartiles",
+    "verificación con estaciones vecinas",
+    "bitácora de decisiones"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-11-38"
+   ]
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Cuantiles, percentiles y distribución empírica",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "función de distribución acumulada empírica",
+    "posiciones de graficación",
+    "percentiles 90, 95 y 99",
+    "definiciones alternativas de cuantil"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Visualización responsable de series y campos",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "histogramas y diagramas de caja",
+    "ejes truncados engañosos",
+    "paletas perceptualmente uniformes",
+    "mapa con incertidumbre visible"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": [
+    "MET-11-18"
+   ]
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Muestreo, representatividad y sesgos de selección",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "población y muestra climática",
+    "sesgo de supervivencia de estaciones",
+    "datos faltantes no aleatorios",
+    "cobertura desigual entre valle y cordillera"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-11-12"
+   ]
+  },
+  {
+   "n": 10,
+   "modulo": 1,
+   "titulo": "Agregación temporal y completitud de los datos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "de horario a diario y mensual",
+    "sumas frente a promedios",
+    "umbral mínimo de datos",
+    "día pluviométrico de 08 a 08 horas"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 11,
+   "modulo": 1,
+   "titulo": "Caso integrador: perfil descriptivo de la lluvia en Quinta Normal",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "totales anuales y días con lluvia",
+    "mediana frente a promedio",
+    "períodos con vacíos",
+    "informe con limitaciones explícitas"
+   ],
+   "prerrequisitos": [
+    2,
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Probabilidad y frecuencia en fenómenos meteorológicos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "probabilidad condicional",
+    "independencia y persistencia de días lluviosos",
+    "teorema de Bayes y tasa base",
+    "cadenas de Markov de dos estados"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Distribuciones normal y log-normal",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "parámetros y estandarización",
+    "transformación logarítmica",
+    "temperatura y concentraciones",
+    "gráfico cuantil-cuantil"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": [
+    "MET-11-09"
+   ]
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Distribución gamma para precipitación acumulada",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "forma y escala",
+    "tratamiento de los ceros",
+    "método de momentos y máxima verosimilitud",
+    "índice de precipitación estandarizado"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": []
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Distribución de Weibull para la velocidad del viento",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "parámetros de forma y escala",
+    "distribución de Rayleigh como caso",
+    "densidad de potencia eólica",
+    "ajuste en sitios costeros"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": []
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Pruebas de bondad de ajuste y selección de distribución",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Kolmogorov-Smirnov y Anderson-Darling",
+    "criterios AIC y BIC",
+    "parámetros estimados de la misma muestra",
+    "inspección de colas"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": []
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Intervalos de confianza para estadísticos climáticos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "error estándar de la media",
+    "teorema central del límite",
+    "interpretación correcta de la cobertura",
+    "tamaño efectivo de muestra"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": [
+    "MET-11-13"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Pruebas de hipótesis y significancia en clima",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "hipótesis nula y valor p",
+    "errores de tipo I y II",
+    "pruebas no paramétricas de Mann-Whitney",
+    "significancia de campo y comparaciones múltiples"
+   ],
+   "prerrequisitos": [
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Bootstrap para estimar incertidumbre",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "remuestreo con reemplazo",
+    "intervalo percentil",
+    "semilla y reproducibilidad",
+    "fallas con extremos y muestras cortas"
+   ],
+   "prerrequisitos": [
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 2,
+   "titulo": "Distribuciones discretas para conteo de eventos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "distribución binomial",
+    "distribución de Poisson",
+    "binomial negativa y sobredispersión",
+    "heladas y días de lluvia intensa"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 21,
+   "modulo": 2,
+   "titulo": "Estadística circular para dirección del viento y fechas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "media vectorial",
+    "distribución de von Mises",
+    "rosa de vientos",
+    "fecha media de la primera helada"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 22,
+   "modulo": 2,
+   "titulo": "Caso integrador: ¿cambió la temperatura máxima en Santiago?",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "comparación de dos períodos",
+    "tamaño del efecto e intervalo",
+    "autocorrelación y urbanización como confusores",
+    "conclusión sin sobreafirmar"
+   ],
+   "prerrequisitos": [
+    19,
+    20
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Correlación de Pearson, Spearman y Kendall",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "covarianza estandarizada",
+    "relaciones monótonas",
+    "sensibilidad a extremos",
+    "correlación espuria por estacionalidad"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Correlación versus causalidad en variables atmosféricas",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "variables confusoras",
+    "causa común de ENSO",
+    "mecanismo físico como evidencia",
+    "causalidad de Granger y sus límites"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": [
+    "MET-11-11"
+   ]
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Regresión lineal simple y diagnóstico de residuos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "mínimos cuadrados",
+    "coeficiente de determinación",
+    "heterocedasticidad y normalidad de residuos",
+    "extrapolación fuera del rango"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": [
+    "MET-11-10"
+   ]
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Regresión múltiple y colinealidad",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "selección de predictores",
+    "factor de inflación de varianza",
+    "R cuadrado ajustado",
+    "gradiente de temperatura con altitud y latitud"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Ciclo estacional, anomalías y remoción de la estacionalidad",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "climatología diaria suavizada",
+    "armónicos de Fourier",
+    "anomalía estandarizada",
+    "descomposición STL"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": []
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Autocorrelación y memoria de las series",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "función de autocorrelación y parcial",
+    "ruido rojo AR1",
+    "tamaño muestral efectivo",
+    "persistencia de temperatura frente a lluvia"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Modelos ARIMA y estacionales para series climáticas",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "estacionariedad y diferenciación",
+    "identificación de órdenes",
+    "prueba de Ljung-Box",
+    "predicción con intervalos"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Detección y estimación de tendencias",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "pendiente de Theil-Sen",
+    "prueba de Mann-Kendall",
+    "corrección por autocorrelación",
+    "sensibilidad al año inicial y final"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Análisis espectral y periodicidades",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "periodograma y transformada de Fourier",
+    "espectro de ruido rojo",
+    "análisis por ondículas",
+    "señales de 2 a 7 años"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 3,
+   "titulo": "Tablas de contingencia y asociación entre categorías",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "prueba chi cuadrado",
+    "razón de probabilidades",
+    "terciles de lluvia según fase ENSO",
+    "muestras pequeñas"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 3,
+   "titulo": "Modelos lineales generalizados para lluvia y eventos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "regresión logística de ocurrencia",
+    "regresión gamma de intensidad",
+    "funciones de enlace",
+    "interpretación de coeficientes"
+   ],
+   "prerrequisitos": [
+    26
+   ],
+   "legado": []
+  },
+  {
+   "n": 34,
+   "modulo": 3,
+   "titulo": "Caso integrador: tendencia del caudal y la lluvia en una cuenca central",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "series de la DGA y DMC",
+    "regresión con anomalías",
+    "efecto de la megasequía en la pendiente",
+    "informe de supuestos"
+   ],
+   "prerrequisitos": [
+    31,
+    33
+   ],
+   "legado": []
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Normales climatológicas según la OMM",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "período de referencia 1991-2020",
+    "normales estándar y móviles",
+    "exigencia de completitud",
+    "efecto del período elegido sobre las anomalías"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-10-13"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Índices climáticos de temperatura y precipitación",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "índices del equipo ETCCDI",
+    "noches cálidas y días consecutivos secos",
+    "índice estandarizado de precipitación y evapotranspiración",
+    "cálculo reproducible"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": []
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Detección de cambios estructurales y puntos de quiebre",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "prueba de Pettitt",
+    "SNHT de Alexandersson",
+    "suma acumulada CUSUM",
+    "múltiples rupturas con penalización"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-11-39"
+   ]
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Homogeneización de series climáticas",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "series de referencia vecinas",
+    "ajustes relativos y absolutos",
+    "herramientas RHtests y Climatol",
+    "conservación del dato original"
+   ],
+   "prerrequisitos": [
+    37
+   ],
+   "legado": [
+    "MET-10-15"
+   ]
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Relleno de datos faltantes y su incertidumbre",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "razón normal y regresión con vecinas",
+    "imputación múltiple",
+    "marcado de valores estimados",
+    "efecto sobre los extremos"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Anomalías espaciales y climatologías en malla",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "productos CR2MET",
+    "reanálisis ERA5 como referencia",
+    "interpolar anomalías en vez de valores",
+    "discrepancias en cordillera"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": []
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Incertidumbre estructural en una tendencia climática",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "elección de período y base de datos",
+    "distintos métodos de homogeneización",
+    "análisis de sensibilidad",
+    "presentar rangos en vez de un número"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Caso integrador: homogeneizar una serie con traslado de estación",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "serie sintética rotulada con salto conocido",
+    "detección y ajuste",
+    "contraste con los metadatos",
+    "cambio en la tendencia resultante"
+   ],
+   "prerrequisitos": [
+    39,
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 43,
+   "modulo": 5,
+   "titulo": "Análisis exploratorio de extremos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "máximos anuales y excedencias",
+    "gráficos de vida media residual",
+    "declusterización de eventos",
+    "longitud de registro necesaria"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-11-37",
+    "MET-11-08"
+   ]
+  },
+  {
+   "n": 44,
+   "modulo": 5,
+   "titulo": "Teoría de valores extremos y distribución GEV",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "teorema de Fisher-Tippett-Gnedenko",
+    "parámetros de ubicación, escala y forma",
+    "colas Gumbel, Fréchet y Weibull",
+    "máxima verosimilitud y momentos L"
+   ],
+   "prerrequisitos": [
+    43
+   ],
+   "legado": [
+    "MET-11-40"
+   ]
+  },
+  {
+   "n": 45,
+   "modulo": 5,
+   "titulo": "Excedencias sobre umbral y distribución de Pareto generalizada",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "selección del umbral",
+    "parámetro de forma",
+    "tasa de excedencia",
+    "comparación con máximos anuales"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": [
+    "MET-11-41"
+   ]
+  },
+  {
+   "n": 46,
+   "modulo": 5,
+   "titulo": "Períodos de retorno y su comunicación responsable",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "probabilidad anual de excedencia",
+    "riesgo en la vida útil de una obra",
+    "error de lectura del evento centenario",
+    "intervalos de confianza amplios"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": [
+    "MET-11-42"
+   ]
+  },
+  {
+   "n": 47,
+   "modulo": 5,
+   "titulo": "Curvas intensidad-duración-frecuencia: método estadístico",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "máximos por duración",
+    "coeficientes de duración",
+    "ajuste de Bernard y Sherman",
+    "Manual de Carreteras del MOP"
+   ],
+   "prerrequisitos": [
+    46
+   ],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Extremos no estacionarios",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "parámetros con covariables temporales",
+    "ENSO como covariable",
+    "períodos de retorno cambiantes",
+    "parsimonia del modelo"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Bootstrap por bloques para series dependientes",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "bloques móviles y circulares",
+    "largo de bloque",
+    "remuestreo por años completos",
+    "intervalos de cuantiles extremos"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-11-43"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Análisis regional de frecuencia de extremos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "regiones homogéneas",
+    "método del índice de avenida",
+    "momentos L regionales",
+    "transferencia a sitios sin registro"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Eventos compuestos y dependencia entre extremos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "sequía con ola de calor",
+    "lluvia cálida sobre nieve",
+    "introducción a cópulas",
+    "probabilidad conjunta frente a producto"
+   ],
+   "prerrequisitos": [
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Sensibilidad de los períodos de retorno al método elegido",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "estacionario frente a no estacionario",
+    "GEV frente a Gumbel",
+    "efecto de la longitud de registro",
+    "criterio de diseño prudente"
+   ],
+   "prerrequisitos": [
+    46
+   ],
+   "legado": []
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Caso integrador: lluvias extremas del sistema frontal de junio de 2023",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "registros de 24 y 72 horas",
+    "retorno estimado con y sin el evento",
+    "incertidumbre de la cola",
+    "comunicado sin falsa precisión"
+   ],
+   "prerrequisitos": [
+    48,
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 54,
+   "modulo": 6,
+   "titulo": "Autocorrelación espacial y variograma",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "índice de Moran",
+    "semivariograma empírico",
+    "meseta, rango y efecto pepita",
+    "anisotropía impuesta por los Andes"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-11-44"
+   ]
+  },
+  {
+   "n": 55,
+   "modulo": 6,
+   "titulo": "Interpolación y kriging de variables meteorológicas",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "distancia inversa ponderada",
+    "kriging ordinario",
+    "kriging con deriva por altitud",
+    "varianza de estimación"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": []
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Componentes principales y funciones empíricas ortogonales",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "matriz de covarianza espacial",
+    "ponderación por coseno de la latitud",
+    "varianza explicada y regla de North",
+    "modos estadísticos frente a físicos"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": []
+  },
+  {
+   "n": 57,
+   "modulo": 6,
+   "titulo": "Muestreo espacial estratificado y diseño de redes",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "estratos por zona climática y altitud",
+    "asignación proporcional y óptima",
+    "vacíos de cobertura",
+    "error de la media areal"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": [
+    "MET-11-45"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 6,
+   "titulo": "Validación cruzada temporal para datos dependientes",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "origen móvil",
+    "brecha entre entrenamiento y prueba",
+    "dejar un año fuera",
+    "optimismo de la partición aleatoria"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 6,
+   "titulo": "Validación cruzada espacial",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "dejar una estación fuera",
+    "bloques geográficos",
+    "zona de exclusión",
+    "generalización a lugares sin observación"
+   ],
+   "prerrequisitos": [
+    58
+   ],
+   "legado": [
+    "MET-11-46"
+   ]
+  },
+  {
+   "n": 60,
+   "modulo": 6,
+   "titulo": "Agrupamiento de estaciones y regímenes climáticos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "k-medias y agrupamiento jerárquico",
+    "número de grupos",
+    "estandarización previa",
+    "regiones de régimen pluviométrico"
+   ],
+   "prerrequisitos": [
+    56
+   ],
+   "legado": []
+  },
+  {
+   "n": 61,
+   "modulo": 6,
+   "titulo": "Informe estadístico reproducible y revisión entre pares",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "registro de decisiones analíticas",
+    "lista de supuestos verificados",
+    "reejecución independiente",
+    "preregistro para evitar pesca de resultados"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 62,
+   "modulo": 6,
+   "titulo": "Proyecto integrador: tablero reproducible del clima de una región chilena",
+   "nivel": "avanzado",
+   "duracion_min": 180,
+   "contenidos": [
+    "datos versionados y licencias",
+    "anomalías, tendencias y extremos",
+    "mapa con incertidumbre",
+    "script que regenera todo desde cero"
+   ],
+   "prerrequisitos": [
+    56,
+    59,
+    60
+   ],
+   "legado": [
+    "MET-11-20"
+   ]
+  }
+ ]
+}

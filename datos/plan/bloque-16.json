@@ -1,0 +1,1234 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Fundamentos dinámicos de un modelo",
+   "descripcion": "Presenta qué es un modelo numérico y cuáles ecuaciones resuelve, antes de discutir cómo se discretizan en un computador.",
+   "proyecto": "Diagrama documentado de los componentes de un modelo y un modelo barotrópico simplificado ejecutado."
+  },
+  {
+   "n": 2,
+   "titulo": "Métodos numéricos, mallas y coordenadas",
+   "descripcion": "Convierte las ecuaciones continuas en operaciones discretas y muestra cómo cada decisión numérica introduce errores propios.",
+   "proyecto": "Cuaderno que compara esquemas de advección con medidas de estabilidad, difusión y conservación."
+  },
+  {
+   "n": 3,
+   "titulo": "Condiciones iniciales y asimilación de datos",
+   "descripcion": "Un buen modelo exige un buen estado inicial, construido combinando observaciones y pronóstico previo según sus errores respectivos.",
+   "proyecto": "Ejercicio de análisis objetivo y filtro por conjuntos sobre un sistema reducido con métricas de ajuste."
+  },
+  {
+   "n": 4,
+   "titulo": "Parametrizaciones físicas y bordes",
+   "descripcion": "Trata los procesos que la malla no resuelve y las condiciones en superficie y contorno que gobiernan el resultado.",
+   "proyecto": "Tabla de sensibilidad que documenta cómo cambia un pronóstico al modificar un esquema físico o un borde."
+  },
+  {
+   "n": 5,
+   "titulo": "Predictibilidad, ensambles y modelos operativos",
+   "descripcion": "Explica por qué el pronóstico tiene un horizonte, cómo se cuantifica su dispersión y qué sistemas reales se utilizan.",
+   "proyecto": "Meteograma de ensamble interpretado con comparación documentada entre modelos globales y regionales."
+  },
+  {
+   "n": 6,
+   "titulo": "Ejecución reproducible, reanálisis y costos",
+   "descripcion": "Lleva lo aprendido a la práctica computacional con datos abiertos, configuración trazable y conciencia del gasto de recursos.",
+   "proyecto": "Hindcast regional documentado con configuración versionada, comparación con estaciones y estimación de costo."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "De Richardson a la predicción numérica moderna",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "intento de Richardson de 1922",
+    "cálculos en ENIAC en 1950",
+    "mejora de la habilidad por década",
+    "centros operativos actuales"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Estructura interna de un modelo de circulación",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "núcleo dinámico y física",
+    "ciclo de asimilación y pronóstico",
+    "acoplador de componentes",
+    "archivos de entrada y salida"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-12-21"
+   ]
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Ecuaciones primitivas de la atmósfera",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "momento, continuidad y termodinámica",
+    "ecuación de estado y humedad",
+    "aproximación hidrostática",
+    "variables pronósticas y diagnósticas"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-12-01"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Modelos hidrostáticos frente a no hidrostáticos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "razón de aspecto del movimiento",
+    "aceleración vertical en convección y ondas de montaña",
+    "filtrado de ondas acústicas",
+    "costo asociado"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": [
+    "MET-12-22"
+   ]
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Ondas rápidas, ondas lentas y filtrado de las ecuaciones",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "ondas acústicas y de gravedad",
+    "ondas de Rossby",
+    "modelo barotrópico",
+    "aproximaciones anelástica y de Boussinesq"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Balance geostrófico e hidrostático dentro de las ecuaciones del modelo",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "análisis de escala",
+    "términos dominantes",
+    "ajuste geostrófico",
+    "por qué un desbalance inicial genera ondas"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Caso integrador: un modelo barotrópico sobre el Pacífico Sur",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "campo inicial de 500 hPa",
+    "integración en Python",
+    "conservación de vorticidad",
+    "diferencias con la evolución observada"
+   ],
+   "prerrequisitos": [
+    2,
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 8,
+   "modulo": 2,
+   "titulo": "Discretización de la atmósfera en diferencias finitas",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "puntos de malla y paso de tiempo",
+    "aproximaciones centradas y adelantadas",
+    "error de truncamiento",
+    "mallas de Arakawa"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-02"
+   ]
+  },
+  {
+   "n": 9,
+   "modulo": 2,
+   "titulo": "Esquemas de advección y estabilidad de Courant",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "condición CFL",
+    "esquema upwind y leapfrog",
+    "errores de fase",
+    "métodos semilagrangianos"
+   ],
+   "prerrequisitos": [
+    8
+   ],
+   "legado": [
+    "MET-12-26"
+   ]
+  },
+  {
+   "n": 10,
+   "modulo": 2,
+   "titulo": "Difusión numérica artificial y control de ruido",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "amortiguamiento implícito",
+    "filtros e hiperdifusión",
+    "inestabilidad no lineal",
+    "pérdida de gradientes intensos"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": [
+    "MET-12-27"
+   ]
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Conservación de masa en la discretización",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "forma de flujo",
+    "volúmenes de control",
+    "fijadores de masa",
+    "deriva en integraciones largas"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": [
+    "MET-12-28"
+   ]
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Conservación de energía en esquemas numéricos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "presupuesto energético discreto",
+    "cascada espuria a escalas pequeñas",
+    "conservación de enstrofía de Arakawa",
+    "verificación del cierre"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": [
+    "MET-12-29"
+   ]
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Núcleos dinámicos espectrales y de volúmenes finitos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "armónicos esféricos y truncamiento",
+    "transformadas a la malla",
+    "formulación de volúmenes finitos",
+    "escalabilidad en paralelo"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": []
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Mallas globales y regionales",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "polos en la malla latitud-longitud",
+    "malla gaussiana reducida",
+    "icosaédrica y cubo-esfera",
+    "proyecciones y anidamiento"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-03"
+   ]
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Coordenadas verticales sigma que siguen el terreno",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "definición de sigma",
+    "niveles cercanos a la superficie",
+    "error del gradiente de presión",
+    "pendientes andinas"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-24"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Coordenadas híbridas de presión",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "transición sigma a presión",
+    "coeficientes a y b",
+    "distribución de niveles",
+    "lectura de niveles de modelo"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-12-25"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Representación del relieve en la malla",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "orografía suavizada",
+    "altura efectiva de los Andes",
+    "arrastre orográfico subgrilla",
+    "sesgo en valles chilenos"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": [
+    "MET-12-09"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Esquemas de integración temporal y filtros",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Runge-Kutta",
+    "métodos semi-implícitos",
+    "pasos partidos para ondas rápidas",
+    "filtro de Robert-Asselin"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Condiciones de estabilidad y experimentos de convergencia",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "refinamiento de malla",
+    "orden de precisión observado",
+    "soluciones analíticas de referencia",
+    "pruebas idealizadas estándar"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 2,
+   "titulo": "Caso integrador: advectar una pluma sobre el relieve del valle de Santiago",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "experimento unidimensional y bidimensional",
+    "comparación de dos esquemas",
+    "balance de masa",
+    "datos sintéticos rotulados"
+   ],
+   "prerrequisitos": [
+    16,
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 21,
+   "modulo": 3,
+   "titulo": "Condiciones iniciales y sistema de observación global",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "problema de valor inicial",
+    "tipos y densidad de observaciones",
+    "vacíos en el Pacífico suroriental",
+    "inicialización y spin-up"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-04"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Análisis objetivo e interpolación óptima",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "correcciones sucesivas de Cressman",
+    "campo de fondo",
+    "covarianzas de error",
+    "incremento de análisis"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Asimilación de datos como estimación estadística",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "combinación ponderada de dos estimaciones",
+    "teorema de Bayes",
+    "operador de observación",
+    "control de calidad de entrada"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": [
+    "MET-12-05"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Asimilación variacional 3D-Var",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "función de costo",
+    "matriz B y matriz R",
+    "minimización iterativa",
+    "balance entre masa y viento"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": [
+    "MET-12-35"
+   ]
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Asimilación variacional 4D-Var",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "ventana de asimilación",
+    "modelo adjunto y tangente lineal",
+    "formulación incremental",
+    "uso en el IFS"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-12-36"
+   ]
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Filtro de Kalman por conjuntos",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "covarianzas dependientes del flujo",
+    "localización e inflación",
+    "implementación en Lorenz 96",
+    "métodos híbridos"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": [
+    "MET-12-37"
+   ]
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Asimilación de radiancias satelitales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "modelo de transferencia radiativa RTTOV",
+    "corrección de sesgo variacional",
+    "canales afectados por nubes",
+    "impacto en el hemisferio sur"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-12-39"
+   ]
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Observaciones de radar en la asimilación",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "velocidad radial",
+    "reflectividad y latent heat nudging",
+    "resolución convectiva",
+    "escasez de radares en Chile"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": [
+    "MET-12-38"
+   ]
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Errores de observación, de representatividad y monitoreo",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "matriz de covarianza de observaciones",
+    "innovaciones y residuos",
+    "listas de rechazo",
+    "diagnósticos de Desroziers"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Inicialización, balance y puesta en marcha del modelo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "filtro digital",
+    "incrementos analíticos IAU",
+    "spin-up de precipitación",
+    "arranque en frío y en caliente"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": []
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Caso integrador: el valor de las radiosondas chilenas en un sistema reducido",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "experimento de negación de datos",
+    "comparación de análisis y pronóstico",
+    "relevancia de radiosondas chilenas",
+    "informe de resultados"
+   ],
+   "prerrequisitos": [
+    23,
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 4,
+   "titulo": "Qué es una parametrización y el problema del cierre",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "escalas subgrilla",
+    "columna física independiente",
+    "parámetros ajustables",
+    "consciencia de escala"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Parametrización de radiación",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "esquema RRTMG",
+    "bandas de onda corta y larga",
+    "interacción con nubes y aerosoles",
+    "frecuencia de llamada"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-12-32"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Parametrización de la superficie terrestre",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "modelo Noah-MP",
+    "rugosidad y albedo",
+    "uso de suelo",
+    "flujos de calor y humedad"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-08"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Interacción suelo-atmósfera y memoria de la humedad",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "humedad del suelo inicial",
+    "acoplamiento con la temperatura máxima",
+    "nieve en el suelo",
+    "spin-up hidrológico"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": [
+    "MET-12-31"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Capa límite turbulenta parametrizada",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "esquemas locales y no locales",
+    "energía cinética turbulenta",
+    "YSU y MYNN",
+    "sesgo en capa estable de valles"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-12-30"
+   ]
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Parametrización de nubes y precipitación",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "fracción nubosa",
+    "condensación a gran escala",
+    "autoconversión de gotas a lluvia",
+    "acoplamiento con radiación"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-12-07"
+   ]
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Esquemas de microfísica comparados",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "momento simple y doble",
+    "especies de hidrometeoros",
+    "esquemas Thompson y Morrison",
+    "efecto en la cota de nieve"
+   ],
+   "prerrequisitos": [
+    37
+   ],
+   "legado": [
+    "MET-12-33"
+   ]
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Convección parametrizada frente a explícita",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "esquemas de flujo de masa",
+    "zona gris entre 1 y 10 kilómetros",
+    "modelos que permiten convección",
+    "doble conteo"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": [
+    "MET-12-34"
+   ]
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Condiciones de contorno laterales y anidamiento",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "zona de relajación",
+    "frecuencia de actualización",
+    "dominio y entrada de sistemas desde el Pacífico",
+    "error heredado del modelo global"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-06"
+   ]
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Superficie marina variable como condición de borde",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "temperatura del mar fija o actualizada",
+    "corriente de Humboldt y surgencia",
+    "rugosidad por oleaje",
+    "efecto en la niebla costera"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": [
+    "MET-12-23"
+   ]
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Lagos, ciudades, glaciares y aerosoles en los modelos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "esquema de dosel urbano",
+    "modelo de lago",
+    "superficies de hielo",
+    "aerosoles prescritos e interactivos"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": []
+  },
+  {
+   "n": 43,
+   "modulo": 4,
+   "titulo": "Caso integrador: sensibilidad de una lluvia orográfica a la física",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "dos esquemas de microfísica",
+    "comparación de acumulados",
+    "cota de nieve en la cordillera central",
+    "cautela al generalizar un caso"
+   ],
+   "prerrequisitos": [
+    39,
+    42
+   ],
+   "legado": []
+  },
+  {
+   "n": 44,
+   "modulo": 5,
+   "titulo": "Caos atmosférico y el sistema de Lorenz",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "sensibilidad a condiciones iniciales",
+    "atractor de Lorenz",
+    "exponente de Lyapunov",
+    "experimento numérico reproducible"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-12"
+   ]
+  },
+  {
+   "n": 45,
+   "modulo": 5,
+   "titulo": "Horizonte de predictibilidad según la escala",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "cascada de error desde escalas pequeñas",
+    "límite cercano a dos semanas",
+    "dependencia del régimen",
+    "resolución frente a predictibilidad"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": [
+    "MET-12-11"
+   ]
+  },
+  {
+   "n": 46,
+   "modulo": 5,
+   "titulo": "Resolución espacial y sus rendimientos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "resolución efectiva frente a nominal",
+    "costo al duplicar la malla",
+    "detalle no equivale a exactitud",
+    "fenómenos resolubles"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-10"
+   ]
+  },
+  {
+   "n": 47,
+   "modulo": 5,
+   "titulo": "Modelos globales IFS, GFS e ICON",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "resolución y ciclos diarios",
+    "datos abiertos disponibles",
+    "diferencias de núcleo y asimilación",
+    "cambios de versión"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-12-13"
+   ]
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Modelos regionales y el modelo WRF",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "núcleo ARW",
+    "reducción dinámica de escala",
+    "sistemas usados en Chile",
+    "valor agregado y límites"
+   ],
+   "prerrequisitos": [
+    47
+   ],
+   "legado": [
+    "MET-12-14"
+   ]
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Pronóstico por conjuntos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "media y dispersión",
+    "relación dispersión-error",
+    "sistemas ENS y GEFS",
+    "diagramas de espagueti"
+   ],
+   "prerrequisitos": [
+    45
+   ],
+   "legado": [
+    "MET-12-15"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Perturbación de las condiciones iniciales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "vectores singulares",
+    "métodos breeding",
+    "ensamble de asimilaciones",
+    "muestreo de la incertidumbre del análisis"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": [
+    "MET-12-40"
+   ]
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Perturbación de la física en ensambles",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "tendencias perturbadas estocásticamente",
+    "ensambles multifísica",
+    "parámetros perturbados",
+    "dispersión insuficiente"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-12-41"
+   ]
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Incertidumbre estructural y paramétrica",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "elección de ecuaciones y esquemas",
+    "calibración de parámetros",
+    "ensambles multimodelo",
+    "límites del consenso"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": [
+    "MET-12-53"
+   ]
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Modelos acoplados océano-atmósfera",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "intercambio de flujos",
+    "oleaje y hielo marino",
+    "deriva del acoplado",
+    "uso desde el medio plazo al estacional"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-12-42"
+   ]
+  },
+  {
+   "n": 54,
+   "modulo": 5,
+   "titulo": "Regímenes de predictibilidad sobre Chile",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "situaciones de baja segregada",
+    "bloqueos y transiciones",
+    "corridas inconsistentes",
+    "indicadores de confianza"
+   ],
+   "prerrequisitos": [
+    45,
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 55,
+   "modulo": 5,
+   "titulo": "Caso integrador: ensambles ante un sistema frontal en Chile",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "meteogramas para tres ciudades",
+    "corridas sucesivas",
+    "escenarios y probabilidades",
+    "qué decisión admite la dispersión"
+   ],
+   "prerrequisitos": [
+    50,
+    53
+   ],
+   "legado": []
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Reanálisis atmosféricos y ERA5",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "sistema de asimilación congelado",
+    "variables de distinta confiabilidad",
+    "discontinuidades por cambios de observación",
+    "diferencia con una observación"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 57,
+   "modulo": 6,
+   "titulo": "Descarga programática de ERA5 y formatos GRIB",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Climate Data Store y su API",
+    "selección de dominio y niveles",
+    "lectura con cfgrib y xarray",
+    "credenciales fuera del repositorio"
+   ],
+   "prerrequisitos": [
+    56
+   ],
+   "legado": [
+    "MET-12-44"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 6,
+   "titulo": "Preparar un dominio de WRF con WPS",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "geogrid, ungrib y metgrid",
+    "elección de dominios y anidados",
+    "niveles verticales",
+    "datos estáticos de terreno"
+   ],
+   "prerrequisitos": [
+    56
+   ],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 6,
+   "titulo": "Configuración reproducible de WRF",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "archivo namelist versionado",
+    "contenedor y versiones de compilación",
+    "suma de verificación de entradas",
+    "bitácora de corridas"
+   ],
+   "prerrequisitos": [
+    58
+   ],
+   "legado": [
+    "MET-12-43"
+   ]
+  },
+  {
+   "n": 60,
+   "modulo": 6,
+   "titulo": "Comparar salidas del modelo con observaciones",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "extracción en puntos de estación",
+    "corrección por altitud",
+    "series y mapas de diferencia",
+    "error de representatividad"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": [
+    "MET-12-20"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 6,
+   "titulo": "Costo computacional y huella energética",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "escalamiento paralelo",
+    "núcleos hora y almacenamiento",
+    "consumo eléctrico y emisiones",
+    "elegir la resolución suficiente"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": [
+    "MET-12-54"
+   ]
+  },
+  {
+   "n": 62,
+   "modulo": 6,
+   "titulo": "Fundamentos de computación paralela para modelos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "descomposición de dominio",
+    "MPI y OpenMP",
+    "aceleración con GPU",
+    "cuellos de botella de entrada y salida"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": []
+  },
+  {
+   "n": 63,
+   "modulo": 6,
+   "titulo": "Recursos de cómputo para modelar en Chile: el NLHPC",
+   "nivel": "avanzado",
+   "duracion_min": 45,
+   "contenidos": [
+    "Laboratorio Nacional de Computación de Alto Rendimiento",
+    "cómo dimensionar una solicitud",
+    "nube frente a clúster",
+    "alternativas de bajo costo"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": []
+  },
+  {
+   "n": 64,
+   "modulo": 6,
+   "titulo": "Leer campos en niveles nativos e interpolar a presión y altura",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "conversión de coordenadas híbridas",
+    "librería wrf-python",
+    "cálculo de altura geopotencial",
+    "errores bajo el suelo"
+   ],
+   "prerrequisitos": [
+    16,
+    59
+   ],
+   "legado": []
+  },
+  {
+   "n": 65,
+   "modulo": 6,
+   "titulo": "Documentar y compartir una corrida reproducible",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "metadatos CF",
+    "licencias de datos de entrada",
+    "repositorio de scripts",
+    "ficha de experimento"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": []
+  },
+  {
+   "n": 66,
+   "modulo": 6,
+   "titulo": "Proyecto integrador de hindcast regional documentado",
+   "nivel": "avanzado",
+   "duracion_min": 180,
+   "contenidos": [
+    "evento chileno seleccionado y justificado",
+    "configuración de control y sensibilidad",
+    "contraste con estaciones",
+    "informe de límites y reproducibilidad"
+   ],
+   "prerrequisitos": [
+    63,
+    64
+   ],
+   "legado": [
+    "MET-12-55"
+   ]
+  }
+ ]
+}

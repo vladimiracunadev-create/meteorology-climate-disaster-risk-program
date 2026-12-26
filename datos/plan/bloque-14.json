@@ -1,0 +1,1256 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Análisis de superficie y masas de aire",
+   "descripcion": "Comienza por la carta de superficie, el producto más directo, para aprender a trazar campos y reconocer masas de aire y frentes.",
+   "proyecto": "Carta de superficie analizada a mano sobre Sudamérica austral con centros, isobaras, masas de aire y frentes justificados."
+  },
+  {
+   "n": 2,
+   "titulo": "Ciclones extratropicales y estructura vertical",
+   "descripcion": "Une la superficie con los niveles altos para explicar por qué se forman, intensifican y decaen los sistemas que llegan a Chile.",
+   "proyecto": "Diagnóstico tridimensional de un ciclón frontal del Pacífico suroriental a lo largo de su ciclo de vida."
+  },
+  {
+   "n": 3,
+   "titulo": "Fenómenos sinópticos que afectan Chile",
+   "descripcion": "Aplica el análisis a las configuraciones características del país, desde sistemas frontales y ríos atmosféricos hasta bajas segregadas y lluvias estivales.",
+   "proyecto": "Catálogo ilustrado de configuraciones chilenas con sus precursores, impactos típicos e indicadores de vigilancia."
+  },
+  {
+   "n": 4,
+   "titulo": "Sondeos, cizalladura y mesoescala",
+   "descripcion": "Desciende de la gran escala al entorno local, donde el perfil vertical decide el tipo y la organización de la convección.",
+   "proyecto": "Informe de sondeo con perfil termodinámico, hodógrafa, índices y discusión de escenarios convectivos."
+  },
+  {
+   "n": 5,
+   "titulo": "Nowcasting y síntesis de fuentes",
+   "descripcion": "Integra observación remota y modelos en plazos cortos, con prioridad en la coherencia entre fuentes y en el monitoreo continuo.",
+   "proyecto": "Mesa de análisis documentada con una síntesis de observaciones y un pronóstico a seis horas actualizado."
+  },
+  {
+   "n": 6,
+   "titulo": "Pronóstico razonado, incertidumbre y comunicación",
+   "descripcion": "Culmina con la construcción de un pronóstico verificable, expresado por escenarios y comunicado según la audiencia sin suplantar avisos oficiales.",
+   "proyecto": "Pronóstico experimental con escenarios, boletín, briefing oral y verificación posterior registrada."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Escalas sinóptica y de mesoescala y método de análisis",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "clasificación de Orlanski",
+    "hora UTC de las cartas",
+    "secuencia observar, diagnosticar y pronosticar",
+    "bitácora del analista"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Modelo de estación y simbología de las cartas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "grupos de la estación graficada",
+    "barbas de viento",
+    "nubosidad en octas",
+    "tendencia de presión"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Mapas de superficie e interpretación general",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "carta de la DMC y de otros centros",
+    "campo de presión y viento",
+    "fricción y cruce de isobaras",
+    "rotación en el hemisferio sur"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-09-01"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Presión reducida al nivel del mar y trazado de isobaras",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "reducción con la ecuación hipsométrica",
+    "problemas sobre el altiplano y la cordillera",
+    "intervalo de 4 hectopascales",
+    "suavizado y errores de estación"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": [
+    "MET-09-02"
+   ]
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Centros de alta y baja presión",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "convergencia y ascenso",
+    "subsidencia y estabilidad",
+    "cuñas y vaguadas de superficie",
+    "baja térmica del norte grande"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": [
+    "MET-09-03"
+   ]
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Masas de aire y sus regiones de origen",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "clasificación de Bergeron",
+    "modificación sobre el Pacífico",
+    "aire polar marítimo y continental",
+    "propiedades conservativas como trazadores"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-04"
+   ]
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Advección de aire polar y descensos de temperatura",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "advección térmica en la carta",
+    "irrupciones antárticas",
+    "heladas posteriores al frente",
+    "nevadas a baja cota en la zona central"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-09-35"
+   ]
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Frentes fríos: estructura y señales en observaciones",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "pendiente frontal y ascenso",
+    "giro del viento en el hemisferio sur",
+    "caída y alza de presión",
+    "meteograma del paso"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-09-05"
+   ]
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Frentes cálidos y su secuencia de nubes",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "ascenso suave",
+    "cirros a nimbostratos",
+    "lluvia continua",
+    "rara expresión en Chile central"
+   ],
+   "prerrequisitos": [
+    8
+   ],
+   "legado": [
+    "MET-09-06"
+   ]
+  },
+  {
+   "n": 10,
+   "modulo": 1,
+   "titulo": "Frentes ocluidos y sus marcas en la carta",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "encuentro de frentes",
+    "punto triple",
+    "oclusión y madurez del ciclón",
+    "llegada a la costa chilena ya ocluidos"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": [
+    "MET-09-07"
+   ]
+  },
+  {
+   "n": 11,
+   "modulo": 1,
+   "titulo": "Oclusiones de tipo cálido y frío y seclusiones",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "contraste de densidad entre masas frías",
+    "sección vertical",
+    "lengua cálida en altura o trowal",
+    "debate sobre el proceso de oclusión"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": [
+    "MET-09-30"
+   ]
+  },
+  {
+   "n": 12,
+   "modulo": 1,
+   "titulo": "Campo de viento, líneas de corriente y confluencias",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "viento geostrófico desde isobaras",
+    "líneas de corriente e isotacas",
+    "confluencia y convergencia",
+    "errores sobre terreno complejo"
+   ],
+   "prerrequisitos": [
+    4,
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 13,
+   "modulo": 1,
+   "titulo": "Frontogénesis y localización objetiva de frentes",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "función de frontogénesis",
+    "temperatura potencial equivalente",
+    "gradientes a 850 hPa",
+    "frentes difusos y discrepancias entre analistas"
+   ],
+   "prerrequisitos": [
+    7,
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 14,
+   "modulo": 1,
+   "titulo": "Caso integrador: analizar a mano el paso de un frente por Puerto Montt",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "observaciones horarias SYNOP y METAR",
+    "trazado de isobaras y frente",
+    "cronología del cambio de masa de aire",
+    "contraste con la carta oficial"
+   ],
+   "prerrequisitos": [
+    6,
+    10
+   ],
+   "legado": []
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Cartas de 850 hPa: advección y humedad",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "advección térmica y de humedad",
+    "isoterma cero",
+    "vientos frente a la cordillera",
+    "nivel cercano al relieve andino"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-21",
+    "MET-09-15"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Cartas de 500 hPa: vorticidad y ondas",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "alturas geopotenciales",
+    "vorticidad absoluta y su advección",
+    "eje de vaguada",
+    "forzante de ascenso"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-22"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Cartas de 250 hPa: chorro y divergencia",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "análisis de isotacas",
+    "cuadrantes de entrada y salida",
+    "divergencia en altura",
+    "acoplamiento con la superficie"
+   ],
+   "prerrequisitos": [
+    16
+   ],
+   "legado": [
+    "MET-09-23"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Espesor entre niveles y temperatura media",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "ecuación hipsométrica",
+    "espesor 1000-500 hPa",
+    "viento térmico en la carta",
+    "apoyo para estimar cota de nieve"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-09-14"
+   ]
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Vaguadas, dorsales y perturbaciones de onda corta",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "inclinación del eje",
+    "ondas cortas embebidas",
+    "difluencia y confluencia",
+    "seguimiento en secuencia de cartas"
+   ],
+   "prerrequisitos": [
+    16
+   ],
+   "legado": [
+    "MET-09-13",
+    "MET-09-31"
+   ]
+  },
+  {
+   "n": 20,
+   "modulo": 2,
+   "titulo": "Ciclogénesis: forzantes en altura y en superficie",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "ecuación omega cuasigeostrófica de forma cualitativa",
+    "vorticidad potencial",
+    "calor latente liberado",
+    "ciclogénesis explosiva"
+   ],
+   "prerrequisitos": [
+    19
+   ],
+   "legado": [
+    "MET-09-08"
+   ]
+  },
+  {
+   "n": 21,
+   "modulo": 2,
+   "titulo": "Modelo noruego del ciclón de latitudes medias",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "etapas desde onda incipiente a disipación",
+    "sector cálido",
+    "frente polar",
+    "limitaciones históricas"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": []
+  },
+  {
+   "n": 22,
+   "modulo": 2,
+   "titulo": "Modelo de Shapiro-Keyser y ciclones marinos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "fractura frontal",
+    "frente en T",
+    "seclusión cálida",
+    "ejemplos en el océano Austral"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 2,
+   "titulo": "Ciclo de vida completo de un ciclón frontal",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "seguimiento de presión mínima",
+    "cintas transportadoras",
+    "imágenes satelitales por etapa",
+    "decaimiento contra los Andes"
+   ],
+   "prerrequisitos": [
+    21,
+    22
+   ],
+   "legado": [
+    "MET-09-29"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 2,
+   "titulo": "Secciones verticales a través de un sistema frontal",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "sección latitud-presión",
+    "isentrópicas y chorro",
+    "pendiente de la zona frontal",
+    "construcción con ERA5"
+   ],
+   "prerrequisitos": [
+    15,
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 2,
+   "titulo": "Vectores Q y diagnóstico del ascenso",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "forma cuasigeostrófica con vectores Q",
+    "convergencia de Q",
+    "comparación con la velocidad vertical del modelo",
+    "regiones de forzante débil"
+   ],
+   "prerrequisitos": [
+    16,
+    20
+   ],
+   "legado": []
+  },
+  {
+   "n": 26,
+   "modulo": 2,
+   "titulo": "Caso integrador: un ciclón intenso frente a la zona austral",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "secuencia de superficie, 500 y 250 hPa",
+    "vientos extremos en Magallanes",
+    "modelo conceptual más adecuado",
+    "límites del diagnóstico"
+   ],
+   "prerrequisitos": [
+    23,
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Sistemas frontales chilenos y su interacción con la cordillera",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "trayectorias según latitud",
+    "realce orográfico",
+    "cota de nieve e isoterma cero",
+    "eventos cálidos de invierno"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-10"
+   ]
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Ríos atmosféricos y su intensidad",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "transporte integrado de vapor IVT",
+    "escala de Ralph de cinco categorías",
+    "ángulo respecto de los Andes",
+    "duración sobre una cuenca"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": [
+    "MET-09-11"
+   ]
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Mapas de agua precipitable y transporte de humedad",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "agua precipitable en milímetros",
+    "anomalías y plumas",
+    "campos de modelo frente a satélite",
+    "relación con la precipitación observada"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": [
+    "MET-09-24"
+   ]
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Anticiclón subtropical del Pacífico en el pronóstico diario",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "posición y prolongación hacia Chile",
+    "dorsal y estabilidad",
+    "viento costero sur",
+    "mala ventilación en valles"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-32"
+   ]
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Situaciones de bloqueo y sus efectos en la semana",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "identificación en 500 hPa",
+    "persistencia del tipo de tiempo",
+    "olas de calor",
+    "desvío de perturbaciones"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": [
+    "MET-09-09"
+   ]
+  },
+  {
+   "n": 32,
+   "modulo": 3,
+   "titulo": "Bajas segregadas frente a la costa chilena",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "desprendimiento de una vaguada",
+    "isoterma cero alta y lluvia en el desierto",
+    "trayectoria errática",
+    "aluvión de Atacama 2015"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 3,
+   "titulo": "Vaguadas costeras y nubosidad del litoral",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "descenso de la base de inversión",
+    "ciclo de vaguada y dorsal costera",
+    "viento puelche y raco asociados",
+    "niebla y llovizna"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": [
+    "MET-09-12"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 3,
+   "titulo": "Zona de convergencia intertropical en el análisis tropical",
+   "nivel": "intermedio",
+   "duracion_min": 45,
+   "contenidos": [
+    "identificación en imágenes y viento",
+    "posición estacional",
+    "influencia remota sobre Sudamérica",
+    "diferencia con un frente"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-33"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 3,
+   "titulo": "Invierno altiplánico en el análisis diario",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "alta de Bolivia a 200 hPa",
+    "humedad desde el este en 500 hPa",
+    "tormentas de tarde",
+    "avisos para quebradas del norte"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 36,
+   "modulo": 3,
+   "titulo": "Señales intraestacionales en el pronóstico extendido",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "fase de la Madden-Julian",
+    "estado del Modo Anular del Sur",
+    "ventanas húmedas probables",
+    "cuándo no usar la señal"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": [
+    "MET-09-34"
+   ]
+  },
+  {
+   "n": 37,
+   "modulo": 3,
+   "titulo": "Pronóstico de la cota de nieve y la isoterma cero",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "sondeos y espesores",
+    "descenso por fusión",
+    "consecuencias en crecidas y caminos",
+    "cajón del Maipo"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 38,
+   "modulo": 3,
+   "titulo": "Configuraciones de viento este y episodios de altas temperaturas",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "terral y raco",
+    "vaguada costera y compresión adiabática",
+    "olas de calor de febrero de 2023",
+    "peligro de incendios en la zona centro-sur"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": []
+  },
+  {
+   "n": 39,
+   "modulo": 3,
+   "titulo": "Caso integrador: estudio histórico de un río atmosférico en Chile central",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "sistema frontal de agosto de 2023",
+    "IVT e isoterma cero",
+    "crecidas del Mataquito y Maule",
+    "precursores visibles con anticipación"
+   ],
+   "prerrequisitos": [
+    30,
+    31
+   ],
+   "legado": [
+    "MET-09-45"
+   ]
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Sondeos y diagrama Skew-T para el análisis operativo",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "capas estables e inversiones",
+    "nivel de condensación por ascenso",
+    "saturación y tipo de nube",
+    "lectura de Santo Domingo y Antofagasta"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-16"
+   ]
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "CAPE y CIN como insumos de pronóstico",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "área positiva y negativa en el diagrama",
+    "parcela de superficie y más inestable",
+    "valores modestos en Chile",
+    "mecanismo de disparo"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": [
+    "MET-09-26"
+   ]
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Hodógrafas y perfil vertical del viento",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "construcción de la hodógrafa",
+    "giro antihorario y advección en el hemisferio sur",
+    "vector de movimiento de la celda",
+    "lectura de capas"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-25"
+   ]
+  },
+  {
+   "n": 43,
+   "modulo": 4,
+   "titulo": "Cizalladura vertical y helicidad relativa a la tormenta",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "cizalladura de 0 a 6 kilómetros",
+    "helicidad en niveles bajos",
+    "signo negativo en el hemisferio sur",
+    "organización esperada"
+   ],
+   "prerrequisitos": [
+    42
+   ],
+   "legado": [
+    "MET-09-27"
+   ]
+  },
+  {
+   "n": 44,
+   "modulo": 4,
+   "titulo": "Parámetros compuestos de convección severa",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "índices de levantamiento y K",
+    "parámetro de supercelda",
+    "umbrales calibrados en otros climas",
+    "tornados del Biobío en 2019"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": [
+    "MET-09-28"
+   ]
+  },
+  {
+   "n": 45,
+   "modulo": 4,
+   "titulo": "Identificación de sistemas convectivos de mesoescala",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "líneas de turbonada",
+    "complejos convectivos del centro de Sudamérica",
+    "piscina fría",
+    "identificación en satélite y radar"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 46,
+   "modulo": 4,
+   "titulo": "Productos de reanálisis y modelos como sondeos virtuales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "perfiles de GFS y ERA5 en un punto",
+    "diferencias con el radiosondeo",
+    "resolución vertical",
+    "uso donde no hay lanzamientos"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 47,
+   "modulo": 4,
+   "titulo": "Caso integrador: el entorno de los tornados de Los Ángeles y Talcahuano",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "eventos de mayo de 2019",
+    "sondeo y cizalladura disponibles",
+    "señales previas y sus límites",
+    "lo que no era pronosticable con precisión"
+   ],
+   "prerrequisitos": [
+    44,
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Pronóstico de corto plazo desde la persistencia al modelo",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "0 a 48 horas",
+    "persistencia y tendencia",
+    "guía numérica de alta resolución",
+    "ajuste por efectos locales"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-18"
+   ]
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Nowcasting de precipitación urbana",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "0 a 6 horas",
+    "pluviómetros en tiempo casi real",
+    "anegamientos en Santiago y ciudades del sur",
+    "actualización frecuente"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-09-36"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Extrapolación de ecos y nubes a muy corto plazo",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "vector de desplazamiento de celdas",
+    "crecimiento orográfico no extrapolable",
+    "ausencia de radar y uso de GOES",
+    "vida útil del pronóstico"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": [
+    "MET-09-37"
+   ]
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Síntesis multisensor en una mesa de análisis",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "estaciones, sondeo, satélite y rayos",
+    "resolución de contradicciones",
+    "modelo conceptual único",
+    "relevo de turno"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-09-38"
+   ]
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Actualización de un pronóstico con observaciones nuevas",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "comparación modelo-observación hora a hora",
+    "corrección de fase",
+    "umbrales para cambiar el mensaje",
+    "versión y hora de cada emisión"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Caso integrador: vigilancia de seis horas de un frente sobre la Araucanía",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "cronología con datos sintéticos rotulados",
+    "decisión de actualizar",
+    "registro de aciertos y desvíos",
+    "comunicación al equipo"
+   ],
+   "prerrequisitos": [
+    49,
+    50
+   ],
+   "legado": []
+  },
+  {
+   "n": 54,
+   "modulo": 6,
+   "titulo": "Pronóstico por analogía y sus trampas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "búsqueda de situaciones similares",
+    "métrica de parecido",
+    "biblioteca de casos",
+    "memoria selectiva del analista"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-17"
+   ]
+  },
+  {
+   "n": 55,
+   "modulo": 6,
+   "titulo": "Consenso entre modelos y matrices de comparación",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "IFS, GFS e ICON",
+    "matriz por variable y plazo",
+    "coherencia entre corridas",
+    "promedio frente a solución plausible"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-42"
+   ]
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Índice de pronóstico extremo y productos de ensamble",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "EFI y SOT del ECMWF",
+    "climatología del modelo",
+    "meteogramas de ensamble",
+    "señal de rareza frente a impacto"
+   ],
+   "prerrequisitos": [
+    55
+   ],
+   "legado": [
+    "MET-09-39"
+   ]
+  },
+  {
+   "n": 57,
+   "modulo": 6,
+   "titulo": "Pronósticos por escenarios meteorológicos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "escenario más probable y alternativos",
+    "asignación de probabilidades",
+    "disparadores de actualización",
+    "peor caso plausible"
+   ],
+   "prerrequisitos": [
+    56
+   ],
+   "legado": [
+    "MET-09-40"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 6,
+   "titulo": "Detección y análisis de fallos de pronóstico",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "error de fase e intensidad",
+    "sesgo de anclaje y confirmación",
+    "revisión sin culpas",
+    "lecciones registradas"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": [
+    "MET-09-41"
+   ]
+  },
+  {
+   "n": 59,
+   "modulo": 6,
+   "titulo": "Alertas y avisos meteorológicos: interpretación correcta",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "avisos, alertas y alarmas de la DMC",
+    "alertas de SENAPRED",
+    "sistema de mensajes CAP",
+    "por qué un análisis propio no es alerta"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-09-19"
+   ]
+  },
+  {
+   "n": 60,
+   "modulo": 6,
+   "titulo": "Comunicación de la incertidumbre sinóptica",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "vocabulario de probabilidad consistente",
+    "rangos de acumulado y horario",
+    "mapas de confianza",
+    "errores de interpretación del público"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": [
+    "MET-09-43"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 6,
+   "titulo": "Boletines para audiencias no técnicas",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "mensaje principal primero",
+    "lenguaje claro sin jerga",
+    "rótulo de ejercicio educativo",
+    "accesibilidad del texto y gráficos"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": [
+    "MET-09-44"
+   ]
+  },
+  {
+   "n": 62,
+   "modulo": 6,
+   "titulo": "Informe sinóptico diario como rutina de trabajo",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "estructura de superficie a altura",
+    "pronóstico a 24 y 48 horas",
+    "archivo de evidencias",
+    "serie de una semana de informes"
+   ],
+   "prerrequisitos": [
+    59,
+    61
+   ],
+   "legado": [
+    "MET-09-20"
+   ]
+  },
+  {
+   "n": 63,
+   "modulo": 6,
+   "titulo": "Simulacro de briefing meteorológico",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "exposición de cinco minutos",
+    "preguntas de usuarios de emergencias y aviación",
+    "defensa de supuestos",
+    "retroalimentación con pauta"
+   ],
+   "prerrequisitos": [
+    60,
+    62
+   ],
+   "legado": [
+    "MET-09-46"
+   ]
+  },
+  {
+   "n": 64,
+   "modulo": 6,
+   "titulo": "Análisis de la carta al pronóstico: método de embudo",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "de la escala planetaria a la local",
+    "preguntas guía por nivel",
+    "modelo conceptual",
+    "redacción de la discusión técnica"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": []
+  },
+  {
+   "n": 65,
+   "modulo": 6,
+   "titulo": "Pronóstico especializado para usuarios sectoriales",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "aviación con METAR y TAF",
+    "agricultura y heladas",
+    "marejadas en coordinación con el SHOA",
+    "umbrales definidos por el usuario"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": []
+  },
+  {
+   "n": 66,
+   "modulo": 6,
+   "titulo": "Pronóstico orientado a impactos y trabajo con emergencias",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "matriz de probabilidad e impacto",
+    "exposición y vulnerabilidad local",
+    "roles de DMC y SENAPRED",
+    "mensajes que evitan emitir órdenes"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": []
+  },
+  {
+   "n": 67,
+   "modulo": 6,
+   "titulo": "Proyecto de pronóstico experimental con verificación posterior",
+   "nivel": "avanzado",
+   "duracion_min": 180,
+   "contenidos": [
+    "emisión con hora y plazo definidos",
+    "criterios de acierto fijados de antemano",
+    "contraste con estaciones",
+    "informe de errores y aprendizajes"
+   ],
+   "prerrequisitos": [
+    65,
+    66
+   ],
+   "legado": [
+    "MET-09-47"
+   ]
+  }
+ ]
+}

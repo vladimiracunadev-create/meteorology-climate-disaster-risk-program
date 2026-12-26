@@ -2,9 +2,9 @@
 
 # ⚖️ Alcance y estado
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques**
+**Meteorología, Clima y Riesgo de Desastres · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Currículo](../CURRICULO.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -14,9 +14,10 @@
 
 ## Qué es
 
-- Un **currículo estructurado** de 950 guías de clase con objetivos, actividades, productos, evaluación y consideraciones de seguridad.
-- Un **material de estudio autodidacta** y base para cursos, talleres y desarrollo académico posterior.
-- Un **catálogo verificable** (CSV y JSON) que valida por software IDs, títulos, rutas y prerrequisitos.
+- Un **programa completo y ordenado**: cada clase tiene su lugar (etapa, bloque, módulo), nivel, duración, prerrequisitos y 3 a 6 contenidos específicos.
+- Un **estándar de clase** común ([ver](ESTANDAR_DE_CLASE.md)) con una clase modelo ya desarrollada; las demás se redactan por bloques una vez aprobado el plan.
+- Un **material autodidacta** y base para cursos, talleres y desarrollo académico: las guías de la edición anterior siguen enlazadas desde cada clase nueva.
+- Un **sistema verificable**: los datos en JSON generan el Markdown y el CI comprueba el contrato pedagógico de cada clase.
 
 ## Qué no es
 
@@ -24,24 +25,24 @@
 |---|---|
 | Un servicio de pronóstico | Los pronósticos los emite la Dirección Meteorológica de Chile u otro servicio nacional |
 | Un sistema de alerta | Las alertas y órdenes de evacuación son competencia de SENAPRED, SHOA, SERNAGEOMIN y otras autoridades |
-| Una titulación acreditada | La correspondencia con la OMM (WMO-No. 1083, BIP-M) es **orientativa** y está pendiente de revisión experta |
-| 950 manuales desarrollados | Cada ficha es una guía de trabajo, no un capítulo exhaustivo |
+| Una titulación acreditada | La correspondencia con la OMM (OMM-N.° 1083, BIP-M) es **orientativa** |
 | Una habilitación profesional | Las rutas por rol son itinerarios de estudio |
+| Un texto revisado por pares | Ver «Cómo se produjo» |
 
-## Composición
+## Cómo se produjo
 
-| Procedencia | Clases | Garantía |
-|---|:-:|---|
-| Línea base original | 400 | Texto intacto, verificado por SHA-256 en cada ejecución del CI |
-| Ampliación | 550 | Guías nuevas con propósito, prerrequisitos, contenido, ejercicio, producto, rúbrica y seguridad |
+1. **Edición 0.1 (950 clases):** fichas estructuradas generadas por plantilla, con mucho texto repetido. Se conservan archivadas en [`auditoria/edicion_950_curriculo/`](../auditoria/edicion_950_curriculo/) y sus 400 fichas originales se verifican por SHA-256.
+2. **Propuesta de reorganización (pendiente de aprobación):** rediseño del programa en 27 bloques y 6 etapas, con módulos y orden pedagógico corregido (por ejemplo, la programación pasa a la etapa 1, la radiación tiene bloque propio y los temas duplicados se fusionan). Cada clase heredada tiene un destino documentado en el [mapeo](../auditoria/MAPEO_950.md) y se añaden centenares de temas nuevos.
+3. El plan se elaboró **con asistencia de IA** y se valida automáticamente (numeración, prerrequisitos, títulos únicos, cobertura del legado). Las clases desarrolladas siguen el estándar y citan solo la [bibliografía cerrada](../fuentes/BIBLIOGRAFIA.md).
 
 ## Qué falta antes de una versión estable
 
-1. Revisión de cada bloque por una persona competente en meteorología o gestión del riesgo.
-2. Correspondencia clase ↔ requisitos BIP-M y BIP-MT contrastada con el texto vigente.
-3. Ecuaciones, problemas resueltos, soluciones y referencias académicas específicas por clase.
-4. Pruebas de los laboratorios con datos históricos reales y registro de licencias.
-5. Revisión periódica de vigencia de los enlaces oficiales y de accesibilidad.
-6. Validación de los simulacros con responsables institucionales antes de cualquier práctica presencial.
+1. Aprobación del plan y redacción de las clases según el [estándar](ESTANDAR_DE_CLASE.md), bloque por bloque.
+1. Revisión de cada bloque por una persona competente en meteorología, hidrología o gestión del riesgo.
+2. Verificación independiente de cálculos, ejemplos y afirmaciones sobre eventos chilenos.
+3. Correspondencia BIP-M y BIP-MT contrastada con el texto vigente.
+4. Laboratorios con datos históricos reales y licencias registradas.
+5. Revisión periódica de enlaces oficiales y de accesibilidad.
+6. Versión PDF y portal web.
 
-El seguimiento está en la [hoja de ruta](../ROADMAP.md) y en la [auditoría](../auditoria/NOTAS_DE_REVISION_950.md).
+El seguimiento está en la [hoja de ruta](../ROADMAP.md).

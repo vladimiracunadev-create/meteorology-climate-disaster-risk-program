@@ -1,0 +1,35 @@
+# MET-25-031 · Mensajes claros y accionables
+
+<sub>[← MET-25-030](clase-030.md) · [Bloque 25: Alerta temprana, comunicación y respuesta](README.md) · [Índice](../INDICE.md) · [MET-25-032 →](clase-032.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🟡 25 · Alerta temprana, comunicación y respuesta | 3 · Comunicar el riesgo a personas diversas | intermedio | 75 min | [MET-25-030](clase-030.md) | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- Modelo de Mileti y Sorensen
+- Acción, lugar y plazo
+- Lenguaje directo
+- Prueba de comprensión
+
+## 🧭 Lugar en el programa
+
+**Módulo 3 · Comunicar el riesgo a personas diversas:** Aborda cómo perciben y deciden las personas, y cómo diseñar mensajes que todos puedan entender y usar.
+
+**Resultado de aprendizaje del bloque:** Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad.
+
+## 📂 Material de la edición anterior
+
+Guías de estudio previas que cubren este tema (archivadas, consultables):
+
+- [`MET-18-12` · Mensajes claros y accionables](../../auditoria/edicion_950_curriculo/bloque-18/clase-12.md)
+
+---
+
+<sub>[← MET-25-030](clase-030.md) · [Bloque 25: Alerta temprana, comunicación y respuesta](README.md) · [Índice](../INDICE.md) · [MET-25-032 →](clase-032.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

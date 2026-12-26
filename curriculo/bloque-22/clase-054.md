@@ -1,0 +1,35 @@
+# MET-22-054 · Remociones en masa y pendientes
+
+<sub>[← MET-22-053](clase-053.md) · [Bloque 22: Hidrometeorología: crecidas, aluviones y remociones en masa](README.md) · [Índice](../INDICE.md) · [MET-22-055 →](clase-055.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🟡 22 · Hidrometeorología: crecidas, aluviones y remociones en masa | 5 · Aluviones, remociones en masa y sedimentos | avanzado | 75 min | ninguno dentro del bloque | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- Clasificación de Varnes
+- Factor de seguridad de la ladera
+- Presión de poros
+- Rol del SERNAGEOMIN
+
+## 🧭 Lugar en el programa
+
+**Módulo 5 · Aluviones, remociones en masa y sedimentos:** Trata los flujos con sólidos y las laderas, donde la lluvia se combina con geología, sedimento y altura de la isoterma cero.
+
+**Resultado de aprendizaje del bloque:** Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos.
+
+## 📂 Material de la edición anterior
+
+Guías de estudio previas que cubren este tema (archivadas, consultables):
+
+- [`MET-15-15` · Remoción en masa y pendientes](../../auditoria/edicion_950_curriculo/bloque-15/clase-15.md)
+
+---
+
+<sub>[← MET-22-053](clase-053.md) · [Bloque 22: Hidrometeorología: crecidas, aluviones y remociones en masa](README.md) · [Índice](../INDICE.md) · [MET-22-055 →](clase-055.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

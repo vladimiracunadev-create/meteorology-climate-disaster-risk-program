@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Evaluar un simulacro de mesa basado en alertas oficiales históricas.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 18 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 25](../../curriculo/bloque-25/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

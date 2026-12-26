@@ -1,0 +1,29 @@
+# MET-04-009 · Caso integrador: heladas radiativas en los valles centrales
+
+<sub>[← MET-04-008](clase-008.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-010 →](clase-010.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🔵 04 · Radiación y balance de energía | 1 · Ondas, fotones y cuerpos que emiten | inicial | 90 min | [MET-04-003](clase-003.md), [MET-04-006](clase-006.md), [MET-04-008](clase-008.md) | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- Noche despejada y sin viento
+- Pérdida neta de onda larga
+- Papel de nubes y humedad
+- Cálculo con temperaturas sintéticas
+
+## 🧭 Lugar en el programa
+
+**Módulo 1 · Ondas, fotones y cuerpos que emiten:** Parte de los modos de transferencia de calor y las leyes del cuerpo negro, fundamento de todo cálculo radiativo.
+
+**Resultado de aprendizaje del bloque:** Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero.
+
+---
+
+<sub>[← MET-04-008](clase-008.md) · [Bloque 04: Radiación y balance de energía](README.md) · [Índice](../INDICE.md) · [MET-04-010 →](clase-010.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

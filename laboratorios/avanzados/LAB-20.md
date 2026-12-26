@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Producir evidencia reproducible y someterla a crítica.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 20 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 27](../../curriculo/bloque-27/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

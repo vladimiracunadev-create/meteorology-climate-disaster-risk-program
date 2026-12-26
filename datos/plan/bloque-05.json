@@ -1,0 +1,1232 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Python y el taller reproducible",
+   "descripcion": "Instala las herramientas y hábitos de trabajo que permiten repetir cualquier análisis posterior del programa.",
+   "proyecto": "Repositorio propio con entorno bloqueado, script ejecutable y registro de cambios."
+  },
+  {
+   "n": 2,
+   "titulo": "Formatos, unidades y tiempo en los datos",
+   "descripcion": "Enseña a leer los formatos meteorológicos y a tratar unidades y fechas sin errores silenciosos.",
+   "proyecto": "Conversor documentado que ingresa varios formatos y entrega una tabla con unidades y horas en UTC."
+  },
+  {
+   "n": 3,
+   "titulo": "Arreglos, tablas y series temporales",
+   "descripcion": "Introduce cálculo vectorizado y análisis de series, base del procesamiento de estaciones.",
+   "proyecto": "Serie de estación depurada, remuestreada y resumida con pandas, con pruebas de sus totales."
+  },
+  {
+   "n": 4,
+   "titulo": "Rejillas, coordenadas y mapas",
+   "descripcion": "Extiende el análisis a campos multidimensionales y a su representación cartográfica correcta.",
+   "proyecto": "Mapa de un campo en rejilla recortado a Chile con proyección, leyenda y fuente declaradas."
+  },
+  {
+   "n": 5,
+   "titulo": "Datos abiertos, procedencia y gestión responsable",
+   "descripcion": "Conecta las herramientas con las fuentes reales y sus condiciones de uso, seguridad y publicación.",
+   "proyecto": "Ficha FAIR y descarga automatizada documentada de un conjunto abierto, sin secretos en el código."
+  },
+  {
+   "n": 6,
+   "titulo": "Procesos por lotes y flujos ETL",
+   "descripcion": "Escala las operaciones anteriores a volúmenes grandes y ejecuciones repetidas.",
+   "proyecto": "Flujo ETL de estaciones ejecutable de extremo a extremo con registro de fallas."
+  },
+  {
+   "n": 7,
+   "titulo": "Pruebas, empaquetado y entrega",
+   "descripcion": "Cierra el bloque convirtiendo scripts en software verificable y distribuible.",
+   "proyecto": "Paquete Python meteorológico instalable con pruebas, documentación e integración continua."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Terminal, archivos y rutas para trabajo científico",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Navegación por directorios",
+    "Rutas relativas y absolutas",
+    "Ejecución de un script",
+    "Codificación UTF-8"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Variables, tipos y control de flujo en Python",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Números, cadenas y booleanos",
+    "Condicionales y ciclos",
+    "Errores y trazas",
+    "Conversión de lecturas de una estación"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Estructuras de datos para observaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Listas y tuplas",
+    "Diccionarios por estación",
+    "Conjuntos para códigos",
+    "Comprensiones de listas"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": []
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Funciones, módulos y documentación interna",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Parámetros y retorno",
+    "Anotaciones de tipo",
+    "Cadenas de documentación",
+    "Separación entre cálculo y lectura"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Entornos de Python reproducibles con uv y bloqueo",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Creación de proyecto",
+    "Archivo pyproject.toml",
+    "Bloqueo de dependencias",
+    "Reinstalación en otra máquina"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": [
+    "MET-11-01",
+    "MET-11-21"
+   ]
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Control de versiones con Git",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Repositorio y confirmaciones",
+    "Ramas y diferencias",
+    "Archivo gitignore",
+    "Recuperar una versión anterior"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Notebooks científicos responsables",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Orden de ejecución de celdas",
+    "Reinicio y ejecución completa",
+    "Limpieza de salidas",
+    "Paso de notebook a módulo"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-11-23"
+   ]
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Lectura y escritura de archivos de texto",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Apertura con contexto",
+    "Recorrido línea a línea",
+    "Separación de campos",
+    "Manejo de excepciones de archivo"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Librería estándar para datos sencillos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Módulo pathlib",
+    "Módulo csv",
+    "Módulo datetime",
+    "Módulo statistics"
+   ],
+   "prerrequisitos": [
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 1,
+   "titulo": "Caso integrador: primer análisis de una estación sintética",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Lectura de archivo pequeño",
+    "Resumen de temperaturas diarias",
+    "Entorno y commits registrados",
+    "Datos sintéticos rotulados"
+   ],
+   "prerrequisitos": [
+    4,
+    7,
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Panorama de tipos y formatos de datos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Datos tabulares, en rejilla y binarios",
+    "Metadatos autodescriptivos",
+    "Elección según el uso",
+    "Compresión y tamaño"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-11-02"
+   ]
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "CSV y JSON de estaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Separadores y decimales",
+    "Codificaciones de texto",
+    "Estructuras anidadas",
+    "Esquema esperado y validación"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": []
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "NetCDF y su modelo de datos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Dimensiones y variables",
+    "Atributos y factores de escala",
+    "Valores de relleno",
+    "Inspección con ncdump"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": [
+    "MET-11-03"
+   ]
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Mensajes GRIB2 de modelos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Estructura por mensajes",
+    "Claves de parámetro y nivel",
+    "Lectura con cfgrib y ecCodes",
+    "Rejillas reducidas"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-11-24"
+   ]
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Informes BUFR de observaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Tablas y descriptores OMM",
+    "Sondeos y sinópticos",
+    "Decodificación con ecCodes",
+    "Comparación con mensajes METAR"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": [
+    "MET-11-25"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Almacenamiento Zarr en bloques",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Fragmentos y compresión",
+    "Acceso remoto parcial",
+    "Elección del tamaño de fragmento",
+    "Metadatos consolidados"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-11-26"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Fechas, zonas horarias y calendarios climáticos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "UTC frente a hora de Chile",
+    "Cambios de horario en series",
+    "Calendarios de modelos sin bisiestos",
+    "Año hidrológico"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-11-05",
+    "MET-11-29"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Unidades físicas verificadas con pint",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cantidades con unidad",
+    "Conversiones automáticas",
+    "Detección de incompatibilidades",
+    "Temperaturas absolutas y diferencias"
+   ],
+   "prerrequisitos": [
+    17
+   ],
+   "legado": [
+    "MET-11-30"
+   ]
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Mensajes METAR y SYNOP como texto codificado",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Grupos de un METAR chileno",
+    "Expresiones regulares",
+    "Claves de un SYNOP",
+    "Validación del decodificado"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 2,
+   "titulo": "Metadatos de estaciones y diccionarios de datos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Identificadores OMM",
+    "Coordenadas y altitud",
+    "Historial de cambios de instrumentos",
+    "Diccionario de variables"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": []
+  },
+  {
+   "n": 21,
+   "modulo": 2,
+   "titulo": "Caso integrador: unificar registros de tres fuentes",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Archivos CSV, NetCDF y BUFR sintéticos",
+    "Normalización de nombres",
+    "Unidades y UTC comunes",
+    "Informe de conversiones"
+   ],
+   "prerrequisitos": [
+    14,
+    17,
+    20
+   ],
+   "legado": []
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Arreglos NumPy, índices y difusión",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Forma y tipo de dato",
+    "Indexación booleana",
+    "Reglas de broadcasting",
+    "Valores NaN y máscaras"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Vectorización y rendimiento numérico",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Reemplazo de ciclos",
+    "Medición de tiempos",
+    "Uso de memoria",
+    "Precisión float32 y float64"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": [
+    "MET-11-34"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "DataFrames de pandas para estaciones",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Índice temporal",
+    "Selección y filtrado",
+    "Agrupaciones por estación",
+    "Uniones de tablas"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Series temporales con pandas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ventanas móviles",
+    "Acumulados y extremos diarios",
+    "Ciclo diario promedio",
+    "Desfases y diferencias"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-11-06"
+   ]
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Remuestreo temporal conservativo",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Variables instantáneas y acumuladas",
+    "Conservación del total de lluvia",
+    "Promedio del viento por componentes",
+    "Umbral de datos mínimos"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": [
+    "MET-11-31"
+   ]
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Valores faltantes y limpieza de registros",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Códigos especiales disfrazados de datos",
+    "Duplicados y saltos de tiempo",
+    "Imputación con marca",
+    "Bitácora de cambios"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": [
+    "MET-11-04"
+   ]
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Programar pruebas de control de calidad",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Rangos físicos",
+    "Consistencia temporal e interna",
+    "Banderas de calidad",
+    "Comparación con estaciones vecinas"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Gráficos de series con Matplotlib",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Figuras y ejes",
+    "Ejes de tiempo",
+    "Barras de precipitación y líneas de temperatura",
+    "Exportación reproducible"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Análisis programado del viento",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Componentes u y v",
+    "Promedio vectorial frente a escalar",
+    "Rosa de vientos",
+    "Manejo de calmas"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Caso integrador: depurar un año de lluvia y temperatura",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Detección de errores inyectados",
+    "Totales mensuales verificados",
+    "Fracción de datos faltantes",
+    "Informe reproducible con datos sintéticos"
+   ],
+   "prerrequisitos": [
+    25,
+    28,
+    30
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 4,
+   "titulo": "Conjuntos multidimensionales con xarray",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "DataArray y Dataset",
+    "Selección por etiquetas",
+    "Operaciones por dimensión",
+    "Apertura de múltiples archivos"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": [
+    "MET-11-27"
+   ]
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Convenciones CF y coordenadas de rejilla",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Nombres estándar",
+    "Unidades y ejes",
+    "Rejillas rotadas y curvilíneas",
+    "Verificación de cumplimiento"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-11-28"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Proyecciones y reproyección cartográfica",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Elipsoide y datum",
+    "Proyección UTM y Lambert",
+    "Transformación con pyproj",
+    "Distorsión en un país alargado"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-11-33"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Interpolación espacial y evaluación de errores",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Vecino más cercano y bilineal",
+    "Distancia inversa",
+    "Validación dejando una estación fuera",
+    "Efecto de la topografía"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": [
+    "MET-11-32"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Regrillado y conservación de flujos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cambio de resolución",
+    "Método conservativo de primer orden",
+    "Máscaras de tierra y mar",
+    "Extracción en puntos de estación"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": []
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Mapas con Cartopy",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Costas y límites",
+    "Contornos y sombreado",
+    "Barbas de viento",
+    "Fuentes cartográficas abiertas"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": []
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Visualización responsable y accesible",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Paletas seguras para daltonismo",
+    "Escalas honestas",
+    "Texto alternativo",
+    "Comunicación de incertidumbre en gráficos"
+   ],
+   "prerrequisitos": [
+    37
+   ],
+   "legado": []
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Climatologías y anomalías en rejillas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Agrupación por mes",
+    "Periodo de referencia",
+    "Anomalía absoluta y porcentual",
+    "Ponderación por área"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Topografía y datos ráster",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Modelos digitales de elevación",
+    "Formato GeoTIFF",
+    "Muestreo en puntos",
+    "Corrección de temperatura por altura"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Datos vectoriales de cuencas y comunas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "GeoPandas y geometrías",
+    "Límites administrativos",
+    "Cuencas de la DGA",
+    "Promedio zonal de un campo"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Caso integrador: campo de precipitación sobre Chile central",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Recorte por región",
+    "Acumulado del evento sintético",
+    "Mapa accesible",
+    "Comparación con puntos de estación"
+   ],
+   "prerrequisitos": [
+    35,
+    38,
+    41
+   ],
+   "legado": []
+  },
+  {
+   "n": 43,
+   "modulo": 5,
+   "titulo": "Portales de datos de la DMC y la DGA",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Catálogo de estaciones",
+    "Formatos de descarga",
+    "Metadatos de emplazamiento",
+    "Condiciones de uso"
+   ],
+   "prerrequisitos": [
+    20
+   ],
+   "legado": []
+  },
+  {
+   "n": 44,
+   "modulo": 5,
+   "titulo": "Reanálisis ERA5 y Climate Data Store",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Variables y niveles",
+    "Solicitudes por API",
+    "Volumen y colas de descarga",
+    "Diferencia entre reanálisis y observación"
+   ],
+   "prerrequisitos": [
+    43
+   ],
+   "legado": []
+  },
+  {
+   "n": 45,
+   "modulo": 5,
+   "titulo": "Explorador Climático y repositorios del CR2",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Series compiladas de Chile",
+    "Productos grillados CR2MET",
+    "Acceso y cita",
+    "Comparación con fuentes originales"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 46,
+   "modulo": 5,
+   "titulo": "Consumo de API y descargas robustas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Peticiones HTTP",
+    "Reintentos y límites de tasa",
+    "Sumas de verificación",
+    "Caché local"
+   ],
+   "prerrequisitos": [
+    43
+   ],
+   "legado": []
+  },
+  {
+   "n": 47,
+   "modulo": 5,
+   "titulo": "Gestión de secretos y credenciales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Variables de entorno",
+    "Archivos excluidos del repositorio",
+    "Rotación de claves expuestas",
+    "Permisos mínimos"
+   ],
+   "prerrequisitos": [
+    46
+   ],
+   "legado": [
+    "MET-11-47"
+   ]
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Versionado de conjuntos de datos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Identificadores de versión",
+    "Huellas criptográficas",
+    "Archivos grandes y DVC",
+    "Registro de actualizaciones"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-11-22"
+   ]
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Procedencia, licencias y principios FAIR",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cadena de transformaciones",
+    "Licencias Creative Commons",
+    "Identificadores persistentes",
+    "Publicación en repositorios como Zenodo"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-11-48"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Imágenes satelitales en repositorios abiertos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Archivos de GOES en la nube",
+    "Nomenclatura de productos",
+    "Selección por canal y hora",
+    "Volumen de almacenamiento"
+   ],
+   "prerrequisitos": [
+    47
+   ],
+   "legado": []
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Caso integrador: descarga trazable de datos para una cuenca",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Selección de estaciones",
+    "Script sin credenciales incrustadas",
+    "Manifiesto de archivos",
+    "Declaración de licencia"
+   ],
+   "prerrequisitos": [
+    45,
+    48,
+    50
+   ],
+   "legado": []
+  },
+  {
+   "n": 52,
+   "modulo": 6,
+   "titulo": "Cálculo diferido con Dask",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Fragmentos y grafo de tareas",
+    "Ejecución en paralelo",
+    "Panel de diagnóstico",
+    "Límites de memoria"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-11-35"
+   ]
+  },
+  {
+   "n": 53,
+   "modulo": 6,
+   "titulo": "Almacenamiento analítico con Parquet y bases de datos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Formato columnar",
+    "Particionado por año y estación",
+    "Consultas con DuckDB o SQL",
+    "Índices temporales"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": []
+  },
+  {
+   "n": 54,
+   "modulo": 6,
+   "titulo": "Diseño de un proceso ETL de estaciones",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Extracción, transformación y carga",
+    "Cargas idempotentes",
+    "Manejo de fallas parciales",
+    "Registro de eventos"
+   ],
+   "prerrequisitos": [
+    52
+   ],
+   "legado": [
+    "MET-11-36"
+   ]
+  },
+  {
+   "n": 55,
+   "modulo": 6,
+   "titulo": "Automatización y ejecución programada",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Interfaz de línea de comandos",
+    "Tareas programadas",
+    "Alertas internas de fallo",
+    "Monitoreo de frescura"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": []
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Acceso perezoso a grandes colecciones en la nube",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Almacenamiento de objetos",
+    "Zarr remoto",
+    "Costo de transferencia",
+    "Estrategia de fragmentos"
+   ],
+   "prerrequisitos": [
+    52
+   ],
+   "legado": []
+  },
+  {
+   "n": 57,
+   "modulo": 6,
+   "titulo": "Flujos de trabajo con dependencias declaradas",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Grafo de etapas",
+    "Snakemake o Make",
+    "Reejecución selectiva",
+    "Parámetros externos"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": []
+  },
+  {
+   "n": 58,
+   "modulo": 6,
+   "titulo": "Caso integrador: ETL diario de una red sintética",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Ingesta de archivos nuevos",
+    "Banderas de calidad",
+    "Salida Parquet particionada",
+    "Reprocesamiento sin duplicados"
+   ],
+   "prerrequisitos": [
+    54,
+    56,
+    57
+   ],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 7,
+   "titulo": "Pruebas automáticas con pytest",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Casos conocidos y tolerancias",
+    "Datos de prueba pequeños",
+    "Casos límite",
+    "Cobertura de código"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 60,
+   "modulo": 7,
+   "titulo": "Pruebas de calidad de datos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Contratos de esquema",
+    "Rangos y completitud",
+    "Detección de cambios en la fuente",
+    "Reporte automático"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": [
+    "MET-11-49"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 7,
+   "titulo": "Depuración, registros y rendimiento",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Depurador interactivo",
+    "Módulo logging",
+    "Perfilado de tiempo y memoria",
+    "Mensajes de error útiles"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": []
+  },
+  {
+   "n": 62,
+   "modulo": 7,
+   "titulo": "Integración continua para análisis científicos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Flujos de GitHub Actions",
+    "Instalación desde el bloqueo",
+    "Ejecución de pruebas",
+    "Formato y análisis estático"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": []
+  },
+  {
+   "n": 63,
+   "modulo": 7,
+   "titulo": "Estructura y empaquetado de un proyecto",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Carpeta src y módulos",
+    "Metadatos de distribución",
+    "Versionado semántico",
+    "Licencia y README"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": []
+  },
+  {
+   "n": 64,
+   "modulo": 7,
+   "titulo": "Interfaz de línea de comandos y configuración",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Argumentos con argparse",
+    "Archivo de configuración",
+    "Códigos de salida",
+    "Ayuda al usuario"
+   ],
+   "prerrequisitos": [
+    61
+   ],
+   "legado": []
+  },
+  {
+   "n": 65,
+   "modulo": 7,
+   "titulo": "Documentación de usuario y revisión de código",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ejemplos ejecutables",
+    "Referencia de la API",
+    "Solicitudes de cambio en Git",
+    "Lista de revisión"
+   ],
+   "prerrequisitos": [
+    63
+   ],
+   "legado": []
+  },
+  {
+   "n": 66,
+   "modulo": 7,
+   "titulo": "Caso integrador: publicar un paquete meteorológico en Python",
+   "nivel": "avanzado",
+   "duracion_min": 180,
+   "contenidos": [
+    "Funciones de humedad y viento",
+    "Pruebas y documentación",
+    "Instalación limpia",
+    "Revisión entre pares"
+   ],
+   "prerrequisitos": [
+    61,
+    63,
+    65
+   ],
+   "legado": [
+    "MET-11-50"
+   ]
+  }
+ ]
+}

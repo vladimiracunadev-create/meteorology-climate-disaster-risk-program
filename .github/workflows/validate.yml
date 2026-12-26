@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
+      - name: Plan, contrato pedagógico y salidas generadas al día
+        run: python herramientas/construir.py --check
       - name: Currículo e integridad de las 400 originales
         run: python herramientas/validar_curriculo.py
       - name: Pruebas de los ejercicios

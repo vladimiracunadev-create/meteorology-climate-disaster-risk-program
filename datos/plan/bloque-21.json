@@ -1,0 +1,1272 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Severidad, rareza y lectura de la amenaza",
+   "descripcion": "Fija el lenguaje para describir un extremo y los índices básicos, antes de estudiar la física de cada fenómeno.",
+   "proyecto": "Ficha comparativa de tres eventos chilenos distinguiendo severidad, rareza e impacto."
+  },
+  {
+   "n": 2,
+   "titulo": "Convección organizada y sus productos",
+   "descripcion": "Recorre las tormentas desde la célula aislada hasta los sistemas organizados y sus peligros de granizo, viento y tornado.",
+   "proyecto": "Análisis de ambiente convectivo con radiosondeo, índices y diagnóstico del modo de tormenta esperado."
+  },
+  {
+   "n": 3,
+   "titulo": "Rayos, granizo y vientos violentos",
+   "descripcion": "Profundiza en los peligros puntuales de la convección, con su física, climatología y medidas de protección.",
+   "proyecto": "Ficha de amenaza de rayos, granizo o viento para una localidad chilena."
+  },
+  {
+   "n": 4,
+   "titulo": "Tornados, trombas y ciclones",
+   "descripcion": "Aborda los vórtices desde la escala de tornado hasta los ciclones, distinguiendo mecanismos e incertidumbres.",
+   "proyecto": "Informe de un evento de vórtice o ciclón con clasificación justificada y sus incertidumbres."
+  },
+  {
+   "n": 5,
+   "titulo": "Nieve, frío, cordillera y polvo",
+   "descripcion": "Reúne los extremos de fase sólida, bajas temperaturas, montaña y ambientes áridos propios del territorio chileno.",
+   "proyecto": "Ficha de amenaza invernal o árida con señales precursoras y conductas seguras."
+  },
+  {
+   "n": 6,
+   "titulo": "Índices, mapas y catálogo de eventos severos",
+   "descripcion": "Integra los fenómenos mediante herramientas de diagnóstico, verificación y registro que permiten evaluar el riesgo sin exagerarlo.",
+   "proyecto": "Catálogo regional de eventos severos con fuentes, criterios de inclusión y mapas de amenaza."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Severidad, rareza e impacto no son lo mismo",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Intensidad física del fenómeno",
+    "Frecuencia climatológica local",
+    "Daño según exposición y vulnerabilidad",
+    "Ejemplo del desierto frente al sur"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-01"
+   ]
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Umbrales, percentiles y períodos de retorno para lo extremo",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Umbrales absolutos y relativos",
+    "Percentiles 95 y 99",
+    "Período de retorno y probabilidad anual",
+    "Errores de interpretación"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Eventos compuestos y consecutivos",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Extremos simultáneos y sucesivos",
+    "Precondicionamiento del terreno",
+    "Viento y lluvia en temporales",
+    "Dependencia estadística entre variables"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": [
+    "MET-14-02"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Ingredientes de la precipitación intensa",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Humedad precipitable",
+    "Eficiencia y duración de la lluvia",
+    "Forzamiento orográfico y sinóptico",
+    "Intensidad horaria frente a total diario"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-03"
+   ]
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Seguridad de quien observa un fenómeno severo",
+   "nivel": "inicial",
+   "duracion_min": 45,
+   "contenidos": [
+    "Distancia y refugio seguro",
+    "Regla treinta-treinta para rayos",
+    "Prohibición de cruzar cauces",
+    "Reporte responsable de avistamientos"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Fuentes de observación de tiempo severo en Chile",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Estaciones automáticas de la DMC",
+    "Imágenes GOES y sensor GLM",
+    "Radar meteorológico y sus vacíos",
+    "Reportes ciudadanos verificados"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Vigilancia y nowcasting de la tormenta",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Extrapolación de ecos",
+    "Rápido enfriamiento de topes",
+    "Horizonte de cero a seis horas",
+    "Avisos de muy corto plazo de la DMC"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": []
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Caso integrador: reconstruir un temporal de la zona central",
+   "nivel": "inicial",
+   "duracion_min": 120,
+   "contenidos": [
+    "Temporal de agosto de 2023",
+    "Cronología con datos observados",
+    "Separación de severidad e impacto",
+    "Ficha con fuentes"
+   ],
+   "prerrequisitos": [
+    3,
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 2,
+   "titulo": "Condiciones para la convección profunda",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Humedad en niveles bajos",
+    "Inestabilidad condicional",
+    "Mecanismos de disparo",
+    "Inhibición convectiva"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 2,
+   "titulo": "Índices de inestabilidad convectiva",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Índice de levantamiento",
+    "Índice K y Total Totals",
+    "CAPE de capa mezclada",
+    "Limitaciones de un índice aislado"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Ciclo de vida de la tormenta unicelular",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Etapa de cúmulo",
+    "Etapa madura",
+    "Disipación por descendentes",
+    "Tormentas de masa de aire"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": []
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Corrientes ascendentes y flotabilidad",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "CAPE y velocidad máxima teórica",
+    "Arrastre y carga de agua",
+    "Topes penetrantes",
+    "Perturbaciones de presión"
+   ],
+   "prerrequisitos": [
+    9
+   ],
+   "legado": [
+    "MET-14-31"
+   ]
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Cizalladura y modos de organización",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Hodógrafa del viento",
+    "Cizalladura de 0 a 6 kilómetros",
+    "Tormentas multicelulares",
+    "Piscina fría y regeneración"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": [
+    "MET-14-04"
+   ]
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Superceldas y mesociclones",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Vorticidad horizontal inclinada",
+    "Helicidad relativa a la tormenta",
+    "Eco en gancho",
+    "Velocidad radial del radar Doppler"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-14-24"
+   ]
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Estructura y ciclo de vida de los sistemas convectivos de mesoescala",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Criterios de tamaño y duración",
+    "Región estratiforme",
+    "Vórtices de mesoescala",
+    "Ciclo diurno sudamericano"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-14-25"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Complejos convectivos nocturnos del sudeste de Sudamérica",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Chorro de capas bajas",
+    "Máximo nocturno",
+    "Topes fríos en imágenes infrarrojas",
+    "Influencia a sotavento de los Andes"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-14-26"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Derechos y líneas de turbonada",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Eco en arco",
+    "Chorro de entrada posterior",
+    "Criterios de derecho",
+    "Racha extensa y persistente"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-14-23"
+   ]
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Entrenamiento de células y lluvias persistentes",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Vectores de Corfidi",
+    "Propagación hacia atrás",
+    "Acumulados en una misma cuenca",
+    "Señales en radar y satélite"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-14-27"
+   ]
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Caso integrador: ambiente convectivo de una tormenta en el centro-sur",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Radiosondeo de Santo Domingo",
+    "Cálculo de índices convectivos",
+    "Modo de tormenta esperado",
+    "Contraste con lo observado"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 3,
+   "titulo": "Electrificación de la nube",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Colisiones hielo y granizo blando",
+    "Separación de cargas",
+    "Estructura tripolar",
+    "Campo eléctrico y ruptura"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 21,
+   "modulo": 3,
+   "titulo": "Tipos de descarga y trueno",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Nube-tierra e intranube",
+    "Polaridad positiva y negativa",
+    "Líder escalonado y descarga de retorno",
+    "Distancia por el retardo del trueno"
+   ],
+   "prerrequisitos": [
+    20
+   ],
+   "legado": [
+    "MET-14-05",
+    "MET-14-28"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Densidad de rayos y redes de detección",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Redes WWLLN y GLM",
+    "Rayos por kilómetro cuadrado al año",
+    "Saltos de actividad eléctrica",
+    "Tormentas secas e incendios"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": [
+    "MET-14-29"
+   ]
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Protección frente a rayos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Corriente de paso y tensión de contacto",
+    "Refugios adecuados e inadecuados",
+    "Primeros auxilios",
+    "Riesgo en faenas altiplánicas"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Protección de instalaciones y redes eléctricas",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Pararrayos y esfera rodante",
+    "Puesta a tierra",
+    "Sobretensiones inducidas",
+    "Norma IEC 62305"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Formación y crecimiento del granizo",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Embriones de granizo",
+    "Zona de crecimiento entre -10 y -30",
+    "Crecimiento húmedo y seco",
+    "Capas concéntricas"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Granizo severo y estructura vertical de la tormenta",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Región de eco débil acotado",
+    "Reflectividad en altura",
+    "Contenido integrado de líquido",
+    "Altura del nivel de fusión"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": [
+    "MET-14-06",
+    "MET-14-30"
+   ]
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Detección de granizo y medición de sus daños",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Variables de polarización dual",
+    "Tamaño máximo estimado",
+    "Granizadas en el valle central",
+    "Peritaje agrícola"
+   ],
+   "prerrequisitos": [
+    26
+   ],
+   "legado": []
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Vientos destructivos sinópticos y orográficos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Gradiente de presión intenso",
+    "Aceleración en pasos y laderas",
+    "Racha y viento medio",
+    "Temporales del extremo austral"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-07"
+   ]
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Vientos de ladera y aceleraciones locales",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Puelche y raco",
+    "Ondas de montaña a sotavento",
+    "Efecto de canalización",
+    "Riesgo para incendios y redes"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Reventones y microbursts",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Enfriamiento por evaporación",
+    "Microrreventón seco y húmedo",
+    "Perfil en V invertida",
+    "Cizalladura para aeronaves"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": [
+    "MET-14-22"
+   ]
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Climatología del viento extremo en Chile",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Series de rachas máximas",
+    "Períodos de retorno del viento",
+    "Raco y terral",
+    "Temporal de viento de agosto 2024"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 3,
+   "titulo": "Caso integrador: tormenta eléctrica de verano en la zona central",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Ambiente a partir de radiosondeo",
+    "Actividad eléctrica y granizo",
+    "Efectos sobre cultivos e incendios",
+    "Lecciones de vigilancia"
+   ],
+   "prerrequisitos": [
+    22,
+    26
+   ],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Tornados: definición e intensidad",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Contacto con el suelo",
+    "Escala Fujita mejorada",
+    "Peritaje de daños",
+    "Tornados supercelulares y no supercelulares"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-08"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Tornadogénesis y lo que aún no se sabe",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Flancos descendentes posteriores",
+    "Estiramiento de vorticidad",
+    "Superceldas sin tornado",
+    "Límites de la anticipación"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-14-32"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Trombas marinas y embudos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Tromba de buen tiempo",
+    "Tromba tornádica",
+    "Convergencia sobre mar y lagos",
+    "Distinción con tolvaneras"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-14-09"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Remolinos de polvo y vórtices menores",
+   "nivel": "avanzado",
+   "duracion_min": 45,
+   "contenidos": [
+    "Tolvaneras del desierto",
+    "Vórtices de fuego",
+    "Criterios de distinción",
+    "Daños locales posibles"
+   ],
+   "prerrequisitos": [
+    35
+   ],
+   "legado": []
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Climatología de tornados y trombas en Chile",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Registros históricos desde el siglo XIX",
+    "Tornados de Los Ángeles y Concepción 2019",
+    "Entornos de baja inestabilidad y alta cizalladura",
+    "Sesgos de reporte"
+   ],
+   "prerrequisitos": [
+    34,
+    35
+   ],
+   "legado": [
+    "MET-14-33"
+   ]
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Protección ante tornados y vientos violentos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Refugio en interior bajo",
+    "Señales precursoras visibles",
+    "Vehículos y galpones",
+    "Aviso de condiciones favorables"
+   ],
+   "prerrequisitos": [
+    37
+   ],
+   "legado": []
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Ciclones extratropicales y su desarrollo",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Inestabilidad baroclínica",
+    "Modelo noruego y Shapiro-Keyser",
+    "Frentes y cintas transportadoras",
+    "Trayectorias en el Pacífico sur"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-18"
+   ]
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Marejada de viento y oleaje ciclónico",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Fetch y duración",
+    "Presión atmosférica y nivel del mar",
+    "Sur de Chile y canales",
+    "Aviso desde autoridad marítima"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": []
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Ciclogénesis explosiva y temporales intensos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Descenso de 24 hectopascales diarios",
+    "Normalización por latitud",
+    "Sting jets",
+    "Viento y lluvia en el sur de Chile"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Ríos atmosféricos en su categoría extrema",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Transporte integrado de vapor IVT",
+    "Escala de Ralph y colaboradores",
+    "Aterrizaje y duración",
+    "Temporales de junio de 2023"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": [
+    "MET-14-17"
+   ]
+  },
+  {
+   "n": 43,
+   "modulo": 4,
+   "titulo": "Ciclones subtropicales atípicos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Estructura híbrida del núcleo",
+    "Diagrama de fase de Hart",
+    "Ciclón Katie de 2015",
+    "Casos en el Pacífico suroriental"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": [
+    "MET-14-36"
+   ]
+  },
+  {
+   "n": 44,
+   "modulo": 4,
+   "titulo": "Bajas segregadas y núcleos fríos en altura",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Separación desde la corriente en chorro",
+    "Persistencia y trayectoria errática",
+    "Lluvias en el norte chico",
+    "Dificultad de pronóstico"
+   ],
+   "prerrequisitos": [
+    43
+   ],
+   "legado": []
+  },
+  {
+   "n": 45,
+   "modulo": 4,
+   "titulo": "Ciclones tropicales y cambios en su alcance",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Condiciones de formación",
+    "Escala Saffir-Simpson",
+    "Migración hacia los polos",
+    "Rareza en el Pacífico suroriental"
+   ],
+   "prerrequisitos": [
+    43
+   ],
+   "legado": [
+    "MET-14-37"
+   ]
+  },
+  {
+   "n": 46,
+   "modulo": 4,
+   "titulo": "Caso integrador: los vórtices de Los Ángeles y Concepción en 2019",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Ambiente sinóptico previo",
+    "Evidencia de daños",
+    "Clasificación de intensidad",
+    "Incertidumbres del diagnóstico"
+   ],
+   "prerrequisitos": [
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 47,
+   "modulo": 5,
+   "titulo": "Nevadas intensas y cota de nieve",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Perfil térmico cercano a cero",
+    "Razón nieve-agua",
+    "Nevada en Santiago de julio 2017",
+    "Nieve en zonas bajas"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Acumulación extrema de nieve en la cordillera",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ascenso orográfico prolongado",
+    "Equivalente en agua",
+    "Rutas nivométricas DGA",
+    "Temporales históricos en Portillo"
+   ],
+   "prerrequisitos": [
+    47
+   ],
+   "legado": [
+    "MET-14-10",
+    "MET-14-38"
+   ]
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Aislamiento y colapsos por grandes nevazones",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Terremoto blanco de 1995",
+    "Ganadería y caminos cortados",
+    "Carga sobre techumbres",
+    "Apoyo aéreo a localidades"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": []
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Ventiscas y congelamiento de personas",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Nieve arrastrada y visibilidad",
+    "Sensación térmica por viento",
+    "Hipotermia y congelaciones",
+    "Puestos cordilleranos aislados"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-14-11"
+   ]
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Avalanchas como peligro asociado",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Estratigrafía del manto",
+    "Placas y avalanchas húmedas",
+    "Escala europea de peligro",
+    "Terreno de 30 a 45 grados"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-14-39"
+   ]
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Gestión de avalanchas en caminos y faenas",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Control artificial con explosivos",
+    "Galerías y cobertizos",
+    "Boletines de peligro",
+    "Rescate con transceptor"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": []
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Lluvia cálida sobre nieve",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ascenso de la isoterma cero",
+    "Calor aportado por lluvia y condensación",
+    "Saturación del manto",
+    "Respuesta rápida de quebradas"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-14-40"
+   ]
+  },
+  {
+   "n": 54,
+   "modulo": 5,
+   "titulo": "Olas de frío e irrupciones polares",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Definición por persistencia",
+    "Dorsales y altas migratorias",
+    "Altas frías posfrontales",
+    "Impacto en personas sin vivienda"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-14"
+   ]
+  },
+  {
+   "n": 55,
+   "modulo": 5,
+   "titulo": "Heladas extremas regionales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Helada polar y negra",
+    "Valles interiores y cuencas",
+    "Daño agrícola extendido",
+    "Heladas históricas del valle central"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": [
+    "MET-14-12"
+   ]
+  },
+  {
+   "n": 56,
+   "modulo": 5,
+   "titulo": "Frío extremo y congelación de superficies",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Lluvia engelante y hielo negro",
+    "Rotura de cañerías",
+    "Mínimas de Balmaceda y Lonquimay",
+    "Escarcha en caminos"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": [
+    "MET-14-46"
+   ]
+  },
+  {
+   "n": 57,
+   "modulo": 5,
+   "titulo": "Invierno altiplánico y su mecanismo",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Alta de Bolivia",
+    "Transporte de humedad amazónica",
+    "Máximo de diciembre a marzo",
+    "Modulación por ENOS"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-34"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 5,
+   "titulo": "Núcleos fríos invernales en el altiplano y el desierto",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Nevadas en San Pedro de Atacama",
+    "Depresiones en altura",
+    "Vientos blancos en Ollagüe",
+    "Lluvias en zonas hiperáridas"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 5,
+   "titulo": "Tormentas altoandinas de verano",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Convección sobre relieve elevado",
+    "Activación de quebradas del norte",
+    "Rayos y granizo en altura",
+    "Lluvias en Arica y Tarapacá"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": [
+    "MET-14-35"
+   ]
+  },
+  {
+   "n": 60,
+   "modulo": 5,
+   "titulo": "Tormentas de polvo y sus mecanismos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Saltación y suspensión",
+    "Velocidad umbral de fricción",
+    "Haboobs por frentes de racha",
+    "Humedad del suelo"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-15"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 5,
+   "titulo": "Polvo y arena en el desierto chileno",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Viento vespertino en Calama",
+    "Fuentes en salares y relaves",
+    "Visibilidad en rutas",
+    "Material particulado asociado"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": [
+    "MET-14-47"
+   ]
+  },
+  {
+   "n": 62,
+   "modulo": 5,
+   "titulo": "Caso integrador: temporal invernal de cordillera y altiplano",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Perfil térmico y cota de nieve",
+    "Peligro de avalanchas",
+    "Localidades aisladas",
+    "Conductas seguras recomendadas"
+   ],
+   "prerrequisitos": [
+    61
+   ],
+   "legado": []
+  },
+  {
+   "n": 63,
+   "modulo": 6,
+   "titulo": "Índices compuestos de severidad",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "SCP y STP",
+    "CAPE por cizalladura",
+    "Índice de tornado significativo",
+    "Calibración fuera de Norteamérica"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-14-21"
+   ]
+  },
+  {
+   "n": 64,
+   "modulo": 6,
+   "titulo": "Productos por conjuntos para anticipar severidad",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Índice de pronóstico extremo EFI",
+    "Probabilidad de excedencia",
+    "Modelos que resuelven convección",
+    "Verificación de la señal"
+   ],
+   "prerrequisitos": [
+    63
+   ],
+   "legado": []
+  },
+  {
+   "n": 65,
+   "modulo": 6,
+   "titulo": "Falsas alarmas y sorpresas en los extremos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Tasa base de eventos raros",
+    "Razón de falsas alarmas",
+    "Paradoja del falso positivo",
+    "Fatiga de los receptores"
+   ],
+   "prerrequisitos": [
+    63
+   ],
+   "legado": [
+    "MET-14-50"
+   ]
+  },
+  {
+   "n": 66,
+   "modulo": 6,
+   "titulo": "Mapas multivariados de amenaza extrema",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Superposición de amenazas",
+    "Normalización y ponderación",
+    "Cópulas para variables dependientes",
+    "Incertidumbre cartografiada"
+   ],
+   "prerrequisitos": [
+    63
+   ],
+   "legado": [
+    "MET-14-51"
+   ]
+  },
+  {
+   "n": 67,
+   "modulo": 6,
+   "titulo": "Fichas de amenazas meteorológicas",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Mecanismo y señales precursoras",
+    "Zonas y estaciones propensas",
+    "Conductas protectoras",
+    "Enlace con fuente oficial"
+   ],
+   "prerrequisitos": [
+    63
+   ],
+   "legado": [
+    "MET-14-20"
+   ]
+  },
+  {
+   "n": 68,
+   "modulo": 6,
+   "titulo": "Construcción de un catálogo de eventos severos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Criterios de inclusión",
+    "Hemerotecas y boletines DMC",
+    "Base DesInventar",
+    "Campos y control de calidad"
+   ],
+   "prerrequisitos": [
+    67
+   ],
+   "legado": []
+  },
+  {
+   "n": 69,
+   "modulo": 6,
+   "titulo": "Caso integrador: catálogo regional con análisis de frecuencia",
+   "nivel": "avanzado",
+   "duracion_min": 150,
+   "contenidos": [
+    "Registro de una región",
+    "Estacionalidad y tendencias aparentes",
+    "Sesgo por mayor reporte",
+    "Publicación de datos abiertos"
+   ],
+   "prerrequisitos": [
+    66,
+    68
+   ],
+   "legado": [
+    "MET-14-52"
+   ]
+  }
+ ]
+}

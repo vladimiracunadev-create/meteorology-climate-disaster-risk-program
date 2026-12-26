@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Comparar perfiles atmosféricos y composición en alturas distintas.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 04 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 06](../../curriculo/bloque-06/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

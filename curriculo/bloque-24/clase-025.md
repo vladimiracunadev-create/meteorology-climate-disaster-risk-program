@@ -1,0 +1,35 @@
+# MET-24-025 · Sequía que prepara el fuego
+
+<sub>[← MET-24-024](clase-024.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-026 →](clase-026.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 3 · Cascadas desde amenazas meteorológicas y climáticas | intermedio | 60 min | ninguno dentro del bloque | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- Vegetación seca acumulada
+- Disminución de agua para combate
+- Interfaz bajo estrés
+- Retroalimentación con suelos
+
+## 🧭 Lugar en el programa
+
+**Módulo 3 · Cascadas desde amenazas meteorológicas y climáticas:** Recorre cadenas frecuentes en Chile que nacen en el tiempo o el clima y terminan en fallas de servicios.
+
+**Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+## 📂 Material de la edición anterior
+
+Guías de estudio previas que cubren este tema (archivadas, consultables):
+
+- [`MET-17-07` · Sequía y fuego](../../auditoria/edicion_950_curriculo/bloque-17/clase-07.md)
+
+---
+
+<sub>[← MET-24-024](clase-024.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-026 →](clase-026.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

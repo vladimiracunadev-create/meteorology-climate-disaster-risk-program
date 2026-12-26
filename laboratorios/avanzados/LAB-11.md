@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Procesar datos didácticos o históricos con reproducción garantizada.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 11 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 13](../../curriculo/bloque-13/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

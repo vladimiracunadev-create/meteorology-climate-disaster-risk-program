@@ -1,0 +1,29 @@
+# MET-24-018 · Caso integrador: erupción en invierno sobre una localidad
+
+<sub>[← MET-24-017](clase-017.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-019 →](clase-019.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🟡 24 · Amenazas costeras, geofísicas y cadenas multiamenaza | 2 · Tsunami y volcanes | intermedio | 120 min | [MET-24-015](clase-015.md), [MET-24-017](clase-017.md) | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- Viento y lluvia sobre la ceniza
+- Lahares y caminos
+- Decisiones por etapas
+- Vocerías oficiales
+
+## 🧭 Lugar en el programa
+
+**Módulo 2 · Tsunami y volcanes:** Estudia amenazas geofísicas que no se pronostican con modelos meteorológicos, pero cuyos efectos interactúan con la atmósfera.
+
+**Resultado de aprendizaje del bloque:** Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades.
+
+---
+
+<sub>[← MET-24-017](clase-017.md) · [Bloque 24: Amenazas costeras, geofísicas y cadenas multiamenaza](README.md) · [Índice](../INDICE.md) · [MET-24-019 →](clase-019.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

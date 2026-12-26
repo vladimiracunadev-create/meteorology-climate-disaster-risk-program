@@ -1,0 +1,412 @@
+[
+ {
+  "id": "WALLACE-HOBBS-2006",
+  "cita": "Wallace, J. M. y Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey (2.ª ed.). Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "STULL-2017",
+  "cita": "Stull, R. (2017). Practical Meteorology: An Algebra-based Survey of Atmospheric Science (v1.02b). University of British Columbia. Libre acceso: https://www.eoas.ubc.ca/books/Practical_Meteorology/",
+  "tipo": "libro abierto"
+ },
+ {
+  "id": "AHRENS-HENSON-2021",
+  "cita": "Ahrens, C. D. y Henson, R. (2021). Meteorology Today: An Introduction to Weather, Climate, and the Environment (13.ª ed.). Cengage.",
+  "tipo": "libro"
+ },
+ {
+  "id": "HOLTON-HAKIM-2013",
+  "cita": "Holton, J. R. y Hakim, G. J. (2013). An Introduction to Dynamic Meteorology (5.ª ed.). Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "MARTIN-2006",
+  "cita": "Martin, J. E. (2006). Mid-Latitude Atmospheric Dynamics: A First Course. Wiley.",
+  "tipo": "libro"
+ },
+ {
+  "id": "VALLIS-2017",
+  "cita": "Vallis, G. K. (2017). Atmospheric and Oceanic Fluid Dynamics (2.ª ed.). Cambridge University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "STULL-1988",
+  "cita": "Stull, R. B. (1988). An Introduction to Boundary Layer Meteorology. Kluwer Academic.",
+  "tipo": "libro"
+ },
+ {
+  "id": "WHITEMAN-2000",
+  "cita": "Whiteman, C. D. (2000). Mountain Meteorology: Fundamentals and Applications. Oxford University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "MARKOWSKI-RICHARDSON-2010",
+  "cita": "Markowski, P. y Richardson, Y. (2010). Mesoscale Meteorology in Midlatitudes. Wiley-Blackwell.",
+  "tipo": "libro"
+ },
+ {
+  "id": "LACKMANN-2011",
+  "cita": "Lackmann, G. (2011). Midlatitude Synoptic Meteorology: Dynamics, Analysis, and Forecasting. American Meteorological Society.",
+  "tipo": "libro"
+ },
+ {
+  "id": "BLUESTEIN-1992",
+  "cita": "Bluestein, H. B. (1992-1993). Synoptic-Dynamic Meteorology in Midlatitudes (vols. I y II). Oxford University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "EMANUEL-1994",
+  "cita": "Emanuel, K. A. (1994). Atmospheric Convection. Oxford University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "ROGERS-YAU-1989",
+  "cita": "Rogers, R. R. y Yau, M. K. (1989). A Short Course in Cloud Physics (3.ª ed.). Pergamon.",
+  "tipo": "libro"
+ },
+ {
+  "id": "PETTY-2006",
+  "cita": "Petty, G. W. (2006). A First Course in Atmospheric Radiation (2.ª ed.). Sundog Publishing.",
+  "tipo": "libro"
+ },
+ {
+  "id": "BOHREN-ALBRECHT-1998",
+  "cita": "Bohren, C. F. y Albrecht, B. A. (1998). Atmospheric Thermodynamics. Oxford University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "SEINFELD-PANDIS-2016",
+  "cita": "Seinfeld, J. H. y Pandis, S. N. (2016). Atmospheric Chemistry and Physics: From Air Pollution to Climate Change (3.ª ed.). Wiley.",
+  "tipo": "libro"
+ },
+ {
+  "id": "JACOB-1999",
+  "cita": "Jacob, D. J. (1999). Introduction to Atmospheric Chemistry. Princeton University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "HARTMANN-2016",
+  "cita": "Hartmann, D. L. (2016). Global Physical Climatology (2.ª ed.). Elsevier.",
+  "tipo": "libro"
+ },
+ {
+  "id": "PEIXOTO-OORT-1992",
+  "cita": "Peixoto, J. P. y Oort, A. H. (1992). Physics of Climate. American Institute of Physics.",
+  "tipo": "libro"
+ },
+ {
+  "id": "TALLEY-2011",
+  "cita": "Talley, L. D., Pickard, G. L., Emery, W. J. y Swift, J. H. (2011). Descriptive Physical Oceanography: An Introduction (6.ª ed.). Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "CUFFEY-PATERSON-2010",
+  "cita": "Cuffey, K. M. y Paterson, W. S. B. (2010). The Physics of Glaciers (4.ª ed.). Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "KIDDER-VONDERHAAR-1995",
+  "cita": "Kidder, S. Q. y Vonder Haar, T. H. (1995). Satellite Meteorology: An Introduction. Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "DOVIAK-ZRNIC-1993",
+  "cita": "Doviak, R. J. y Zrnić, D. S. (1993). Doppler Radar and Weather Observations (2.ª ed.). Academic Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "RINEHART-2004",
+  "cita": "Rinehart, R. E. (2004). Radar for Meteorologists (4.ª ed.). Rinehart Publications.",
+  "tipo": "libro"
+ },
+ {
+  "id": "WILKS-2019",
+  "cita": "Wilks, D. S. (2019). Statistical Methods in the Atmospheric Sciences (4.ª ed.). Elsevier.",
+  "tipo": "libro"
+ },
+ {
+  "id": "COLES-2001",
+  "cita": "Coles, S. (2001). An Introduction to Statistical Modeling of Extreme Values. Springer.",
+  "tipo": "libro"
+ },
+ {
+  "id": "VONSTORCH-ZWIERS-1999",
+  "cita": "von Storch, H. y Zwiers, F. W. (1999). Statistical Analysis in Climate Research. Cambridge University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "JOLLIFFE-STEPHENSON-2012",
+  "cita": "Jolliffe, I. T. y Stephenson, D. B. (eds.) (2012). Forecast Verification: A Practitioner's Guide in Atmospheric Science (2.ª ed.). Wiley.",
+  "tipo": "libro"
+ },
+ {
+  "id": "KALNAY-2003",
+  "cita": "Kalnay, E. (2003). Atmospheric Modeling, Data Assimilation and Predictability. Cambridge University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "WARNER-2011",
+  "cita": "Warner, T. T. (2011). Numerical Weather and Climate Prediction. Cambridge University Press.",
+  "tipo": "libro"
+ },
+ {
+  "id": "DURRAN-2010",
+  "cita": "Durran, D. R. (2010). Numerical Methods for Fluid Dynamics: With Applications to Geophysics (2.ª ed.). Springer.",
+  "tipo": "libro"
+ },
+ {
+  "id": "LORENZ-1963",
+  "cita": "Lorenz, E. N. (1963). Deterministic nonperiodic flow. Journal of the Atmospheric Sciences, 20(2), 130-141.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "HERSBACH-2020",
+  "cita": "Hersbach, H. et al. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999-2049.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "BAUER-2015",
+  "cita": "Bauer, P., Thorpe, A. y Brunet, G. (2015). The quiet revolution of numerical weather prediction. Nature, 525, 47-55.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "LAM-2023",
+  "cita": "Lam, R. et al. (2023). Learning skillful medium-range global weather forecasting. Science, 382(6677), 1416-1421.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "GOODFELLOW-2016",
+  "cita": "Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning. MIT Press. https://www.deeplearningbook.org/",
+  "tipo": "libro abierto"
+ },
+ {
+  "id": "HASTIE-2009",
+  "cita": "Hastie, T., Tibshirani, R. y Friedman, J. (2009). The Elements of Statistical Learning (2.ª ed.). Springer.",
+  "tipo": "libro"
+ },
+ {
+  "id": "CHOW-1988",
+  "cita": "Chow, V. T., Maidment, D. R. y Mays, L. W. (1988). Applied Hydrology. McGraw-Hill.",
+  "tipo": "libro"
+ },
+ {
+  "id": "BEVEN-2012",
+  "cita": "Beven, K. J. (2012). Rainfall-Runoff Modelling: The Primer (2.ª ed.). Wiley-Blackwell.",
+  "tipo": "libro"
+ },
+ {
+  "id": "PYNE-1996",
+  "cita": "Pyne, S. J., Andrews, P. L. y Laven, R. D. (1996). Introduction to Wildland Fire (2.ª ed.). Wiley.",
+  "tipo": "libro"
+ },
+ {
+  "id": "VANWAGNER-1987",
+  "cita": "Van Wagner, C. E. (1987). Development and Structure of the Canadian Forest Fire Weather Index System. Canadian Forestry Service, Forestry Technical Report 35.",
+  "tipo": "informe"
+ },
+ {
+  "id": "MCKEE-1993",
+  "cita": "McKee, T. B., Doesken, N. J. y Kleist, J. (1993). The relationship of drought frequency and duration to time scales. 8th Conference on Applied Climatology, AMS.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "VICENTE-SERRANO-2010",
+  "cita": "Vicente-Serrano, S. M., Beguería, S. y López-Moreno, J. I. (2010). A multiscalar drought index sensitive to global warming: the SPEI. Journal of Climate, 23(7), 1696-1718.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "WISNER-2004",
+  "cita": "Wisner, B., Blaikie, P., Cannon, T. y Davis, I. (2004). At Risk: Natural Hazards, People's Vulnerability and Disasters (2.ª ed.). Routledge.",
+  "tipo": "libro"
+ },
+ {
+  "id": "IPCC-AR6-WG1",
+  "cita": "IPCC (2021). Climate Change 2021: The Physical Science Basis. Contribución del Grupo de Trabajo I al Sexto Informe de Evaluación. Cambridge University Press. https://www.ipcc.ch/report/ar6/wg1/",
+  "tipo": "informe"
+ },
+ {
+  "id": "IPCC-AR6-WG2",
+  "cita": "IPCC (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability. Contribución del Grupo de Trabajo II al Sexto Informe de Evaluación. https://www.ipcc.ch/report/ar6/wg2/",
+  "tipo": "informe"
+ },
+ {
+  "id": "IPCC-SREX-2012",
+  "cita": "IPCC (2012). Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation (SREX). Cambridge University Press.",
+  "tipo": "informe"
+ },
+ {
+  "id": "WMO-8",
+  "cita": "OMM (2023). Guide to Instruments and Methods of Observation (OMM-N.° 8). Organización Meteorológica Mundial.",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-1083",
+  "cita": "OMM (2023). Guide to the Implementation of Education and Training Standards in Meteorology and Hydrology (OMM-N.° 1083), vol. I. https://etrp.wmo.int/pluginfile.php/93662/mod_resource/content/0/1083_en_2023.pdf",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-BIP",
+  "cita": "OMM. Basic Instruction Package for Meteorologists and Meteorological Technicians (BIP-M y BIP-MT). https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/education-and-training-programme-etrp/bip-m-and-bip-mt-compliance",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-182",
+  "cita": "OMM (1992). International Meteorological Vocabulary (OMM-N.° 182, 2.ª ed.).",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-ATLAS-NUBES",
+  "cita": "OMM (2017). International Cloud Atlas (edición en línea). https://cloudatlas.wmo.int/",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-306",
+  "cita": "OMM (2019). Manual on Codes (OMM-N.° 306): códigos SYNOP, METAR, TAF y BUFR.",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-1150",
+  "cita": "OMM (2015). WMO Guidelines on Multi-hazard Impact-based Forecast and Warning Services (OMM-N.° 1150).",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-1203",
+  "cita": "OMM (2017). WMO Guidelines on the Calculation of Climate Normals (OMM-N.° 1203).",
+  "tipo": "norma"
+ },
+ {
+  "id": "WMO-EW4ALL",
+  "cita": "OMM (2023). Early Warnings for All: Executive Action Plan 2023-2027. https://wmo.int/activities/early-warnings-all",
+  "tipo": "informe"
+ },
+ {
+  "id": "ICAO-ANEXO3",
+  "cita": "OACI. Anexo 3 al Convenio sobre Aviación Civil Internacional: Servicio meteorológico para la navegación aérea internacional.",
+  "tipo": "norma"
+ },
+ {
+  "id": "SENDAI-2015",
+  "cita": "UNDRR (2015). Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030. https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+  "tipo": "norma"
+ },
+ {
+  "id": "UNDRR-TERMINOLOGIA-2017",
+  "cita": "UNDRR (2017). Terminología sobre reducción del riesgo de desastres. https://www.undrr.org/terminology",
+  "tipo": "norma"
+ },
+ {
+  "id": "LEY-21364",
+  "cita": "Ley 21.364 (2021). Establece el Sistema Nacional de Prevención y Respuesta ante Desastres y crea SENAPRED. Biblioteca del Congreso Nacional de Chile. https://www.bcn.cl/leychile/navegar?idNorma=1163423",
+  "tipo": "norma"
+ },
+ {
+  "id": "LEY-21455",
+  "cita": "Ley 21.455 (2022). Ley Marco de Cambio Climático. Biblioteca del Congreso Nacional de Chile. https://www.bcn.cl/leychile/navegar?idNorma=1177286",
+  "tipo": "norma"
+ },
+ {
+  "id": "SENAPRED",
+  "cita": "SENAPRED. Recomendaciones por amenaza. https://www.senapred.cl/recomendaciones/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "SENAPRED-FAMILIA",
+  "cita": "SENAPRED. Plan Familia Preparada. https://www.senapred.cl/familia-preparada/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "DMC",
+  "cita": "Dirección Meteorológica de Chile. https://www.meteochile.gob.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "DMC-CLIMA",
+  "cita": "Dirección Meteorológica de Chile, Servicios Climáticos. https://climatologia.meteochile.gob.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "DGA",
+  "cita": "Dirección General de Aguas, Ministerio de Obras Públicas. https://dga.mop.gob.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "SHOA",
+  "cita": "Servicio Hidrográfico y Oceanográfico de la Armada de Chile. https://www.shoa.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "DIRECTEMAR",
+  "cita": "Dirección General del Territorio Marítimo y de Marina Mercante, meteorología marítima. https://meteoarmada.directemar.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "SERNAGEOMIN",
+  "cita": "Servicio Nacional de Geología y Minería, Red Nacional de Vigilancia Volcánica. https://www.sernageomin.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "CONAF",
+  "cita": "Corporación Nacional Forestal, prevención de incendios forestales. https://www.conaf.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "MMA-SINCA",
+  "cita": "Ministerio del Medio Ambiente, Sistema de Información Nacional de Calidad del Aire (SINCA). https://sinca.mma.gob.cl/",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "CR2-2015",
+  "cita": "Centro de Ciencia del Clima y la Resiliencia (CR)2 (2015). La megasequía 2010-2015: una lección para el futuro. Informe a la Nación. https://www.cr2.cl/megasequia/",
+  "tipo": "informe"
+ },
+ {
+  "id": "GARREAUD-2009",
+  "cita": "Garreaud, R. D. (2009). The Andes climate and weather. Advances in Geosciences, 22, 3-11.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "GARREAUD-2017",
+  "cita": "Garreaud, R. D. et al. (2017). The 2010-2015 megadrought in central Chile: impacts on regional hydroclimate and vegetation. Hydrology and Earth System Sciences, 21, 6307-6327.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "MONTECINOS-ACEITUNO-2003",
+  "cita": "Montecinos, A. y Aceituno, P. (2003). Seasonality of the ENSO-related rainfall variability in central Chile and associated circulation anomalies. Journal of Climate, 16(2), 281-296.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "NOAA-ENSO",
+  "cita": "NOAA Climate Prediction Center. ENSO: Recent Evolution, Current Status and Predictions. https://www.cpc.ncep.noaa.gov/products/precip/CWlink/MJO/enso.shtml",
+  "tipo": "fuente oficial"
+ },
+ {
+  "id": "WILKINSON-2016",
+  "cita": "Wilkinson, M. D. et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018.",
+  "tipo": "artículo"
+ },
+ {
+  "id": "CF-CONVENTIONS",
+  "cita": "CF Conventions and Metadata (versión vigente). https://cfconventions.org/",
+  "tipo": "norma"
+ },
+ {
+  "id": "PYTHON-DOCS",
+  "cita": "Python Software Foundation. Documentación oficial de Python 3. https://docs.python.org/3/",
+  "tipo": "documentación"
+ },
+ {
+  "id": "XARRAY-DOCS",
+  "cita": "Hoyer, S. y Hamman, J. (2017). xarray: N-D labeled arrays and datasets in Python. Journal of Open Research Software, 5(1), 10. Documentación: https://docs.xarray.dev/",
+  "tipo": "documentación"
+ },
+ {
+  "id": "PANDAS-DOCS",
+  "cita": "Proyecto pandas. Documentación oficial. https://pandas.pydata.org/docs/",
+  "tipo": "documentación"
+ },
+ {
+  "id": "COMET-METED",
+  "cita": "Programa COMET/MetEd, UCAR. Módulos de formación en meteorología (muchos en español). https://www.meted.ucar.edu/",
+  "tipo": "curso abierto"
+ }
+]

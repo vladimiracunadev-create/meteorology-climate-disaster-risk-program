@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Interpretar dos productos satelitales o radar con calidad conocida.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 08 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 12](../../curriculo/bloque-12/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

@@ -1,0 +1,1105 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Sistema climático, normales y señales observadas",
+   "descripcion": "Define qué es el clima estadísticamente y cómo se miden sus cambios, base indispensable antes de hablar de causas o proyecciones.",
+   "proyecto": "Informe de anomalías y tendencias de una estación chilena con su período de referencia justificado."
+  },
+  {
+   "n": 2,
+   "titulo": "Forzamientos, registro instrumental y paleoclima",
+   "descripcion": "Recorre las causas naturales y humanas del cambio y la evidencia histórica que permite compararlas, antes de usar modelos.",
+   "proyecto": "Línea de tiempo comentada de forzamientos y evidencias paleoclimáticas pertinentes para Chile."
+  },
+  {
+   "n": 3,
+   "titulo": "Modelos, escenarios y proyecciones",
+   "descripcion": "Explica cómo se construyen las proyecciones y cómo se lee su incertidumbre, herramienta necesaria para evaluar impactos futuros.",
+   "proyecto": "Ficha de proyección regional con escenarios, conjunto de modelos, reducción de escala e incertidumbre declarada."
+  },
+  {
+   "n": 4,
+   "titulo": "Extremos, detección y atribución",
+   "descripcion": "Separa asociación de causalidad y aplica métodos de atribución a extremos, una vez dominados los modelos y la estadística del cambio.",
+   "proyecto": "Dictamen de atribución de un extremo chileno con supuestos, métodos y límites explícitos."
+  },
+  {
+   "n": 5,
+   "titulo": "Chile que cambia: sequía, mar y hielo",
+   "descripcion": "Aplica la evidencia al territorio chileno por sistema y por macrozona, integrando observaciones y proyecciones ya estudiadas.",
+   "proyecto": "Atlas climático de una región de Chile con indicadores observados y proyectados."
+  },
+  {
+   "n": 6,
+   "titulo": "Respuesta climática, ley y comunicación",
+   "descripcion": "Cierra con mitigación, adaptación, marco legal y comunicación, pasando del diagnóstico a la acción informada y honesta.",
+   "proyecto": "Nota pública con fuentes sobre una respuesta climática de Chile, con verificación de afirmaciones."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Del estado del tiempo a la estadística climática",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Distribución de estados atmosféricos",
+    "Escalas temporales de variabilidad",
+    "Ventanas de treinta años",
+    "Señal forzada y variabilidad interna"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Normales 1991-2020 como línea base climática",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Línea base frente a normal climatológica",
+    "Período 1991-2020 frente a 1961-1990",
+    "Períodos de referencia del IPCC",
+    "Normales publicadas por la DMC"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Anomalías respecto de un período de referencia",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Cálculo de anomalías mensuales",
+    "Anomalía estandarizada y percentiles",
+    "Efecto de cambiar la referencia",
+    "Mapas divergentes de anomalías"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-10-14"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Homogeneidad de series antes de medir cambios",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Saltos por traslado de estaciones",
+    "Prueba de Pettitt",
+    "Homogeneización relativa con vecinas",
+    "Metadatos de estaciones chilenas"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": []
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Tendencias lineales y su significancia",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Mínimos cuadrados sobre series anuales",
+    "Estimador de Theil-Sen",
+    "Prueba de Mann-Kendall",
+    "Autocorrelación y grados de libertad",
+    "Sensibilidad al año inicial"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": [
+    "MET-10-16"
+   ]
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Componentes del sistema climático",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Atmósfera e hidrosfera acopladas",
+    "Criosfera y litosfera",
+    "Biosfera y ciclo del carbono",
+    "Tiempos de respuesta de cada componente"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Balance radiativo planetario y forzamiento",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Forzamiento radiativo efectivo",
+    "Desequilibrio energético terrestre",
+    "Contenido de calor oceánico",
+    "Temperatura de equilibrio planetaria"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": []
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Retroalimentaciones que amplifican o amortiguan",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Vapor de agua y gradiente térmico",
+    "Albedo de nieve y hielo",
+    "Retroalimentación de nubes",
+    "Parámetro de retroalimentación neto"
+   ],
+   "prerrequisitos": [
+    7
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Ciclo del carbono y sus retroalimentaciones",
+   "nivel": "inicial",
+   "duracion_min": 75,
+   "contenidos": [
+    "Flujos entre reservorios",
+    "Sumideros oceánico y terrestre",
+    "Fracción atmosférica de las emisiones",
+    "Deshielo del permafrost"
+   ],
+   "prerrequisitos": [
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 1,
+   "titulo": "Sensibilidad climática de equilibrio y respuesta transitoria",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Definición de ECS y TCR",
+    "Relación entre forzamiento y calentamiento",
+    "Líneas de evidencia del rango evaluado",
+    "Respuesta transitoria a emisiones acumuladas"
+   ],
+   "prerrequisitos": [
+    7,
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 11,
+   "modulo": 1,
+   "titulo": "Caso integrador: la señal climática en una ciudad de Chile",
+   "nivel": "intermedio",
+   "duracion_min": 120,
+   "contenidos": [
+    "Serie térmica de Santiago o Punta Arenas",
+    "Anomalías y tendencia con incertidumbre",
+    "Efecto urbano sobre el registro",
+    "Redacción de conclusiones acotadas"
+   ],
+   "prerrequisitos": [
+    3,
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Forzamiento solar y ciclos orbitales",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Ciclos de Milankovitch",
+    "Actividad solar de once años",
+    "Magnitud frente al forzamiento antropogénico",
+    "Mediciones satelitales de irradiancia"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Erupciones volcánicas como forzamiento natural",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Aerosoles sulfatados estratosféricos",
+    "Enfriamiento tras el Pinatubo",
+    "Erupciones tropicales frente a australes",
+    "Duración de la perturbación"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Gases de efecto invernadero de origen humano",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Concentraciones de CO2, CH4 y N2O",
+    "Potencial de calentamiento global",
+    "Firma isotópica de combustibles fósiles",
+    "Inventario nacional de emisiones de Chile"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Aerosoles, uso de suelo y ozono",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Efecto directo e indirecto de aerosoles",
+    "Enmascaramiento del calentamiento",
+    "Cambio de albedo por deforestación",
+    "Agujero de ozono y circulación austral"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": []
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "El registro instrumental global y sus correcciones",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "HadCRUT, GISTEMP y ERA5",
+    "Sesgos en temperatura superficial del mar",
+    "Cobertura espacial desigual",
+    "Período preindustrial 1850-1900"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Indicadores independientes de calentamiento",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Nivel del mar global",
+    "Extensión de hielo ártico",
+    "Humedad específica en aumento",
+    "Enfriamiento estratosférico"
+   ],
+   "prerrequisitos": [
+    16
+   ],
+   "legado": []
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Principios de los archivos indirectos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Concepto de indicador proxy",
+    "Calibración contra registro instrumental",
+    "Resolución y datación",
+    "Archivos disponibles en Chile"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 2,
+   "titulo": "Espeleotemas, corales, polen y documentos históricos",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Isótopos en estalagmitas",
+    "Registros coralinos de temperatura",
+    "Polen fósil del sur de Chile",
+    "Crónicas coloniales de sequías e inundaciones"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 2,
+   "titulo": "Anillos de árboles para reconstruir climas andinos",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Dendrocronología y datación cruzada",
+    "Alerces y araucarias milenarias",
+    "Reconstrucción de precipitación en Chile central",
+    "Límites de la divergencia"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": [
+    "MET-10-38"
+   ]
+  },
+  {
+   "n": 21,
+   "modulo": 2,
+   "titulo": "Testigos de hielo y sedimentos como memoria",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Isótopos del oxígeno y deuterio",
+    "Burbujas de aire antiguo",
+    "Testigos antárticos de 800 mil años",
+    "Varvas de lagos del sur de Chile"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": [
+    "MET-10-39"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 2,
+   "titulo": "Climas pasados como prueba de la sensibilidad",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Último máximo glacial",
+    "Óptimo del Holoceno",
+    "Plioceno como análogo parcial",
+    "Límites de las analogías"
+   ],
+   "prerrequisitos": [
+    20,
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 2,
+   "titulo": "Caso integrador: la sequía actual en perspectiva de siglos",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Reconstrucciones dendrocronológicas regionales",
+    "Sequías históricas de Chile central",
+    "Excepcionalidad del período desde 2010",
+    "Incertidumbre de la reconstrucción"
+   ],
+   "prerrequisitos": [
+    18,
+    20
+   ],
+   "legado": []
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Arquitectura de los modelos climáticos",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Modelos de circulación general acoplados",
+    "Modelos del sistema Tierra",
+    "Parametrizaciones y resolución",
+    "Diferencia con el pronóstico del tiempo"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "CMIP6 y los experimentos coordinados",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Protocolo DECK e histórico",
+    "Proyecto ScenarioMIP",
+    "Federación de datos ESGF",
+    "Sensibilidad alta en algunos modelos"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": []
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Evaluación del desempeño de un modelo",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Climatología simulada frente a observada",
+    "Sesgos en el anticiclón del Pacífico",
+    "Representación de ENOS",
+    "Diagrama de Taylor"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "De los RCP a las trayectorias SSP",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Narrativas socioeconómicas compartidas",
+    "Forzamiento al año 2100",
+    "Comparación SSP5-8.5 y RCP8.5",
+    "Escenarios no son pronósticos"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": [
+    "MET-10-19"
+   ]
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Presupuesto de carbono y niveles de calentamiento",
+   "nivel": "intermedio",
+   "duracion_min": 75,
+   "contenidos": [
+    "Relación lineal con emisiones acumuladas",
+    "Umbrales de 1,5 y 2 grados",
+    "Emisiones netas cero",
+    "Proyecciones por nivel de calentamiento"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 29,
+   "modulo": 3,
+   "titulo": "Cómo está organizado el AR6 del IPCC",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Tres grupos de trabajo",
+    "Resumen para responsables de políticas",
+    "Informe de síntesis",
+    "Atlas interactivo del IPCC"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 3,
+   "titulo": "Informes especiales y capítulos regionales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Informe sobre 1,5 grados",
+    "Océano y criosfera",
+    "Cambio climático y tierra",
+    "Capítulo de Centro y Sudamérica"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": []
+  },
+  {
+   "n": 31,
+   "modulo": 3,
+   "titulo": "Lenguaje calibrado de confianza y probabilidad",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Escala de confianza",
+    "Términos de probabilidad",
+    "Trazabilidad hacia los capítulos",
+    "Errores frecuentes al citar"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 3,
+   "titulo": "Fuentes de incertidumbre en proyecciones",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Variabilidad interna",
+    "Incertidumbre estructural de modelos",
+    "Incertidumbre de escenario",
+    "Partición de Hawkins y Sutton"
+   ],
+   "prerrequisitos": [
+    28,
+    29
+   ],
+   "legado": [
+    "MET-10-43"
+   ]
+  },
+  {
+   "n": 33,
+   "modulo": 3,
+   "titulo": "Reducción de escala estadística de proyecciones climáticas",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Corrección por mapeo de cuantiles",
+    "Método delta",
+    "Supuesto de estacionariedad",
+    "Productos grillados CR2MET"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-10-41"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 3,
+   "titulo": "Reducción de escala dinámica con modelos regionales",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Modelos regionales anidados",
+    "Iniciativa CORDEX Sudamérica",
+    "Resolución de la cordillera",
+    "Herencia de sesgos del modelo global"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-10-42"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 3,
+   "titulo": "Caso integrador: proyectar lluvia y temperatura en una cuenca central",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Explorador de proyecciones del CR2",
+    "Comparación de escenarios SSP",
+    "Rango entre modelos",
+    "Comunicación de cambios relativos"
+   ],
+   "prerrequisitos": [
+    31,
+    32
+   ],
+   "legado": []
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Extremos en un clima que se desplaza",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Desplazamiento de la distribución",
+    "Cambios de varianza",
+    "Índices ETCCDI",
+    "Períodos de retorno no estacionarios"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Teoría de valores extremos para clima cambiante",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Distribución generalizada de extremos",
+    "Picos sobre umbral",
+    "Parámetros con covariables",
+    "Niveles de retorno e intervalos"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 38,
+   "modulo": 4,
+   "titulo": "Cambios observados en el calor extremo",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Días cálidos y noches tropicales",
+    "Olas de calor en valles centrales",
+    "Récords de enero de 2017",
+    "Enfriamiento costero y calentamiento interior"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 39,
+   "modulo": 4,
+   "titulo": "Cambios en la precipitación intensa",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Escalamiento de Clausius-Clapeyron",
+    "Tasa de siete por ciento por grado",
+    "Extremos frente a totales anuales",
+    "Isoterma cero más alta"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 40,
+   "modulo": 4,
+   "titulo": "Sequías en un mundo más cálido",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Demanda evaporativa creciente",
+    "Déficit de precipitación subtropical",
+    "Expansión de la celda de Hadley",
+    "Confianza según tipo de sequía"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": [
+    "MET-10-18"
+   ]
+  },
+  {
+   "n": 41,
+   "modulo": 4,
+   "titulo": "Cambios en viento, nieve e incendios extremos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Condiciones propicias al fuego",
+    "Días con nieve en la cordillera",
+    "Trayectorias de sistemas frontales",
+    "Confianza evaluada en AR6"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 4,
+   "titulo": "Asociación no es atribución",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Correlación espuria en series",
+    "Factores de confusión",
+    "Cadena causal física",
+    "Frases incorrectas en prensa"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": [
+    "MET-10-17"
+   ]
+  },
+  {
+   "n": 43,
+   "modulo": 4,
+   "titulo": "Detección y atribución con huellas óptimas",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Detección frente a variabilidad interna",
+    "Método de huellas digitales",
+    "Experimentos con forzamientos separados",
+    "Razones señal-ruido"
+   ],
+   "prerrequisitos": [
+    42
+   ],
+   "legado": [
+    "MET-10-40"
+   ]
+  },
+  {
+   "n": 44,
+   "modulo": 4,
+   "titulo": "Atribución probabilística de eventos extremos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Razón de probabilidades",
+    "Fracción de riesgo atribuible",
+    "Mundo factual y contrafactual",
+    "Ajuste de distribuciones de extremos"
+   ],
+   "prerrequisitos": [
+    42,
+    43
+   ],
+   "legado": [
+    "MET-14-19"
+   ]
+  },
+  {
+   "n": 45,
+   "modulo": 4,
+   "titulo": "Enfoque de narrativas y análogos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Atribución condicionada a la circulación",
+    "Análogos de flujo en reanálisis",
+    "Componente termodinámico y dinámico",
+    "Complementariedad con el enfoque probabilístico"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 46,
+   "modulo": 4,
+   "titulo": "Protocolos de atribución rápida",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Pasos de World Weather Attribution",
+    "Definición del evento y dominio",
+    "Validación previa de modelos",
+    "Publicación antes de revisión por pares"
+   ],
+   "prerrequisitos": [
+    44
+   ],
+   "legado": [
+    "MET-14-49"
+   ]
+  },
+  {
+   "n": 47,
+   "modulo": 4,
+   "titulo": "Caso integrador: atribuir un extremo chileno reciente",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Temporales de junio de 2023",
+    "Incendios de Valparaíso 2024",
+    "Disponibilidad de estudios publicados",
+    "Qué no se puede afirmar"
+   ],
+   "prerrequisitos": [
+    43,
+    44
+   ],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 5,
+   "titulo": "Megasequía de Chile central y atribución al cambio climático",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Déficit de precipitación sostenido",
+    "Mancha cálida del Pacífico suroeste",
+    "Contribución antropogénica estimada",
+    "Informe CR2 de 2015"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 49,
+   "modulo": 5,
+   "titulo": "Aumento del nivel del mar en la costa chilena",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Expansión térmica y aporte de hielos",
+    "Mareógrafos del SHOA",
+    "Movimiento vertical por ciclo sísmico",
+    "Proyecciones regionales del AR6"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 50,
+   "modulo": 5,
+   "titulo": "Retroceso de glaciares andinos y patagónicos",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Balance de masa glaciar",
+    "Campos de Hielo Norte y Sur",
+    "Inventario de glaciares de la DGA",
+    "Aporte hídrico en años secos"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 51,
+   "modulo": 5,
+   "titulo": "Macrozona norte y altiplano",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Lluvias estivales del altiplano",
+    "Eventos extremos en el desierto",
+    "Recursos hídricos en salares",
+    "Incertidumbre de proyecciones andinas"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": []
+  },
+  {
+   "n": 52,
+   "modulo": 5,
+   "titulo": "Macrozonas centro y centro-sur",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Disminución proyectada de precipitación",
+    "Reducción del manto nival",
+    "Desplazamiento de cultivos",
+    "Temporada de incendios extendida"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": []
+  },
+  {
+   "n": 53,
+   "modulo": 5,
+   "titulo": "Impactos observados en agua, ecosistemas y ciudades",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Declaraciones de escasez hídrica",
+    "Browning del bosque esclerófilo",
+    "Abastecimiento rural con camiones aljibe",
+    "Olas de calor urbanas"
+   ],
+   "prerrequisitos": [
+    52
+   ],
+   "legado": []
+  },
+  {
+   "n": 54,
+   "modulo": 5,
+   "titulo": "Macrozona austral, océano e islas",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Vientos del oeste y modo anular austral",
+    "Precipitación en Aysén y Magallanes",
+    "Cambios en fiordos y Humboldt",
+    "Rapa Nui y Juan Fernández"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 55,
+   "modulo": 5,
+   "titulo": "Atlas climático regional con datos abiertos",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Selección de variables e indicadores",
+    "Explorador Climático del CR2",
+    "Mapas y series comparables",
+    "Ficha de metadatos y límites"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": [
+    "MET-10-20"
+   ]
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Mitigación por sectores y sus costos",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Matriz energética y descarbonización",
+    "Electromovilidad y eficiencia",
+    "Sumideros forestales",
+    "Curvas de costo marginal"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 57,
+   "modulo": 6,
+   "titulo": "Acuerdo de París y gobernanza internacional",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Convención Marco y Protocolo de Kioto",
+    "Contribuciones determinadas nacionalmente",
+    "Balance mundial",
+    "Financiamiento y pérdidas y daños"
+   ],
+   "prerrequisitos": [
+    56
+   ],
+   "legado": []
+  },
+  {
+   "n": 58,
+   "modulo": 6,
+   "titulo": "Ley Marco de Cambio Climático de Chile",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Ley 21.455 de 2022",
+    "Meta de carbono neutralidad a 2050",
+    "Estrategia Climática de Largo Plazo",
+    "Planes sectoriales y regionales",
+    "Consejo Científico Asesor"
+   ],
+   "prerrequisitos": [
+    57
+   ],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 6,
+   "titulo": "Principios de adaptación y sus límites",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Peligro, exposición y vulnerabilidad",
+    "Adaptación incremental y transformacional",
+    "Riesgo de maladaptación",
+    "Límites duros y blandos"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 60,
+   "modulo": 6,
+   "titulo": "Comunicar incertidumbre sin paralizar",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Marcos de riesgo",
+    "Visualización de rangos de escenarios",
+    "Mensajes con eficacia percibida",
+    "Audiencias con distintos valores"
+   ],
+   "prerrequisitos": [],
+   "legado": []
+  },
+  {
+   "n": 61,
+   "modulo": 6,
+   "titulo": "Desinformación climática y verificación",
+   "nivel": "avanzado",
+   "duracion_min": 75,
+   "contenidos": [
+    "Técnicas de negación y retraso",
+    "Inoculación frente a engaños",
+    "Verificación de gráficos recortados",
+    "Lavado verde empresarial"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": []
+  },
+  {
+   "n": 62,
+   "modulo": 6,
+   "titulo": "Caso integrador: auditar un discurso climático público",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Contraste con informes del IPCC",
+    "Coherencia con la Ley 21.455",
+    "Clasificación de afirmaciones verificables",
+    "Informe de verificación breve"
+   ],
+   "prerrequisitos": [
+    58,
+    60
+   ],
+   "legado": []
+  }
+ ]
+}

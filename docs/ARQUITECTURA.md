@@ -2,9 +2,9 @@
 
 # 🏗️ Arquitectura
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques**
+**Meteorología, Clima y Riesgo de Desastres · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Currículo](../CURRICULO.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -14,38 +14,42 @@
 
 ## Principios
 
-1. **Texto plano y abierto:** contenido en Markdown, datos en CSV/JSON, figuras en SVG.
-2. **Una sola fuente de verdad:** [`curriculo/catalogo.json`](../curriculo/catalogo.json) describe las 950 clases; el CSV es su equivalente tabular.
-3. **Sin dependencias:** todas las herramientas usan solo la biblioteca estándar de Python 3.11+.
-4. **Línea base inmutable:** las 400 fichas originales se protegen con [`MANIFIESTO_SHA256_ORIGINALES.json`](../auditoria/MANIFIESTO_SHA256_ORIGINALES.json).
+1. **Los datos son la fuente de verdad.** El contenido vive en JSON dentro de [`datos/`](../datos/); el Markdown se genera.
+2. **Todo se valida.** El constructor rechaza clases incompletas, referencias inexistentes o prerrequisitos inválidos.
+3. **Sin dependencias.** Todas las herramientas usan solo la biblioteca estándar de Python 3.11+.
+4. **El pasado no se borra.** La edición de 950 clases está archivada y mapeada.
 
-## Catálogo
+## Datos
 
-Cada registro del catálogo tiene:
-
-| Campo | Ejemplo |
+| Archivo | Contenido |
 |---|---|
-| `id` | `MET-01-01` (bloque y clase con dos dígitos) |
-| `bloque`, `clase`, `titulo`, `nivel` | `1`, `1`, «Qué estudia la meteorología», «Fundamentos» |
-| `ruta` | `curriculo/bloque-01/clase-01.md` |
-| `procedencia` | `original_400` o `ampliacion_550` |
-| `competencia`, `proposito` | Competencia y propósito de la clase |
-| `prerrequisitos` | Lista de IDs existentes |
-| `contenidos_especificos` | Al menos tres contenidos |
-| `tipo_practica`, `actividad`, `evidencia`, `evaluacion` | Diseño de la práctica |
-| `fuentes`, `seguridad` | Referencias y conducta responsable |
+| [`datos/programa.json`](../datos/programa.json) | Etapas, bloques, resultado de aprendizaje, temas obligatorios, alcance, bloques previos, meta de clases y clases heredadas asignadas |
+| `datos/clases/bloque-XX/mYY.json` | Un módulo con sus clases |
+| [`datos/bibliografia.json`](../datos/bibliografia.json) | Referencias citables por ID |
+| [`datos/EJEMPLO_CLASE.json`](../datos/EJEMPLO_CLASE.json) | Clase modelo |
+
+### Campos de una clase
+
+`n`, `titulo`, `nivel`, `duracion_min`, `pregunta`, `proposito`, `objetivos`, `prerrequisitos`, `legado`, `conceptos`, `desarrollo`, `formula` (opcional), `esquema`, `ejemplo`, `chile`, `errores`, `practica`, `ejercicios`, `recuperacion`, `fuentes`, `cierre`. Los mínimos se definen en `validar_clase` de [`construir.py`](../herramientas/construir.py).
+
+## Salidas generadas
+
+| Salida | Generador |
+|---|---|
+| `curriculo/bloque-XX/clase-NNN.md` y `README.md` de cada bloque | `construir.py` |
+| [`curriculo/INDICE.md`](../curriculo/INDICE.md), [`catalogo.json`](../curriculo/catalogo.json), [`catalogo.csv`](../curriculo/catalogo.csv) | `construir.py` |
+| [`docs/PROGRAMA.md`](PROGRAMA.md), [`docs/GLOSARIO.md`](GLOSARIO.md), [`fuentes/BIBLIOGRAFIA.md`](../fuentes/BIBLIOGRAFIA.md), [`auditoria/MAPEO_950.md`](../auditoria/MAPEO_950.md) | `construir.py` |
+| Cifras del [README](../README.md) (entre marcadores `<!-- … -->`) | `construir.py` |
+| [`assets/*.svg`](../assets/) | `generar_svg.py` |
+
+Los esquemas de cada clase son diagramas Mermaid y las fórmulas usan LaTeX; GitHub los muestra de forma nativa.
 
 ## Herramientas
 
 | Script | Función |
 |---|---|
-| [`validar_curriculo.py`](../herramientas/validar_curriculo.py) | Valida catálogo, rutas, prerrequisitos y huellas SHA-256 |
-| [`validar_documentacion.py`](../herramientas/validar_documentacion.py) | Valida enlaces relativos y SVG |
-| [`generar_svg.py`](../herramientas/generar_svg.py) | Genera las figuras de `assets/` desde el catálogo; `--check` detecta desfases |
-| [`lluvia_acumulada.py`](../herramientas/lluvia_acumulada.py) | Ejercicio: misma suma, distinta intensidad |
-| [`calidad_datos.py`](../herramientas/calidad_datos.py) | Ejercicio: faltantes, unidades y valores anómalos |
-| [`tests/`](../herramientas/tests/test_herramientas.py) | Pruebas unitarias de los ejercicios |
-
-## Figuras
-
-Las figuras de [`assets/`](../assets/) **no se editan a mano**: se regeneran con `python3 herramientas/generar_svg.py` para que las cifras coincidan siempre con el catálogo. Todas incluyen `<title>` y `<desc>` para lectores de pantalla.
+| [`construir.py`](../herramientas/construir.py) | Valida los datos y genera el currículo; `--check` detecta salidas desactualizadas; `--bloque N` valida un bloque |
+| [`validar_curriculo.py`](../herramientas/validar_curriculo.py) | Catálogo, secciones, extensión, mapeo de la edición 950 y SHA-256 de originales |
+| [`generar_svg.py`](../herramientas/generar_svg.py) | Figuras desde el catálogo; `--check` detecta desfases |
+| [`validar_documentacion.py`](../herramientas/validar_documentacion.py) | Enlaces relativos y SVG |
+| [`lluvia_acumulada.py`](../herramientas/lluvia_acumulada.py), [`calidad_datos.py`](../herramientas/calidad_datos.py) | Ejercicios de laboratorio con datos sintéticos |

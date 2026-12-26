@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si usas este material, cítalo así."
 title: "Meteorología, Clima y Riesgo de Desastres: programa integral de aprendizaje"
-abstract: "Currículo autodidacta en español de 950 clases en 20 bloques sobre meteorología, climatología y gestión del riesgo de desastres, con enfoque chileno y marco internacional de la OMM."
+abstract: "Currículo autodidacta en español (edición 0.1.0 de 950 clases, con propuesta de reorganización en 27 bloques en revisión) sobre meteorología, climatología y gestión del riesgo de desastres, con enfoque chileno y marco internacional de la OMM."
 type: dataset
 authors:
   - family-names: "Acuña"

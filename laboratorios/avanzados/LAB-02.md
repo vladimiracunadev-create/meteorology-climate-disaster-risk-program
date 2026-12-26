@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Resolver una relación numérica con parámetros y unidades.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 02 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 02](../../curriculo/bloque-02/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

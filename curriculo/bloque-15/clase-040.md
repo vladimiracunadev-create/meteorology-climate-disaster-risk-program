@@ -1,0 +1,35 @@
+# MET-15-040 · Clima mediterráneo de Chile central
+
+<sub>[← MET-15-039](clase-039.md) · [Bloque 15: Océano, criosfera y climas de Chile](README.md) · [Índice](../INDICE.md) · [MET-15-041 →](clase-041.md)</sub>
+
+| Bloque | Módulo | Nivel | Duración estimada | Prerrequisitos | Estado |
+|---|---|---|---|---|---|
+| 🟣 15 · Océano, criosfera y climas de Chile | 4 · Climas de Chile | inicial | 75 min | [MET-15-037](clase-037.md) | 🗂️ planificada |
+
+> [!NOTE]
+> **Ficha de plan.** Define el lugar de la clase en el programa y sus contenidos. La redacción completa (desarrollo, ejemplo resuelto, práctica y ejercicios) está pendiente de aprobación del plan; ver el [estándar de clase](../../docs/ESTANDAR_DE_CLASE.md).
+
+## 📌 Contenidos
+
+- estación seca prolongada
+- contraste costa, valle y cordillera
+- variabilidad interanual
+- agricultura y agua
+
+## 🧭 Lugar en el programa
+
+**Módulo 4 · Climas de Chile:** Sintetiza océano, relieve y circulación para clasificar y explicar la diversidad climática desde Arica hasta la Antártica y las islas.
+
+**Resultado de aprendizaje del bloque:** Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile.
+
+## 📂 Material de la edición anterior
+
+Guías de estudio previas que cubren este tema (archivadas, consultables):
+
+- [`MET-10-08` · Clima mediterráneo de Chile central](../../auditoria/edicion_950_curriculo/bloque-10/clase-08.md)
+
+---
+
+<sub>[← MET-15-039](clase-039.md) · [Bloque 15: Océano, criosfera y climas de Chile](README.md) · [Índice](../INDICE.md) · [MET-15-041 →](clase-041.md)</sub>
+
+<sub>Material educativo. No es pronóstico, alerta ni orden de evacuación: ante una amenaza real sigue a SENAPRED y a la autoridad competente.</sub>

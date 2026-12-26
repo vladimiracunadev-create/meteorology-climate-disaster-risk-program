@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Comparar configuraciones numéricas bajo incertidumbre.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 12 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 16](../../curriculo/bloque-16/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

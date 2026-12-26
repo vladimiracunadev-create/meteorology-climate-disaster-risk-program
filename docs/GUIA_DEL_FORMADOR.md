@@ -2,9 +2,9 @@
 
 # 🧑‍🏫 Guía del formador
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques**
+**Meteorología, Clima y Riesgo de Desastres · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Currículo](../CURRICULO.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -14,15 +14,15 @@
 
 | Formato | Propuesta |
 |---|---|
-| Curso escolar o de divulgación | Bloques 01, 05 y 14 con observación diaria segura y guías por amenaza |
-| Taller comunitario | Bloques 14 y 17–19, un [simulacro de mesa](../emergencias/SIMULACROS_950.md) y el kit de emergencia de SENAPRED |
-| Curso técnico | Bloques 01–09 con [LAB-07](../laboratorios/avanzados/LAB-07.md) (instrumentos) y verificación de pronósticos |
-| Curso universitario introductorio | Bloques 01–13 con la [matriz de competencias](../evaluaciones/MATRIZ_COMPETENCIAS_950.md) como guía de cobertura |
-| Ciencia de datos aplicada | Ruta «Científico de datos meteorológicos»: bloques 02, 07–13 y 20 |
+| Curso escolar o de divulgación | Bloques 01, 07 y 21 con observación diaria segura y guías por amenaza |
+| Taller comunitario | Bloques 21, 25 y 26, un [simulacro de mesa](../emergencias/SIMULACROS.md) y el kit de emergencia de SENAPRED |
+| Curso técnico | Bloques 01–14 con [LAB-07](../laboratorios/avanzados/LAB-07.md) (instrumentos) y verificación de pronósticos |
+| Curso universitario introductorio | Etapas 1 a 3 (bloques 01–15) con la [matriz de competencias](../evaluaciones/MATRIZ_COMPETENCIAS.md) como guía de cobertura |
+| Ciencia de datos aplicada | Ruta «Científico de datos meteorológicos»: bloques 02, 05, 13, 16–18 |
 
 ## Al preparar una sesión
 
-1. Elige clases del [catálogo](../curriculo/catalogo.csv); filtra por bloque, nivel, tipo de práctica o competencia.
+1. Elige clases del [catálogo](../curriculo/catalogo.csv); filtra por etapa, bloque, módulo o nivel.
 2. Revisa prerrequisitos para no saltar fundamentos.
 3. Prepara datos históricos con licencia o sintéticos **rotulados como tales**.
 4. Usa la [rúbrica](../evaluaciones/RUBRICA.md) y comunica las fallas críticas desde el inicio.

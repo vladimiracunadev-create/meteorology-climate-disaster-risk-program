@@ -2,9 +2,9 @@
 
 # 🎒 Guía del estudiante
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques**
+**Meteorología, Clima y Riesgo de Desastres · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Currículo](../CURRICULO.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🗺️ Programa](PROGRAMA.md) · [📋 Índice](../curriculo/INDICE.md) · [📖 Docs](README.md) · [❓ FAQ](PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## Ritmo
 
-No hay semestres ni horas obligatorias. Una referencia razonable es **una clase por sesión de estudio** y **un laboratorio al cerrar cada bloque**. Lo que importa es la evidencia, no la velocidad.
+No hay semestres ni horas obligatorias. Cada clase indica su duración estimada; una referencia razonable es **una clase por sesión** y **la clase integradora al cerrar cada módulo**. Lo que importa es la evidencia, no la velocidad.
 
 ## Portafolio
 

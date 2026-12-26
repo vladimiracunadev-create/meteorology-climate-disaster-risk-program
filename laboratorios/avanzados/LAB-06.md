@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Analizar fuerzas, flujos, velocidades o escalas dinámicas.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 06 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 08](../../curriculo/bloque-08/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

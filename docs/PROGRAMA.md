@@ -2,90 +2,117 @@
 
 # 🗺️ El programa completo
 
-**Meteorología, Clima y Riesgo de Desastres · 950 clases · 20 bloques · 5 etapas**
+**Meteorología, Clima y Riesgo de Desastres · 1.711 clases · 165 módulos · 27 bloques · 6 etapas**
 
-[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [📋 Currículo](../CURRICULO.md) · [🧭 Rutas](../rutas/RUTAS_950.md) · [📖 Docs](README.md)
+[🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [📋 Índice](../curriculo/INDICE.md) · [🧭 Rutas](../rutas/RUTAS.md) · [📖 Docs](README.md)
 
 </div>
 
 ---
 
-![Mapa de los 20 bloques](../assets/mapa-bloques.svg)
+![Mapa de los bloques](../assets/mapa-bloques.svg)
 
-## Etapas de progresión
+Unas **2.114 horas** de estudio estimadas, sin semestres ni plazos obligatorios. Generado desde `datos/` por `herramientas/construir.py`.
 
-El programa avanza de la ciencia básica a la decisión pública. Cada etapa supone la anterior; las rutas por rol cambian el énfasis, no el orden de los fundamentos.
-
-| Etapa | Bloques | Clases | Pregunta que responde |
-|---|:-:|:-:|---|
-| 🔵 Fundamentos | 01–05 | 183 | ¿Qué es la atmósfera y qué leyes la gobiernan? |
-| 🟢 Observación y análisis | 06–10 | 226 | ¿Cómo se mide, se observa y se interpreta lo que ocurre? |
-| 🟣 Predicción y modelos | 11–13 | 158 | ¿Cómo se anticipa y con qué incertidumbre? |
-| 🟡 Riesgos y protección | 14–19 | 319 | ¿Cómo se convierte un fenómeno en daño y cómo se evita? |
-| 🩷 Investigación aplicada | 20 | 64 | ¿Cómo se produce conocimiento verificable y útil? |
+## Etapas
 
 ```mermaid
 flowchart LR
-    A["01–05 · Fundamentos"] --> B["06–10 · Observación y análisis"]
-    B --> C["11–13 · Predicción y modelos"]
-    C --> D["14–19 · Riesgos y protección"]
-    D --> E["20 · Investigación aplicada"]
+    E1["1 · Bases científicas · bloques 01–05"]
+    E2["2 · La atmósfera física · bloques 06–10"]
+    E3["3 · Observar y analizar · bloques 11–15"]
+    E4["4 · Predecir y aplicar · bloques 16–20"]
+    E5["5 · Riesgo y protección · bloques 21–26"]
+    E6["6 · Investigación aplicada · bloques 27"]
+    E1 --> E2
+    E2 --> E3
+    E3 --> E4
+    E4 --> E5
+    E5 --> E6
 ```
 
-## Los 20 bloques
+| Etapa | Bloques | Módulos | Clases | Horas |
+|---|:-:|:-:|:-:|:-:|
+| 🔵 Bases científicas | 01–05 | 33 | 313 | 338 |
+| 🟢 La atmósfera física | 06–10 | 32 | 319 | 350 |
+| 🟣 Observar y analizar | 11–15 | 30 | 315 | 414 |
+| 🟠 Predecir y aplicar | 16–20 | 30 | 303 | 403 |
+| 🟡 Riesgo y protección | 21–26 | 35 | 395 | 512 |
+| 🩷 Investigación aplicada | 27 | 5 | 66 | 98 |
 
-Cada bloque tiene una guía con su resultado de aprendizaje, prerrequisitos y progresión de clases, un laboratorio avanzado y, desde la ampliación, un archivo `AMPLIACION_950.md` con las clases nuevas.
+## Bloques
 
-| # | Bloque | Etapa | Clases | Originales | Resultado de aprendizaje | Laboratorio |
-|:-:|---|---|:-:|:-:|---|---|
-| 01 | [Introducción a la meteorología y ciencias de la Tierra](../curriculo/bloque-01/README.md) | 🔵 Fundamentos | 30 | 20 | Diferenciar ciencia atmosférica, observación, predicción y decisión pública; leer el territorio y reconocer riesgos. | [LAB-01](../laboratorios/avanzados/LAB-01.md) |
-| 02 | [Matemáticas aplicadas a la atmósfera](../curriculo/bloque-02/README.md) | 🔵 Fundamentos | 38 | 20 | Utilizar matemática para describir variación temporal y espacial sin ocultar supuestos o errores. | [LAB-02](../laboratorios/avanzados/LAB-02.md) |
-| 03 | [Física, energía y termodinámica](../curriculo/bloque-03/README.md) | 🔵 Fundamentos | 38 | 20 | Explicar los procesos físicos que gobiernan temperatura, convección y energía atmosférica. | [LAB-03](../laboratorios/avanzados/LAB-03.md) |
-| 04 | [Composición y estructura atmosférica](../curriculo/bloque-04/README.md) | 🔵 Fundamentos | 35 | 20 | Describir perfiles verticales y sus consecuencias para exposición humana y fenómenos meteorológicos. | [LAB-04](../laboratorios/avanzados/LAB-04.md) |
-| 05 | [Humedad, nubes y precipitaciones](../curriculo/bloque-05/README.md) | 🔵 Fundamentos | 42 | 20 | Interpretar la formación de precipitación y distinguir acumulados de intensidades peligrosas. | [LAB-05](../laboratorios/avanzados/LAB-05.md) |
-| 06 | [Vientos y dinámica atmosférica](../curriculo/bloque-06/README.md) | 🟢 Observación y análisis | 45 | 20 | Modelar y describir vientos y sus peligros para infraestructura, navegación y personas. | [LAB-06](../laboratorios/avanzados/LAB-06.md) |
-| 07 | [Instrumentos y observación meteorológica](../curriculo/bloque-07/README.md) | 🟢 Observación y análisis | 45 | 20 | Recoger y validar datos con énfasis en mantenimiento, metadatos y calidad. | [LAB-07](../laboratorios/avanzados/LAB-07.md) |
-| 08 | [Satélites, radares y teledetección](../curriculo/bloque-08/README.md) | 🟢 Observación y análisis | 44 | 20 | Usar teledetección críticamente sin confundir una imagen con una alerta validada. | [LAB-08](../laboratorios/avanzados/LAB-08.md) |
-| 09 | [Meteorología sinóptica y sistemas frontales](../curriculo/bloque-09/README.md) | 🟢 Observación y análisis | 47 | 20 | Analizar sistemas meteorológicos y explicar el razonamiento de un pronóstico verificable. | [LAB-09](../laboratorios/avanzados/LAB-09.md) |
-| 10 | [Oceanografía y climatología](../curriculo/bloque-10/README.md) | 🟢 Observación y análisis | 45 | 20 | Analizar la variabilidad y tendencias climáticas sin confundir cambio climático con pronóstico puntual. | [LAB-10](../laboratorios/avanzados/LAB-10.md) |
-| 11 | [Estadística, datos y programación científica](../curriculo/bloque-11/README.md) | 🟣 Predicción y modelos | 50 | 20 | Analizar datos reales o sintéticos y comunicar incertidumbre y procedencia. | [LAB-11](../laboratorios/avanzados/LAB-11.md) |
-| 12 | [Modelos numéricos de predicción](../curriculo/bloque-12/README.md) | 🟣 Predicción y modelos | 55 | 20 | Comprender y evaluar modelos pronósticos evitando falsa precisión. | [LAB-12](../laboratorios/avanzados/LAB-12.md) |
-| 13 | [Inteligencia artificial aplicada a meteorología](../curriculo/bloque-13/README.md) | 🟣 Predicción y modelos | 53 | 20 | Construir experimentos de IA auditables, compararlos con líneas base y no usarlos como fuente oficial. | [LAB-13](../laboratorios/avanzados/LAB-13.md) |
-| 14 | [Fenómenos meteorológicos extremos](../curriculo/bloque-14/README.md) | 🟡 Riesgos y protección | 52 | 20 | Diferenciar amenaza, exposición, vulnerabilidad, incertidumbre e impacto. | [LAB-14](../laboratorios/avanzados/LAB-14.md) |
-| 15 | [Hidrometeorología, inundaciones y aluviones](../curriculo/bloque-15/README.md) | 🟡 Riesgos y protección | 54 | 20 | Analizar señales de peligro hidrometeorológico y ejecutar decisiones seguras sin establecer umbrales operativos propios. | [LAB-15](../laboratorios/avanzados/LAB-15.md) |
-| 16 | [Incendios forestales, sequías y calor extremo](../curriculo/bloque-16/README.md) | 🟡 Riesgos y protección | 46 | 20 | Comprender incendios y calor como riesgos para salud y comunidades, remitiendo actuaciones a autoridad. | [LAB-16](../laboratorios/avanzados/LAB-16.md) |
-| 17 | [Catástrofes multiamenaza y efectos en cadena](../curriculo/bloque-17/README.md) | 🟡 Riesgos y protección | 52 | 20 | Estudiar impactos en cascada; los sismos y tsunamis no son predecibles meteorológicamente. | [LAB-17](../laboratorios/avanzados/LAB-17.md) |
-| 18 | [Sistemas de alerta temprana y respuesta](../curriculo/bloque-18/README.md) | 🟡 Riesgos y protección | 60 | 20 | Construir preparación integral sin sustituir el pronunciamiento ni las instrucciones de autoridades competentes. | [LAB-18](../laboratorios/avanzados/LAB-18.md) |
-| 19 | [Gestión territorial, resiliencia y recuperación](../curriculo/bloque-19/README.md) | 🟡 Riesgos y protección | 55 | 20 | Conectar pronóstico con planificación y restablecimiento inclusivo de servicios. | [LAB-19](../laboratorios/avanzados/LAB-19.md) |
-| 20 | [Investigación y proyecto integrador profesional](../curriculo/bloque-20/README.md) | 🩷 Investigación aplicada | 64 | 20 | Integrar ciencia, tecnología y comunicación del riesgo en un prototipo auditado y educativo. | [LAB-20](../laboratorios/avanzados/LAB-20.md) |
+| # | Bloque | Módulos | Clases | Resultado de aprendizaje |
+|:-:|---|:-:|:-:|---|
+| 01 | [Tiempo, clima y sistema Tierra](../curriculo/bloque-01/README.md) | 6 | 60 | Distinguir tiempo, clima, observación, pronóstico y decisión pública; leer el territorio chileno como sistema físico y social. |
+| 02 | [Matemáticas para las ciencias atmosféricas](../curriculo/bloque-02/README.md) | 7 | 66 | Usar álgebra, cálculo, vectores, ecuaciones diferenciales y métodos numéricos para describir la atmósfera sin ocultar supuestos ni errores. |
+| 03 | [Física y termodinámica de la atmósfera](../curriculo/bloque-03/README.md) | 7 | 66 | Explicar con leyes físicas la presión, la temperatura, la densidad, la estabilidad y la convección del aire seco y húmedo. |
+| 04 | [Radiación y balance de energía](../curriculo/bloque-04/README.md) | 6 | 55 | Cuantificar cómo la radiación solar y terrestre calienta y enfría la Tierra y por qué existe el efecto invernadero. |
+| 05 | [Programación científica y datos meteorológicos](../curriculo/bloque-05/README.md) | 7 | 66 | Construir flujos de datos reproducibles en Python para leer, limpiar, transformar y visualizar datos meteorológicos. |
+| 06 | [Composición, estructura y química atmosférica](../curriculo/bloque-06/README.md) | 6 | 60 | Describir la composición y la estructura vertical de la atmósfera y los procesos químicos que afectan el clima y la salud. |
+| 07 | [Humedad, nubes y precipitación](../curriculo/bloque-07/README.md) | 7 | 71 | Interpretar cómo se forman nubes, nieblas y precipitación y distinguir acumulados de intensidades peligrosas. |
+| 08 | [Dinámica atmosférica](../curriculo/bloque-08/README.md) | 7 | 71 | Derivar y aplicar las ecuaciones del movimiento para explicar vientos, vorticidad, ondas y desarrollo de sistemas. |
+| 09 | [Capa límite, turbulencia y meteorología local y de montaña](../curriculo/bloque-09/README.md) | 6 | 60 | Explicar los procesos cercanos a la superficie y los vientos locales que dominan la exposición cotidiana y muchos riesgos en Chile. |
+| 10 | [Circulación general y variabilidad climática](../curriculo/bloque-10/README.md) | 6 | 57 | Explicar la circulación planetaria y los modos de variabilidad que modulan el tiempo y el clima de Chile. |
+| 11 | [Instrumentos y redes de observación](../curriculo/bloque-11/README.md) | 6 | 63 | Diseñar, operar y auditar observaciones de superficie y altura con trazabilidad metrológica y metadatos. |
+| 12 | [Teledetección: satélites y radar](../curriculo/bloque-12/README.md) | 6 | 62 | Interpretar críticamente imágenes satelitales y radar sin confundir una imagen con una alerta validada. |
+| 13 | [Estadística y análisis de datos meteorológicos](../curriculo/bloque-13/README.md) | 6 | 62 | Analizar series y campos meteorológicos con estadística apropiada, cuantificando incertidumbre y extremos. |
+| 14 | [Meteorología sinóptica y de mesoescala](../curriculo/bloque-14/README.md) | 6 | 67 | Analizar mapas y sondeos para explicar la situación sinóptica y razonar un pronóstico verificable. |
+| 15 | [Océano, criosfera y climas de Chile](../curriculo/bloque-15/README.md) | 6 | 61 | Explicar el acoplamiento océano-atmósfera, la criosfera andina y la diversidad climática de Chile. |
+| 16 | [Predicción numérica del tiempo](../curriculo/bloque-16/README.md) | 6 | 66 | Comprender cómo se construye, se inicializa y se ejecuta un modelo numérico y cuáles son sus límites. |
+| 17 | [Verificación, postproceso y pronóstico probabilístico](../curriculo/bloque-17/README.md) | 6 | 52 | Medir la calidad de un pronóstico, corregir sesgos y comunicar probabilidades de forma honesta. |
+| 18 | [Inteligencia artificial aplicada a la meteorología](../curriculo/bloque-18/README.md) | 6 | 62 | Construir y evaluar modelos de aprendizaje automático con comparación justa frente a líneas base y modelos físicos. |
+| 19 | [Clima y cambio climático](../curriculo/bloque-19/README.md) | 6 | 62 | Analizar evidencia, causas, proyecciones e impactos del cambio climático con rigor sobre incertidumbre y atribución. |
+| 20 | [Meteorología aplicada a sectores](../curriculo/bloque-20/README.md) | 6 | 61 | Aplicar la meteorología a decisiones sectoriales concretas con datos, límites y responsabilidades claras. |
+| 21 | [Fenómenos extremos y tiempo severo](../curriculo/bloque-21/README.md) | 6 | 69 | Explicar la física y la climatología de los fenómenos meteorológicos extremos y reconocer sus señales sin exponerse. |
+| 22 | [Hidrometeorología: crecidas, aluviones y remociones en masa](../curriculo/bloque-22/README.md) | 6 | 67 | Relacionar precipitación, suelo y cuenca para entender crecidas, inundaciones, aluviones y deslizamientos. |
+| 23 | [Incendios, sequía, calor extremo y calidad del aire](../curriculo/bloque-23/README.md) | 6 | 63 | Explicar cómo el tiempo y el clima condicionan incendios, sequías, olas de calor y humo, y cómo se reduce la exposición. |
+| 24 | [Amenazas costeras, geofísicas y cadenas multiamenaza](../curriculo/bloque-24/README.md) | 6 | 64 | Analizar marejadas, tsunamis, volcanes y efectos en cadena sobre infraestructura y comunidades. |
+| 25 | [Alerta temprana, comunicación y respuesta](../curriculo/bloque-25/README.md) | 5 | 71 | Comprender cómo funciona un sistema de alerta temprana centrado en las personas y cómo se comunica el riesgo sin suplantar a la autoridad. |
+| 26 | [Territorio, resiliencia, adaptación y recuperación](../curriculo/bloque-26/README.md) | 6 | 61 | Integrar el riesgo en la planificación territorial y en la recuperación, con enfoque de justicia e inclusión. |
+| 27 | [Investigación y proyecto integrador](../curriculo/bloque-27/README.md) | 5 | 66 | Diseñar, ejecutar y defender una investigación reproducible sobre un fenómeno meteorológico y su riesgo asociado. |
 
-## Tipos de práctica
+## Módulos de cada bloque
 
-El catálogo reparte ocho tipos de práctica de forma equilibrada para que ningún bloque sea solo teórico:
+- **[01 · Tiempo, clima y sistema Tierra](../curriculo/bloque-01/README.md):** 1. Qué es la meteorología y de dónde viene (9) · 2. La Tierra como sistema y sus escalas (10) · 3. Territorio chileno, mapas y ciclos astronómicos (11) · 4. Pensamiento científico, medidas y fuentes (10) · 5. Riesgo de desastres y avisos oficiales (11) · 6. Observar, registrar y participar (9)
+- **[02 · Matemáticas para las ciencias atmosféricas](../curriculo/bloque-02/README.md):** 1. Cuentas, escalas y análisis dimensional (9) · 2. Funciones, trigonometría y geometría sobre la esfera (9) · 3. Cálculo de una variable para cambios y acumulados (10) · 4. Vectores, matrices y cálculo vectorial (9) · 5. Ecuaciones diferenciales de la atmósfera (9) · 6. Métodos numéricos y estabilidad (10) · 7. Señales, ajuste e incertidumbre (10)
+- **[03 · Física y termodinámica de la atmósfera](../curriculo/bloque-03/README.md):** 1. Magnitudes, fuerzas y energía en el aire (9) · 2. Gas ideal, mezcla y aire húmedo (8) · 3. Equilibrio hidrostático y estructura en altura (7) · 4. Primera ley y procesos del aire seco (9) · 5. Agua, calor latente y segunda ley (12) · 6. Estabilidad, flotabilidad y convección (11) · 7. Diagramas termodinámicos y mezcla (10)
+- **[04 · Radiación y balance de energía](../curriculo/bloque-04/README.md):** 1. Ondas, fotones y cuerpos que emiten (9) · 2. Geometría solar, insolación y albedo (8) · 3. Interacción de la radiación con la atmósfera (9) · 4. Transferencia radiativa e invernadero (9) · 5. Balances de energía en superficie y planeta (11) · 6. Ultravioleta, medición y energía solar (9)
+- **[05 · Programación científica y datos meteorológicos](../curriculo/bloque-05/README.md):** 1. Python y el taller reproducible (10) · 2. Formatos, unidades y tiempo en los datos (11) · 3. Arreglos, tablas y series temporales (10) · 4. Rejillas, coordenadas y mapas (11) · 5. Datos abiertos, procedencia y gestión responsable (9) · 6. Procesos por lotes y flujos ETL (7) · 7. Pruebas, empaquetado y entrega (8)
+- **[06 · Composición, estructura y química atmosférica](../curriculo/bloque-06/README.md):** 1. Origen y composición de la atmósfera (8) · 2. Estructura vertical y sondeos (12) · 3. Ozono estratosférico (7) · 4. Química troposférica y ozono superficial (10) · 5. Aerosoles, material particulado y deposición (12) · 6. Ciclos biogeoquímicos, efecto climático y transporte (11)
+- **[07 · Humedad, nubes y precipitación](../curriculo/bloque-07/README.md):** 1. Medidas de humedad y saturación (9) · 2. Evaporación, condensación y nucleación (9) · 3. Crecimiento de gotas y cristales (13) · 4. Nubes y su clasificación (9) · 5. Nieblas, camanchaca y formas de precipitación (11) · 6. Organización de la precipitación y relieve (9) · 7. Medición e intensidades peligrosas (11)
+- **[08 · Dinámica atmosférica](../curriculo/bloque-08/README.md):** 1. Referencia rotante y fuerzas (9) · 2. Ecuaciones del movimiento y de continuidad (10) · 3. Vientos de equilibrio y fricción (10) · 4. Cinemática, movimiento vertical y viento térmico (9) · 5. Vorticidad, circulación y vorticidad potencial (10) · 6. Teoría cuasigeostrófica y ondas (12) · 7. Inestabilidades y desarrollo de sistemas (11)
+- **[09 · Capa límite, turbulencia y meteorología local y de montaña](../curriculo/bloque-09/README.md):** 1. Estructura de la capa límite (9) · 2. Turbulencia y flujos de superficie (10) · 3. Altura de mezcla, inversiones costeras y dispersión (8) · 4. Brisas y circulaciones térmicas locales (11) · 5. Flujos de montaña y barrera andina (11) · 6. Meteorología urbana y diagnóstico local (11)
+- **[10 · Circulación general y variabilidad climática](../curriculo/bloque-10/README.md):** 1. Balance de energía y circulación media (12) · 2. Chorros, ondas y tormentas extratropicales (11) · 3. Circulaciones tropicales y monzón sudamericano (9) · 4. El Niño-Oscilación del Sur (10) · 5. Modos extratropicales y decadales (9) · 6. Predictibilidad y pronóstico estacional (6)
+- **[11 · Instrumentos y redes de observación](../curriculo/bloque-11/README.md):** 1. Metrología y emplazamiento de estaciones (10) · 2. Sensores de superficie: aire, viento y precipitación (12) · 3. Radiación, suelo, nieve y errores instrumentales (8) · 4. Observación en altura y marina (10) · 5. Automatización, adquisición y telemetría (11) · 6. Calidad, códigos, metadatos y redes (12)
+- **[12 · Teledetección: satélites y radar](../curriculo/bloque-12/README.md):** 1. Plataformas satelitales y física de la señal (10) · 2. Lectura de canales e imágenes (11) · 3. Productos satelitales derivados (13) · 4. Radar meteorológico: principios y señal (9) · 5. Polarización dual y control de calidad del radar (9) · 6. Integración multisensor y nowcasting (10)
+- **[13 · Estadística y análisis de datos meteorológicos](../curriculo/bloque-13/README.md):** 1. Describir y preparar datos meteorológicos (11) · 2. Probabilidad e inferencia (11) · 3. Relaciones y series temporales (12) · 4. Climatologías, cambios y homogeneidad (8) · 5. Valores extremos y períodos de retorno (11) · 6. Campos espaciales y validación (9)
+- **[14 · Meteorología sinóptica y de mesoescala](../curriculo/bloque-14/README.md):** 1. Análisis de superficie y masas de aire (14) · 2. Ciclones extratropicales y estructura vertical (12) · 3. Fenómenos sinópticos que afectan Chile (13) · 4. Sondeos, cizalladura y mesoescala (8) · 5. Nowcasting y síntesis de fuentes (6) · 6. Pronóstico razonado, incertidumbre y comunicación (14)
+- **[15 · Océano, criosfera y climas de Chile](../curriculo/bloque-15/README.md):** 1. Océano físico y circulación (15) · 2. Interacción océano-atmósfera (9) · 3. Criosfera andina y polar (11) · 4. Climas de Chile (13) · 5. Climas locales y agua atmosférica (7) · 6. Archivos paleoclimáticos y síntesis (6)
+- **[16 · Predicción numérica del tiempo](../curriculo/bloque-16/README.md):** 1. Fundamentos dinámicos de un modelo (7) · 2. Métodos numéricos, mallas y coordenadas (13) · 3. Condiciones iniciales y asimilación de datos (11) · 4. Parametrizaciones físicas y bordes (12) · 5. Predictibilidad, ensambles y modelos operativos (12) · 6. Ejecución reproducible, reanálisis y costos (11)
+- **[17 · Verificación, postproceso y pronóstico probabilístico](../curriculo/bloque-17/README.md):** 1. Fundamentos de la verificación (12) · 2. Eventos categóricos y raros (9) · 3. Pronóstico probabilístico y conjuntos (9) · 4. Verificación espacial (5) · 5. Postproceso y reducción de escala (9) · 6. Valor, impactos y comunicación (8)
+- **[18 · Inteligencia artificial aplicada a la meteorología](../curriculo/bloque-18/README.md):** 1. Problema, datos y evaluación justa (10) · 2. Modelos tabulares y clasificación de eventos (12) · 3. Redes neuronales para series y campos (10) · 4. Nowcasting y modelos globales de IA (9) · 5. Probabilidad, explicabilidad y robustez (12) · 6. Operación responsable y gobernanza (9)
+- **[19 · Clima y cambio climático](../curriculo/bloque-19/README.md):** 1. Sistema climático, normales y señales observadas (11) · 2. Forzamientos, registro instrumental y paleoclima (12) · 3. Modelos, escenarios y proyecciones (12) · 4. Extremos, detección y atribución (12) · 5. Chile que cambia: sequía, mar y hielo (8) · 6. Respuesta climática, ley y comunicación (7)
+- **[20 · Meteorología aplicada a sectores](../curriculo/bloque-20/README.md):** 1. Decisiones sectoriales y servicios climáticos (9) · 2. Meteorología aeronáutica (11) · 3. Mar, puertos y transporte terrestre (9) · 4. Agrometeorología (10) · 5. Energía (7) · 6. Salud, industria, finanzas y montaña (15)
+- **[21 · Fenómenos extremos y tiempo severo](../curriculo/bloque-21/README.md):** 1. Severidad, rareza y lectura de la amenaza (8) · 2. Convección organizada y sus productos (11) · 3. Rayos, granizo y vientos violentos (13) · 4. Tornados, trombas y ciclones (14) · 5. Nieve, frío, cordillera y polvo (16) · 6. Índices, mapas y catálogo de eventos severos (7)
+- **[22 · Hidrometeorología: crecidas, aluviones y remociones en masa](../curriculo/bloque-22/README.md):** 1. Cuenca, balance hídrico y terreno (8) · 2. De la lluvia al hidrograma (11) · 3. Medición, modelación y pronóstico (13) · 4. Inundaciones, ciudad e infraestructura (15) · 5. Aluviones, remociones en masa y sedimentos (12) · 6. Mapas, incertidumbre, respuesta e historia (8)
+- **[23 · Incendios, sequía, calor extremo y calidad del aire](../curriculo/bloque-23/README.md):** 1. Comportamiento del fuego y su ambiente (11) · 2. Peligro de incendio y fuego extremo (11) · 3. Interfaz, prevención y protección de comunidades (9) · 4. Humo y calidad del aire (9) · 5. Sequía y agua (11) · 6. Calor extremo y salud (12)
+- **[24 · Amenazas costeras, geofísicas y cadenas multiamenaza](../curriculo/bloque-24/README.md):** 1. Riesgo encadenado y amenazas costeras (8) · 2. Tsunami y volcanes (10) · 3. Cascadas desde amenazas meteorológicas y climáticas (11) · 4. Infraestructura crítica e interdependencias (13) · 5. Poblaciones, agua y alimentos en las cadenas (13) · 6. Métodos de análisis de escenarios encadenados (9)
+- **[25 · Alerta temprana, comunicación y respuesta](../curriculo/bloque-25/README.md):** 1. Marcos, gobernanza e instituciones (13) · 2. Monitoreo, avisos y ciclo de la alerta (14) · 3. Comunicar el riesgo a personas diversas (17) · 4. Preparación de familias, escuelas y comunidades (16) · 5. Simulacros, evaluación y sala de crisis (11)
+- **[26 · Territorio, resiliencia, adaptación y recuperación](../curriculo/bloque-26/README.md):** 1. Diagnóstico territorial del riesgo (11) · 2. Planificación y ordenamiento preventivo (10) · 3. Adaptación y soluciones basadas en la naturaleza (9) · 4. Continuidad operacional y servicios esenciales (14) · 5. Recuperación y reconstrucción (10) · 6. Evaluación, datos y aprendizaje (7)
+- **[27 · Investigación y proyecto integrador](../curriculo/bloque-27/README.md):** 1. Pregunta, literatura y diseño del estudio (10) · 2. Datos y repositorio reproducible (12) · 3. Modelos, validación e incertidumbre (16) · 4. Comunicación científica y productos responsables (17) · 5. Proyectos guiados y defensa (11)
 
-| Tipo | Clases | Producto típico |
-|---|:-:|---|
-| Cartográfica | 120 | Mapa con leyenda, escala, incertidumbre y fuente |
-| Comunicación | 119 | Mensaje educativo accesible que no imita a una autoridad |
-| Conceptual | 117 | Mapa conceptual, definición con ejemplo y contraejemplo |
-| Cuantitativa | 119 | Tabla verificable con unidades y gráfico rotulado |
-| Diagnóstico | 119 | Informe con hipótesis alternativa |
-| Experimental | 117 | Experiencia segura con registro de incertidumbre |
-| Modelado | 120 | Modelo conceptual con entradas, salidas y sensibilidad |
-| Verificación | 119 | Comparación pronóstico–observación con métricas |
+## Composición
 
-## Evaluación
-
-- Rúbrica de 100 puntos: fundamentos 30, método 25, evidencia 20, incertidumbre 15, seguridad y comunicación 10 ([detalle](../evaluaciones/RUBRICA.md)).
-- Aprobación con 70 o más **y cero fallas críticas de seguridad**.
-- Correspondencia orientativa con las competencias de la OMM en la [matriz de competencias](../evaluaciones/MATRIZ_COMPETENCIAS_950.md).
-
-## Complementos transversales
-
-| Recurso | Para qué sirve |
+| Indicador | Valor |
 |---|---|
-| [15 rutas por rol](../rutas/RUTAS_950.md) | Priorizar bloques según un perfil profesional o comunitario |
-| [25 laboratorios](../LABORATORIOS_950.md) | Practicar con datos con licencia o sintéticos |
-| [Guías por amenaza](../emergencias/GUIA_RAPIDA.md) | Conducta segura y enlace a la fuente oficial |
-| [15 simulacros de mesa](../emergencias/SIMULACROS_950.md) | Ensayar decisiones antes, durante y después con escenarios ficticios |
-| [Proyectos y casos chilenos](../proyectos/README.md) | Integrar lo aprendido en un territorio real |
+| Clases de nivel inicial / intermedio / avanzado | 319 / 708 / 684 |
+| Clases con formulación matemática | 1 |
+| Clases desarrolladas / planificadas | 1 / 1710 |
+| Contenidos específicos definidos | 6848 |
+| Clases que integran material de la edición anterior | 932 |
+
+## Estándar de una clase desarrollada
+
+Pregunta guía · objetivos observables · conceptos clave · desarrollo · formulación (si corresponde) · esquema · ejemplo resuelto · contexto chileno · errores frecuentes · práctica segura · tres ejercicios con solución · recuperación activa · evaluación · fuentes · cierre. Ver [estándar de clase](ESTANDAR_DE_CLASE.md).
+

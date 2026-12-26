@@ -2,7 +2,7 @@
 
 **Objetivo práctico:** Modelar dependencias entre dos servicios o amenazas.
 
-**Prerrequisito:** al menos 20 primeras clases del bloque 17 y las bases previas; puede demostrarse dominio equivalente.
+**Prerrequisito:** los módulos iniciales del [bloque 24](../../curriculo/bloque-24/README.md) y las bases previas; puede demostrarse dominio equivalente.
 
 **Materiales:** bitácora, información histórica publicada con licencia o datos sintéticos rotulados, hoja de cálculo o Python con `uv` según el nivel.
 

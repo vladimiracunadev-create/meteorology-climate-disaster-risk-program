@@ -1,0 +1,1003 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Ondas, fotones y cuerpos que emiten",
+   "descripcion": "Parte de los modos de transferencia de calor y las leyes del cuerpo negro, fundamento de todo cálculo radiativo.",
+   "proyecto": "Gráfico reproducible de curvas de Planck del Sol y la Tierra con sus máximos explicados."
+  },
+  {
+   "n": 2,
+   "titulo": "Geometría solar, insolación y albedo",
+   "descripcion": "Determina cuánta energía llega y cuánta se refleja según astronomía, latitud, relieve y superficie.",
+   "proyecto": "Estimación de insolación diaria para dos latitudes chilenas en solsticios y equinoccios."
+  },
+  {
+   "n": 3,
+   "titulo": "Interacción de la radiación con la atmósfera",
+   "descripcion": "Explica cómo gases, moléculas y partículas absorben, dispersan y atenúan la radiación en su trayecto.",
+   "proyecto": "Análisis de atenuación por Beer-Lambert con ajuste de espesor óptico a datos sintéticos."
+  },
+  {
+   "n": 4,
+   "titulo": "Transferencia radiativa e invernadero",
+   "descripcion": "Resuelve la propagación vertical de flujos para explicar físicamente el efecto invernadero y el forzamiento.",
+   "proyecto": "Modelo de capas y de dos flujos programado, con sensibilidad a la opacidad infrarroja."
+  },
+  {
+   "n": 5,
+   "titulo": "Balances de energía en superficie y planeta",
+   "descripcion": "Integra los flujos en balances de superficie y globales, incluyendo calor sensible y latente, nubes y aerosoles.",
+   "proyecto": "Balance energético diario de una superficie chilena con cierre y residuo discutidos."
+  },
+  {
+   "n": 6,
+   "titulo": "Ultravioleta, medición y energía solar",
+   "descripcion": "Lleva la teoría a instrumentos, protección de la salud y aprovechamiento energético en Chile.",
+   "proyecto": "Informe de recurso solar y radiación ultravioleta de una localidad nortina con protocolo de medición."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Conducción, convección y radiación como vías de calor",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ley de Fourier",
+    "Transporte por movimiento del aire",
+    "Radiación sin medio material",
+    "Ejemplos a distintas horas del día"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-03-10"
+   ]
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Espectro electromagnético y magnitudes radiométricas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Longitud de onda y frecuencia",
+    "Irradiancia y radiancia",
+    "Ángulo sólido",
+    "Unidades en vatios por metro cuadrado"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Cuerpo negro y ley de Planck",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Radiador ideal",
+    "Función de Planck",
+    "Emisión espectral y temperatura",
+    "Emisividad de superficies reales"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": []
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Ley de Wien y color de las fuentes",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Máximo de emisión",
+    "Sol frente a superficie terrestre",
+    "Onda corta y onda larga",
+    "Termografía infrarroja"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": []
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Ley de Stefan-Boltzmann y sus aplicaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Emisión integrada",
+    "Temperatura efectiva",
+    "Enfriamiento de superficies en noches despejadas",
+    "Sensibilidad a la temperatura"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": [
+    "MET-03-32"
+   ]
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Ley de Kirchhoff y propiedades de los materiales",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Absortividad, reflectividad y transmisividad",
+    "Equilibrio termodinámico local",
+    "Selectividad espectral",
+    "Cuerpo gris"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Radiación solar y radiación terrestre comparadas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Bandas espectrales de cada una",
+    "Separación casi total de espectros",
+    "Ventana atmosférica",
+    "Fuentes y sumideros de energía"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-03-11"
+   ]
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Emisividad del cielo y radiación de onda larga descendente",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cielo como emisor efectivo",
+    "Fórmulas de Brutsaert y Swinbank",
+    "Efecto de la cubierta nubosa",
+    "Temperatura radiativa del cielo"
+   ],
+   "prerrequisitos": [
+    7
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Caso integrador: heladas radiativas en los valles centrales",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Noche despejada y sin viento",
+    "Pérdida neta de onda larga",
+    "Papel de nubes y humedad",
+    "Cálculo con temperaturas sintéticas"
+   ],
+   "prerrequisitos": [
+    3,
+    6,
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 2,
+   "titulo": "Constante solar y distancia Tierra-Sol",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Irradiancia solar total",
+    "Ley del inverso del cuadrado",
+    "Variación orbital anual",
+    "Ciclo solar de once años"
+   ],
+   "prerrequisitos": [
+    7
+   ],
+   "legado": []
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Ángulo cenital e irradiancia sobre una superficie",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ley del coseno",
+    "Declinación solar",
+    "Ángulo horario",
+    "Masa óptica relativa"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": []
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Insolación diaria según latitud y estación",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Integración desde el orto al ocaso",
+    "Duración del día",
+    "Contraste entre Arica y Magallanes",
+    "Máximo de verano austral"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": []
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Radiación sobre laderas y terreno complejo",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Orientación norte y sur",
+    "Pendiente y sombra orográfica",
+    "Efecto sobre nieve y combustibles",
+    "Horizonte cordillerano"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Albedo de superficies chilenas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Nieve fresca y glaciar sucio",
+    "Desierto, bosque y océano",
+    "Albedo urbano",
+    "Retroalimentación por pérdida de nieve"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Movimientos orbitales y ciclos de Milankovitch",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Excentricidad y oblicuidad",
+    "Precesión de los equinoccios",
+    "Cambio en la distribución de insolación",
+    "Escalas de decenas de miles de años"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": []
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Cálculo programado de la posición solar y la insolación",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Algoritmo de declinación",
+    "Ecuación del tiempo",
+    "Irradiancia horaria sin atmósfera",
+    "Verificación con casos conocidos"
+   ],
+   "prerrequisitos": [
+    12
+   ],
+   "legado": []
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Caso integrador: nieve en laderas de solana y umbría",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Comparación de energía recibida",
+    "Efecto del albedo al envejecer la nieve",
+    "Consecuencias para el deshielo",
+    "Límites de una estimación simple"
+   ],
+   "prerrequisitos": [
+    12,
+    14,
+    16
+   ],
+   "legado": []
+  },
+  {
+   "n": 18,
+   "modulo": 3,
+   "titulo": "Absorción y emisión por gases",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Transiciones vibracionales y rotacionales",
+    "Líneas y bandas de absorción",
+    "Vapor de agua, CO2 y ozono",
+    "Ensanchamiento por presión"
+   ],
+   "prerrequisitos": [
+    7
+   ],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 3,
+   "titulo": "Dispersión de Rayleigh",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Dependencia con la longitud de onda",
+    "Color del cielo y atardeceres",
+    "Polarización de la luz difusa",
+    "Parámetro de tamaño"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 3,
+   "titulo": "Dispersión de Mie y óptica de partículas",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Partículas comparables a la longitud de onda",
+    "Dispersión frontal",
+    "Visibilidad reducida",
+    "Humo de incendios sobre Santiago"
+   ],
+   "prerrequisitos": [
+    19
+   ],
+   "legado": []
+  },
+  {
+   "n": 21,
+   "modulo": 3,
+   "titulo": "Ley de Beer-Lambert en la atmósfera",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Coeficiente de extinción",
+    "Transmitancia del trayecto",
+    "Trayectoria inclinada",
+    "Gráfico de Langley"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": [
+    "MET-03-33"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Espesor óptico y perfil de absorción",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Profundidad óptica vertical",
+    "Nivel de máxima deposición",
+    "Capas de Chapman",
+    "Aerosoles medidos con fotómetros solares"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Flujos radiativos espectrales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Irradiancia por banda",
+    "Espectro en superficie y en el tope",
+    "Modelos línea a línea y de bandas",
+    "Lectura de un espectro solar"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": [
+    "MET-03-31"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Atenuación en cielo despejado: modelos de transmitancia",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Transmitancia por Rayleigh, ozono y vapor",
+    "Índice de claridad",
+    "Componente directa y difusa",
+    "Error de un modelo simplificado"
+   ],
+   "prerrequisitos": [
+    23
+   ],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Radiación difusa y dispersión múltiple",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Albedo de dispersión simple",
+    "Factor de asimetría",
+    "Dispersiones sucesivas",
+    "Reflexión entre suelo nevado y nubes"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Caso integrador: cuánto atenúa el humo de un incendio",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Espesor óptico antes y durante el humo",
+    "Reducción de irradiancia en superficie",
+    "Efecto sobre la temperatura diurna",
+    "Datos sintéticos rotulados"
+   ],
+   "prerrequisitos": [
+    20,
+    23,
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 27,
+   "modulo": 4,
+   "titulo": "Ecuación de transferencia de Schwarzschild",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Emisión y absorción simultáneas",
+    "Función fuente",
+    "Solución formal",
+    "Peso de cada capa en la emisión"
+   ],
+   "prerrequisitos": [
+    22
+   ],
+   "legado": []
+  },
+  {
+   "n": 28,
+   "modulo": 4,
+   "titulo": "Aproximación de dos flujos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Flujos ascendente y descendente",
+    "Factor de difusividad",
+    "Condiciones de borde",
+    "Perfil de equilibrio radiativo"
+   ],
+   "prerrequisitos": [
+    27
+   ],
+   "legado": [
+    "MET-03-34"
+   ]
+  },
+  {
+   "n": 29,
+   "modulo": 4,
+   "titulo": "Modelos de capas del efecto invernadero",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Planeta sin atmósfera",
+    "Una capa absorbente",
+    "Varias capas",
+    "Temperatura de superficie resultante"
+   ],
+   "prerrequisitos": [
+    28
+   ],
+   "legado": []
+  },
+  {
+   "n": 30,
+   "modulo": 4,
+   "titulo": "Efecto invernadero físico",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Altura efectiva de emisión",
+    "Papel del gradiente térmico",
+    "Por qué la analogía del invernadero falla",
+    "Saturación de bandas y alas"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": [
+    "MET-03-13"
+   ]
+  },
+  {
+   "n": 31,
+   "modulo": 4,
+   "titulo": "Forzamiento radiativo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cambio de flujo en la tropopausa",
+    "Aproximación logarítmica del CO2",
+    "Ajuste estratosférico",
+    "Forzantes positivos y negativos"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 4,
+   "titulo": "Tasas de calentamiento y enfriamiento radiativo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Divergencia del flujo neto",
+    "Calentamiento por ozono",
+    "Enfriamiento infrarrojo troposférico",
+    "Equilibrio radiativo-convectivo"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": []
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Funciones de peso y emisión hacia el espacio",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Contribución de cada nivel",
+    "Radiancia saliente espectral",
+    "Niveles sensibles por canal",
+    "Puente hacia el sondeo satelital"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": []
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Retroalimentaciones radiativas elementales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Respuesta de Planck",
+    "Vapor de agua y gradiente térmico",
+    "Albedo superficial",
+    "Parámetro de sensibilidad"
+   ],
+   "prerrequisitos": [
+    31
+   ],
+   "legado": []
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "Caso integrador: atmósfera seca de Atacama y enfriamiento nocturno",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Poco vapor de agua y cielo transparente",
+    "Gran amplitud térmica diaria",
+    "Simulación con el modelo de capas",
+    "Razones de la astronomía en el norte"
+   ],
+   "prerrequisitos": [
+    29,
+    32,
+    34
+   ],
+   "legado": []
+  },
+  {
+   "n": 36,
+   "modulo": 5,
+   "titulo": "Balance de energía planetario",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Entradas y salidas en el tope",
+    "Temperatura de equilibrio",
+    "Presupuesto global medio",
+    "Desequilibrio energético medido"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": [
+    "MET-03-12"
+   ]
+  },
+  {
+   "n": 37,
+   "modulo": 5,
+   "titulo": "Transporte de energía entre ecuador y polos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Exceso tropical y déficit polar",
+    "Flujo meridional requerido",
+    "Atmósfera y océano como transportadores",
+    "Enlace con la circulación general"
+   ],
+   "prerrequisitos": [
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 38,
+   "modulo": 5,
+   "titulo": "Radiación neta y su ciclo diario",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cuatro componentes de flujo",
+    "Signo diurno y nocturno",
+    "Efecto de la nubosidad",
+    "Desfase con la temperatura"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": []
+  },
+  {
+   "n": 39,
+   "modulo": 5,
+   "titulo": "Calor sensible, latente y flujo hacia el suelo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cierre del balance de superficie",
+    "Razón de Bowen",
+    "Contraste entre desierto y campo regado",
+    "Residuo por error de medición"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 40,
+   "modulo": 5,
+   "titulo": "Evaporación desde el balance de energía",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Método de Priestley-Taylor",
+    "Ecuación de Penman-Monteith",
+    "Evapotranspiración de referencia FAO",
+    "Uso en riego en Chile"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": []
+  },
+  {
+   "n": 41,
+   "modulo": 5,
+   "titulo": "Nubes en el balance radiativo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Efecto de albedo",
+    "Efecto invernadero nuboso",
+    "Nubes altas y bajas",
+    "Estratocúmulos del Pacífico suroriental"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 5,
+   "titulo": "Aerosoles y su efecto sobre la radiación",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Efecto directo",
+    "Carbono negro y sulfatos",
+    "Efectos indirectos vía nubes",
+    "Depósito de hollín sobre nieve andina"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": []
+  },
+  {
+   "n": 43,
+   "modulo": 5,
+   "titulo": "Almacenamiento de calor en suelo, agua y ciudades",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Capacidad térmica volumétrica",
+    "Onda térmica en el subsuelo",
+    "Inercia del océano costero",
+    "Materiales urbanos"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 44,
+   "modulo": 5,
+   "titulo": "Flujos turbulentos estimados con fórmulas aerodinámicas",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Coeficientes de transferencia",
+    "Dependencia con el viento",
+    "Diferencia de temperatura y humedad",
+    "Incertidumbre frente a covarianza de torbellinos"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": []
+  },
+  {
+   "n": 45,
+   "modulo": 5,
+   "titulo": "Observación del balance desde estaciones y satélites",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Torres de flujo",
+    "Misión CERES",
+    "Estimación de albedo y radiación desde órbita",
+    "Cierre global con sus errores"
+   ],
+   "prerrequisitos": [
+    42
+   ],
+   "legado": []
+  },
+  {
+   "n": 46,
+   "modulo": 5,
+   "titulo": "Caso integrador: balance de energía de un glaciar andino",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Onda corta y albedo del hielo",
+    "Flujos turbulentos sobre hielo",
+    "Energía disponible para fusión",
+    "Comparación de día claro y nublado"
+   ],
+   "prerrequisitos": [
+    39,
+    42,
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 47,
+   "modulo": 6,
+   "titulo": "Ozono y filtrado de la radiación ultravioleta",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Bandas UV-A, UV-B y UV-C",
+    "Absorción por ozono",
+    "Columna total en unidades Dobson",
+    "Agujero antártico y Magallanes"
+   ],
+   "prerrequisitos": [
+    18
+   ],
+   "legado": []
+  },
+  {
+   "n": 48,
+   "modulo": 6,
+   "titulo": "Índice UV y protección de la población",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cálculo del índice UV",
+    "Escala de la OMS",
+    "Aumento con la altitud",
+    "Difusión de la DMC"
+   ],
+   "prerrequisitos": [
+    47
+   ],
+   "legado": []
+  },
+  {
+   "n": 49,
+   "modulo": 6,
+   "titulo": "Medición de radiación con radiómetros",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Piranómetro y pirheliómetro",
+    "Pirgeómetro y radiómetro neto",
+    "Clases ISO 9060",
+    "Calibración, limpieza y nivelación"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 50,
+   "modulo": 6,
+   "titulo": "Control de calidad de series de radiación",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Límites físicos posibles",
+    "Irradiancia extraterrestre como referencia",
+    "Detección de sombras y suciedad",
+    "Red de estaciones con radiación en Chile"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 51,
+   "modulo": 6,
+   "titulo": "Radiación solar extrema en el desierto de Atacama",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Irradiancia global, directa y difusa",
+    "Explorador Solar del Ministerio de Energía",
+    "Fotovoltaica y concentración solar",
+    "Pérdidas por polvo y camanchaca"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 52,
+   "modulo": 6,
+   "titulo": "Efectos biológicos de la radiación ultravioleta y fotoprotección",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Eritema y cáncer de piel",
+    "Fototipos de piel",
+    "Medidas de protección en faenas",
+    "Ley 20.096 sobre capa de ozono"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": []
+  },
+  {
+   "n": 53,
+   "modulo": 6,
+   "titulo": "Radiación sobre un panel inclinado",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Transposición de componentes",
+    "Inclinación y orientación óptimas",
+    "Seguimiento solar",
+    "Efecto de la temperatura en el panel"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": []
+  },
+  {
+   "n": 54,
+   "modulo": 6,
+   "titulo": "Variabilidad y año meteorológico típico del recurso solar",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Variabilidad interanual",
+    "Rampas por nubosidad",
+    "Año típico de referencia",
+    "Percentiles de producción"
+   ],
+   "prerrequisitos": [
+    51
+   ],
+   "legado": []
+  },
+  {
+   "n": 55,
+   "modulo": 6,
+   "titulo": "Caso integrador: evaluar un sitio solar y su exposición UV",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Estimación de recurso mensual",
+    "Riesgo UV para trabajadores en terreno",
+    "Incertidumbre de la medición",
+    "Recomendaciones según normativa laboral vigente"
+   ],
+   "prerrequisitos": [
+    49,
+    52,
+    54
+   ],
+   "legado": []
+  }
+ ]
+}

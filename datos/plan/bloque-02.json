@@ -1,0 +1,1256 @@
+{
+ "modulos": [
+  {
+   "n": 1,
+   "titulo": "Cuentas, escalas y análisis dimensional",
+   "descripcion": "Consolida el cálculo aritmético y algebraico con magnitudes reales, porque todo lo posterior depende de unidades y órdenes correctos.",
+   "proyecto": "Hoja de cálculos dimensionalmente verificada para variables de una estación, con datos sintéticos rotulados."
+  },
+  {
+   "n": 2,
+   "titulo": "Funciones, trigonometría y geometría sobre la esfera",
+   "descripcion": "Entrega el lenguaje gráfico y angular para representar relaciones, direcciones de viento y distancias sobre la Tierra.",
+   "proyecto": "Gráficos y cálculos de rumbo y distancia entre estaciones chilenas, con verificación independiente."
+  },
+  {
+   "n": 3,
+   "titulo": "Cálculo de una variable para cambios y acumulados",
+   "descripcion": "Introduce derivadas, integrales y series como herramientas de tasa, acumulación y aproximación antes del cálculo en el espacio.",
+   "proyecto": "Cuaderno de cálculo que obtiene tasas, acumulados y aproximaciones de una serie meteorológica sintética."
+  },
+  {
+   "n": 4,
+   "titulo": "Vectores, matrices y cálculo vectorial",
+   "descripcion": "Extiende el cálculo al espacio tridimensional y a las coordenadas que usa la atmósfera real.",
+   "proyecto": "Diagnóstico de gradiente, divergencia y vorticidad sobre una grilla sintética con sus gráficos."
+  },
+  {
+   "n": 5,
+   "titulo": "Ecuaciones diferenciales de la atmósfera",
+   "descripcion": "Formula y resuelve analíticamente los modelos diferenciales que luego se aproximarán numéricamente.",
+   "proyecto": "Soluciones analíticas comentadas de advección, difusión y un oscilador, con sus supuestos."
+  },
+  {
+   "n": 6,
+   "titulo": "Métodos numéricos y estabilidad",
+   "descripcion": "Traduce las ecuaciones a algoritmos, medir su error y entender por qué un esquema puede explotar.",
+   "proyecto": "Integración numérica reproducible de la advección con análisis de convergencia y estabilidad."
+  },
+  {
+   "n": 7,
+   "titulo": "Señales, ajuste e incertidumbre",
+   "descripcion": "Cierra con herramientas para extraer periodicidades, ajustar modelos, resolver problemas inversos y declarar la incertidumbre resultante.",
+   "proyecto": "Modelo matemático ajustado a datos sintéticos con espectro, parámetros e incertidumbres propagadas."
+  }
+ ],
+ "clases": [
+  {
+   "n": 1,
+   "modulo": 1,
+   "titulo": "Razones, proporciones y porcentajes con datos del aire",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Regla de tres y sus límites",
+    "Razón de mezcla como proporción",
+    "Porcentaje de anomalía de lluvia",
+    "Cambio absoluto y relativo"
+   ],
+   "prerrequisitos": [],
+   "legado": [
+    "MET-02-01"
+   ]
+  },
+  {
+   "n": 2,
+   "modulo": 1,
+   "titulo": "Despeje de ecuaciones usadas en meteorología",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ecuaciones lineales y cuadráticas",
+    "Despeje en la ley de gases",
+    "Sistemas de dos incógnitas",
+    "Comprobación por sustitución"
+   ],
+   "prerrequisitos": [
+    1
+   ],
+   "legado": []
+  },
+  {
+   "n": 3,
+   "modulo": 1,
+   "titulo": "Notación científica y órdenes de magnitud",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Potencias de diez",
+    "Prefijos del Sistema Internacional",
+    "Estimaciones tipo Fermi de agua precipitable",
+    "Cifras significativas en cálculos"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-02-02"
+   ]
+  },
+  {
+   "n": 4,
+   "modulo": 1,
+   "titulo": "Conversión de unidades compuestas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Factores de conversión encadenados",
+    "Milímetros por hora a litros por metro cuadrado",
+    "Geopotencial y metros geopotenciales",
+    "Concentraciones en ppm y microgramos"
+   ],
+   "prerrequisitos": [
+    3
+   ],
+   "legado": [
+    "MET-02-22"
+   ]
+  },
+  {
+   "n": 5,
+   "modulo": 1,
+   "titulo": "Homogeneidad dimensional de ecuaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Dimensiones masa, longitud, tiempo y temperatura",
+    "Detección de fórmulas erróneas",
+    "Constantes con dimensiones",
+    "Grupos adimensionales sencillos"
+   ],
+   "prerrequisitos": [
+    4
+   ],
+   "legado": []
+  },
+  {
+   "n": 6,
+   "modulo": 1,
+   "titulo": "Teorema pi de Buckingham",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Matriz dimensional",
+    "Elección de variables repetidas",
+    "Deducción del número de Froude",
+    "Similitud entre modelo y atmósfera"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": [
+    "MET-02-21"
+   ]
+  },
+  {
+   "n": 7,
+   "modulo": 1,
+   "titulo": "Análisis de escala y términos dominantes",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Escalas características sinópticas",
+    "Comparación de magnitudes de términos",
+    "Número de Rossby",
+    "Cuándo despreciar un término"
+   ],
+   "prerrequisitos": [
+    6
+   ],
+   "legado": [
+    "MET-02-32"
+   ]
+  },
+  {
+   "n": 8,
+   "modulo": 1,
+   "titulo": "Promedios, medias móviles y sumatorias",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Notación de sumatoria",
+    "Media aritmética y ponderada",
+    "Media diaria con distintas horas de observación",
+    "Suavizado por media móvil"
+   ],
+   "prerrequisitos": [
+    5
+   ],
+   "legado": []
+  },
+  {
+   "n": 9,
+   "modulo": 1,
+   "titulo": "Caso integrador: estimar el volumen de agua de un temporal",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Área de una cuenca chilena",
+    "Lámina precipitada a volumen",
+    "Orden de magnitud del caudal medio",
+    "Supuestos y errores declarados"
+   ],
+   "prerrequisitos": [
+    3,
+    6,
+    8
+   ],
+   "legado": []
+  },
+  {
+   "n": 10,
+   "modulo": 2,
+   "titulo": "Funciones, dominios y lectura de gráficos",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Función lineal y pendiente",
+    "Dominio físico válido",
+    "Lectura de ejes dobles",
+    "Composición de funciones"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-02-04"
+   ]
+  },
+  {
+   "n": 11,
+   "modulo": 2,
+   "titulo": "Exponenciales, decaimiento y crecimiento",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Constante de tiempo",
+    "Disminución de presión con altura",
+    "Enfriamiento newtoniano",
+    "Vida media de un contaminante"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": []
+  },
+  {
+   "n": 12,
+   "modulo": 2,
+   "titulo": "Logaritmos y escalas logarítmicas",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Propiedades de logaritmos",
+    "Ejes log y semilog",
+    "Decibeles de reflectividad radar",
+    "Presión logarítmica en diagramas"
+   ],
+   "prerrequisitos": [
+    11
+   ],
+   "legado": [
+    "MET-02-16"
+   ]
+  },
+  {
+   "n": 13,
+   "modulo": 2,
+   "titulo": "Trigonometría para descomponer el viento",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Seno, coseno y arcotangente",
+    "Convención meteorológica de dirección",
+    "Componentes zonal y meridional",
+    "Uso de atan2 sin errores de cuadrante"
+   ],
+   "prerrequisitos": [
+    2
+   ],
+   "legado": [
+    "MET-02-03"
+   ]
+  },
+  {
+   "n": 14,
+   "modulo": 2,
+   "titulo": "Funciones periódicas para ciclos diarios y anuales",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Amplitud, periodo y fase",
+    "Ajuste sinusoidal del ciclo diario",
+    "Promedios de ángulos",
+    "Armónico anual de temperatura"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": []
+  },
+  {
+   "n": 15,
+   "modulo": 2,
+   "titulo": "Trigonometría esférica y posición solar",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Triángulo esférico astronómico",
+    "Ángulo cenital y azimut",
+    "Declinación y ángulo horario",
+    "Duración del día en Arica y Punta Arenas"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-02-23"
+   ]
+  },
+  {
+   "n": 16,
+   "modulo": 2,
+   "titulo": "Distancias y rumbos sobre la esfera",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ortodrómica y loxodrómica",
+    "Fórmula de haversine",
+    "Rumbo inicial y final",
+    "Error de la aproximación plana"
+   ],
+   "prerrequisitos": [
+    15
+   ],
+   "legado": [
+    "MET-02-24"
+   ]
+  },
+  {
+   "n": 17,
+   "modulo": 2,
+   "titulo": "Coordenadas polares, números complejos y rotaciones",
+   "nivel": "inicial",
+   "duracion_min": 60,
+   "contenidos": [
+    "Conversión polar y cartesiana",
+    "Fórmula de Euler",
+    "Rotación de vectores de viento",
+    "Fasores para señales periódicas"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": []
+  },
+  {
+   "n": 18,
+   "modulo": 2,
+   "titulo": "Caso integrador: viento y distancia entre estaciones chilenas",
+   "nivel": "inicial",
+   "duracion_min": 90,
+   "contenidos": [
+    "Coordenadas de tres aeródromos",
+    "Cálculo de distancias y rumbos",
+    "Proyección del viento sobre un eje",
+    "Verificación con datos sintéticos"
+   ],
+   "prerrequisitos": [
+    12,
+    15,
+    17
+   ],
+   "legado": []
+  },
+  {
+   "n": 19,
+   "modulo": 3,
+   "titulo": "Límites, continuidad y tasa de cambio",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Cambio promedio e instantáneo",
+    "Continuidad de series físicas",
+    "Límite como idea numérica",
+    "Saltos en el paso de un frente"
+   ],
+   "prerrequisitos": [
+    10
+   ],
+   "legado": []
+  },
+  {
+   "n": 20,
+   "modulo": 3,
+   "titulo": "Derivadas y reglas de derivación",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Regla del producto y cadena",
+    "Tendencia de presión en tres horas",
+    "Máximos y mínimos",
+    "Segunda derivada y curvatura"
+   ],
+   "prerrequisitos": [
+    19
+   ],
+   "legado": [
+    "MET-02-05"
+   ]
+  },
+  {
+   "n": 21,
+   "modulo": 3,
+   "titulo": "Integrales definidas y acumulados",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Área bajo la curva",
+    "Lluvia desde intensidades",
+    "Grados-día",
+    "Teorema fundamental del cálculo"
+   ],
+   "prerrequisitos": [
+    20
+   ],
+   "legado": [
+    "MET-02-06"
+   ]
+  },
+  {
+   "n": 22,
+   "modulo": 3,
+   "titulo": "Integración de la presión con la altura",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Separación de variables",
+    "Altura de escala",
+    "Masa de una columna de aire",
+    "Agua precipitable como integral"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 23,
+   "modulo": 3,
+   "titulo": "Series de Taylor y truncamiento",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Expansión en torno a un punto",
+    "Orden del error",
+    "Linealización de la saturación",
+    "Radio de validez"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": [
+    "MET-02-28"
+   ]
+  },
+  {
+   "n": 24,
+   "modulo": 3,
+   "titulo": "Derivadas parciales y diferencial total",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Variables independientes",
+    "Regla de la cadena multivariable",
+    "Diferenciales exactos en termodinámica",
+    "Sensibilidad de una función"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": []
+  },
+  {
+   "n": 25,
+   "modulo": 3,
+   "titulo": "Derivada local y derivada material",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Visión euleriana y lagrangiana",
+    "Término advectivo",
+    "Parcela que cruza un gradiente",
+    "Ejemplo de advección costera"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-02-26"
+   ]
+  },
+  {
+   "n": 26,
+   "modulo": 3,
+   "titulo": "Optimización de funciones de varias variables",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Gradiente nulo y matriz hessiana",
+    "Descenso por gradiente",
+    "Ajuste de parámetros por mínimos cuadrados",
+    "Restricciones y multiplicadores de Lagrange"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-02-19"
+   ]
+  },
+  {
+   "n": 27,
+   "modulo": 3,
+   "titulo": "Integrales múltiples y promedios espaciales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Integral sobre un área",
+    "Elemento de área en la esfera",
+    "Promedio ponderado por coseno de latitud",
+    "Integración de masa en una columna"
+   ],
+   "prerrequisitos": [
+    25
+   ],
+   "legado": []
+  },
+  {
+   "n": 28,
+   "modulo": 3,
+   "titulo": "Caso integrador: tasas y acumulados de un sistema frontal",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Tendencias de presión y temperatura",
+    "Acumulado horario de lluvia",
+    "Aproximación lineal y su error",
+    "Datos sintéticos de una estación central"
+   ],
+   "prerrequisitos": [
+    22,
+    25,
+    27
+   ],
+   "legado": []
+  },
+  {
+   "n": 29,
+   "modulo": 4,
+   "titulo": "Vectores, producto punto y producto cruz",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Componentes y norma",
+    "Proyección de un vector",
+    "Producto cruz y regla de la mano derecha",
+    "Vector de rotación terrestre"
+   ],
+   "prerrequisitos": [
+    13
+   ],
+   "legado": [
+    "MET-02-07"
+   ]
+  },
+  {
+   "n": 30,
+   "modulo": 4,
+   "titulo": "Matrices y sistemas lineales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Operaciones matriciales",
+    "Eliminación gaussiana",
+    "Condicionamiento de un sistema",
+    "Solución con NumPy a modo ilustrativo"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": [
+    "MET-02-08"
+   ]
+  },
+  {
+   "n": 31,
+   "modulo": 4,
+   "titulo": "Valores propios y cambios de base",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Autovalores y autovectores",
+    "Rotación de ejes del viento",
+    "Modos de un sistema acoplado",
+    "Base para componentes principales"
+   ],
+   "prerrequisitos": [
+    30
+   ],
+   "legado": []
+  },
+  {
+   "n": 32,
+   "modulo": 4,
+   "titulo": "Gradiente, divergencia y laplaciano",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Campos escalares y vectoriales",
+    "Gradiente de presión y temperatura",
+    "Divergencia del viento",
+    "Laplaciano como suavizado"
+   ],
+   "prerrequisitos": [
+    29
+   ],
+   "legado": [
+    "MET-02-09"
+   ]
+  },
+  {
+   "n": 33,
+   "modulo": 4,
+   "titulo": "Rotacional, circulación y teoremas integrales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Rotacional del viento",
+    "Circulación en un contorno",
+    "Teorema de Stokes",
+    "Teorema de Gauss y flujos"
+   ],
+   "prerrequisitos": [
+    32
+   ],
+   "legado": [
+    "MET-02-10"
+   ]
+  },
+  {
+   "n": 34,
+   "modulo": 4,
+   "titulo": "Coordenadas cilíndricas, esféricas y locales",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Sistema local este, norte, vertical",
+    "Factores de escala métricos",
+    "Términos de curvatura",
+    "Operadores en coordenadas esféricas"
+   ],
+   "prerrequisitos": [
+    33
+   ],
+   "legado": [
+    "MET-02-25"
+   ]
+  },
+  {
+   "n": 35,
+   "modulo": 4,
+   "titulo": "La presión como coordenada vertical",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Transformación de coordenadas",
+    "Gradiente en superficies isobáricas",
+    "Velocidad vertical omega",
+    "Coordenada sigma que sigue el terreno"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": [
+    "MET-02-27"
+   ]
+  },
+  {
+   "n": 36,
+   "modulo": 4,
+   "titulo": "Deformación y descomposición cinemática del viento",
+   "nivel": "intermedio",
+   "duracion_min": 60,
+   "contenidos": [
+    "Divergencia y rotación pura",
+    "Deformación por estiramiento y cizalle",
+    "Teorema de Helmholtz",
+    "Función corriente y potencial de velocidad"
+   ],
+   "prerrequisitos": [
+    34
+   ],
+   "legado": []
+  },
+  {
+   "n": 37,
+   "modulo": 4,
+   "titulo": "Caso integrador: cinemática de una baja presión sintética",
+   "nivel": "intermedio",
+   "duracion_min": 90,
+   "contenidos": [
+    "Campo de presión idealizado",
+    "Cálculo de gradiente y vorticidad",
+    "Verificación con el teorema de Stokes",
+    "Interpretación para Chile austral"
+   ],
+   "prerrequisitos": [
+    31,
+    34,
+    36
+   ],
+   "legado": []
+  },
+  {
+   "n": 38,
+   "modulo": 5,
+   "titulo": "Ecuaciones diferenciales ordinarias de primer orden",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Separación de variables",
+    "Factor integrante",
+    "Condición inicial",
+    "Velocidad terminal de una gota"
+   ],
+   "prerrequisitos": [
+    21
+   ],
+   "legado": [
+    "MET-02-11"
+   ]
+  },
+  {
+   "n": 39,
+   "modulo": 5,
+   "titulo": "Sistemas de EDO y oscilaciones",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Oscilador armónico",
+    "Oscilación inercial",
+    "Plano de fase",
+    "Sistema caótico de Lorenz"
+   ],
+   "prerrequisitos": [
+    38
+   ],
+   "legado": []
+  },
+  {
+   "n": 40,
+   "modulo": 5,
+   "titulo": "Clasificación de ecuaciones en derivadas parciales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Elípticas, parabólicas e hiperbólicas",
+    "Condiciones de borde e iniciales",
+    "Problema bien planteado",
+    "Superposición lineal"
+   ],
+   "prerrequisitos": [
+    39
+   ],
+   "legado": [
+    "MET-02-12"
+   ]
+  },
+  {
+   "n": 41,
+   "modulo": 5,
+   "titulo": "La ecuación de advección lineal",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Curvas características",
+    "Transporte sin deformación",
+    "Advección de un pulso de temperatura",
+    "Límite de la solución analítica"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 42,
+   "modulo": 5,
+   "titulo": "Difusión y conducción en el suelo",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ley de Fick y Fourier",
+    "Solución gaussiana",
+    "Penetración de la onda térmica diaria",
+    "Difusividad turbulenta como analogía"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 43,
+   "modulo": 5,
+   "titulo": "Ecuación de ondas y relación de dispersión",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Ondas planas",
+    "Velocidad de fase y de grupo",
+    "Linealización por perturbaciones",
+    "Ondas de aguas someras"
+   ],
+   "prerrequisitos": [
+    40
+   ],
+   "legado": []
+  },
+  {
+   "n": 44,
+   "modulo": 5,
+   "titulo": "Análisis adimensional de ecuaciones diferenciales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Adimensionalización de variables",
+    "Número de Péclet",
+    "Número de Reynolds",
+    "Parámetros pequeños y perturbación"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": []
+  },
+  {
+   "n": 45,
+   "modulo": 5,
+   "titulo": "Ecuaciones de Poisson y Laplace",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Problema de valores de contorno",
+    "Condiciones de Dirichlet y Neumann",
+    "Función de Green",
+    "Obtención de la función corriente"
+   ],
+   "prerrequisitos": [
+    42
+   ],
+   "legado": []
+  },
+  {
+   "n": 46,
+   "modulo": 5,
+   "titulo": "Caso integrador: pluma y onda térmica como EDP",
+   "nivel": "avanzado",
+   "duracion_min": 90,
+   "contenidos": [
+    "Elección de ecuación según proceso",
+    "Análisis de escala de términos",
+    "Solución idealizada de una pluma",
+    "Supuestos frente a un valle chileno"
+   ],
+   "prerrequisitos": [
+    40,
+    43,
+    45
+   ],
+   "legado": []
+  },
+  {
+   "n": 47,
+   "modulo": 6,
+   "titulo": "Aritmética de punto flotante y errores numéricos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Representación binaria finita",
+    "Cancelación catastrófica",
+    "Error de redondeo y truncamiento",
+    "Comparación con tolerancias"
+   ],
+   "prerrequisitos": [
+    41
+   ],
+   "legado": [
+    "MET-02-13",
+    "MET-02-17"
+   ]
+  },
+  {
+   "n": 48,
+   "modulo": 6,
+   "titulo": "Raíces e integración numérica",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Bisección y Newton-Raphson",
+    "Regla del trapecio y Simpson",
+    "Cálculo iterativo de temperatura de saturación",
+    "Criterios de detención"
+   ],
+   "prerrequisitos": [
+    47
+   ],
+   "legado": []
+  },
+  {
+   "n": 49,
+   "modulo": 6,
+   "titulo": "Interpolación y extrapolación",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Interpolación lineal y bilineal",
+    "Splines cúbicos",
+    "Niveles de presión faltantes",
+    "Riesgos de extrapolar"
+   ],
+   "prerrequisitos": [
+    48
+   ],
+   "legado": [
+    "MET-02-15"
+   ]
+  },
+  {
+   "n": 50,
+   "modulo": 6,
+   "titulo": "Diferencias finitas en malla",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Esquemas adelantado, atrasado y centrado",
+    "Orden de precisión",
+    "Mallas escalonadas",
+    "Derivadas en los bordes"
+   ],
+   "prerrequisitos": [
+    49
+   ],
+   "legado": [
+    "MET-02-14"
+   ]
+  },
+  {
+   "n": 51,
+   "modulo": 6,
+   "titulo": "Métodos de Runge-Kutta",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Método de Euler y su error",
+    "Runge-Kutta de segundo orden",
+    "Runge-Kutta de cuarto orden",
+    "Paso adaptativo"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-02-35"
+   ]
+  },
+  {
+   "n": 52,
+   "modulo": 6,
+   "titulo": "Estabilidad y condición de Courant-Friedrichs-Lewy",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Análisis de von Neumann",
+    "Número de Courant",
+    "Difusión y dispersión numéricas",
+    "Elección del paso de tiempo"
+   ],
+   "prerrequisitos": [
+    50
+   ],
+   "legado": [
+    "MET-02-34"
+   ]
+  },
+  {
+   "n": 53,
+   "modulo": 6,
+   "titulo": "Esquemas explícitos, implícitos y semiimplícitos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Crank-Nicolson",
+    "Matrices tridiagonales",
+    "Rigidez de un sistema",
+    "Costo frente a estabilidad"
+   ],
+   "prerrequisitos": [
+    52
+   ],
+   "legado": [
+    "MET-02-33"
+   ]
+  },
+  {
+   "n": 54,
+   "modulo": 6,
+   "titulo": "Solución iterativa de sistemas grandes",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Métodos de Jacobi y Gauss-Seidel",
+    "Sobrerrelajación sucesiva",
+    "Residuo y convergencia",
+    "Resolución numérica de la ecuación de Poisson"
+   ],
+   "prerrequisitos": [
+    53
+   ],
+   "legado": []
+  },
+  {
+   "n": 55,
+   "modulo": 6,
+   "titulo": "Fundamentos numéricos: métodos espectrales y de volúmenes finitos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Expansión en funciones base",
+    "Armónicos esféricos",
+    "Conservación de flujos en celdas",
+    "Comparación con diferencias finitas"
+   ],
+   "prerrequisitos": [
+    54
+   ],
+   "legado": []
+  },
+  {
+   "n": 56,
+   "modulo": 6,
+   "titulo": "Caso integrador: integrar numéricamente un modelo simple",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Modelo de enfriamiento y advección",
+    "Prueba de convergencia",
+    "Comparación con solución analítica",
+    "Informe de estabilidad observada"
+   ],
+   "prerrequisitos": [
+    50,
+    53,
+    55
+   ],
+   "legado": []
+  },
+  {
+   "n": 57,
+   "modulo": 7,
+   "titulo": "Propagación de errores e incertidumbre de medición",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Derivadas como sensibilidad",
+    "Suma cuadrática de incertidumbres",
+    "Método de Monte Carlo",
+    "Incertidumbre del punto de rocío"
+   ],
+   "prerrequisitos": [
+    24
+   ],
+   "legado": [
+    "MET-02-18"
+   ]
+  },
+  {
+   "n": 58,
+   "modulo": 7,
+   "titulo": "Series de Fourier y ciclos superpuestos",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Base de senos y cosenos",
+    "Coeficientes de Fourier",
+    "Ciclo diario y semidiario",
+    "Fenómeno de Gibbs"
+   ],
+   "prerrequisitos": [
+    14
+   ],
+   "legado": []
+  },
+  {
+   "n": 59,
+   "modulo": 7,
+   "titulo": "Transformada discreta de Fourier",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Algoritmo FFT",
+    "Frecuencia de Nyquist",
+    "Aliasing en muestreos lentos",
+    "Ventanas y fuga espectral"
+   ],
+   "prerrequisitos": [
+    58
+   ],
+   "legado": [
+    "MET-02-30"
+   ]
+  },
+  {
+   "n": 60,
+   "modulo": 7,
+   "titulo": "Análisis espectral de series temporales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Periodograma de una serie",
+    "Espectro de potencia suavizado",
+    "Periodicidades interanuales",
+    "Ruido rojo como referencia"
+   ],
+   "prerrequisitos": [
+    59
+   ],
+   "legado": [
+    "MET-02-29"
+   ]
+  },
+  {
+   "n": 61,
+   "modulo": 7,
+   "titulo": "Autocorrelación y memoria de una serie",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Función de autocorrelación",
+    "Tiempo de decorrelación",
+    "Proceso autorregresivo simple",
+    "Tamaño de muestra efectivo"
+   ],
+   "prerrequisitos": [
+    60
+   ],
+   "legado": [
+    "MET-02-31"
+   ]
+  },
+  {
+   "n": 62,
+   "modulo": 7,
+   "titulo": "Ajuste de curvas no lineales",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Mínimos cuadrados no lineales",
+    "Método de Levenberg-Marquardt",
+    "Valores iniciales",
+    "Análisis de residuos"
+   ],
+   "prerrequisitos": [
+    26
+   ],
+   "legado": [
+    "MET-02-36"
+   ]
+  },
+  {
+   "n": 63,
+   "modulo": 7,
+   "titulo": "Problemas inversos y regularización",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Operador directo e inverso",
+    "Mal condicionamiento",
+    "Regularización de Tikhonov",
+    "Vínculo con asimilación de datos"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": [
+    "MET-02-37"
+   ]
+  },
+  {
+   "n": 64,
+   "modulo": 7,
+   "titulo": "Método de Monte Carlo y conjuntos de integraciones",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Generación de números pseudoaleatorios",
+    "Muestreo de condiciones iniciales",
+    "Dispersión de trayectorias de Lorenz",
+    "Convergencia con el tamaño muestral"
+   ],
+   "prerrequisitos": [
+    62
+   ],
+   "legado": []
+  },
+  {
+   "n": 65,
+   "modulo": 7,
+   "titulo": "Ondículas y análisis tiempo-frecuencia",
+   "nivel": "avanzado",
+   "duracion_min": 60,
+   "contenidos": [
+    "Limitaciones de Fourier en series no estacionarias",
+    "Ondícula de Morlet",
+    "Escalograma y cono de influencia",
+    "Lectura de un evento intermitente"
+   ],
+   "prerrequisitos": [
+    61
+   ],
+   "legado": []
+  },
+  {
+   "n": 66,
+   "modulo": 7,
+   "titulo": "Caso integrador: construir y defender un modelo matemático",
+   "nivel": "avanzado",
+   "duracion_min": 120,
+   "contenidos": [
+    "Formulación desde una pregunta chilena",
+    "Calibración y validación separadas",
+    "Presupuesto de incertidumbre",
+    "Comunicación de supuestos"
+   ],
+   "prerrequisitos": [
+    60,
+    63,
+    65
+   ],
+   "legado": [
+    "MET-02-20",
+    "MET-02-38"
+   ]
+  }
+ ]
+}
